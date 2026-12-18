@@ -1,0 +1,163 @@
+{
+  "scope": "actual browser delivered frame comparison, not physical monitor/photo-sensitivity certification",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-BBeErh-K.js": "1dd7cbf0d141b1c3c934d09c955ef8f3e7d687246b6eb25b45a1fa05949b0cf1",
+    "assets/index-CX6FTVSE.css": "ffd9d25b5441871db8efe235ee4eb95d59216497ac01eb4794724ad5ae2b8895",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d14947d06ce28d47dbf53f8f3f539105cacd8b834204e45c64b3e29ffe46c30",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "captures": [
+    {
+      "name": "image-three-effects-real-energy-step",
+      "actualFrames": 21,
+      "durationMs": 2744.101806640625,
+      "roi": [
+        330,
+        152,
+        625,
+        352
+      ],
+      "layoutDriftCssPx": 0.0,
+      "stats": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.0022673383355140686,
+          "p95AdjacentMeanYDelta": 0.0002575822174549118,
+          "meanAdjacentMeanYDelta": 0.00013137310743331908,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.004081640434358223,
+          "gapsOver120ms": 5,
+          "maxGapMs": 1283.281982421875,
+          "p95GapMs": 343.6542846679695
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.000748559832572937,
+          "p95AdjacentMeanYDelta": 0.0001222584396600728,
+          "meanAdjacentMeanYDelta": 6.008371710777283e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0061727272727272724,
+          "gapsOver120ms": 5,
+          "maxGapMs": 1283.281982421875,
+          "p95GapMs": 343.6542846679695
+        }
+      },
+      "guardApplied": true,
+      "gatesFailed": [],
+      "returnCode": 0,
+      "status": "observed",
+      "frameFormat": "jpeg quality88"
+    },
+    {
+      "name": "manual-dynamic-light-default-hide-show",
+      "status": "three actual visible states only (not continuous)",
+      "stats": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.006528779864311218,
+          "p95AdjacentMeanYDelta": 0.006524781882762909,
+          "meanAdjacentMeanYDelta": 0.006488800048828125,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0027766974743777453,
+          "gapsOver120ms": 2,
+          "maxGapMs": 450.10000000009313,
+          "p95GapMs": 450.08500000010247
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.026845045387744904,
+          "p95AdjacentMeanYDelta": 0.026845045387744904,
+          "meanAdjacentMeanYDelta": 0.026845045387744904,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0,
+          "gapsOver120ms": 2,
+          "maxGapMs": 450.10000000009313,
+          "p95GapMs": 450.08500000010247
+        }
+      },
+      "guardApplied": false
+    },
+    {
+      "name": "whale-rapid-seek-normal-motion",
+      "actualFrames": 7,
+      "durationMs": 1055.929931640625,
+      "roi": [
+        330,
+        152,
+        625,
+        352
+      ],
+      "layoutDriftCssPx": 0.0,
+      "stats": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.002360925078392029,
+          "p95AdjacentMeanYDelta": 0.0017763087525963783,
+          "meanAdjacentMeanYDelta": 0.000403080756465594,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.009633128965348951,
+          "gapsOver120ms": 6,
+          "maxGapMs": 255.963134765625,
+          "p95GapMs": 233.6375732421875
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.00012702494859695435,
+          "p95AdjacentMeanYDelta": 0.00011291727423667908,
+          "meanAdjacentMeanYDelta": 5.052735408147176e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.04453636363636364,
+          "gapsOver120ms": 6,
+          "maxGapMs": 255.963134765625,
+          "p95GapMs": 233.6375732421875
+        }
+      },
+      "guardApplied": true,
+      "gatesFailed": [],
+      "returnCode": 0,
+      "status": "observed",
+      "frameFormat": "jpeg quality88"
+    }
+  ],
+  "checks": [
+    {
+      "name": "reduced-motion stationary fixed-time replay",
+      "actual": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "normal versus reduced actual output",
+      "actual": {
+        "exact": false,
+        "MAEByte": 2.7015228323190152,
+        "changedPixelFraction": 0.18216155893209718,
+        "p95PixelChannel": 13.0
+      }
+    }
+  ],
+  "browser": "158.0.8127.0",
+  "errors": [],
+  "remote": [],
+  "allContinuousCaptureObserved": true,
+  "pass": true
+}

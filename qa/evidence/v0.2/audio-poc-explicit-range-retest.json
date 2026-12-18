@@ -1,0 +1,174 @@
+{
+  "scope": "independent actual audio PoC browser; device-audible output not assessed",
+  "checks": [
+    {
+      "name": "rhythm-60bpm.wav",
+      "passed": true,
+      "detail": {
+        "actual": 60.0,
+        "expected": 60,
+        "duration": 32,
+        "confidence": 1,
+        "progressCount": 38
+      }
+    },
+    {
+      "name": "rhythm-90bpm.wav",
+      "passed": true,
+      "detail": {
+        "actual": 90.0,
+        "expected": 90,
+        "duration": 32,
+        "confidence": 0.998,
+        "progressCount": 38
+      }
+    },
+    {
+      "name": "rhythm-120bpm.wav",
+      "passed": true,
+      "detail": {
+        "actual": 120.0,
+        "expected": 120,
+        "duration": 32,
+        "confidence": 1,
+        "progressCount": 38
+      }
+    },
+    {
+      "name": "rhythm-150bpm.wav",
+      "passed": true,
+      "detail": {
+        "actual": 150.0,
+        "expected": 150,
+        "duration": 32,
+        "confidence": 1,
+        "progressCount": 38
+      }
+    },
+    {
+      "name": "silence",
+      "passed": true,
+      "detail": {
+        "bpm": null,
+        "confidence": 0,
+        "energy": 0
+      }
+    },
+    {
+      "name": "dominant-low",
+      "passed": true,
+      "detail": {
+        "low": 0.9999999530537473,
+        "mid": 4.645369439844012e-08,
+        "high": 4.925582505903689e-10
+      }
+    },
+    {
+      "name": "dominant-mid",
+      "passed": true,
+      "detail": {
+        "low": 3.679670585017199e-10,
+        "mid": 0.9999999991734203,
+        "high": 4.5861249366295506e-10
+      }
+    },
+    {
+      "name": "dominant-high",
+      "passed": true,
+      "detail": {
+        "low": 5.6972080768617586e-11,
+        "mid": 2.885156718591021e-11,
+        "high": 0.9999999999141763
+      }
+    },
+    {
+      "name": "energy-step",
+      "passed": true,
+      "detail": [
+        0.09922713786363602,
+        0.9999561309814453,
+        0.10990621894598007,
+        0.002847414929419756
+      ]
+    },
+    {
+      "name": "corrupt retry state",
+      "passed": true,
+      "detail": "无法解码音频。请尝试此浏览器支持的完整 WAV、MP3 或其他音频文件。 (Unable to decode audio data)"
+    },
+    {
+      "name": "rapid A/B/C latest input",
+      "passed": true,
+      "detail": {
+        "bpm": 90
+      }
+    },
+    {
+      "name": "seek/play/pause",
+      "passed": true,
+      "detail": {
+        "before": {
+          "state": "paused",
+          "currentTime": 5,
+          "visualTime": 5,
+          "loop": {
+            "enabled": false,
+            "start": 0,
+            "end": 32
+          },
+          "lastClock": 5,
+          "contextState": "running"
+        },
+        "playing": {
+          "state": "playing",
+          "currentTime": 5.4559999999999995,
+          "visualTime": 5.420014500000093,
+          "loop": {
+            "enabled": false,
+            "start": 0,
+            "end": 32
+          },
+          "lastClock": 5.437333333333333,
+          "contextState": "running"
+        },
+        "after": {
+          "state": "paused",
+          "currentTime": 5.4959999999999996,
+          "visualTime": 5.4959999999999996,
+          "loop": {
+            "enabled": false,
+            "start": 0,
+            "end": 32
+          },
+          "lastClock": 5.4959999999999996,
+          "contextState": "running"
+        }
+      }
+    },
+    {
+      "name": "loop actual clock",
+      "passed": true,
+      "detail": {
+        "state": "playing",
+        "currentTime": 1.9620000000000006,
+        "visualTime": 1.9268001666668528,
+        "loop": {
+          "enabled": true,
+          "start": 1.25,
+          "end": 2
+        },
+        "lastClock": 1.9513333333333334,
+        "contextState": "running"
+      }
+    }
+  ],
+  "distManifest": {
+    "assets/analysis.worker-Cn4hD-Qb.js": "94db5f80b51caaee9c96f5b6da391dda5521ec59eb1a7f71c2110aa6341b5c37",
+    "assets/index-AB6IrSwE.js": "fbae2dda7528b30bea7cbf4f6496ebb2b759f5d8e8599060052eaa6e08cc455f",
+    "experiments/audio/index.html": "4b96742a73771daa8aca1f99b1bcd9c258e0ac53273c0e1926a11a46a19f9850"
+  },
+  "browser": "158.0.8127.0",
+  "errors": [],
+  "nonLoopbackRequests": [],
+  "passed": true
+}

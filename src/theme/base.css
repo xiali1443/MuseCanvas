@@ -1,0 +1,76 @@
+/* Non-invasive global foundation. Workspace grids/state belong to editor components. */
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; background: var(--mc-bg); }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--mc-text);
+  background: var(--mc-bg);
+  font-family: var(--mc-font-ui);
+  font-size: var(--mc-type-ui);
+  line-height: var(--mc-leading-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button, input, select, textarea, a { -webkit-tap-highlight-color: transparent; }
+button:enabled { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 2px solid var(--mc-focus);
+  outline-offset: 3px;
+}
+a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+::selection { background: var(--mc-accent); color: var(--mc-on-accent); }
+hr { border: none; border-top: 1px solid var(--mc-line); }
+img, svg, canvas { vertical-align: middle; }
+[hidden] { display: none !important; }
+:root { scrollbar-color: var(--mc-border-control) var(--mc-panel); }
+.mc-scroll {
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mc-border-control) var(--mc-panel);
+  overscroll-behavior: contain;
+}
+.mc-sr-only {
+  position: absolute !important;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.mc-nowrap { white-space: nowrap; }
+.mc-truncate { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mc-mono { font-family: var(--mc-font-mono); font-variant-numeric: tabular-nums; }
+.mc-muted { color: var(--mc-text-muted); }
+.mc-soft { color: var(--mc-text-soft); }
+.mc-display {
+  margin: 0;
+  font-family: var(--mc-font-display);
+  font-size: var(--mc-type-display);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: .012em;
+}
+.mc-overline {
+  font-family: var(--mc-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--mc-type-xs);
+  font-weight: 500;
+  letter-spacing: .10em;
+  line-height: var(--mc-leading-compact);
+  color: var(--mc-text-soft);
+}

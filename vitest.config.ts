@@ -1,2 +1,9 @@
 import { defineConfig } from 'vitest/config'
-export default defineConfig({test:{include:['tests/contracts/**/*.test.ts'],environment:'node'}})
+export default defineConfig({
+  test: {
+    include: ['tests/contracts/**/*.test.ts','tests/audio/**/*.test.ts','tests/export/**/*.test.ts','tests/editor/**/*.test.ts','tests/renderer/**/*.test.ts'],
+    environment:'node',
+    testTimeout:20_000,
+    maxWorkers:2,
+  }
+})

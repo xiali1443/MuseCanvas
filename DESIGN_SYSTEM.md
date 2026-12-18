@@ -1,8 +1,132 @@
-# MuseCanvas design system · exploration
-**Selected: B / Aurora Atelier (极光工作室).** User explicitly confirmed B. The other two retain historical exploration value. Brand tokens and components will be finalized using B; revised flagship concepts are visual references, not rendered runtime assets.
-See [original visual exploration & design tokens](design/DESIGN_EXPLORATION.md) and [visual decision log](design/DECISIONS.md).
-- **A / Obsidian Studio**: efficient cold-dark studio, lime accent, compact icon rail, persistent property and layer panels, horizontally dense time ruler.
-- **B / Aurora Atelier**: warm-black digital gallery, low-saturation lilac, hero art as editorial feature, central chapter tools/large preview.
-- **C / Analog Lab**: warm off-white/tan with rust accent, hardware-inspired control knobs/physical screen enclosure, explicit numeric fine tuning.
-Shared invariants: original name and brand mark, real artwork as focal point, no large gratuitous gradients/glass, no decorative fake interactions in implementation, consistent focus/selected/hover/disabled/error states, strong readable contrast, stable geometry and motion. Desktop 1366×768 and above core controls visible; inspector scrolls independently with fixed primary operations where needed; mobile basic creation via deliberate simplified controls. Animation comfort boundary: no repeated full-field flashing, smooth bounded transitions and opt-in preview playback, explicit reduced-motion.
-Actual 1440×900/1366×768 screenshots and measurements in design/exploration/screens; these are **concept art and high-fidelity browser-rendered mockups**, not production feature evidence. Newly revised whale/highway/planet/digital concepts tracked separately until confirmation.
+# MuseCanvas · Aurora Atelier / 极光工作室
+
+**视觉方向：B，已获项目提出者明确选择。** 本文冻结生产品牌与 UI 角色 Token，具体组件随 v0.2→1.0 的真实功能和独立 QA 演进，不把设计确认等同于产品已实现或最终旗舰渲染通过。产品标语：**Give Sound a Shape. / 让声音，有自己的形状。**
+
+## 1. 审美与产品的统一
+
+- **作品是第一视觉。**暖黑工作区与低饱和淡紫控制色将艺术与编辑器区分。首页是数字画室的展映，而不是传统后台仪表盘；工作区采用清楚的创作模式、简洁图库、完整画布、上下文 Inspector 和横向时间轴。
+- **工具在需要的时候存在。**首次进入可以选择示例或导入本地图片/音乐；编辑中的资源操作收敛在左栏及模式入口。属性与关键帧独立、可查找，配合固定播放/导出操作。未实现的功能不得用空按钮假装交付。
+- **编辑权留在人手中。**AI 不覆盖工程、不执行代码、不冒充模型调用。显示实际可校验的修改及前后差异，用户确认后进入统一历史事务，能够手动精确调整、撤销。数据本地处理，不伪造云端保存、社区或传播数据。
+- **音乐响应克制。**界面不随音乐闪屏；渲染器仅有明确的目标区域音乐映射。禁止整屏频闪、突然大幅曝光、硬切光污染、剧烈镜头、无意义点阵。提供显式低动态选项；系统 reduced-motion 作用于界面反馈，场景另遵循合同 MotionMode。
+
+### 已保留的前期探索
+
+A 黑曜石（青柠冷黑、密集工具工作台），B 极光（暖黑低饱和淡紫、展映与上下文工具），C 模拟实验室（米纸赤陶、器材旋钮表面）曾使用同一水母概念作为公平比较。实际产生六张 1440×900 主效果图、1366×768 短屏对照与部分手机粗案，见 [设计探索](design/DESIGN_EXPLORATION.md) 与 [视觉决策日志](design/DECISIONS.md)。
+
+项目提出者选择 B；A/C 未被选作生产方向。设计团队的取舍是 A 信息密度和直达图层强但艺术入口较理性，C 有鲜明器材触感但长时调色和旋钮精确输入成本更高，B 兼顾沉浸作品和专业上下文工具。这是设计分析，不推测是项目提出者的选择理由。初代历史原型及图像保持，不能改写成事后“全通过”。
+
+同一阶段项目提出者要求 #1 深海主角使用鲸鱼、#2 公路补尺度参照、#4 星辰扩大宇宙尺度、#5 数字回声重塑。四张新版位于 `design/template-concepts/v2/`；#3 花和 #6 黑胶仍使用第一轮概念。所有概念图仅作目录缩图和视觉制作参考，**正式首页大幅首屏必须由 Renderer 实际渲染**。
+
+## 2. 审定品牌
+
+- 英文品牌 MuseCanvas；Tagline Give Sound a Shape.。产品正文中文为主，可用短英文作为章节标记而非占满空间。
+- 原创 Aurora 标志：环形声场跡线中的连续声波，单线描边与一颗定位点。不得替换网易云、Figma、其他品牌标志。Logo SVG 为 `src/assets/brand/aurora-mark.svg`，favicon 为 `src/assets/brand/favicon.svg`，文字标志以实际语义 HTML 组合。
+- 品牌组件 `src/theme/Brand.vue`，`compact` 版本用于 60px 工程顶栏；交互由外层真实链接/按钮实现。品牌色主要用于标志、主动作、当前 tab、关键帧、焦点，不用作大面积背景或套在作品色彩上。
+- 资产目录 `src/assets/art/catalog.ts` 从共享素材源静态引用六张图；无需复制 .webp 或从外网请求。条目含标题、英文名、alt、版本号和固定「静态概念」标签。**目录存在不等于 renderer 支持。** 只在渲染能力已实现并验证后启用实际模板按钮。
+
+## 3. Production design Tokens
+
+`src/theme/index.css` 是唯一 UI 样式入口；加载 `tokens.css`（角色变量）、`base.css`（通用基础）、`components.css`（原语）。Vue 编辑器组件自行负责布局和真实状态。不要在业务 SFC 内为同类控件任意发明独立色值和字体。艺术画面中的设色是工程数据，由用户与 renderer 决定，不应用 UI accent 去着色。
+
+| 使用角色 | CSS Variable | 值 |
+|---|---|---|
+| 主背景 | --mc-bg | #18171B |
+| 一级/二级/三级面板 | --mc-panel / --mc-panel-2 / --mc-panel-3 | #1E1D22 / #29272D / #333139 |
+| 画布外层 | --mc-canvas | #19181D |
+| 装饰分割线 | --mc-line / --mc-line-strong | #39343E / #524C5E |
+| 可操作边界 | --mc-border-control | #837B90 |
+| 正文、次要、辅助文案 | --mc-text / --mc-text-muted / --mc-text-soft | #F2EEEE / #BFB9C4 / #A49AA9 |
+| Accent / hover / pressed | --mc-accent / --mc-accent-hover / --mc-accent-pressed | #C4B5DD / #D2C6E7 / #B7A7D2 |
+| 强调按钮上的文字 | --mc-on-accent | #28222F |
+| Selected 底及边界 | --mc-selected / --mc-selection-border | #373341 / #AA98CB |
+| Focus 2px ring | --mc-focus | #E3D3FF |
+| 成功 / 警告 / 错误 / 资讯 | --mc-success / --mc-warning / --mc-danger / --mc-info | #B6DFC6 / #EACD9D / #FFB9B0 / #C7D8F5 |
+| 状态底色 | --mc-success-bg / --mc-warning-bg / --mc-danger-bg / --mc-info-bg | #263B33 / #493928 / #4A2C2E / #2D394B |
+| 音频 / 特效 / 文字 / 选中轨道色 | --mc-track-audio / --mc-track-effect / --mc-track-text / --mc-track-active | #374146 / #454052 / #393741 / #373341 |
+
+**对比度约束**：正文角色 4.5:1；可操作轮廓和焦点 3:1，选中同时依靠字体、线框、位置或符号。装饰分割线不作为控件唯一可读边界。主动加深画面文字的局部衬底，在亮场景和高对比艺术前也保持可读。颜色 Token 通过基础 sRGB 相对亮度脚本 `design/theme-probe/contrast.py`（见证据，非全站 WCAG 认证）；真实 DOM 在每种 hover/pressed/disabled/focus、图像叠加、截断和各比例上仍需独立验收。辅助文案 #A49AA9 在所列工作面具备可读性，不为了营造神秘氛围降成难读灰字。
+
+### 字型、密度与动效
+
+- UI：本地 DM Sans → Inter → Noto Sans CJK SC → PingFang SC → Microsoft YaHei → 系统无衬线。中文大标题：Noto Serif CJK SC → Source Han Serif SC → Songti SC → SimSun → Georgia / serif。数字/时间：DM Mono → SFMono/Consolas 等本地等宽字、tabular-nums。没有联网字体服务、打包未经核实字体的情况。
+- 10px 只用于极小时间刻度及可额外放大信息的标签；11–12px 次要/工具标签；13–14px 主要正文和操作；22px 小节；首页标题 38–64px，line-height 1.3。信息层级先用字级、间距、权重，再用颜色。
+- 4px 微距 / 8px 栅格；8–12px 面板内控件间距，16–24px 小节，32–48px 页面空间。组件圆角 7px，图片边界 3px；不大量重复圆角卡。
+- 图标以原创 24×24 viewBox / 1.65 stroke 线条为主，有 57 个可信静态 glyph（`src/theme/icons.ts` 和 `Icon.vue`），标准 18px，微小 14px。图标按钮须有可访问名称，不能只依靠 hover tooltip；不要 Emoji 充当业务图标。
+- 普通桌面交互目标 36px，紧密工具 32px，触屏媒体环境目标 44px。移动不能用缩小版桌面工具条敷衍。
+- 110/160ms 小范围控件颜色/边框反馈，不在整页铺动画。Reduce motion 时 Token duration=0，不假装替代场景低动态模式。滚动定位不突然把视角拖离焦点。
+
+## 4. 生产组件 API / 状态规范
+
+文档中的控件是设计与实现合同，不能让静态原型冒充业务 UI。以下已有样式原语与品牌图标；编辑/选择、音频、Renderer、保存、导入和媒体编码分别由相应 Vue/TS 模块负责。
+
+| 原语 | 入口 | 真实语义约束 |
+|---|---|---|
+| 按钮 | `.mc-button`；`--primary` `--quiet` `--danger` `--icon` `--compact` | 使用原生 button / link，当前可执行主动作才显示；press 切换有 aria-pressed；无功能不渲染；真正不可用设置 disabled 并说明原因。 |
+| 输入 | `.mc-field` `.mc-input` `.mc-select` `.mc-textarea` `.mc-range` `.mc-check` | label 与输入关联；单位、范围或格式明确；invalid 有 aria-invalid、具体错误和描述关联；键盘、数值和拖动均应可调整。 |
+| 面板 | `.mc-panel` + `__header/__scroll/__actions`；`.mc-panel-section` | 长属性独立垂直滚动，标题和操作不随参数被挤掉；短屏有明显滚动提示；空状态可引导恢复。 |
+| Tab/模式 | `.mc-tabs` / `.mc-tab` | aria-selected / aria-current 与真实面板一致、焦点可见；必要时具备正确 tab keyboard navigation。功能尚未接入的入口先不展示。 |
+| 标签与反馈 | `.mc-tag`、`.mc-status`、`.mc-notice`、`.mc-empty` | 成功/错误/警告用图形+文字，不依赖颜色；保存/分析状态来源于实际模块；错误描述具体下一步。 |
+| 上传与进度 | `.mc-dropzone`、`.mc-progress`、`.mc-progress-row` | 文件 input/按钮可键盘触达，不假装拖放事件；拖入态维持几何；进度真实、必要时 indeterminate，取消/重试操作真实。 |
+| 图库 | `.mc-gallery-item`；`.mc-artframe` `--card/__badge/__caption` | 16:9 缩略图、静态概念标签独立；真实可用模板可选；概念未实现不能假装已应用。 |
+| 弹窗 | `.mc-modal` `__header/__body/__footer` | 推荐原生 dialog；Esc/取消/确认真实、焦点管理，遮罩只在真正需要决定时出现。不可关闭时说明原因。 |
+
+`Icon.vue` 只接受静态 glyph 名（`IconName`），无用户 SVG HTML 或脚本注入。示例：
+
+```vue
+<Brand compact />
+<button class="mc-button mc-button--primary" :disabled="busy">
+  <Icon name="export" /> 导出
+</button>
+<button class="mc-button mc-button--quiet mc-button--icon"
+        aria-label="播放" :aria-pressed="playing"><Icon name="play" /></button>
+```
+
+示例说明呈现与语义，业务入口必须由模块接通。不要把代码片段中的按钮当作已实现功能的证据。
+
+## 5. 页面规格与完成态
+
+### 首页与新建
+
+采用 B 的展映构图：低对比顶栏、高级 serif 品牌标语、宽阔的真实首屏场景、独立创作 CTA。明暗衬底只覆盖文字范围，保持作品完整；图像和字级营造空间，而非复制特定软件页面。
+
+- **首屏**：实际可运行的 renderer preview，初期 v0.2 优先真实深海鲸鱼首套；静音前合理基础环境运动。默认没有私人音频；要播原创示例声音才由用户明确触发，播放态与实际一致。Renderer 尚未准备好时可出现真实加载或明确「静态概念」的错误降级，但不能以大幅概念 JPEG 装作动效运行。支持 reduced-motion，画面不快速闪变。
+- **创作入口**：从音/图素材开始、使用实际可运行示例进编辑器。当前模块已经可打开的工程才显示打开入口；没有最近记录就显示真实空状态或暂不展示，无虚构项目。
+- **模板**：静态概念目录共享新版6张，现阶段 renderer 未实现者明确概念/开发中，不放误导性播放按钮；可真选择的模板保留同一选中边界视觉。后续每套实际完成后才能进入可选清单和真实预览。
+- **导入**：一屏清楚区分当前图片和音频，支持真实 file selector/拖放；未选文件时提示可用格式、建议/明确大小限制来自实现（不要自己编造支持），文件只在此设备。文件名合理截断但完整可见/tooltip 可读；错误能重新选择/移除，不擅自上传。
+- **图片比例**：显示原始比例、目标比例、contain/crop 含义，裁切实际作用于工程。安全区和尺寸显式；无效格式给具体原因。
+- **分析**：播放音频前由用户 opt-in，显示真实时长、带置信度 BPM、低/中/高频分布、真实波形与分段能量；不确定 BPM 显示「节奏不确定」或实际置信度。解释推荐依据，不伪造副歌识别。分析可取消/跳过继续创作，结果为空/失败仍保留当前可用素材。
+
+### 编辑器 — B 模式与作品优先空间
+
+桌面以 60px 顶栏、42px 可简化的模式栏、168–200px 左侧图库/素材、中央自适应画布、260–300px Inspector、188–218px 横贯时间轴为初始尺寸 Token。后续实际功能布局允许按短屏调整，但不牺牲可读性。1366×768 必须能看到导出、播放/定位、模板选择和当前属性的核心操作；右栏滚动保留固定底部动作，模式可折叠。左右栏尺寸更新不得导致画布变形；场景固定比例 1:1 / 9:16 / 16:9 / 4:5，完整 fit/用户明确选择 cover，垂直视图不硬截主角。
+
+- 顶栏品牌、真实工程标题、明确保存状态、画布比例/尺寸和已实现导出，逐步接入撤销重做等实际行为。未保存不足以显示本地已保存。
+- 左栏为创作模板与可编辑资源。正式 v0.2 真可用模板和真实素材可操作。未实现的层管理/文本/辅助助手不靠装饰按钮填空。
+- 中央创作区，Canvas 只包含实际 renderer。选框、安全线、坐标刻度属于编辑 UI、不可写入真正导出。控制画布显示大小与实际工程分辨率分开，容器尺寸约束宽高，同时留出播放和状态栏，不强行把 artwork 放大到面板外。
+- Inspector 使用真实参数元数据（范围、值、步长、活动状态和单位），多人模块共用项目合同。连续 slider 拖动不刷上百历史记录，后续事务实现中只存一份完成状态；输入提交/取消、键盘微调必须真实。低频、中频、高频等绑定说明实际映射可编辑处。参数未实现不显示。
+- 时间轴仅显示真实音频波形、真实时间、实际播放/暂停、跳转、循环与当前状态；在轨道/关键帧功能未开发前只展示基础可操作的播控及音频时间轴。完整轨道 v0.3 逐步接入；不要在 v0.2 用示意波形冒充分析。
+- 工程与导出仅显示现有能力，如 PNG/JPG/GIF progress/cancel 接通后才作为显著动作。静态 / 动态无音频格式提前说明，输出分辨率及时长实际从编码器验证。可预览结果时标记录制/导出范围。无真实持久化时不伪造自动保存状态。
+- AI 后续为本地规则辅助或可选真实模型 adapter：输入→合法解析→预览差异→明确确认/取消→单一历史→撤销；真实模型未配时清楚显示离线模式，不能制造付费请求、脚本执行或虚假成功。
+
+### 移动简化
+
+390×844 时先保证完整画布、真实预览/播放/定位、模板挑选、基础参数、真实导出。使用 44px 可达的触摸控件、适当滚动资源抽屉或底部工具栏；不把 3 栏全部塞进窄屏。要明确看到模板 / 属性入口、回到项目首页 / 导出。更高级的多轨/多选/复杂关键帧可提示桌面，不假称完整移动专业编辑能力。首批移动粗案仅是布局验证；触控、键盘焦点、动态画面和导出功能另验。
+
+## 6. 精确的空、异常、加载和行动反馈
+
+| 状态 | 用户应看到 | 动作/验证 |
+|---|---|---|
+| 集成初始化/渲染加载 | 可定位阶段，如「初始化画布」「准备鲸鱼场景」；避免假百分数 | 实际成功后展示 renderer；失败有原因/重试/明确静态概念降级。 |
+| 没有项目/素材/音频 | 清楚空状态，不占位假历史；无音频也可渲染静默场景 | 导入本地文件或使用真实可用示例。 |
+| 无效图片/音频 | 具体格式、大小、解码或权限失败；现有内容不被误删 | 重选/取消/重试；错误可屏幕阅读。 |
+| 分析开始/取消/跳过/失败 | 实际阶段和真实可取消状态；无法估计 BPM 时不硬造数值 | 上传替换后旧分析任务与旧结果不能覆盖新素材。 |
+| 正在播放/暂停/静音 | 图标＋文字/可访问标签稳定；时间码与真实时钟一致 | 播放、停止、Seek/loop，暂停后不泄漏音源。 |
+| 缺失素材/恢复 | 明确文件及需要重新关联，不冒充完整工程 | 只操作已有授权文件；恢复成功来源于实际状态。 |
+| 正在导出/取消/错误 | 实际 prepare/render/encode 阶段，可用则有真实进度 | 支持取消和恢复、解码或重开输出验证、不伪造视频。 |
+
+## 7. 视觉实现与独立 QA 交接
+
+- `src/theme/`、`src/assets/brand/`、`src/assets/art/catalog.ts` 均为生产视觉接入。设计稿 `design/exploration` 与原始素材未改写。
+- 设计 Agent 的组件/Token technical probe 在 `design/theme-probe/`，仅用于验证基础原语和真实图片接入；该测试页不是主产品、不可宣传业务通过。已计算 48 个声明角色/状态对比度测试（48/48，控制轮廓最低 3.037:1），实际 browser probe 单独保留证据。
+- 发布前用真实应用入口截 1366×768、1440×900、1920×1080、2560×1440、390×844（在可用环境中），查看实际画面、裁切、文字重叠、触点、显示比和对比度。审核制品而非自我评述，QA 记录实际缺项、修复与环境限制。真实渲染、音频同步、导出和持久化必须分别由相关模块和独立 QA 实测。
+- 生产构建的 UI 不出现“概念效果图”总标签；真正静态的模板、首屏降级与未实现项目必须在对应位置清楚标注。测试页保留概念标记。Asset 与素材许可随发布清单复验，未取得 GitHub 特定仓库授权不公开 push。

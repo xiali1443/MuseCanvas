@@ -1,0 +1,134 @@
+/* Aurora Atelier — v0.2 approved MuseCanvas design identity.
+   These variables describe UI chrome, not art or renderer exposure. */
+:root {
+  color-scheme: dark;
+  /* Warm graphite work surfaces (least visual weight) */
+  --mc-bg: #18171b;
+  --mc-panel: #1e1d22;
+  --mc-panel-2: #29272d;
+  --mc-panel-3: #333139;
+  --mc-canvas: #19181d;
+  --mc-line: #39343e;
+  --mc-line-strong: #524c5e;
+  --mc-border-control: #837b90;
+
+  /* Legibility first. The low-priority role is still readable. */
+  --mc-text: #f2eeee;
+  --mc-text-muted: #bfb9c4;
+  --mc-text-soft: #a49aa9;
+  --mc-muted: var(--mc-text-muted);
+  --mc-soft: var(--mc-text-soft);
+
+  /* Accent only for actions, active tools, focus, playhead and selection. */
+  --mc-accent: #c4b5dd;
+  --mc-accent-hover: #d2c6e7;
+  --mc-accent-pressed: #b7a7d2;
+  --mc-on-accent: #28222f;
+  --mc-selected: #373341;
+  --mc-selection-border: #aa98cb;
+  --mc-focus: #e3d3ff;
+
+  --mc-success: #b6dfc6;
+  --mc-success-bg: #263b33;
+  --mc-warning: #eacd9d;
+  --mc-warning-bg: #493928;
+  --mc-danger: #ffb9b0;
+  --mc-danger-bg: #4a2c2e;
+  --mc-info: #c7d8f5;
+  --mc-info-bg: #2d394b;
+  --mc-overlay: rgb(9 8 12 / 73%);
+  --mc-art-text: #f6f2ef;
+  --mc-art-muted: #dde7ec;
+  --mc-art-scrim: rgb(10 17 25 / 90%);
+
+  /* Timeline semantics are independent of artwork hues. */
+  --mc-track-audio: #374146;
+  --mc-track-audio-text: #d6e0e0;
+  --mc-track-effect: #454052;
+  --mc-track-effect-text: #e2d8ef;
+  --mc-track-text: #393741;
+  --mc-track-text-ink: #f2eeee;
+  --mc-track-active: #373341;
+  --mc-track-active-text: #e3d3ff;
+
+  /* Consistent system fonts, no remote fonts or proprietary font bundles. */
+  --mc-font-ui: "DM Sans", Inter, "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", "Noto Sans", system-ui, sans-serif;
+  --mc-font-display: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, Georgia, serif;
+  --mc-font-mono: "DM Mono", "SFMono-Regular", Consolas, "Liberation Mono", ui-monospace, monospace;
+  --mc-type-2xs: 10px;
+  --mc-type-xs: 11px;
+  --mc-type-sm: 12px;
+  --mc-type-ui: 13px;
+  --mc-type-body: 14px;
+  --mc-type-section: 22px;
+  --mc-type-display: clamp(38px, 4.3vw, 64px);
+  --mc-leading-compact: 1.35;
+  --mc-leading-ui: 1.5;
+  --mc-leading-reading: 1.75;
+
+  /* 4px micro / 8px layout rhythm. */
+  --mc-space-1: 4px;
+  --mc-space-2: 8px;
+  --mc-space-3: 12px;
+  --mc-space-4: 16px;
+  --mc-space-5: 20px;
+  --mc-space-6: 24px;
+  --mc-space-8: 32px;
+  --mc-space-10: 40px;
+  --mc-space-12: 48px;
+  --mc-radius-sm: 3px;
+  --mc-radius: 7px;
+  --mc-radius-lg: 10px;
+  --mc-stroke: 1px;
+  --mc-control: 36px;
+  --mc-control-compact: 32px;
+  --mc-control-touch: 44px;
+  --mc-icon: 18px;
+  --mc-icon-sm: 14px;
+
+  /* Workspace layout tokens / bounded, no physical device-specific magic numbers. */
+  --mc-header-height: 60px;
+  --mc-modebar-height: 42px;
+  --mc-stage-tools-height: 43px;
+  --mc-transport-height: 43px;
+  --mc-left-width: clamp(168px, 13.3vw, 200px);
+  --mc-inspector-width: clamp(260px, 19.2vw, 300px);
+  --mc-timeline-height: clamp(188px, 25.5vh, 218px);
+  --mc-home-gutter: clamp(20px, 3.2vw, 48px);
+  --mc-content-max: 1760px;
+  --mc-shadow-art: 0 12px 40px rgb(5 4 9 / 38%);
+  --mc-shadow-dialog: 0 16px 56px rgb(5 4 9 / 55%);
+
+  /* Small object-only UI feedback; do not use for page-wide luminance transitions. */
+  --mc-duration-fast: 110ms;
+  --mc-duration-normal: 160ms;
+  --mc-ease: cubic-bezier(.22,.72,.34,1);
+  --mc-layer-sticky: 10;
+  --mc-layer-popover: 20;
+  --mc-layer-modal: 100;
+}
+@media (max-width: 900px) {
+  :root {
+    --mc-header-height: 54px;
+    --mc-modebar-height: 48px;
+    --mc-home-gutter: 20px;
+  }
+}
+@media (pointer: coarse) {
+  :root {
+    --mc-control: var(--mc-control-touch);
+    --mc-control-compact: var(--mc-control-touch);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --mc-duration-fast: 0ms;
+    --mc-duration-normal: 0ms;
+  }
+}
+/* App can set this when the user chooses an additional reduce-motion option.
+   Independent scene rendering still obeys its own explicit MotionMode. */
+[data-reduced-motion="true"] {
+  --mc-duration-fast: 0ms;
+  --mc-duration-normal: 0ms;
+}

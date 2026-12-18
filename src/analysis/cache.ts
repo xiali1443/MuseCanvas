@@ -3,9 +3,10 @@ import { ANALYSIS_VERSION, MAX_ANALYSIS_SECONDS, ANALYSIS_RATE, FRAME_STEP } fro
 import { FRAME_STRIDE } from './analysis.js';
 
 /** Session-local cache key. Caller hashes actual input bytes; no path/filename inference. */
-export function makeAnalysisCacheKey(digest:string|undefined,decodedSampleRate:number,channels:number,decodedLength:number):string|null{
+export function makeAnalysisCacheKey(digest:string|undefined,decodedSampleRate:number,channels:number,decodedLength:number,waveformPoints=2048):string|null{
   if(!digest||!/^([a-f0-9]{64})$/i.test(digest)||!Number.isFinite(decodedSampleRate)||decodedSampleRate<=0||!Number.isInteger(channels)||channels<1||channels>2||!Number.isInteger(decodedLength)||decodedLength<=0)return null;
-  return `v${ANALYSIS_VERSION}:${digest.toLowerCase()}:${decodedSampleRate}:${channels}:${decodedLength}`;
+  const points=Math.max(1,Math.min(decodedLength,Math.trunc(Number.isFinite(waveformPoints)?waveformPoints:2048),8192));
+  return `v${ANALYSIS_VERSION}:${digest.toLowerCase()}:${decodedSampleRate}:${channels}:${decodedLength}:p${points}`;
 }
 export function estimateAnalysisBytes(data:AudioAnalysis):number{
   return data.frames.byteLength+data.waveform.min.byteLength+data.waveform.max.byteLength+data.beats.length*8+data.highEnergySegments.length*32+512;

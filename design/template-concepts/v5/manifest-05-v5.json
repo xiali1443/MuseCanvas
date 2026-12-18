@@ -1,0 +1,22 @@
+[
+  {
+    "file": "05-microcity-die-A.webp",
+    "sha256": "da0634f5e69b8fd65c46def3f8f03509581a2237d6d970307f33ece4283c4fae",
+    "bytes": 747218,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in original static image generation, no external input",
+    "releaseStatus": "User concept review pending; not a running animation, real silicon schematic or public publication authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "05-microcity-interconnect-B.webp",
+    "sha256": "52a43b486984feb5901db0734908868622d5f753f2f283575c44306d227b3186",
+    "bytes": 544450,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in original static image generation, no external input",
+    "releaseStatus": "User concept review pending; not a running animation, real silicon schematic or public publication authorization",
+    "referenceAsset": null
+  }
+]

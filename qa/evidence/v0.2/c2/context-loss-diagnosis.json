@@ -1,0 +1,23 @@
+{
+  "status": "actual UI recovery stale banner persists",
+  "source": "C2 frozen actual entry",
+  "sameSize": [
+    353,
+    627,
+    4
+  ],
+  "exactTop342Rows": true,
+  "differenceBoundsRowsCols": [
+    [
+      342,
+      0
+    ],
+    [
+      352,
+      626
+    ]
+  ],
+  "fullMAEByte": 1.2001222151438344,
+  "observedBanner": "图形上下文已丢失。请重新加载图形，编辑参数仍然保留。",
+  "rendererRecoveredAccordingToUIReadyAndExport": true
+}

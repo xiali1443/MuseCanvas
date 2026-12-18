@@ -6,6 +6,7 @@
 - [x] 6 distinct flagship still art concepts; asset provenance, static-only generation.
 - [ ] Technical verification: render, real PCM, editor command logic, export/project/AI.
 - [ ] Independent QA plan + preliminary checks; report actual browser limits.
-- [x] User reviewed first concepts and chose B, with whale/highway/planet/digital revisions. Formal v0.2 authorized.
-- [ ] v0.1 version snapshot and user-facing status; no GitHub push until MuseCanvas-specific authorization.
-- [ ] After visual approval: build milestones v0.2→v1.0 through actual QA and evidence cycle (PRODUCT.md).
+- [x] User reviewed concepts and chose B; later finalized refined marine-life and original painterly starry night art, 04 final style under review. Formal v0.2 authorized.
+- [x] v0.1 version snapshot and GitHub public approval, push and verified remote.
+- [x] v0.2 core workflow, render/audio/export and independent C2/C3 targeted regression; provisional art remains.
+- [ ] v0.3 editor and project storage; v0.4 real approved marine-life/hardware-independent artistic templates; continue v0.5→v1.0 (PRODUCT.md).

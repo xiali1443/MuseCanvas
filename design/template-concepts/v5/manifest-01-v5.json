@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01-ocean-luminous-life-A.webp",
+    "sha256": "23fbe9ebfeb8c0d8ce4520dd97e57e5ae71e754679436436bbe205f78e5b4027",
+    "bytes": 494058,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in original static image generation, no external input",
+    "releaseStatus": "Unapproved static art direction; not an actual scene or public publication authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "01-ocean-watercolor-garden-B.webp",
+    "sha256": "91b5403a79e28e87ef3c1d1c0a279a531cf4a35f26d5f1369d6a38ac65314d2d",
+    "bytes": 670304,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in original static image generation, no external input",
+    "releaseStatus": "Unapproved static art direction; not an actual scene or public publication authorization",
+    "referenceAsset": null
+  }
+]

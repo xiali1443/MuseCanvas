@@ -51,9 +51,10 @@ export class AudioTransport {
     node.onended=()=>{node.disconnect();gain.disconnect();};
     const now=this.context.currentTime;
     try{
+      if(!tail){node.stop(now);node.onended=null;node.disconnect();gain.disconnect();return;}
       gain.gain.cancelScheduledValues(now);gain.gain.setTargetAtTime(0,now,0.002);
-      node.stop(now+(tail?0.01:0));
-    }catch{node.disconnect();gain.disconnect();}
+      node.stop(now+0.01);
+    }catch{node.onended=null;node.disconnect();gain.disconnect();}
   }
   private createSource(offset:number){
     this.clearSource();

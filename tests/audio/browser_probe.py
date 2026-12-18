@@ -101,7 +101,16 @@ def main():
         page.locator('#play').click();page.wait_for_timeout(420);assert snapshot(page)['transport']['currentTime']>at+.2
         for ratio in [.18,.75,.26,.57]:click_slider(page,ratio)
         after=snapshot(page)['transport']['currentTime'];assert 6.3<after<7.5;page.locator('#pause').click();ok('pause/resume and rapid playback seek',{'pausedAt':at,'afterScrub':after})
-        page.locator('#loop-start').fill('1.2');page.locator('#loop-start').press('Tab');page.locator('#loop-end').fill('1.8');page.locator('#loop-end').press('Tab');page.locator('#loop').check();page.locator('#play').click()
+        # Regression: previous end=1; first draft start=1.2 is temporarily invalid.
+        # Fill end and click enable ONCE without explicit blur/Tab. Do not use
+        # Playwright .check(), which may obscure a first-click issue by retrying.
+        page.locator('#loop-start').fill('1.2');page.locator('#loop-end').fill('1.8');y_before=page.locator('#loop').bounding_box()['y'];page.locator('#loop').click();y_after=page.locator('#loop').bounding_box()['y'];assert abs(y_after-y_before)<.1,(y_before,y_after)
+        region=snapshot(page)['transport']['loop'];assert page.locator('#loop').is_checked() and region=={'enabled':True,'start':1.2,'end':1.8},region
+        ok('temporary invalid loop draft consumes no first-click toggle',{'region':region,'checkboxYBefore':y_before,'checkboxYAfter':y_after})
+        # Editing an active region to an invalid draft preserves prior committed loop.
+        page.locator('#loop-start').fill('2.0');page.locator('#loop-end').focus();assert snapshot(page)['transport']['loop']==region and page.locator('#loop').is_checked()
+        page.locator('#loop-start').fill('1.2');page.locator('#loop-end').focus();assert snapshot(page)['transport']['loop']==region
+        page.locator('#play').click()
         sequence=[]
         for _ in range(15):page.wait_for_timeout(170);sequence.append(snapshot(page)['transport']['currentTime'])
         assert all(1.2<=x<1.8 for x in sequence),sequence;assert any(b<a-.15 for a,b in zip(sequence,sequence[1:])),sequence
@@ -110,6 +119,9 @@ def main():
         upload(page,tmp/'oversize-duration.mp3','error');assert '600 秒' in snapshot(page)['error'];ok('compressed duration metadata precheck rejects >600s before decode')
         page.locator('#file').set_input_files(str(tmp/'long.wav'));page.wait_for_function("document.querySelector('#phase').textContent==='spectrum'&&document.querySelector('#status').dataset.state==='loading'",timeout=20000)
         page.locator('#cancel').click();c=await_state(page,'cancelled');page.wait_for_timeout(400);assert snapshot(page)['analysis'] is None and snapshot(page)['state']=='cancelled';ok('terminate actual DSP worker during spectrum computation',{'progress':c['progress'][-3:]})
+        # First-time original synthesis also runs in an abortable Worker.
+        page.locator('#demo').click();page.wait_for_function("document.querySelector('#phase').textContent==='synthesize'&&document.querySelector('#status').dataset.state==='loading'")
+        page.locator('#cancel').click();await_state(page,'cancelled');page.wait_for_timeout(250);assert snapshot(page)['analysis'] is None and snapshot(page)['state']=='cancelled';ok('cancel original demo generation Worker without stale restore')
         page.locator('#demo').click();s=await_state(page,'ready',30000);assert abs(s['decoded']['duration']-30)<.001 and s['decoded']['channels']==2 and s['analysis']['frames']>10000 and abs(s['analysis']['bpm']-96)/96<=.03
         page.screenshot(path=str(out/'audio-demo.jpg'),type='jpeg',quality=88,full_page=True);ok('recover after cancel; original local 30s example WAV',{'decoded':s['decoded'],'analysis':s['analysis']})
         assert not results['errors'],results['errors'];assert not results['externalRequests'],results['externalRequests'];ok('zero JS page errors and external requests')

@@ -1,0 +1,202 @@
+{
+  "scope": "v0.2 actual user-entry stage QA",
+  "distManifest": {
+    "assets/01-letters-from-the-deep-v2-xCFLNrhj.webp": "da0fac8cf966f5252d0305253f7bfe75d579d35215744cd73a615b226a2a4313",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-CjketA2U.webp": "dae23166d552d1872e0b00c820c69b55347df259c322bae17bfebad9e46c9282",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-BI09i6ik.css": "21e871e482084ec14c0284caceed7e39268576cc2279763d071272b03d53d037",
+    "assets/index-DhS89spZ.js": "fb38d51d4a1df03e53c5780f5be4e17055a3e27d38d61d1f9ddd597d9682a4c2",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "b2ee23e751fb147cc0d9c76dde5cc1674dd8988342094e34c425a72eae54d080"
+  },
+  "checks": [
+    {
+      "name": "native held slider multiple actual preview pixel revisions + commit",
+      "passed": true,
+      "detail": {
+        "lowToHigh": {
+          "exact": false,
+          "MAEByte": 0.16534285753012457,
+          "changedPixelFraction": 0.004775652755375433,
+          "p95PixelChannel": 0.0
+        },
+        "highToMid": {
+          "exact": false,
+          "MAEByte": 0.09827249684861136,
+          "changedPixelFraction": 0.004775652755375433,
+          "p95PixelChannel": 0.0
+        },
+        "midToCommit": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "undo restores prior actual rain scene then redo",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fireflies actual added layer changes pixel",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.049161662848855335,
+        "changedPixelFraction": 0.002670208872683899,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual added layer changes pixel",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 15.110012831460573,
+        "changedPixelFraction": 0.902661624444836,
+        "p95PixelChannel": 45.0
+      }
+    },
+    {
+      "name": "rain actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.2660427143057231,
+        "changedPixelFraction": 0.004780170875295372,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "rain actual particle-density min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.29570756017006206,
+        "changedPixelFraction": 0.009899200744586162,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.061004784688995214,
+        "changedPixelFraction": 0.002823824949961822,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual particle-density min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.12008033217217651,
+        "changedPixelFraction": 0.00936606259403337,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 33.144343765672225,
+        "changedPixelFraction": 0.953255531308312,
+        "p95PixelChannel": 91.0
+      }
+    },
+    {
+      "name": "rain actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.1503991758949266,
+        "changedPixelFraction": 0.004978968151772684,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.033767298751643464,
+        "changedPixelFraction": 0.002670208872683899,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 14.394617111927385,
+        "changedPixelFraction": 0.9000953323303107,
+        "p95PixelChannel": 43.0
+      }
+    },
+    {
+      "name": "actual audio clock seek/play/pause",
+      "passed": true,
+      "detail": {
+        "playing": 1.441,
+        "paused": 1.621
+      }
+    },
+    {
+      "name": "loop toggle actual supported full interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual GIF export canceled without download",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual animated GIF true decode",
+      "passed": true,
+      "detail": {
+        "bytes": 283369,
+        "uiSpecs": "480 × 270\n2.00 秒 · 20 帧\n本地编码",
+        "notice": "GIF 为无声动态图片，使用相同实时图形引擎逐帧采样，按当前区间导出。",
+        "suggestedFilename": "orientation-alpha.gif",
+        "dimensions": [
+          480,
+          270
+        ],
+        "frames": 20,
+        "distinctFrames": 20,
+        "durationSec": 2.0,
+        "loop": 0
+      }
+    },
+    {
+      "name": "effects actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:42765/09a8dda2-3b0d-49f4-834c-437034f6f8a4",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}

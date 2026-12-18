@@ -1,0 +1,32 @@
+[
+  {
+    "file": "05-digital-signal-city-A.webp",
+    "sha256": "ebe11fd657d95bb6bab328a89ec031456a37f2e6af48db25b9b7ec6eb5751a8a",
+    "bytes": 239230,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in image generation, original static concept, no external input",
+    "releaseStatus": "Unapproved concept only; no running animation or public publication authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "05-digital-memory-archive-B.webp",
+    "sha256": "681550581ebe70891b3f6475c40d4134f6daf3fee700cd43839e10d1be1de7cf",
+    "bytes": 235298,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in image generation, original static concept, no external input",
+    "releaseStatus": "Unapproved concept only; no running animation or public publication authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "05-digital-signal-corridor-C.webp",
+    "sha256": "12c0f8d784cc69a3ed7c879aa785c93eef9c1b5bdf00baaed9b420a1db6ce5f2",
+    "bytes": 248560,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in image generation, original static concept, no external input",
+    "releaseStatus": "Unapproved concept only; no running animation or public publication authorization",
+    "referenceAsset": null
+  }
+]

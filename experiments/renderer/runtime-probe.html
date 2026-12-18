@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Actual renderer smoke · provisional art</title><style>body{margin:0;background:#101820;color:white;display:grid;place-items:center;height:100vh}canvas{display:block;max-width:100vw;max-height:100vh}</style></head>
+<body><canvas id="canvas"></canvas>
+<script type="module">
+import {createRenderer} from '/src/renderer/index.ts'
+import {silentFeatures} from '/src/contracts/audio.ts'
+const src=document.createElement('canvas');src.width=320;src.height=180
+const cx=src.getContext('2d')
+for(const [x,y,col] of [[0,0,'#f02030'],[160,0,'#20e050'],[0,90,'#2050ff'],[160,90,'#ffe030']]){cx.fillStyle=col;cx.fillRect(x,y,160,90)}
+const blob=await new Promise(r=>src.toBlob(r,'image/png'))
+const asset={id:'pattern',kind:'image',name:'Test pattern',mime:'image/png',byteLength:blob.size,source:'local',width:320,height:180}
+const canvas=document.querySelector('#canvas'),renderer=await createRenderer(canvas,async()=>blob)
+function base(w=960,h=540){return {schemaVersion:1,id:'test-stage',revision:0,title:'test',seed:443,canvas:{width:w,height:h,background:'#102030'},duration:30,audioAssetId:null,assets:[asset],layers:[],tracks:[],audioMappings:[],timeline:{loop:{start:0,end:30,enabled:false}}}}
+function transform(p){return {x:p.canvas.width/2,y:p.canvas.height/2,width:p.canvas.width,height:p.canvas.height,rotation:0,opacity:1}}
+function layer(p,id){return {id,name:id,visible:true,locked:false,transform:transform(p),blendMode:'normal',range:{start:0,end:30},params:{}}}
+function image(p){return {...layer(p,'bg-image'),kind:'image',assetId:asset.id,fit:'stretch'}}
+function text(p){return {...layer(p,'title'),kind:'text',text:'MuseCanvas',fontFamily:'sans',fontSize:72,fontWeight:600,letterSpacing:0,color:'#ffffff',align:'center',stroke:'#000000',strokeWidth:1,shadowColor:'#000000',shadowBlur:4}}
+function effect(p,id,strength=.7,visible=true){return {...layer(p,'fx-'+id),kind:'effect',effectId:id,seed:7431,visible,params:{strength,density:.85}}}
+function scene(p){return {...layer(p,'deep-sea'),kind:'scene',templateId:'deep-sea',seed:6312}}
+const staging=document.createElement('canvas');const sc=staging.getContext('2d',{willReadFrequently:true})
+function render(p,time=0,opts={}){renderer.renderAt({project:p,timeSec:time,audio:silentFeatures(time),viewport:p.canvas,quality:'balanced',motion:'normal',transport:'paused',...opts});staging.width=p.canvas.width;staging.height=p.canvas.height;sc.drawImage(renderer.readFrame(),0,0);return imageHash()}
+function imageHash(){let hash=2166136261;for(const v of sc.getImageData(0,0,staging.width,staging.height).data){hash^=v;hash=Math.imul(hash,16777619)}return (hash>>>0).toString(16)}
+function pixel(x,y){return [...sc.getImageData(x,y,1,1).data]}
+async function run(){
+ let p=base(320,180);p.layers=[image(p)];await renderer.prepare(p);const original=render(p),corners=[pixel(40,40),pixel(280,40),pixel(40,140),pixel(280,140)]
+ const changed={}
+ for(const id of ['rain','fireflies','dynamic-light']){
+  let q={...p,layers:[p.layers[0],effect(p,id,0)]};const zero=render(q,2.4)
+  q={...q,layers:[p.layers[0],effect(p,id,1)]};const max=render(q,2.4)
+  const later=render(q,9.4),revisit=render(q,2.4)
+  const reduced1=render(q,0,{motion:'reduced'}),reduced2=render(q,12,{motion:'reduced'})
+  const hidden=render({...q,layers:[p.layers[0],effect(p,id,1,false)]},2.4)
+  changed[id]={zero,max,later,revisit,reduced1,reduced2,hidden}
+ }
+ const txt=render({...p,layers:[...p.layers,text(p)]},1)
+ let deep=base(960,540);deep.layers=[scene(deep)];await renderer.prepare(deep);const deepFirst=render(deep,0),stats1=renderer.getStats()
+ const deepLater=render(deep,8),stats2=renderer.getStats(),deepBack=render(deep,0)
+ const reducedA=render(deep,0,{motion:'reduced'}),reducedB=render(deep,8,{motion:'reduced'})
+ const loud={...silentFeatures(0),energy:1,low:1,mid:1,high:1,beatPulse:1}
+ const reactive=render(deep,0,{audio:loud})
+ const withRain=render({...deep,layers:[...deep.layers,effect(deep,'rain',1)]},0)
+ const portrait=base(390,844);portrait.layers=[scene(portrait)];const portraitHash=render(portrait,3)
+ return {original,corners,changed,txt,deepFirst,deepLater,deepBack,reducedA,reducedB,reactive,withRain,portraitHash,stats1,stats2,stats:renderer.getStats(),glError:canvas.getContext('webgl2')?.getError()}
+}
+window.probe={run,renderer,render,screenshotDeep:async(w=960,h=540,t=3)=>{const p=base(w,h);p.layers=[scene(p)];await renderer.prepare(p);return render(p,t)}}
+window.__ready=true
+</script></body></html>

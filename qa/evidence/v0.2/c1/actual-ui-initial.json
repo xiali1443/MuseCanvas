@@ -1,0 +1,384 @@
+{
+  "scope": "v0.2 actual user-entry stage QA",
+  "distManifest": {
+    "assets/01-letters-from-the-deep-v2-xCFLNrhj.webp": "da0fac8cf966f5252d0305253f7bfe75d579d35215744cd73a615b226a2a4313",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-CjketA2U.webp": "dae23166d552d1872e0b00c820c69b55347df259c322bae17bfebad9e46c9282",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-BI09i6ik.css": "21e871e482084ec14c0284caceed7e39268576cc2279763d071272b03d53d037",
+    "assets/index-DhS89spZ.js": "fb38d51d4a1df03e53c5780f5be4e17055a3e27d38d61d1f9ddd597d9682a4c2",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "b2ee23e751fb147cc0d9c76dde5cc1674dd8988342094e34c425a72eae54d080"
+  },
+  "checks": [
+    {
+      "name": "static root actual live scene/assets",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          1366,
+          768
+        ]
+      }
+    },
+    {
+      "name": "root actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "whale-home actual live pixels",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 1.3488342900568606,
+        "changedPixelFraction": 0.2333843198151304,
+        "p95PixelChannel": 7.0
+      }
+    },
+    {
+      "name": "only implemented template active; others marked concept",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "whale independent fixed-time A/B/A actual frames",
+      "passed": true,
+      "detail": {
+        "movement": {
+          "exact": false,
+          "MAEByte": 3.8367185346833477,
+          "changedPixelFraction": 0.3253091523555218,
+          "p95PixelChannel": 23.0
+        },
+        "determinism": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "whale control actual pixels bodyFlex",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 3.9689797181596793,
+        "changedPixelFraction": 0.1818498086576214,
+        "p95PixelChannel": 27.0
+      }
+    },
+    {
+      "name": "whale control actual pixels tailStroke",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 1.2419125653433094,
+        "changedPixelFraction": 0.06255337029155428,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "whale control actual pixels finSway",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 1.688980531421265,
+        "changedPixelFraction": 0.044526071810998005,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "motion control actual user path",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 3.0423618923693474,
+        "changedPixelFraction": 0.2895888962684848,
+        "p95PixelChannel": 18.0
+      }
+    },
+    {
+      "name": "whale portrait/back actual responsive canvas",
+      "passed": true,
+      "detail": {
+        "x": 543.65625,
+        "y": 152,
+        "width": 198.09375,
+        "height": 352.15625
+      }
+    },
+    {
+      "name": "whale actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:46083/c2e8d45a-e014-4ec0-bd31-77315d03f68a",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual upload PNG orientation fixture metadata",
+      "passed": true,
+      "detail": {
+        "w": 640,
+        "h": 360
+      }
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-60bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n60 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-90bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n90 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-120bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-150bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n150 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "silence actual UI truthful uncertainty",
+      "passed": true,
+      "detail": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 0 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "real browser frequency low",
+      "passed": true,
+      "detail": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "real browser frequency mid",
+      "passed": true,
+      "detail": [
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "name": "real browser frequency high",
+      "passed": true,
+      "detail": [
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "name": "fake image rejected",
+      "passed": true,
+      "detail": "请选择有效的 PNG、JPEG 或 WebP 图片。"
+    },
+    {
+      "name": "damaged audio rejected",
+      "passed": true,
+      "detail": "无法解码音频。请尝试此浏览器支持的完整 WAV、MP3 或其他音频文件。 (Unable to decode audio data)"
+    },
+    {
+      "name": "rapid actual audio upload latest result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual PNG export orientation/dimensions",
+      "passed": true,
+      "detail": {
+        "bytes": 64397,
+        "uiSpecs": "1920 × 1080\n时间 00:01.00\n本地编码",
+        "notice": "静态导出采用当前帧的原始画布分辨率，而非页面截图。",
+        "suggestedFilename": "orientation-alpha.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            240,
+            61,
+            50,
+            255
+          ],
+          [
+            28,
+            210,
+            79,
+            255
+          ],
+          [
+            34,
+            95,
+            230,
+            255
+          ],
+          [
+            255,
+            215,
+            0,
+            255
+          ]
+        ],
+        "reference": [
+          [
+            240,
+            60,
+            50,
+            255
+          ],
+          [
+            30,
+            210,
+            80,
+            255
+          ],
+          [
+            35,
+            95,
+            230,
+            255
+          ],
+          [
+            255,
+            215,
+            0,
+            255
+          ]
+        ],
+        "maxCornerChannelDelta": 2
+      }
+    },
+    {
+      "name": "actual JPG export decode",
+      "passed": true,
+      "detail": {
+        "bytes": 37681,
+        "uiSpecs": "1920 × 1080\n时间 00:01.00\n本地编码",
+        "notice": "静态导出采用当前帧的原始画布分辨率，而非页面截图。",
+        "suggestedFilename": "orientation-alpha.jpg",
+        "actualFormat": "JPEG",
+        "dimensions": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "name": "upload actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:46083/fa85e542-f9bf-4187-bf88-0f9d0824c5fb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/79d99d82-1c82-4457-87b2-5e8d9685c4bc",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/3e9bc782-9cac-4d65-afa3-59391ca9cc60",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/c3f3d635-79a8-4807-a165-cdbec61a1f45",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/692fe9df-366c-4edc-a2a0-cd49cc1b60fb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/41af42a0-0de3-42e1-94e8-b07f69de20ee",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/c5ef1557-48e2-4adb-a46f-4f2a6864f1f0",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/ca9aabd6-3440-48a5-919c-17482336002e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/cb3be9c3-1d11-44f5-8e00-5aefc5444183",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/985ed21f-bd46-4985-9ab0-607c4c6a3069",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/a8b1393d-60b9-41d6-9a28-fcfef2bf0303",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:46083/2d5e7688-2b62-4f8f-b3e8-dbef18521c95",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "390px emulated entry, actual render and no page horizontal overflow",
+      "passed": true,
+      "detail": {
+        "canvas": {
+          "x": 9,
+          "y": -89.515625,
+          "width": 372,
+          "height": 209.25
+        },
+        "note": "not physical device"
+      }
+    },
+    {
+      "name": "mobile actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "effects",
+      "error": "Error('Locator.fill: Error: Malformed value\\nCall log:\\n  - waiting for get_by_test_id(\"timeline-seek\")\\n    - locator resolved to <input min=\"0\" max=\"7\" value=\"0\" step=\".001\" type=\"range\" aria-label=\"时间轴播放位置\" class=\"timeline-seek\" data-testid=\"timeline-seek\"/>\\n    - fill(\"1.0\")\\n  - attempting fill action\\n    - waiting for element to be visible, enabled and editable\\n')",
+      "trace": "Traceback (most recent call last):\n  File \"<repo>/tests/browser/v02_product_qa.py\", line 377, in <module>\n    page.set_default_timeout(12000);cases[name](page,ctx,base,folder)\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/tests/browser/v02_product_qa.py\", line 247, in case_effects\n    set_seek(page,1.0);snap(page,folder,\"base.png\")\n    ^^^^^^^^^^^^^^^^^^\n  File \"<repo>/tests/browser/v02_product_qa.py\", line 59, in set_seek\n    slider.fill(str(time));page.wait_for_timeout(120)\n    ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py\", line 18242, in fill\n    self._sync(\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py\", line 115, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_locator.py\", line 219, in fill\n    return await self._frame.fill(self._selector, strict=True, **params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py\", line 636, in fill\n    await self._fill(**locals_to_params(locals()))\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_frame.py\", line 648, in _fill\n    await self._channel.send(\"fill\", self._timeout, locals_to_params(locals()))\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 76, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.Error: Locator.fill: Error: Malformed value\nCall log:\n  - waiting for get_by_test_id(\"timeline-seek\")\n    - locator resolved to <input min=\"0\" max=\"7\" value=\"0\" step=\".001\" type=\"range\" aria-label=\"时间轴播放位置\" class=\"timeline-seek\" data-testid=\"timeline-seek\"/>\n    - fill(\"1.0\")\n  - attempting fill action\n    - waiting for element to be visible, enabled and editable\n\n",
+      "jsErrors": [],
+      "remoteRequests": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:46083/f53ec6be-0711-441f-bb1c-bc69dfc88519",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

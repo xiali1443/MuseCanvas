@@ -36,8 +36,8 @@ AudioBufferSourceNode → 每段短淡入淡出 → 主增益 → 本地声音�
 - 不默认上传音频；所有读取、摘要、解码、分析与本地缓存都发生在当前浏览器。没有 API 密钥、用户认证或云端分析服务。浏览器安全上下文若无 WebCrypto，仍正常分析但跳过内容摘要缓存。
 - 输入限制：文件 ≤100 MiB，单声道/双声道，分析时长 ≤600 秒，解码后的 PCM ≤240 MiB。HTMLAudioElement 仅使用本地 Blob URL best-effort 预检时长，预检失败/不支持时继续实际 WebAudio 解码，随后权威检查。小型压缩文件在实际解码前可能无法可靠知晓 PCM 大小，不能保证任意畸形文件不会触发浏览器资源限制。超长或未知格式以明确错误反馈，不假装成功。
 - 原始 AudioBuffer 用于播放和实际音频导出。分析 Worker 收到真实 PCM 的拷贝，转移 ArrayBuffer 所有权，不 detach 正播放数据。取消分析终止 Worker；Web Audio 自身的解码无法始终立即终止，因此联动前端代际令牌，只接受最新文件结果。
-- `AudioAnalysisCache` 默认 24 MiB 会话内 LRU，按 SHA-256 实际源字节 + 解码 sampleRate/channels/length + ANALYSIS_VERSION 索引；验证所有数值与帧/波形结构，结构化缓存记录损坏则拒绝。会话内重导同文件仍解码用于播放，但不重复 DSP。工程不接受任意外部注入的分析数组；后续持久缓存如需实现，应增加解码引擎/算法版本失效策略和隐私清理。TypedArray 在契约中只读使用，调用方不应篡改。
-- 示例音乐 `between-tides-v1` / `潮汐之间 · Between Tides`：项目原创数学合成混音，以 96 BPM、12 小节、30 秒、24kHz 立体声 16-bit WAV 实现，无第三方采样或商业音乐录音。运行时 `createDemoMusicBlob()` 生成真实可解码字节（2,880,044 B）。用户提供的音乐始终是本地素材，不应进公开源码。AI协助实现音频合成算法，作者贡献如实说明。
+- `AudioAnalysisCache` 默认 24 MiB 会话内 LRU，按 SHA-256 实际源字节 + 解码 sampleRate/channels/length + 波形点数 + ANALYSIS_VERSION 索引；验证所有数值与帧/波形结构，结构化缓存记录损坏则拒绝。会话内重导同文件仍解码用于播放，但不重复 DSP。工程不接受任意外部注入的分析数组；后续持久缓存如需实现，应增加解码引擎/算法版本失效策略和隐私清理。TypedArray 在契约中只读使用，调用方不应篡改。
+- 示例音乐 `between-tides-v1` / `潮汐之间 · Between Tides`：项目原创数学合成混音，以 96 BPM、12 小节、30 秒、24kHz 立体声 16-bit WAV 实现，无第三方采样或商业音乐录音。运行时 `createDemoMusicBlobAsync({signal})` 使用可取消 module Worker 生成真实可解码字节（2,880,044 B），同步 `createDemoMusicBlob()` 保留为测试辅助；原始纯合成算法在 `src/audio/demo-synth.ts`。用户提供的音乐始终是本地素材，不应进公开源码。AI协助实现音频合成算法，作者贡献如实说明。
 
 ## 3. 特征与算法
 
@@ -98,7 +98,15 @@ transport.dispose() // when replacing music or tearing down preview; owner close
 python tests/audio/browser_probe.py --no-build
 ```
 
-- 26/26 独立模块 Vitest 通过；覆盖 60/90/120/150 × 24k/44.1k/48k、安静、反相波形、频带显著性、防混叠、真实能量阶跃、随机顺序采样、损坏缓存数据拒绝、时间 modulo、原创示例八度歧义辨析。
+- 26/26 独立模块 Vitest 通过（v0.1 快照）；覆盖 60/90/120/150 × 24k/44.1k/48k、安静、反相波形、频带显著性、防混叠、真实能量阶跃、随机顺序采样、损坏缓存数据拒绝、时间 modulo、原创示例八度歧义辨析。
 - 最终实际 Chromium 158.0.8127.0 生产构建 POC 16/16 完成。四套真实 WAV 上传（24/44.1/48k源文件，WebAudio实际解码48k，DSP24k）BPM 60/90/120/150 的相对误差全部0%，onset MAE≤1.67ms，12s音频这轮解码+分析约199–799ms；实际 MP3、Ogg 120 BPM 同样正确（315/305ms）。浏览器计时含实际环境负载，不视作固定性能指标。真实 Worker 取消、重新上传/恢复、SHA256 缓存命中跳过DSP、损坏 MP3 明确反馈、601s压缩文件时长预检拒绝均通过，0页面错误和0外部请求。独立QA应使用独立音源与正式产品入口复验；合成测试正确率不能代表所有商业音乐。
 - 软件测量对真实 AudioWorklet 音频图中的六个阈值触发事件与对应资产时间上的分析包络做比较，实际检测 beat 最大差约0.98ms、确定性视觉包络峰值比真实 PCM 阈值约+50ms；当前浏览器输出时间戳比逻辑时钟迟约37ms（单次观测）。音乐暂停/恢复、连续 seek、1.2–1.8s 真实循环均正确。这个方法并未测量物理显示器、扬声器、视频编码器或 GPU 的最终音画同步误差。不同浏览器、物理设备、完整项目与长时间真实设备性能仍须后续测量。
 - 原创示例实际解码30s双声道，宽频节拍初始方案误判八分音符192 BPM；增加实际低频攻击相位的八度歧义校正后准确96 BPM（0.854置信，44个检测脉冲，不强行填满48个理论拍点）。`experiments/audio/evidence/browser-results.json`、`audio-playing.jpg`、`audio-demo.jpg` 与 `source.sha256` 保存真实证据。无第三方音乐采样、网络、AI视频、付费生成调用。所有数值与截图均来自真实代码执行，不将 PoC 当作已经完成 v0.2 整体产品验收。
+
+## 6. v0.2 音频入口修复与回归
+
+- 独立 QA 在 v0.1 诊断页复现循环区间的首次点击丢失。精确 DOM 事件追踪表明：先输入暂非法 start 时，在控件上方插入 25.59px 错误行；再输入合法 end 后点 checkbox，真实 pointerdown y=566.8125、end blur 清除错误行，checkbox 变为 y=541.21875，鼠标抬起已不在控件范围内，未发生原生 click。底层 AudioTransport 区间逻辑正常。保留 v0.1 Git 快照作为历史 evidence。修复为 start/end 合并草稿+错误区预留空间；无需显式 Tab/blur 的真实一次点击成功，控件 y=566.8125→566.8125（0px）；已启用循环时暂非法草稿不覆盖旧合法区间。此模式向正式编辑器同步。
+- 原创 30s 示例在独立 Worker 内生成 WAV，UI 不吞掉首次生成期间的交互；原始文件内容一致。真实浏览器取消 Worker 后没有陈旧结果回填，重新点击可正常生成/分析为96 BPM。
+- 缓存逻辑移至 `analyzeDecodedAudio` 入口，正式编辑器“先解码、再分析或跳过”的两个阶段也共享实际字节摘要缓存；波形点数纳入 cache key，不复用不同分辨率的概览。
+- `tests/audio/browser_probe.py` 更新为与正式产品一致的 decode→analysis 分离入口；v0.2 修复后真实 Chromium 同一生产诊断页 18/18 通过，0 JS 页面错误、0外部请求，并明确测量 loop 首击布局，0.98ms 实测 PCM beat 相差与+50ms软件视觉包络峰位保持。当前 evidence JSON 是 v0.2 候选结果。
+- 正式产品 smoke 使用 `tests/audio/product_audio_browser.py --dist dist`，通过原生上传、分析、播放/暂停、循环与撤销、文件替换、跳过分析、同一时刻不同真实音源渲染截图检查实际集成；等待完整 renderer/editor 构建后执行。不能把技术诊断页结果冒充整体 v0.2 产品通过。

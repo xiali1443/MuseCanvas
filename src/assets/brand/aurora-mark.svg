@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 36" role="img" aria-label="MuseCanvas">
+  <title>MuseCanvas — Aurora Atelier</title>
+  <g fill="none" stroke="#c4b5dd" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 4C7 4 2 12 7 23c5 11 17 11 22 0C34 12 28 4 18 4Z" stroke-width="1.5"/>
+    <path d="M4 17c7-8 10 8 14 0 4-8 9 8 14 0" stroke-width="2.4"/>
+  </g>
+  <circle cx="18" cy="4" r="2.5" fill="#c4b5dd"/>
+</svg>

@@ -1,0 +1,343 @@
+{
+  "count": 48,
+  "passed": 48,
+  "minimum": 3.037,
+  "cases": [
+    {
+      "foreground": "text",
+      "background": "bg",
+      "ratio": 15.494,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text",
+      "background": "panel",
+      "ratio": 14.545,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text",
+      "background": "panel-2",
+      "ratio": 12.823,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text",
+      "background": "panel-3",
+      "ratio": 11.128,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text",
+      "background": "selected",
+      "ratio": 10.652,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "bg",
+      "ratio": 9.303,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "panel",
+      "ratio": 8.733,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "panel-2",
+      "ratio": 7.7,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "panel-3",
+      "ratio": 6.681,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-muted",
+      "background": "selected",
+      "ratio": 6.396,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-soft",
+      "background": "bg",
+      "ratio": 6.603,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-soft",
+      "background": "panel",
+      "ratio": 6.199,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-soft",
+      "background": "panel-2",
+      "ratio": 5.465,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-soft",
+      "background": "panel-3",
+      "ratio": 4.742,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "text-soft",
+      "background": "selected",
+      "ratio": 4.54,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "bg",
+      "ratio": 9.345,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "panel",
+      "ratio": 8.772,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "panel-2",
+      "ratio": 7.734,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "panel-3",
+      "ratio": 6.711,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "accent",
+      "background": "selected",
+      "ratio": 6.425,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "focus",
+      "background": "bg",
+      "ratio": 12.766,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "focus",
+      "background": "panel",
+      "ratio": 11.983,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "focus",
+      "background": "panel-2",
+      "ratio": 10.565,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "focus",
+      "background": "panel-3",
+      "ratio": 9.168,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "focus",
+      "background": "selected",
+      "ratio": 8.776,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "border-control",
+      "background": "panel",
+      "ratio": 4.147,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "border-control",
+      "background": "panel-2",
+      "ratio": 3.657,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "border-control",
+      "background": "panel-3",
+      "ratio": 3.173,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "border-control",
+      "background": "selected",
+      "ratio": 3.037,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "selection-border",
+      "background": "panel",
+      "ratio": 6.429,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "selection-border",
+      "background": "panel-2",
+      "ratio": 5.669,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "selection-border",
+      "background": "panel-3",
+      "ratio": 4.919,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "selection-border",
+      "background": "selected",
+      "ratio": 4.709,
+      "required": 3,
+      "passed": true
+    },
+    {
+      "foreground": "on-accent",
+      "background": "accent",
+      "ratio": 8.088,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "on-accent",
+      "background": "accent-hover",
+      "ratio": 9.538,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "on-accent",
+      "background": "accent-pressed",
+      "ratio": 6.964,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "success",
+      "background": "success-bg",
+      "ratio": 8.178,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "success",
+      "background": "panel",
+      "ratio": 11.451,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "warning",
+      "background": "warning-bg",
+      "ratio": 7.223,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "warning",
+      "background": "panel",
+      "ratio": 10.939,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "danger",
+      "background": "danger-bg",
+      "ratio": 7.581,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "danger",
+      "background": "panel",
+      "ratio": 10.222,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "info",
+      "background": "info-bg",
+      "ratio": 8.101,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "info",
+      "background": "panel",
+      "ratio": 11.618,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "track-audio-text",
+      "background": "track-audio",
+      "ratio": 7.772,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "track-effect-text",
+      "background": "track-effect",
+      "ratio": 7.258,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "track-text-ink",
+      "background": "track-text",
+      "ratio": 10.151,
+      "required": 4.5,
+      "passed": true
+    },
+    {
+      "foreground": "track-active-text",
+      "background": "track-active",
+      "ratio": 8.776,
+      "required": 4.5,
+      "passed": true
+    }
+  ]
+}

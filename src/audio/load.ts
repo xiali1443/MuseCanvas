@@ -10,11 +10,15 @@ export type LoadProgress = Readonly<{phase:'decode'|'cache'|AnalysisProgress['ph
 export interface LoadAudioOptions {signal?:AbortSignal;onProgress?:(progress:LoadProgress)=>void;waveformPoints?:number;workerFactory?:()=>Worker;cache?:AudioAnalysisCache|false}
 export type LoadedAudio = DecodedAudio & Readonly<{analysis:AudioAnalysis}>;
 /** Copy PCM to an isolated worker; cancellation terminates the worker, even during synchronous DSP. */
-export function analyzeDecodedAudio(decoded:DecodedAudio,options:LoadAudioOptions={}):Promise<AudioAnalysis>{
+export async function analyzeDecodedAudio(decoded:DecodedAudio,options:LoadAudioOptions={}):Promise<AudioAnalysis>{
   ensureNotAborted(options.signal);
+  const cache=options.cache===false?undefined:(options.cache??sessionAnalysisCache);
+  const key=makeAnalysisCacheKey(decoded.digest,decoded.sampleRate,decoded.channels,decoded.buffer.length,options.waveformPoints);
+  const hit=cache?.get(key);
+  if(hit){options.onProgress?.({phase:'cache',fraction:1});ensureNotAborted(options.signal);return hit;}
   const channels=Array.from({length:decoded.channels},(_,i)=>new Float32Array(decoded.buffer.getChannelData(i)));
   const worker=options.workerFactory?.()??new Worker(new URL('./analysis.worker.ts',import.meta.url),{type:'module'});
-  return new Promise<AudioAnalysis>((resolve,reject)=>{
+  const result=await new Promise<AudioAnalysis>((resolve,reject)=>{
     let settled=false;
     function cleanup(){worker.terminate();worker.onmessage=null;worker.onerror=null;worker.onmessageerror=null;options.signal?.removeEventListener('abort',abort);}
     function fail(error:unknown){if(settled)return;settled=true;cleanup();reject(error);}
@@ -34,15 +38,13 @@ export function analyzeDecodedAudio(decoded:DecodedAudio,options:LoadAudioOption
     const request:AnalysisWorkerRequest={kind:'analyze',channels,sampleRate:decoded.sampleRate,waveformPoints:options.waveformPoints};
     try{worker.postMessage(request,channels.map(x=>x.buffer as ArrayBuffer));}catch(error){fail(error);}
   });
+  ensureNotAborted(options.signal);cache?.put(key,result);return result;
 }
 /** Single use-case entry; callers own the context and Blob/AudioBuffer, not remote services. */
 export async function loadAndAnalyzeAudio(context:BaseAudioContext,file:Blob,options:LoadAudioOptions={}):Promise<LoadedAudio>{
   ensureNotAborted(options.signal);options.onProgress?.({phase:'decode',fraction:0});
   const cache=options.cache===false?undefined:(options.cache??sessionAnalysisCache);
   const decoded=await decodeLocalAudio(context,file,options.signal, Boolean(cache));
-  const key=makeAnalysisCacheKey(decoded.digest,decoded.sampleRate,decoded.channels,decoded.buffer.length);
-  const hit=cache?.get(key);
-  if(hit){options.onProgress?.({phase:'cache',fraction:1});return {...decoded,analysis:hit};}
   const analysis=await analyzeDecodedAudio(decoded,{...options,onProgress:p=>options.onProgress?.({phase:p.phase,fraction:0.10+0.90*p.fraction})});
-  ensureNotAborted(options.signal);cache?.put(key,analysis);return {...decoded,analysis};
+  ensureNotAborted(options.signal);return {...decoded,analysis};
 }

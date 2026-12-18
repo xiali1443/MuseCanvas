@@ -6,8 +6,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -17,8 +17,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -28,8 +28,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -39,8 +39,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -50,8 +50,8 @@
     "width": 1672,
     "height": 941,
     "source": "Original programmatic WebGL2 rendered screenshot",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -61,8 +61,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 initial visual exploration",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v1 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -72,8 +72,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 revised concept based on user feedback",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v2 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -83,8 +83,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 revised concept based on user feedback",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v2 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": "02-afterglow-highway.webp (own concept)"
   },
   {
@@ -94,8 +94,8 @@
     "width": 1672,
     "height": 941,
     "source": "Built-in static image generation; original project prompt",
-    "purpose": "v0.1 revised concept based on user feedback",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v2 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   },
   {
@@ -105,8 +105,228 @@
     "width": 1672,
     "height": 941,
     "source": "Original programmatic WebGL2 rendered screenshot",
-    "purpose": "v0.1 revised concept based on user feedback",
-    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "purpose": "v2 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/01-deep-canyon-B.webp",
+    "sha256": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "bytes": 473984,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/01-deep-dream-A.webp",
+    "sha256": "fd1a288396a4f5db2cd9048e6f89e60fd92aaf204bcd1fd82988c033dd551e48",
+    "bytes": 491824,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/04-shattered-nebula-B.webp",
+    "sha256": "7e4e8fe3991bf553be28d867437543bfa94d541e9c672016e7418bd17618fd3f",
+    "bytes": 489680,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/04-shattered-nova-A.webp",
+    "sha256": "6806d1f69035d96e966516d3de1353dc1a2e30407947de0a9f8d45284b90f2b9",
+    "bytes": 561800,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/05-digital-architecture-A.webp",
+    "sha256": "9d4ea55240077f9fb6025786fcb380360c3fcb4d1b19bc88b65d5e3918d7a7a7",
+    "bytes": 360488,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v3/05-digital-synesthesia-B.webp",
+    "sha256": "5ec613d1b1b4a4a4ae5e79d317362565a19d7e140a2ed0d6c2f6e2184c81e7b3",
+    "bytes": 502842,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v3 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/01-ray-cathedral-A.webp",
+    "sha256": "3c9faa32c056a8e51a795e5b84fc1eac25e843c408f7686194722e42e9be9434",
+    "bytes": 677618,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/01-school-of-starlight-B.webp",
+    "sha256": "5074518bcd555251eadde1d71609b02171187bdfe9a928b55676b8cfcb967c7e",
+    "bytes": 636060,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/04-glacial-orbit-C.webp",
+    "sha256": "fb312e4cf60d272585ea5a59276ddb8781cb2617033d2e34d59592c5165541ff",
+    "bytes": 536720,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/04-shattered-world-A.webp",
+    "sha256": "cb9a7c9462a4a14155548903006a7282e2e4ef63fc211ce8def555514be4dbed",
+    "bytes": 475128,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/04-stellar-escape-B.webp",
+    "sha256": "c4199e6e84a15064928ab51206b918d7f7717fc8dbea3c2e1a54f6a298dc6357",
+    "bytes": 499896,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/05-digital-memory-archive-B.webp",
+    "sha256": "681550581ebe70891b3f6475c40d4134f6daf3fee700cd43839e10d1be1de7cf",
+    "bytes": 235298,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/05-digital-signal-city-A.webp",
+    "sha256": "ebe11fd657d95bb6bab328a89ec031456a37f2e6af48db25b9b7ec6eb5751a8a",
+    "bytes": 239230,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v4/05-digital-signal-corridor-C.webp",
+    "sha256": "12c0f8d784cc69a3ed7c879aa785c93eef9c1b5bdf00baaed9b420a1db6ce5f2",
+    "bytes": 248560,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v4 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/01-ocean-luminous-life-A.webp",
+    "sha256": "23fbe9ebfeb8c0d8ce4520dd97e57e5ae71e754679436436bbe205f78e5b4027",
+    "bytes": 494058,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/01-ocean-watercolor-garden-B.webp",
+    "sha256": "91b5403a79e28e87ef3c1d1c0a279a531cf4a35f26d5f1369d6a38ac65314d2d",
+    "bytes": 670304,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/04-fractured-world-cutaway.webp",
+    "sha256": "64ca61930bd5c7ddbd02ea691141ac7eabd472d181ea28da6c6e3fef05640093",
+    "bytes": 429528,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/04-fractured-world-ink.webp",
+    "sha256": "bf62ef789e465cd98c8a26e58bc13840788e47e172e0644f256789984cd172e6",
+    "bytes": 662834,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/05-microcity-die-A.webp",
+    "sha256": "da0634f5e69b8fd65c46def3f8f03509581a2237d6d970307f33ece4283c4fae",
+    "bytes": 747218,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
+    "referenceAsset": null
+  },
+  {
+    "file": "v5/05-microcity-interconnect-B.webp",
+    "sha256": "52a43b486984feb5901db0734908868622d5f753f2f283575c44306d227b3186",
+    "bytes": 544450,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v5 visual exploration; concept only",
+    "releaseStatus": "Concept only; user direction/authorization required before public publication",
     "referenceAsset": null
   }
 ]

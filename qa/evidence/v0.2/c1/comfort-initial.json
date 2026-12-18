@@ -1,0 +1,67 @@
+{
+  "scope": "actual browser delivered frame comparison, not physical monitor/photo-sensitivity certification",
+  "distManifest": {
+    "assets/01-letters-from-the-deep-v2-xCFLNrhj.webp": "da0fac8cf966f5252d0305253f7bfe75d579d35215744cd73a615b226a2a4313",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-CjketA2U.webp": "dae23166d552d1872e0b00c820c69b55347df259c322bae17bfebad9e46c9282",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-BI09i6ik.css": "21e871e482084ec14c0284caceed7e39268576cc2279763d071272b03d53d037",
+    "assets/index-DhS89spZ.js": "fb38d51d4a1df03e53c5780f5be4e17055a3e27d38d61d1f9ddd597d9682a4c2",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "b2ee23e751fb147cc0d9c76dde5cc1674dd8988342094e34c425a72eae54d080"
+  },
+  "captures": [
+    {
+      "name": "image-three-effects-real-energy-step",
+      "actualFrames": 32,
+      "durationMs": 3378.010009765625,
+      "roi": [
+        330,
+        152,
+        625,
+        352
+      ],
+      "layoutDriftCssPx": 0.0,
+      "stats": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.0022268854081630707,
+          "p95AdjacentMeanYDelta": 7.807090878486633e-05,
+          "meanAdjacentMeanYDelta": 9.021367276868512e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.00352496644704734,
+          "gapsOver120ms": 11,
+          "maxGapMs": 666.640869140625,
+          "p95GapMs": 255.728515625
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.0004684925079345703,
+          "p95AdjacentMeanYDelta": 0.00032351911067962646,
+          "meanAdjacentMeanYDelta": 7.411236724545879e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.006245454545454545,
+          "gapsOver120ms": 11,
+          "maxGapMs": 666.640869140625,
+          "p95GapMs": 255.728515625
+        }
+      },
+      "guardApplied": true,
+      "gatesFailed": [],
+      "returnCode": 0
+    }
+  ],
+  "checks": [],
+  "browser": "158.0.8127.0",
+  "pass": false,
+  "error": "AssertionError({'frameCount': 3, 'timestampValid': True, 'error': [], 'frames': [{'file': 'frame-000000.png', 'timestampMs': 1797622020519.694, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}, {'file': 'frame-000001.png', 'timestampMs': 1797622020806.833, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}, {'file': 'frame-000002.png', 'timestampMs': 1797622021156.819, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}], 'caveat': 'Delivered CDP screencast frames, not guaranteed every rendered/displayed frame; actual timestamps retained'})",
+  "trace": "Traceback (most recent call last):\n  File \"<repo>/tests/browser/v02_comfort.py\", line 81, in <module>\n    do_capture(ctx,page,'manual-dynamic-light-default-hide-show',manual_visibility,guard=False)\n  File \"<repo>/tests/browser/v02_comfort.py\", line 45, in do_capture\n    assert meta[\"timestampValid\"] and not meta[\"error\"] and meta[\"frameCount\"]>=5,meta\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'frameCount': 3, 'timestampValid': True, 'error': [], 'frames': [{'file': 'frame-000000.png', 'timestampMs': 1797622020519.694, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}, {'file': 'frame-000001.png', 'timestampMs': 1797622020806.833, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}, {'file': 'frame-000002.png', 'timestampMs': 1797622021156.819, 'offsetTop': 0, 'pageScaleFactor': 1, 'deviceWidth': 1366, 'deviceHeight': 768, 'scrollOffsetX': 0, 'scrollOffsetY': 0}], 'caveat': 'Delivered CDP screencast frames, not guaranteed every rendered/displayed frame; actual timestamps retained'}\n"
+}

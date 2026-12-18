@@ -14,7 +14,7 @@
       },
       "bpm": 120,
       "confidence": 1,
-      "processingMs": 315.19999999995343
+      "processingMs": 390.8000000002794
     },
     {
       "format": "ogg",
@@ -25,7 +25,7 @@
       },
       "bpm": 120,
       "confidence": 1,
-      "processingMs": 304.60000000009313
+      "processingMs": 376.6999999997206
     }
   ],
   "tempoFixtures": [
@@ -41,7 +41,7 @@
         "channels": 1
       },
       "analysisRate": 24000,
-      "processingMs": 798.5999999998603
+      "processingMs": 233.8000000002794
     },
     {
       "expected": 90,
@@ -55,7 +55,7 @@
         "channels": 1
       },
       "analysisRate": 24000,
-      "processingMs": 216.10000000009313
+      "processingMs": 397.6999999997206
     },
     {
       "expected": 120,
@@ -69,7 +69,7 @@
         "channels": 2
       },
       "analysisRate": 24000,
-      "processingMs": 362.69999999995343
+      "processingMs": 327.1999999997206
     },
     {
       "expected": 150,
@@ -83,7 +83,7 @@
         "channels": 1
       },
       "analysisRate": 24000,
-      "processingMs": 198.89999999990687
+      "processingMs": 240.89999999990687
     }
   ],
   "checks": [
@@ -102,7 +102,7 @@
           "channels": 1
         },
         "analysisRate": 24000,
-        "processingMs": 798.5999999998603
+        "processingMs": 233.8000000002794
       }
     },
     {
@@ -120,7 +120,7 @@
           "channels": 1
         },
         "analysisRate": 24000,
-        "processingMs": 216.10000000009313
+        "processingMs": 397.6999999997206
       }
     },
     {
@@ -138,7 +138,7 @@
           "channels": 2
         },
         "analysisRate": 24000,
-        "processingMs": 362.69999999995343
+        "processingMs": 327.1999999997206
       }
     },
     {
@@ -156,7 +156,7 @@
           "channels": 1
         },
         "analysisRate": 24000,
-        "processingMs": 198.89999999990687
+        "processingMs": 240.89999999990687
       }
     },
     {
@@ -171,7 +171,7 @@
         },
         "bpm": 120,
         "confidence": 1,
-        "processingMs": 315.19999999995343
+        "processingMs": 390.8000000002794
       }
     },
     {
@@ -186,7 +186,7 @@
         },
         "bpm": 120,
         "confidence": 1,
-        "processingMs": 304.60000000009313
+        "processingMs": 376.6999999997206
       }
     },
     {
@@ -210,14 +210,14 @@
         "tapError": "",
         "clock": {
           "state": "playing",
-          "currentTime": 3.168,
-          "visualTime": 3.1310305000000476,
+          "currentTime": 3.1680000000000006,
+          "visualTime": 3.129586333333148,
           "loop": {
             "enabled": false,
             "start": 0,
             "end": 12
           },
-          "lastClock": 3.1573333333333338,
+          "lastClock": 3.1573333333333333,
           "contextState": "running"
         },
         "eventCount": 6,
@@ -241,22 +241,22 @@
             "pulse": 0.9991101323937374
           },
           {
-            "assetSec": 1.8309791666666673,
-            "nearestAnalysisBeatMs": 0.9791666666671972,
+            "assetSec": 1.8309791666666668,
+            "nearestAnalysisBeatMs": 0.9791666666667531,
             "visualPulsePeakMs": 50.00000000000004,
-            "pulse": 0.9991101323937371
-          },
-          {
-            "assetSec": 2.3309791666666673,
-            "nearestAnalysisBeatMs": 0.9791666666671972,
-            "visualPulsePeakMs": 49.99999999999982,
             "pulse": 0.9991101323937374
           },
           {
-            "assetSec": 2.8309791666666673,
-            "nearestAnalysisBeatMs": 0.9791666666671972,
+            "assetSec": 2.330979166666667,
+            "nearestAnalysisBeatMs": 0.9791666666667531,
             "visualPulsePeakMs": 49.99999999999982,
-            "pulse": 0.9991101323937371
+            "pulse": 0.9991101323937377
+          },
+          {
+            "assetSec": 2.830979166666667,
+            "nearestAnalysisBeatMs": 0.9791666666667531,
+            "visualPulsePeakMs": 49.99999999999982,
+            "pulse": 0.9991101323937377
           }
         ]
       }
@@ -265,8 +265,21 @@
       "name": "pause/resume and rapid playback seek",
       "pass": true,
       "details": {
-        "pausedAt": 3.4186666666666667,
+        "pausedAt": 3.448,
         "afterScrub": 6.838
+      }
+    },
+    {
+      "name": "temporary invalid loop draft consumes no first-click toggle",
+      "pass": true,
+      "details": {
+        "region": {
+          "enabled": true,
+          "start": 1.2,
+          "end": 1.8
+        },
+        "checkboxYBefore": 566.8125,
+        "checkboxYAfter": 566.8125
       }
     },
     {
@@ -274,21 +287,21 @@
       "pass": true,
       "details": {
         "sequence": [
-          1.3813333333333329,
-          1.5599999999999994,
-          1.7306666666666668,
-          1.3013333333333332,
-          1.4826666666666664,
-          1.6533333333333329,
-          1.2320000000000002,
-          1.4026666666666658,
-          1.5840000000000005,
-          1.762666666666667,
-          1.3333333333333326,
-          1.5039999999999998,
-          1.6853333333333327,
-          1.256,
-          1.4346666666666665
+          1.421333333333333,
+          1.5919999999999994,
+          1.770666666666666,
+          1.3413333333333324,
+          1.5333333333333328,
+          1.7039999999999993,
+          1.2826666666666666,
+          1.4533333333333323,
+          1.634666666666667,
+          1.2053333333333325,
+          1.383999999999999,
+          1.5546666666666662,
+          1.7253333333333318,
+          1.3066666666666664,
+          1.477333333333332
         ]
       }
     },
@@ -308,19 +321,24 @@
       "details": {
         "progress": [
           {
+            "phase": "prepare",
+            "fraction": 0.20800000000000002
+          },
+          {
             "phase": "spectrum",
             "fraction": 0.20800000000000002
           },
           {
             "phase": "spectrum",
             "fraction": 0.21209554493945118
-          },
-          {
-            "phase": "spectrum",
-            "fraction": 0.21619108987890234
           }
         ]
       }
+    },
+    {
+      "name": "cancel original demo generation Worker without stale restore",
+      "pass": true,
+      "details": null
     },
     {
       "name": "recover after cancel; original local 30s example WAV",

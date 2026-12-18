@@ -1,0 +1,222 @@
+{
+  "original": "5fe39c45",
+  "corners": [
+    [
+      240,
+      34,
+      50,
+      255
+    ],
+    [
+      34,
+      224,
+      79,
+      255
+    ],
+    [
+      34,
+      79,
+      255,
+      255
+    ],
+    [
+      255,
+      224,
+      50,
+      255
+    ]
+  ],
+  "changed": {
+    "rain": {
+      "zero": "5fe39c45",
+      "max": "84de87a7",
+      "later": "5a64be0",
+      "revisit": "84de87a7",
+      "reduced1": "4fe4d9d",
+      "reduced2": "4fe4d9d",
+      "hidden": "5fe39c45"
+    },
+    "fireflies": {
+      "zero": "5fe39c45",
+      "max": "48c8f712",
+      "later": "6a6cd27d",
+      "revisit": "48c8f712",
+      "reduced1": "93bf7e4e",
+      "reduced2": "93bf7e4e",
+      "hidden": "5fe39c45"
+    },
+    "dynamic-light": {
+      "zero": "5fe39c45",
+      "max": "95c74929",
+      "later": "ebf80940",
+      "revisit": "95c74929",
+      "reduced1": "35918e96",
+      "reduced2": "35918e96",
+      "hidden": "5fe39c45"
+    }
+  },
+  "txt": "4cec0d99",
+  "deepFirst": "ac7d2bda",
+  "deepLater": "aaef9973",
+  "deepBack": "ac7d2bda",
+  "reducedA": "a337ed32",
+  "reducedB": "a337ed32",
+  "reactive": "2e2a74c8",
+  "withRain": "daad37ee",
+  "portraitHash": "4c6e4bcc",
+  "stats1": {
+    "backend": "webgl2",
+    "artStatus": "provisional",
+    "prepared": true,
+    "renderFrameCount": 24,
+    "quality": "balanced",
+    "motion": "normal",
+    "viewport": {
+      "width": 960,
+      "height": 540
+    },
+    "drawCalls": 8,
+    "triangles": 6562,
+    "geometries": 8,
+    "textures": 5,
+    "points": 76,
+    "imageAssets": 0,
+    "textTextures": 0,
+    "submissionMs": 178.1999999997206,
+    "whale": {
+      "vertices": 3397,
+      "landmarks": {
+        "head": {
+          "x": 0.71,
+          "y": 0.2242870393612127,
+          "z": -0.00033291053219699303
+        },
+        "body": {
+          "x": -0.049999870820299004,
+          "y": -0.029022597173384474,
+          "z": -0.0025083738457233507
+        },
+        "tail": {
+          "x": -0.7908760103160635,
+          "y": 0.21919810828571182,
+          "z": -0.00025504764709080547
+        },
+        "fin": {
+          "x": -0.2687408785860752,
+          "y": -0.3325890865284959,
+          "z": 0.016262384771802994
+        },
+        "farFin": {
+          "x": 0.35744878928295104,
+          "y": -0.23143248235622874,
+          "z": -0.0013323948374242773
+        }
+      }
+    }
+  },
+  "stats2": {
+    "backend": "webgl2",
+    "artStatus": "provisional",
+    "prepared": true,
+    "renderFrameCount": 25,
+    "quality": "balanced",
+    "motion": "normal",
+    "viewport": {
+      "width": 960,
+      "height": 540
+    },
+    "drawCalls": 8,
+    "triangles": 6562,
+    "geometries": 8,
+    "textures": 5,
+    "points": 76,
+    "imageAssets": 0,
+    "textTextures": 0,
+    "submissionMs": 5.5,
+    "whale": {
+      "vertices": 3397,
+      "landmarks": {
+        "head": {
+          "x": 0.71,
+          "y": 0.22514885894856637,
+          "z": 0.00021157428011052846
+        },
+        "body": {
+          "x": -0.05000008756743782,
+          "y": -0.02847761008029571,
+          "z": -0.0016521477091688231
+        },
+        "tail": {
+          "x": -0.7905921352921716,
+          "y": 0.2115073060432302,
+          "z": -0.005677214533486425
+        },
+        "fin": {
+          "x": -0.3004440388887931,
+          "y": -0.28546273263809724,
+          "z": -0.020284868117981993
+        },
+        "farFin": {
+          "x": 0.35803694247042106,
+          "y": -0.22990846478226745,
+          "z": -4.8536124340476674e-05
+        }
+      }
+    }
+  },
+  "stats": {
+    "backend": "webgl2",
+    "artStatus": "provisional",
+    "prepared": true,
+    "renderFrameCount": 31,
+    "quality": "balanced",
+    "motion": "normal",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "drawCalls": 8,
+    "triangles": 6562,
+    "geometries": 8,
+    "textures": 5,
+    "points": 76,
+    "imageAssets": 0,
+    "textTextures": 0,
+    "submissionMs": 4,
+    "whale": {
+      "vertices": 3397,
+      "landmarks": {
+        "head": {
+          "x": 0.71,
+          "y": 0.22488284405914252,
+          "z": -0.00019517860719067391
+        },
+        "body": {
+          "x": -0.04999996685847858,
+          "y": -0.02139154830748261,
+          "z": 0.0017388181343972215
+        },
+        "tail": {
+          "x": -0.8094591277548264,
+          "y": 0.18703255791096013,
+          "z": 0.0056243300225671256
+        },
+        "fin": {
+          "x": -0.2690460795447858,
+          "y": -0.29832625020744663,
+          "z": 0.009373881372360369
+        },
+        "farFin": {
+          "x": 0.3663392200180944,
+          "y": -0.23149915598711263,
+          "z": 0.00010412145635027272
+        }
+      }
+    }
+  },
+  "glError": 0,
+  "pageErrors": [],
+  "consoleErrors": [],
+  "remoteRequests": [],
+  "note": "Provisional whale technique; software GPU, no hardware FPS claim; audio fixture is silence and explicit loud synthetic features, not music analysis."
+}

@@ -1,0 +1,15 @@
+
+ RUN  v5.1.2 <repo>
+
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > valid fixture and rejects hidden extra keys, orphaned assets, nonfinite 4ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > rejects unsupported operations and stale AI plans without applying first op 5ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > rejects arbitrary extra param object shapes on template swap (null/array) 8ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept invalid intermediate param value when later overwritten 1ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept a transient unknown param swept away by later replacement 1ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > export rejects invalid caller duration 1ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > large dynamic geometry×frames does not pass unbounded total render budget silently 1ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  04:10:46
+   Duration  328ms (transform 63%, import 19%, tests 15%, worker 3%)

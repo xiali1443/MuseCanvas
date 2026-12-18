@@ -1,0 +1,415 @@
+{
+  "scope": "Production renderAt / readFrame / exportProjectMedia integration, actual PCM analysis, not final six template acceptance / provisional scene art",
+  "cases": {
+    "scene-png": {
+      "decode": {
+        "format": "PNG",
+        "frames": 1,
+        "uniqueFrames": 1,
+        "durationMs": 0,
+        "loop": null,
+        "pixelStd": 34.795596740152156,
+        "maxMeanAdjacentRGBChange": 0,
+        "sha256": "b1210bfa3e22148fd51b2ff6372d1f1aab98c2add71788d8629321e8b6d61bf2",
+        "size": [
+          1920,
+          1080
+        ],
+        "fileBytes": 1971400,
+        "sampledVsDirectRenderer": [
+          {
+            "index": 0,
+            "meanAbsRGB": 0.0,
+            "p95AbsRGB": 0.0,
+            "maxAbsRGB": 0
+          }
+        ]
+      },
+      "api": {
+        "blob": null,
+        "filename": "真实深海导出.png",
+        "mimeType": "image/png",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 1,
+        "durationMs": 0,
+        "elapsedMs": 811.2000000001863,
+        "counter": {
+          "created": 1,
+          "disposed": 1,
+          "backend": "webgl2",
+          "artStatus": "provisional",
+          "renderFrames": 1
+        },
+        "energyRange": {
+          "min": 0.3266976475715637,
+          "max": 0.3266976475715637
+        },
+        "preset": {
+          "format": "png",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "start": 0.3,
+          "end": 0.3,
+          "fps": 12,
+          "quality": "balanced",
+          "motion": "normal",
+          "embedAudio": false,
+          "jpegQuality": 0.92
+        },
+        "byteLength": 1971400,
+        "analysis": {
+          "duration": 4,
+          "bpm": 120,
+          "confidence": 0.92
+        }
+      }
+    },
+    "scene-jpg": {
+      "decode": {
+        "format": "JPEG",
+        "frames": 1,
+        "uniqueFrames": 1,
+        "durationMs": 0,
+        "loop": null,
+        "pixelStd": 34.75495510729977,
+        "maxMeanAdjacentRGBChange": 0,
+        "sha256": "57cf5dda36b4e9db62b5702166565483fa2694b068e197b00039758a5f872c1b",
+        "size": [
+          1920,
+          1080
+        ],
+        "fileBytes": 270554,
+        "sampledVsDirectRenderer": [
+          {
+            "index": 0,
+            "meanAbsRGB": 1.0590215084876544,
+            "p95AbsRGB": 4.0,
+            "maxAbsRGB": 27
+          }
+        ]
+      },
+      "api": {
+        "blob": null,
+        "filename": "真实深海导出.jpg",
+        "mimeType": "image/jpeg",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 1,
+        "durationMs": 0,
+        "elapsedMs": 581,
+        "counter": {
+          "created": 1,
+          "disposed": 1,
+          "backend": "webgl2",
+          "artStatus": "provisional",
+          "renderFrames": 1
+        },
+        "energyRange": {
+          "min": 0.3266976475715637,
+          "max": 0.3266976475715637
+        },
+        "preset": {
+          "format": "jpg",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "start": 0.3,
+          "end": 0.3,
+          "fps": 12,
+          "quality": "balanced",
+          "motion": "normal",
+          "embedAudio": false,
+          "jpegQuality": 0.92
+        },
+        "byteLength": 270554,
+        "analysis": {
+          "duration": 4,
+          "bpm": 120,
+          "confidence": 0.92
+        }
+      }
+    },
+    "scene-gif": {
+      "decode": {
+        "format": "GIF",
+        "frames": 24,
+        "uniqueFrames": 24,
+        "durationMs": 2000,
+        "loop": 0,
+        "pixelStd": 34.811002745089496,
+        "maxMeanAdjacentRGBChange": 2.3915571975916805,
+        "sha256": "3eb3999c232f9810cec274762eeac6e0bb28c23d5579f75d556f55d671fdf6e6",
+        "size": [
+          360,
+          203
+        ],
+        "fileBytes": 739396,
+        "sampledVsDirectRenderer": [
+          {
+            "index": 0,
+            "meanAbsRGB": 2.090854771027185,
+            "p95AbsRGB": 6.0,
+            "maxAbsRGB": 17
+          },
+          {
+            "index": 8,
+            "meanAbsRGB": 1.9944809341361065,
+            "p95AbsRGB": 5.0,
+            "maxAbsRGB": 16
+          },
+          {
+            "index": 16,
+            "meanAbsRGB": 2.1338624338624337,
+            "p95AbsRGB": 6.0,
+            "maxAbsRGB": 16
+          },
+          {
+            "index": 23,
+            "meanAbsRGB": 2.1738232074438972,
+            "p95AbsRGB": 6.0,
+            "maxAbsRGB": 16
+          }
+        ]
+      },
+      "api": {
+        "blob": null,
+        "filename": "真实深海导出.gif",
+        "mimeType": "image/gif",
+        "width": 360,
+        "height": 203,
+        "frameCount": 24,
+        "durationMs": 2000,
+        "elapsedMs": 1265.1000000000931,
+        "counter": {
+          "created": 1,
+          "disposed": 1,
+          "backend": "webgl2",
+          "artStatus": "provisional",
+          "renderFrames": 24
+        },
+        "energyRange": {
+          "min": 0.2627991735935211,
+          "max": 0.6214442253112789
+        },
+        "preset": {
+          "format": "gif",
+          "viewport": {
+            "width": 360,
+            "height": 203
+          },
+          "start": 0.3,
+          "end": 2.3,
+          "fps": 12,
+          "quality": "balanced",
+          "motion": "normal",
+          "embedAudio": false,
+          "jpegQuality": 0.92
+        },
+        "byteLength": 739396,
+        "analysis": {
+          "duration": 4,
+          "bpm": 120,
+          "confidence": 0.92
+        }
+      }
+    },
+    "image-png": {
+      "decode": {
+        "format": "PNG",
+        "frames": 1,
+        "uniqueFrames": 1,
+        "durationMs": 0,
+        "loop": null,
+        "pixelStd": 35.94492704329656,
+        "maxMeanAdjacentRGBChange": 0,
+        "sha256": "44c9f6600c75f9599f195aed381df1148ecfd4723f952d63bb082e4c7fc6c4a9",
+        "size": [
+          1920,
+          1080
+        ],
+        "fileBytes": 796259,
+        "sampledVsDirectRenderer": [
+          {
+            "index": 0,
+            "meanAbsRGB": 0.0,
+            "p95AbsRGB": 0.0,
+            "maxAbsRGB": 0
+          }
+        ]
+      },
+      "api": {
+        "blob": null,
+        "filename": "真实图片导出.png",
+        "mimeType": "image/png",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 1,
+        "durationMs": 0,
+        "elapsedMs": 343.60000000009313,
+        "counter": {
+          "created": 1,
+          "disposed": 1,
+          "backend": "webgl2",
+          "artStatus": "none",
+          "renderFrames": 1
+        },
+        "energyRange": {
+          "min": 0.3266976475715637,
+          "max": 0.3266976475715637
+        },
+        "preset": {
+          "format": "png",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "start": 0.3,
+          "end": 0.3,
+          "fps": 12,
+          "quality": "balanced",
+          "motion": "normal",
+          "embedAudio": false,
+          "jpegQuality": 0.92
+        },
+        "byteLength": 796259,
+        "analysis": {
+          "duration": 4,
+          "bpm": 120,
+          "confidence": 0.92
+        }
+      }
+    },
+    "image-gif": {
+      "decode": {
+        "format": "GIF",
+        "frames": 24,
+        "uniqueFrames": 24,
+        "durationMs": 2000,
+        "loop": 0,
+        "pixelStd": 36.10950125380275,
+        "maxMeanAdjacentRGBChange": 1.5164796569968984,
+        "sha256": "0890ad996daf33c442bc67ed61cae5301eb223a0e6f420358727f1f132ab199d",
+        "size": [
+          360,
+          203
+        ],
+        "fileBytes": 342683,
+        "sampledVsDirectRenderer": [
+          {
+            "index": 0,
+            "meanAbsRGB": 1.5275360335705164,
+            "p95AbsRGB": 5.0,
+            "maxAbsRGB": 12
+          },
+          {
+            "index": 8,
+            "meanAbsRGB": 1.601172231344645,
+            "p95AbsRGB": 6.0,
+            "maxAbsRGB": 10
+          },
+          {
+            "index": 16,
+            "meanAbsRGB": 1.5184683451924832,
+            "p95AbsRGB": 5.0,
+            "maxAbsRGB": 11
+          },
+          {
+            "index": 23,
+            "meanAbsRGB": 1.6634966247035212,
+            "p95AbsRGB": 6.0,
+            "maxAbsRGB": 10
+          }
+        ]
+      },
+      "api": {
+        "blob": null,
+        "filename": "真实图片导出.gif",
+        "mimeType": "image/gif",
+        "width": 360,
+        "height": 203,
+        "frameCount": 24,
+        "durationMs": 2000,
+        "elapsedMs": 1087.3000000002794,
+        "counter": {
+          "created": 1,
+          "disposed": 1,
+          "backend": "webgl2",
+          "artStatus": "none",
+          "renderFrames": 24
+        },
+        "energyRange": {
+          "min": 0.2627991735935211,
+          "max": 0.6214442253112789
+        },
+        "preset": {
+          "format": "gif",
+          "viewport": {
+            "width": 360,
+            "height": 203
+          },
+          "start": 0.3,
+          "end": 2.3,
+          "fps": 12,
+          "quality": "balanced",
+          "motion": "normal",
+          "embedAudio": false,
+          "jpegQuality": 0.92
+        },
+        "byteLength": 342683,
+        "analysis": {
+          "duration": 4,
+          "bpm": 120,
+          "confidence": 0.92
+        }
+      }
+    },
+    "cancel": {
+      "rejected": "AbortError",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "backend": "webgl2",
+        "artStatus": "provisional",
+        "renderFrames": 2
+      },
+      "events": [
+        {
+          "phase": "prepare",
+          "completed": 0,
+          "total": 1
+        },
+        {
+          "phase": "prepare",
+          "completed": 1,
+          "total": 1
+        },
+        {
+          "phase": "render",
+          "completed": 0,
+          "total": 36
+        },
+        {
+          "phase": "encode",
+          "completed": 1,
+          "total": 36
+        },
+        {
+          "phase": "render",
+          "completed": 1,
+          "total": 36
+        },
+        {
+          "phase": "encode",
+          "completed": 2,
+          "total": 36
+        }
+      ]
+    }
+  },
+  "pageErrors": [],
+  "externalRequests": []
+}

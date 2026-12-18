@@ -1,0 +1,83 @@
+
+ RUN  v5.1.2 <repo>
+
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > valid fixture and rejects hidden extra keys, orphaned assets, nonfinite 5ms
+ ✓ tests/acceptance/contracts_probe.test.ts > Independent contract QA > rejects unsupported operations and stale AI plans without applying first op 2ms
+ × tests/acceptance/contracts_probe.test.ts > Independent contract QA > rejects arbitrary extra param object shapes on template swap (null/array) 5ms
+   → expected [Function] to throw an error
+ × tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept invalid intermediate param value when later overwritten 3ms
+   → expected [Function] to throw an error
+ × tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept a transient unknown param swept away by later replacement 1ms
+   → expected [Function] to throw an error
+ × tests/acceptance/contracts_probe.test.ts > Independent contract QA > export rejects invalid caller duration 1ms
+   → expected [Function] to throw an error
+ × tests/acceptance/contracts_probe.test.ts > Independent contract QA > large dynamic geometry×frames does not pass unbounded total render budget silently 0ms
+   → expected [Function] to throw an error
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/acceptance/contracts_probe.test.ts > Independent contract QA > rejects arbitrary extra param object shapes on template swap (null/array)
+AssertionError: expected [Function] to throw an error
+ ❯ tests/acceptance/contracts_probe.test.ts:40:98
+     38|    for(const params of [null,[],false,'']) {
+     39|      const p=valid()
+     40|      expect(()=>run(p,[{op:'setTemplate',layerId:'s',templateId:'bloom…
+       |                                                                                                  ^
+     41|    }
+     42|  })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept invalid intermediate param value when later overwritten
+AssertionError: expected [Function] to throw an error
+ ❯ tests/acceptance/contracts_probe.test.ts:45:129
+     43|  it('does not accept invalid intermediate param value when later overw…
+     44|    const p=valid()
+     45|    expect(()=>run(p,[{op:'setParam',layerId:'s',key:'strength',value:9…
+       |                                                                                                                                 ^
+     46|  })
+     47|  it('does not accept a transient unknown param swept away by later rep…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  tests/acceptance/contracts_probe.test.ts > Independent contract QA > does not accept a transient unknown param swept away by later replacement
+AssertionError: expected [Function] to throw an error
+ ❯ tests/acceptance/contracts_probe.test.ts:49:160
+     47|  it('does not accept a transient unknown param swept away by later rep…
+     48|    const p=valid()
+     49|    expect(()=>run(p,[{op:'setParam',layerId:'s',key:'UNKNOWN',value:1}…
+       |                                                                                                                                                                ^
+     50|  })
+     51|  it('export rejects invalid caller duration',()=>{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  tests/acceptance/contracts_probe.test.ts > Independent contract QA > export rejects invalid caller duration
+AssertionError: expected [Function] to throw an error
+ ❯ tests/acceptance/contracts_probe.test.ts:52:53
+     50|  })
+     51|  it('export rejects invalid caller duration',()=>{
+     52|    expect(()=>assertExportSettings(baseline(),NaN)).toThrow()
+       |                                                     ^
+     53|  })
+     54|  it('large dynamic geometry×frames does not pass unbounded total rende…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  tests/acceptance/contracts_probe.test.ts > Independent contract QA > large dynamic geometry×frames does not pass unbounded total render budget silently
+AssertionError: expected [Function] to throw an error
+ ❯ tests/acceptance/contracts_probe.test.ts:58:105
+     56|    // Resource policy should reject this at the contract/preflight lev…
+     57|    // explicit streaming budget proof. Current contract has only indep…
+     58|    expect(()=>assertExportSettings({...baseline(),viewport:{width:4096…
+       |                                                                                                         ^
+     59|  })
+     60| })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 2 passed (7)
+   Start at  04:09:46
+   Duration  248ms (transform 65%, tests 17%, import 16%, worker 3%)

@@ -3,7 +3,7 @@ import {analyzePCM,FRAME_STRIDE} from '../../src/analysis/analysis.js';
 import {sampleAt,createFeatureFrame} from '../../src/analysis/sample.js';
 import {resamplePCM,extractWaveform} from '../../src/analysis/pcm.js';
 import {AudioAnalysisCache,estimateAnalysisBytes,makeAnalysisCacheKey,isValidAnalysis} from '../../src/analysis/cache.js';
-import {synthesizeDemoPCM,DEMO_MUSIC_BPM,createDemoMusicBlob} from '../../src/audio/demo.js';
+import {synthesizeDemoPCM,DEMO_MUSIC_BPM,createDemoMusicBlob,createDemoMusicBlobAsync} from '../../src/audio/demo.js';
 import {positionForElapsed} from '../../src/audio/transport.js';
 import {clickTrack,tone,energyStep,irregularTrack} from './fixtures.js';
 
@@ -39,7 +39,8 @@ describe('actual offline audio analysis',()=>{
   it('authored original demo resolves 96 BPM despite melodic eighth-note subdivisions',()=>{const d=synthesizeDemoPCM(),a=analyzePCM(d.channels,d.sampleRate);expect(a.bpm).not.toBeNull();expect(Math.abs(a.bpm!-DEMO_MUSIC_BPM)/DEMO_MUSIC_BPM).toBeLessThanOrEqual(.03);expect(a.duration).toBe(30);expect(a.beats.length).toBeLessThan(48);expect(d.channels.length).toBe(2);expect(createDemoMusicBlob().size).toBe(2880044);},20000);
   it('analysis cache validates data, tracks budget and evicts LRU',()=>{
     const a=analyzePCM(tone(440,1),24000),size=estimateAnalysisBytes(a),cache=new AudioAnalysisCache(size+1024),x=makeAnalysisCacheKey('a'.repeat(64),24000,1,24000),y=makeAnalysisCacheKey('b'.repeat(64),24000,1,24000);
-    expect(x).not.toBeNull();expect(y).not.toEqual(x);expect(cache.put(x,a)).toBe(true);expect(cache.get(x)).toBe(a);expect(cache.put(y,a)).toBe(true);expect(cache.size).toBe(1);expect(cache.get(x)).toBeUndefined();expect(cache.get(y)).toBe(a);expect(cache.byteLength).toBeLessThanOrEqual(cache.limitBytes);const bad={...a,frames:a.frames.slice()};bad.frames[0]=NaN;expect(isValidAnalysis(bad)).toBe(false);expect(cache.put(x,bad)).toBe(false);cache.clear();expect(cache.size).toBe(0);
+    expect(x).not.toBeNull();expect(y).not.toEqual(x);expect(makeAnalysisCacheKey('a'.repeat(64),24000,1,24000,128)).not.toEqual(x);expect(cache.put(x,a)).toBe(true);expect(cache.get(x)).toBe(a);expect(cache.put(y,a)).toBe(true);expect(cache.size).toBe(1);expect(cache.get(x)).toBeUndefined();expect(cache.get(y)).toBe(a);expect(cache.byteLength).toBeLessThanOrEqual(cache.limitBytes);const bad={...a,frames:a.frames.slice()};bad.frames[0]=NaN;expect(isValidAnalysis(bad)).toBe(false);expect(cache.put(x,bad)).toBe(false);cache.clear();expect(cache.size).toBe(0);
   });
+  it('async original demo preserves actual WAV and preaborted request rejects',async()=>{const a=createDemoMusicBlob(),b=await createDemoMusicBlobAsync();expect(new Uint8Array(await b.arrayBuffer())).toEqual(new Uint8Array(await a.arrayBuffer()));const c=new AbortController();c.abort();await expect(createDemoMusicBlobAsync({signal:c.signal})).rejects.toMatchObject({name:'AbortError'});},20000);
   it('sample clock modulo loop has no frame-integration drift across 30 minutes',()=>{const loop={enabled:true,start:2.25,end:3};expect(positionForElapsed(2.48,1800.11,10,loop)).toBeCloseTo(2.59,9);expect(positionForElapsed(7,40,10,{...loop,enabled:false})).toBe(10);});
 });

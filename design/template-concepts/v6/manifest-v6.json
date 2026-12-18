@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01-ocean-luminous-life-refined.webp",
+    "sha256": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "bytes": 323800,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation edit of original source",
+    "releaseStatus": "User selected v5 A style and requested simplification; revised static illustration prepared for feedback; not runtime footage or animation",
+    "referenceAsset": "../v5/01-ocean-luminous-life-A.webp"
+  },
+  {
+    "file": "05-starry-reverie-coast-B.webp",
+    "sha256": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "bytes": 946014,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; no external image",
+    "releaseStatus": "Original static historical art homage, user review pending; not runtime animation or historical original",
+    "referenceAsset": null
+  }
+]

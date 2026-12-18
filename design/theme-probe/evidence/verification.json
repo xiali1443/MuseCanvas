@@ -1,0 +1,83 @@
+[
+  {
+    "docW": 1440,
+    "viewW": 1440,
+    "svgNodes": 9,
+    "badNodes": [],
+    "badImages": [],
+    "primary": {
+      "height": 36,
+      "color": "rgb(40, 34, 47)",
+      "bg": "rgb(196, 181, 221)",
+      "border": "rgb(196, 181, 221)"
+    },
+    "token": "#c4b5dd",
+    "w": 1440,
+    "h": 900,
+    "errors": [],
+    "badRequests": [],
+    "external": [],
+    "focus": {
+      "outline": "solid",
+      "width": "2px",
+      "color": "rgb(227, 211, 255)"
+    },
+    "range": "43%",
+    "selected": true,
+    "dialogEscape": true
+  },
+  {
+    "docW": 1366,
+    "viewW": 1366,
+    "svgNodes": 9,
+    "badNodes": [],
+    "badImages": [],
+    "primary": {
+      "height": 36,
+      "color": "rgb(40, 34, 47)",
+      "bg": "rgb(206, 193, 228)",
+      "border": "rgb(206, 193, 228)"
+    },
+    "token": "#c4b5dd",
+    "w": 1366,
+    "h": 768,
+    "errors": [],
+    "badRequests": [],
+    "external": [],
+    "focus": {
+      "outline": "solid",
+      "width": "2px",
+      "color": "rgb(227, 211, 255)"
+    },
+    "range": "43%",
+    "selected": true,
+    "dialogEscape": true
+  },
+  {
+    "docW": 390,
+    "viewW": 390,
+    "svgNodes": 9,
+    "badNodes": [],
+    "badImages": [],
+    "primary": {
+      "height": 44,
+      "color": "rgb(40, 34, 47)",
+      "bg": "rgb(196, 181, 221)",
+      "border": "rgb(196, 181, 221)"
+    },
+    "token": "#c4b5dd",
+    "w": 390,
+    "h": 844,
+    "errors": [],
+    "badRequests": [],
+    "external": [],
+    "focus": {
+      "outline": "solid",
+      "width": "2px",
+      "color": "rgb(227, 211, 255)"
+    },
+    "range": "43%",
+    "selected": true,
+    "dialogEscape": true
+  }
+]

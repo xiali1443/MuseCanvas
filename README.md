@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. Static visual exploration and technical experiments (v0.1) are in progress; no production app is claimed yet.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.2 provides the real local core workflow with a provisional first renderer; full professional editing, final visual templates and the remaining features remain under development.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -19,4 +19,16 @@ npm ci
 npm run typecheck
 npm run test:contracts
 ```
-The current public contracts, standalone experiments and browser proof are independent of final UI choice. They are not a full application; production build/launch follows v0.2.
+The v0.1 tag preserves concept exploration and independent technical experiments.
+
+## v0.2 actual core workflow
+
+```bash
+npm ci
+npm run dev
+npm test
+npm run build
+npm run preview
+```
+
+Open the loopback URL shown by the development or preview server. Production static output is dist/. The optional local preview launcher serves dist at http://127.0.0.1:4174, requires Node.js 22.12+ and binds loopback only. Windows: double-click start-preview.cmd. Use an HTTP origin for Vite JS modules, not file://. See docs/RELEASE-v0.2.md for actual capabilities, limitations, and technical art preview status.

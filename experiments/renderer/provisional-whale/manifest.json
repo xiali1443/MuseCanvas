@@ -1,0 +1,35 @@
+[
+  {
+    "file": "canyon-environment.webp",
+    "sha256": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "byteLength": 422994,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "source": "Built-in static image generation using original same-project concept edit; no third-party media",
+    "purpose": "Reusable no-subject canyon environment",
+    "status": "Provisional art; no public publication authorization implied"
+  },
+  {
+    "file": "environment.webp",
+    "sha256": "dae23166d552d1872e0b00c820c69b55347df259c322bae17bfebad9e46c9282",
+    "byteLength": 82700,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGB",
+    "source": "Built-in static image generation using original same-project concept edit; no third-party media",
+    "purpose": "Independent provisional technical-test art layer",
+    "status": "Provisional art; no public publication authorization implied"
+  },
+  {
+    "file": "whale-isolated.png",
+    "sha256": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "byteLength": 1034481,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGBA",
+    "source": "Built-in static image generation using original same-project concept edit; no third-party media",
+    "purpose": "Independent provisional technical-test art layer",
+    "status": "Provisional art; no public publication authorization implied"
+  }
+]
