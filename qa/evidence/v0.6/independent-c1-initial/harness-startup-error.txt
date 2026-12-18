@@ -1,0 +1,1 @@
+Harness startup error before any test: UnboundLocalError local name http masked module (line 896). Corrected mutable event list variable name; freeze unchanged.

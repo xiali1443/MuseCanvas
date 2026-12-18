@@ -73,7 +73,16 @@ export class TextTextures{
   const resScale=Math.min(scale,2048/Math.max(1,t.width,t.height))
   const width=clamp(Math.ceil(t.width*resScale),1,2048),height=clamp(Math.ceil(t.height*resScale),1,2048)
   let e=this.textures.get(layer.id)
-  if(!e){const canvas=document.createElement('canvas'),texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;texture.generateMipmaps=false;texture.minFilter=THREE.LinearFilter;texture.magFilter=THREE.LinearFilter;e={canvas,texture,key:''};this.textures.set(layer.id,e)}
+  // WebGL2 allocates immutable storage for a texture's original dimensions.
+  // Updating an existing CanvasTexture after a backing-size change can sample
+  // old texels or upload out of bounds. Preserve same-size caching, but give
+  // each size change a new source/texture and release the old GPU allocation.
+  if(!e||e.canvas.width!==width||e.canvas.height!==height){
+   e?.texture.dispose()
+   const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height
+   const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;texture.generateMipmaps=false;texture.minFilter=THREE.LinearFilter;texture.magFilter=THREE.LinearFilter
+   e={canvas,texture,key:''};this.textures.set(layer.id,e)
+  }
   let lyric:Lyric|undefined
   if(lyrics!==undefined){
    const id=layer.lyricsAssetId??layer.id;let cache=this.lyricsCache.get(id)
@@ -82,7 +91,6 @@ export class TextTextures{
   }
   const key=JSON.stringify([layer.text,layer.fontFamily,layer.fontWeight,layer.align,layer.lyricAnimation,values,width,height,resScale,lyric,lyric&&layer.lyricAnimation&&layer.lyricAnimation!=='none'?Math.min(.35,time-lyric.time):0])
   if(e.key!==key){
-   e.canvas.width=width;e.canvas.height=height
    const ctx=e.canvas.getContext('2d');if(!ctx)throw Error('文字画布不可用')
    drawTextCanvas(ctx,width,height,layer,values,resScale,time,lyric)
    e.texture.needsUpdate=true;e.key=key

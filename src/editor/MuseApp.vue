@@ -10,6 +10,8 @@ import SpectrumBars from '../components/SpectrumBars.vue'
 import StageOverlay from '../components/StageOverlay.vue'
 import TimelineEditor from '../components/TimelineEditor.vue'
 import LayerInspector from '../components/LayerInspector.vue'
+import StudioAssistant from '../components/StudioAssistant.vue'
+import type {AssistantValidation} from '../ai'
 import {evaluateProjectAt,type ValidationContext} from '../contracts'
 import {sampleAt} from '../analysis'
 import {authoredTransform,type Point} from './editorCommands'
@@ -19,18 +21,21 @@ import {DEMO_MUSIC_KEY} from '../audio'
 import type {AudioFeatureKey, BlendMode, EffectId, Layer, TemplateId, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
 import {ASPECTS,nameOf} from './projectModel'
 import {formatTime,useStudio} from './useStudio'
-const editorContext:ValidationContext={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
+const editorContext:AssistantValidation={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
 const {
  page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
 }=useStudio(editorContext)
 const projectFileInput=ref<HTMLInputElement|null>(null)
 const homeReady=ref(false),homeError=ref(''),exportDialog=ref<HTMLDialogElement|null>(null),exportTrigger=ref<HTMLButtonElement|null>(null)
 const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|null>(null)
+const assistantOpen=ref(false),assistantTrigger=ref<HTMLButtonElement|null>(null)
+function showAssistant(){pause();cancelPreview();assistantOpen.value=true}
+function hideAssistant(){assistantOpen.value=false;void nextTick(()=>assistantTrigger.value?.focus({preventScroll:true}))}
 const photoDrop=ref(false),audioDrop=ref(false)
 const availableTemplates=IMPLEMENTED_TEMPLATE_IDS
 const templateOptions=computed(()=>availableTemplates.map(id=>({id,title:id==='deep-sea'?'深海巨鲸（历史技术预览）':CONCEPT_THUMBNAILS[id].title})))
@@ -133,6 +138,7 @@ watch(()=>project.value?.id,resetView)
 function downloadFormatLabel(f:string){return f==='png'?'高清 PNG':f==='jpg'?'高清 JPG':'动态 GIF'}
 watch(page,async value=>{
  await nextTick()
+ if(value!=='editor')assistantOpen.value=false
  if(value!=='editor')window.scrollTo({top:0,behavior:'auto'})
  if(value==='create')createHeading.value?.focus({preventScroll:true})
  if(value==='editor')mobilePane.value='tools'
@@ -256,6 +262,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <div class="toolbar-group"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasUndo" @click="undo" aria-label="撤销" title="撤销 Ctrl+Z" data-testid="undo"><Icon name="undo"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasRedo" @click="redo" aria-label="重做" title="重做 Ctrl+Shift+Z" data-testid="redo"><Icon name="redo"/></button></div>
     <select :value="aspectIndex" aria-label="画布比例" class="mc-select ratio-select" @change="chooseAspect" data-testid="canvas-ratio"><option v-for="(a,i) in ASPECTS" :value="i" :key="a.label">{{a.label}}</option></select>
     <span class="toolbar-dim mc-mono">{{project.canvas.width}} × {{project.canvas.height}}</span>
+    <button class="mc-button assistant-trigger" ref="assistantTrigger" :disabled="!previewReady||storageBusy||exportBusy" @click="showAssistant" title="AI 创作助手" aria-label="AI 创作助手" data-testid="assistant-open"><Icon name="spark" size="17"/><span>创作助手</span></button>
     <button class="mc-button mc-button--primary" ref="exportTrigger" :disabled="!previewReady" @click="openExport" data-testid="export-open"><Icon name="export" size="17"/> 导出</button>
    </div>
   </header>
@@ -357,6 +364,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    <div v-if="!rightCollapsed" class="workspace-splitter right" role="separator" tabindex="0" aria-orientation="vertical" aria-label="调整属性面板宽度" data-testid="resize-inspector" @pointerdown="splitStart($event,'right')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'right')"/>
   </main>
   <TimelineEditor :project="projectVersion" :committed="project" :selected-id="selectedId" :selected-ids="selectedIds" :analysis="activeAnalysis" :time="uiTime" :track-name="trackName" :context="editorContext" :scrubbing="scrubbing" @select="selectLayer" @pause="pause" @seek="seek" @begin-seek="beginSeek" @finish-seek="finishSeek" @cancel="cancelPreview" @add-key="addKeyframe" @move-key="moveKeyframe" @edit-key="editKeyframe" @remove-key="deleteKeyframe" @range="setRange"><template #resize><div class="timeline-splitter" role="separator" tabindex="0" aria-orientation="horizontal" aria-label="调整时间轴高度" data-testid="resize-timeline" @pointerdown="splitStart($event,'timeline')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'timeline')"/></template></TimelineEditor>
+  <StudioAssistant v-if="assistantOpen" :project="project" :validation="editorContext" :selected-layer-id="selectedId" :analysis="activeAnalysis" :time="uiTime" :quality="quality" :motion="motion" :asset-resolver="assetResolver" @apply="applyAssistantCommands" @close="hideAssistant"/>
   <dialog ref="exportDialog" class="studio-dialog" @cancel="ensureCancel" data-testid="export-dialog">
    <div class="dialog-title"><div><span class="mc-overline">OUTPUT / EXPORT</span><h2>让作品离开画布。</h2></div><button class="mc-button mc-button--quiet mc-button--icon" aria-label="关闭导出" @click="closeExport"><Icon name="close"/></button></div>
    <div class="export-format-list" role="group" aria-label="导出格式">

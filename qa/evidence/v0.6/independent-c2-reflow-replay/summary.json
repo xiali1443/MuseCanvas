@@ -1,0 +1,646 @@
+{
+  "scope": "frozen production user-entry, native framebuffer + IDB + actual HTTP loopback mock",
+  "status": "SUBSET_ONLY",
+  "realThirdPartyModelTested": false,
+  "plannedLocalCommandCount": 52,
+  "subset": "reflow-replay",
+  "frozenDistSHA256": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-BvUan00k.css": "a60f66131c71dd81aa3387216d71a08243678dd1d32de89a510eed4f525640d6",
+    "assets/index-SY-fz-Aw.js": "ea06689b1b097ac8711616b9aef4a8cb6bd56038132c4dd9a5453f79201bb467",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "c6daf8790c7f6f2d2df5746f749c17279ec52b14d09764d40711181628400c44",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "fixtureHashes": {
+    "QA_SYNTH_IMAGE_NAME_Z6.png": "42232869ca315f7d890dc113a20c2ff954da1a2183b85be0dfa95867b067c72e",
+    "QA_SYNTH_AUDIO_NAME_Z6.wav": "46d09626c6157eae02aacad58bff8b541ae996fc1167b32d45855afe20afe87b"
+  },
+  "groups": [
+    {
+      "group": "image",
+      "cases": [
+        {
+          "id": "L01",
+          "prompt": "添加雨滴和萤火虫",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴—→{\"id\":\"ai-fx-0-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.48,\"speed\":1,\"size\":1,\"color\":\"#A9D4E6\",\"direction\":-95,\"strength\":0.48,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}",
+                "萤火虫—→{\"id\":\"ai-fx-0-2\",\"name\":\"萤火虫\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.35,\"speed\":0.52,\"size\":1,\"color\":\"#FFE6A0\",\"direction\":0,\"strength\":0.45,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"fireflies\",\"seed\":25820}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2939086082194072,
+              "changedGt2Pixels": 1158,
+              "changedGt2Fraction": 0.009077511601655588,
+              "maxChannelByte": 116,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "4590e942525dae234e929dd77d529431ae1f30453795e8df826c688aee3ee1b7",
+            "beforeFrameSHA": "72e7897a394f1d5cb370a0d3699c8c3ab4867f421743b422f58629ce7b154991",
+            "afterFrameSHA": "ae93d2c1eb69254de5e281dcbaf18461862648fb20fbd9397918f7ef8a0a0db2",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.22348813657407407,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2034239073196419,
+              "changedGt2Pixels": 2161,
+              "changedGt2Fraction": 0.00682780410742496,
+              "maxChannelByte": 126,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.3500072337962963,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 0,
+            "revisionAfter": 1,
+            "actualProjectSHA": "344671c36bc5e584f8c2328e49c83f9715415683f9f119ef729bcb76cc729393",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L09",
+          "prompt": "添加淡蓝色动态光影",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "流动光影—→{\"id\":\"ai-fx-3-1\",\"name\":\"流动光影\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"color\":\"#AFCFF3\",\"speed\":0.55,\"direction\":35,\"size\":1,\"strength\":0.32,\"audioResponse\":0.24},\"kind\":\"effect\",\"effectId\":\"dynamic-light\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-3-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 9.283320791002968,
+              "changedGt2Pixels": 99858,
+              "changedGt2Fraction": 0.7827825159914712,
+              "maxChannelByte": 31,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "6094e6634a5931d12271e55eca5be7e764a5d29d7cc9a9227f9aae5dc491c37f",
+            "beforeFrameSHA": "ae93d2c1eb69254de5e281dcbaf18461862648fb20fbd9397918f7ef8a0a0db2",
+            "afterFrameSHA": "42d93bd1dbcfe6eef29af3154bad6aa93218a84a7ac5d73dbca8d9e37044347a",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.3500072337962963,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 9.297208004212743,
+              "changedGt2Pixels": 247904,
+              "changedGt2Fraction": 0.7832669826224329,
+              "maxChannelByte": 31,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.34360532407407407,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 3,
+            "revisionAfter": 4,
+            "actualProjectSHA": "05d4fe399004a9da6b29ffa9fe3bae4204ed6286a581a6c9bdbd443e94149356"
+          }
+        },
+        {
+          "id": "L10",
+          "prompt": "添加文字《潮汐，回声》",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "文字—→{\"id\":\"ai-text-4-1\",\"name\":\"文字\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1536,\"height\":162,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{},\"kind\":\"text\",\"text\":\"潮汐，回声\",\"fontFamily\":\"sans\",\"fontSize\":86,\"fontWeight\":500,\"letterSpacing\":0,\"color\":\"#FFFFFF\",\"align\":\"center\",\"stroke\":\"#000000\",\"strokeWidth\":0,\"shadowColor\":\"#000000\",\"shadowBlur\":0}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-3-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-55ccf2d0-f9f3-4835-bfc7-be9e7838ef47\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-3-1\",\"文字 · ai-text-4-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.577286884903215,
+              "changedGt2Pixels": 1264,
+              "changedGt2Fraction": 0.009908440988335633,
+              "maxChannelByte": 185,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "26ed5c808d27263646da5d01867651ab72228a95df90e21c8c8ef3e8ed15890a",
+            "beforeFrameSHA": "42d93bd1dbcfe6eef29af3154bad6aa93218a84a7ac5d73dbca8d9e37044347a",
+            "afterFrameSHA": "b82347393c1235adbf4adbb0d5b48aa554b3158465fd73a226d4cb845a6a0e81",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.34360532407407407,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.5701653501843076,
+              "changedGt2Pixels": 2400,
+              "changedGt2Fraction": 0.007582938388625593,
+              "maxChannelByte": 193,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.48119212962962965,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 4,
+            "revisionAfter": 5,
+            "actualProjectSHA": "4e1b11e74bfd14a13cba5713902a6f4bb0c0f4d153f84e7cdd0eb02dac9bfeec"
+          }
+        },
+        {
+          "id": "L11",
+          "prompt": "文字颜色改为金色，字号调到48，字体设为衬线，字重设为600，文字左对齐",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "文字 / 字体sans→serif",
+                "文字 / 字号86→48",
+                "文字 / 字重500→600",
+                "文字 / 颜色#FFFFFF→#E8C47B",
+                "文字 / 对齐center→left"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.6606646389899243,
+              "changedGt2Pixels": 1826,
+              "changedGt2Fraction": 0.014313934529035495,
+              "maxChannelByte": 185,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "ec53cfd2f6f55e9bdee2d5c2b706d435c7d84073ecc455d2107448f12eec1fe4",
+            "beforeFrameSHA": "b82347393c1235adbf4adbb0d5b48aa554b3158465fd73a226d4cb845a6a0e81",
+            "afterFrameSHA": "804e3ce5a65f01d6ff18c24376c840582b5fc75262be0f3be10749f183eddf21",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.48119212962962965,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.6594913112164297,
+              "changedGt2Pixels": 3570,
+              "changedGt2Fraction": 0.011279620853080569,
+              "maxChannelByte": 193,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.3601345486111111,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 5,
+            "revisionAfter": 6,
+            "actualProjectSHA": "19a3d072f8ee6bfc33815cf6f7b1efd609c463a87fc82312aab2af151bbb8760",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L36",
+          "prompt": "把作品改为适合手机壁纸的竖版，保证主体不被裁切。",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "将原始完整图片设为 contain 并居中放入画布；不进行主体识别，不保证原图未裁切。"
+              ],
+              "diffRows": [
+                "画布尺寸与背景{\"width\":1920,\"height\":1080,\"background\":\"#13191f\"}→{\"width\":1080,\"height\":1920,\"background\":\"#13191f\"}",
+                "QA_SYNTH_IMAGE_NAME_Z6.png / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":1920,\"rotation\":0,\"opacity\":1}",
+                "雨滴 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "萤火虫 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "流动光影 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "文字 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1536,\"height\":162,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":864,\"height\":91.125,\"rotation\":0,\"opacity\":1}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                268,
+                476
+              ],
+              "afterHW": [
+                268,
+                151
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                151
+              ]
+            },
+            "baseFrameSHA": "a6f60175e52a3b2e71782eeb38dabbd73b327e256e3e5377f362a4366912cbd3",
+            "beforeFrameSHA": "804e3ce5a65f01d6ff18c24376c840582b5fc75262be0f3be10749f183eddf21",
+            "afterFrameSHA": "0f9ed4a2ea7defbabbfb1fca732d5b7cd69f9609fcda1254a051b166d800176e",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.3601345486111111,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                422,
+                750
+              ],
+              "afterHW": [
+                421,
+                237
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.7032167767988252,
+              "grid": [
+                128,
+                227
+              ]
+            },
+            "revisionBefore": 8,
+            "revisionAfter": 9,
+            "actualProjectSHA": "1de7fb766539423a2dfc7055edc520b81ead0addf5db62931273c3961fa9db37",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                421,
+                237
+              ]
+            }
+          }
+        },
+        {
+          "id": "L37",
+          "prompt": "改为16:9",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "画布尺寸与背景{\"width\":1080,\"height\":1920,\"background\":\"#13191f\"}→{\"width\":1920,\"height\":1080,\"background\":\"#13191f\"}",
+                "QA_SYNTH_IMAGE_NAME_Z6.png / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":1920,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":1080,\"rotation\":0,\"opacity\":1}",
+                "雨滴 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "萤火虫 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "流动光影 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "文字 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":864,\"height\":91.125,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":486,\"height\":51.2578125,\"rotation\":0,\"opacity\":1}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                268,
+                151
+              ],
+              "afterHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "18104e0988b58df0b9c5aee311fd8b1b28302c81f0670bc9118f6d1244a7fba9",
+            "beforeFrameSHA": "0f9ed4a2ea7defbabbfb1fca732d5b7cd69f9609fcda1254a051b166d800176e",
+            "afterFrameSHA": "9e3bb2c43df1c00ada8697389cf76d3609cd6f5434a19753d79351771c3555df",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.7032167767988252,
+              "grid": [
+                128,
+                227
+              ]
+            },
+            "editorDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                421,
+                237
+              ],
+              "afterHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2618995949074074,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 11,
+            "revisionAfter": 12,
+            "actualProjectSHA": "61d3059dc0a111ac9d1355edf4b3f6be71f5d63afe6e82f958cc41367af591a9"
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedExternalAttempts": [],
+      "modelResponses": [],
+      "persistedRealProject": {
+        "bundleSHA": "91b7873741ec181aa66cb12e405155d91ad506f2bccb70ddbb84441c2bf718a4",
+        "bundleBytes": 1448729,
+        "bundleAssetHashes": [
+          "42232869ca315f7d890dc113a20c2ff954da1a2183b85be0dfa95867b067c72e",
+          "46d09626c6157eae02aacad58bff8b541ae996fc1167b32d45855afe20afe87b"
+        ],
+        "nativeReplay": {
+          "sameShape": true,
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0,
+          "changedGt2Fraction": 0.0,
+          "maxChannelByte": 0,
+          "shapeHW": [
+            422,
+            750
+          ]
+        }
+      },
+      "passed": true
+    }
+  ],
+  "distUnchangedDuringRun": true,
+  "loopbackMockEvidence": {
+    "postRequests": [],
+    "preflights": [],
+    "realThirdPartyModelCalls": 0,
+    "warning": "Synthetic mock protocol, no actual model service, inference quality or billing verified"
+  },
+  "counts": {
+    "pass": 6
+  },
+  "localCommandPass": 6,
+  "loopbackProtocolCasePass": 0,
+  "unverified": [
+    "Real external provider availability, model output quality, actual billing or provider retention policy",
+    "Physical GPU/device performance, not measured by this script"
+  ]
+}

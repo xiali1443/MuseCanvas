@@ -1,0 +1,22 @@
+{
+  "scope": "v0.6 production AI subsystem independent unit/contract harness, not integrated UI or visual QA",
+  "testsPassed": 78,
+  "testsFailed": 0,
+  "typecheck": "pass",
+  "actualExternalRequests": 0,
+  "realModelServiceTest": "not configured; unverified",
+  "audioFixture": {
+    "sampleRate": 24000,
+    "duration": 30,
+    "frequencyHz": 220,
+    "strongRange": [8,15],
+    "strongAmplitude": 0.65,
+    "quietAmplitude": 0.015,
+    "measuredHighEnergyCandidates": [{"start":7.88,"end":15.14,"score":1}],
+    "time1Energy": 0.022437959909439087,
+    "time10Energy": 0.9999998807907104,
+    "mappedRainStrengthAt1": 0.4844875919818878,
+    "mappedRainStrengthAt10": 0.6799999761581421
+  },
+  "limits": "Test-only capability fixture enables WIP descriptors for transaction tests. Actual compiled active-set smoke is separate. Actual renderer pixels/UI and third-party model service not tested by this harness."
+}

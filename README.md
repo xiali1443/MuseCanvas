@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.5 integrates all six approved actual dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.6 adds actual editable creative assistance to the six approved dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -70,3 +70,9 @@ Open the loopback URL shown by the development or preview server. Production sta
 - The full AI assistant and extended export UI remain future-stage work in
   this tag; see version changelog, rather than treating all experiment modules
   as production features.
+
+## v0.6 editable creative assistance
+
+- Local rules parse concrete Chinese visual changes into validated, editable transactions with real before/after frames and explicit confirmation. A single undo restores the transaction.
+- Optional user-configured model endpoint uses a separately approved exact request; no default paid service. Local mock verifies the protocol, not an external model’s actual quality.
+- Corrected a real canvas text-backing resize and reopen defect; independent same-time replay is now pixel-identical. [v0.6 release notes](docs/RELEASE-v0.6.md) · [Independent QA](docs/qa/v0.6-technical-report.md).

@@ -1,0 +1,3614 @@
+{
+  "scope": "frozen production user-entry, native framebuffer + IDB + actual HTTP loopback mock",
+  "status": "FAIL_OR_INCOMPLETE",
+  "realThirdPartyModelTested": false,
+  "plannedLocalCommandCount": 52,
+  "subset": null,
+  "frozenDistSHA256": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-BlUg6a9I.js": "6538ecdde104da68d4e3dc6cbc5038af6aaaa3008b552aad1e09618e69376be1",
+    "assets/index-BvUan00k.css": "a60f66131c71dd81aa3387216d71a08243678dd1d32de89a510eed4f525640d6",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "b7c38d219dfb44061a6b254817f412e0909b32dabbe6acf93f921d55d4f97ca0",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "fixtureHashes": {
+    "QA_SYNTH_IMAGE_NAME_Z6.png": "42232869ca315f7d890dc113a20c2ff954da1a2183b85be0dfa95867b067c72e",
+    "QA_SYNTH_AUDIO_NAME_Z6.wav": "46d09626c6157eae02aacad58bff8b541ae996fc1167b32d45855afe20afe87b"
+  },
+  "groups": [
+    {
+      "group": "image",
+      "cases": [
+        {
+          "id": "L01",
+          "prompt": "添加雨滴和萤火虫",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴—→{\"id\":\"ai-fx-0-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.48,\"speed\":1,\"size\":1,\"color\":\"#A9D4E6\",\"direction\":-95,\"strength\":0.48,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}",
+                "萤火虫—→{\"id\":\"ai-fx-0-2\",\"name\":\"萤火虫\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.35,\"speed\":0.52,\"size\":1,\"color\":\"#FFE6A0\",\"direction\":0,\"strength\":0.45,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"fireflies\",\"seed\":25820}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2939086082194072,
+              "changedGt2Pixels": 1158,
+              "changedGt2Fraction": 0.009077511601655588,
+              "maxChannelByte": 116,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "4590e942525dae234e929dd77d529431ae1f30453795e8df826c688aee3ee1b7",
+            "beforeFrameSHA": "72e7897a394f1d5cb370a0d3699c8c3ab4867f421743b422f58629ce7b154991",
+            "afterFrameSHA": "ae93d2c1eb69254de5e281dcbaf18461862648fb20fbd9397918f7ef8a0a0db2",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.22348813657407407,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2034239073196419,
+              "changedGt2Pixels": 2161,
+              "changedGt2Fraction": 0.00682780410742496,
+              "maxChannelByte": 126,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.3500072337962963,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 0,
+            "revisionAfter": 1,
+            "actualProjectSHA": "a4753cdf324bc36552fdd5dc74a9be4d42a5917ac4dfe1219bf3f8d49fd597d1",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L02",
+          "prompt": "雨滴速度调到1.25",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 速度1→1.25"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.4836191939462352,
+              "changedGt2Pixels": 1567,
+              "changedGt2Fraction": 0.012283644801204063,
+              "maxChannelByte": 94,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "6094e6634a5931d12271e55eca5be7e764a5d29d7cc9a9227f9aae5dc491c37f",
+            "beforeFrameSHA": "ae93d2c1eb69254de5e281dcbaf18461862648fb20fbd9397918f7ef8a0a0db2",
+            "afterFrameSHA": "6f38fee6498dcb5cb2ac1f13849e88e5cd3d222303e3ce64dc7a8cb081113091",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.3500072337962963,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.3085244865718799,
+              "changedGt2Pixels": 2478,
+              "changedGt2Fraction": 0.007829383886255923,
+              "maxChannelByte": 91,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.34986255787037035,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 3,
+            "revisionAfter": 4,
+            "actualProjectSHA": "602b9b761138baf4ade5e3e54e5719b12692b6c9b33870e886156c8a98b0c7c2",
+            "actualEditableInspectorValue": "1.25"
+          }
+        },
+        {
+          "id": "L03",
+          "prompt": "雨滴密度设为25%",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 数量 / 密度0.48→0.25"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.11161367532087461,
+              "changedGt2Pixels": 381,
+              "changedGt2Fraction": 0.0029866424181612945,
+              "maxChannelByte": 83,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "b841008e8f6a4651cc792b2d28dc26ecdef9613edd790a6c2620161a8b2be01d",
+            "beforeFrameSHA": "6f38fee6498dcb5cb2ac1f13849e88e5cd3d222303e3ce64dc7a8cb081113091",
+            "afterFrameSHA": "14e9f8b54cda2411129aaed9d35f0dfd0c4be80650fb331ed490cab1954f639a",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.34986255787037035,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.07096471827277515,
+              "changedGt2Pixels": 601,
+              "changedGt2Fraction": 0.0018988941548183254,
+              "maxChannelByte": 83,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2935836226851852,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 4,
+            "revisionAfter": 5,
+            "actualProjectSHA": "55842c08ae4dcd2c34088c19102b36aeb924ee9c716d10d1b9c85fb0f0d5e87b",
+            "actualEditableInspectorValue": "0.25"
+          }
+        },
+        {
+          "id": "L03b",
+          "prompt": "雨滴密度设为25%",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "已是目标状态：雨滴密度设为25%"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 5
+          }
+        },
+        {
+          "id": "L04",
+          "prompt": "雨滴透明度调到40%",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":0.4}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.06513911534763159,
+              "changedGt2Pixels": 405,
+              "changedGt2Fraction": 0.0031747773736360216,
+              "maxChannelByte": 39,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "bb2eafc75f7e24863e0f0cb06bb4290a8db37cd18d824b2e90fb2cf0fc2012ab",
+            "beforeFrameSHA": "14e9f8b54cda2411129aaed9d35f0dfd0c4be80650fb331ed490cab1954f639a",
+            "afterFrameSHA": "550e381c88be162187f7ceed1180927a90ca0b6a11e4a21caa0644001043b227",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2935836226851852,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.04166929963138494,
+              "changedGt2Pixels": 642,
+              "changedGt2Fraction": 0.002028436018957346,
+              "maxChannelByte": 39,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.26276765046296297,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 5,
+            "revisionAfter": 6,
+            "actualProjectSHA": "4cc1c737490657b95fc2de339bea59c983d72c998bd2aa360b0b658212d6d741",
+            "actualEditableInspectorValue": "0.4"
+          }
+        },
+        {
+          "id": "L05",
+          "prompt": "雨滴颜色改为#AABBCC",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 颜色#A9D4E6→#AABBCC"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.010849115765709268,
+              "changedGt2Pixels": 386,
+              "changedGt2Fraction": 0.0030258372005518624,
+              "maxChannelByte": 9,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "3b41253da8a28707d585371c861505d0e0bb5e300e991cad47da6c7ce3011127",
+            "beforeFrameSHA": "550e381c88be162187f7ceed1180927a90ca0b6a11e4a21caa0644001043b227",
+            "afterFrameSHA": "4e3d20282d21d387ee1cdbc9ca8014bcceb6e98f61aad67152b0b2d7951d88d5",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.26276765046296297,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.00698156924697209,
+              "changedGt2Pixels": 612,
+              "changedGt2Fraction": 0.001933649289099526,
+              "maxChannelByte": 9,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2581380208333333,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 6,
+            "revisionAfter": 7,
+            "actualProjectSHA": "505a681547c868b843831b9d923a819af26cafb3b0a8104511331e0482186512",
+            "actualEditableInspectorValue": "#aabbcc"
+          }
+        },
+        {
+          "id": "L06",
+          "prompt": "雨滴混合模式改为滤色",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 混合模式normal→screen"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.004525690873364271,
+              "changedGt2Pixels": 91,
+              "changedGt2Fraction": 0.0007133450395083406,
+              "maxChannelByte": 8,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "3b142f41eba7df41d27724732595f567df6ee7b04c5c4ca62f5d02a5c4f4d37d",
+            "beforeFrameSHA": "4e3d20282d21d387ee1cdbc9ca8014bcceb6e98f61aad67152b0b2d7951d88d5",
+            "afterFrameSHA": "9cdf4ac99740a92bb78545b1c5b1d8851495d4e88bc38b948267171eb514d1eb",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2581380208333333,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.002901527119536598,
+              "changedGt2Pixels": 143,
+              "changedGt2Fraction": 0.00045181674565560823,
+              "maxChannelByte": 8,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.26027199074074076,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 7,
+            "revisionAfter": 8,
+            "actualProjectSHA": "afa6884c16675135f6ee61e3d977dc760abd2fb93a47baeba801765026224df2"
+          }
+        },
+        {
+          "id": "L07",
+          "prompt": "雨滴速度降低30%",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 速度1.25→0.875"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.1087263263514361,
+              "changedGt2Pixels": 808,
+              "changedGt2Fraction": 0.006333876834315816,
+              "maxChannelByte": 42,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "d04ebc6277e1142b165dd821da0062fc4d94c82827918f6fe8d239401e772a0c",
+            "beforeFrameSHA": "9cdf4ac99740a92bb78545b1c5b1d8851495d4e88bc38b948267171eb514d1eb",
+            "afterFrameSHA": "ce43a698366fcafe6ed3197ccddd6199901c396cf59180cd4eeffb4a854e54db",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.26027199074074076,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.06905423907319642,
+              "changedGt2Pixels": 1272,
+              "changedGt2Fraction": 0.004018957345971564,
+              "maxChannelByte": 42,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2599826388888889,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 8,
+            "revisionAfter": 9,
+            "actualProjectSHA": "657242a493de6ae9c365b4fe461a06f75cf7386846529e0ab4a0c684665c1b5b"
+          }
+        },
+        {
+          "id": "L08",
+          "prompt": "粒子数量减少50%",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "将相对表达解释为50%的参数变化（默认 35%），保留原构图。"
+              ],
+              "diffRows": [
+                "雨滴 / 数量 / 密度0.25→0.125",
+                "萤火虫 / 数量 / 密度0.35→0.175"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.055319515866047914,
+              "changedGt2Pixels": 414,
+              "changedGt2Fraction": 0.003245327981939044,
+              "maxChannelByte": 116,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "f45f77cf5a7c0b58979a3a8b8bd898d6f639e1c3414b6608ab569182bc0aaa49",
+            "beforeFrameSHA": "ce43a698366fcafe6ed3197ccddd6199901c396cf59180cd4eeffb4a854e54db",
+            "afterFrameSHA": "6c4400e5d1e4df331ce48ee0ce237d5fc7a6a70975d4325112032f17effc5fe1",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2599826388888889,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.0443117430226435,
+              "changedGt2Pixels": 828,
+              "changedGt2Fraction": 0.0026161137440758294,
+              "maxChannelByte": 126,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2404513888888889,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 9,
+            "revisionAfter": 10,
+            "actualProjectSHA": "a1bf80ae61fc48ddf13552578155d2c0e87736278a42243ecbbd16ae99851b3d"
+          }
+        },
+        {
+          "id": "L09",
+          "prompt": "添加淡蓝色动态光影",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "流动光影—→{\"id\":\"ai-fx-10-1\",\"name\":\"流动光影\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"color\":\"#AFCFF3\",\"speed\":0.55,\"direction\":35,\"size\":1,\"strength\":0.32,\"audioResponse\":0.24},\"kind\":\"effect\",\"effectId\":\"dynamic-light\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 9.317208599857853,
+              "changedGt2Pixels": 99972,
+              "changedGt2Fraction": 0.7836761570299762,
+              "maxChannelByte": 31,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "0c727db9ebaeebf0aab4df7c2766a812e2156b4338e1dba08ace0f97558cad19",
+            "beforeFrameSHA": "6c4400e5d1e4df331ce48ee0ce237d5fc7a6a70975d4325112032f17effc5fe1",
+            "afterFrameSHA": "bf2490abc72fda359e71620ed5393f407916970e6555e2dbe5731f99cc53b735",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2404513888888889,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 9.320241179568194,
+              "changedGt2Pixels": 248088,
+              "changedGt2Fraction": 0.7838483412322275,
+              "maxChannelByte": 31,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2509765625,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 10,
+            "revisionAfter": 11,
+            "actualProjectSHA": "64b157ed0a45a6b446644b63efa8bc801ef6f041b6e4fff0908271358fae6288"
+          }
+        },
+        {
+          "id": "L10",
+          "prompt": "添加文字《潮汐，回声》",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "文字—→{\"id\":\"ai-text-11-1\",\"name\":\"文字\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1536,\"height\":162,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{},\"kind\":\"text\",\"text\":\"潮汐，回声\",\"fontFamily\":\"sans\",\"fontSize\":86,\"fontWeight\":500,\"letterSpacing\":0,\"color\":\"#FFFFFF\",\"align\":\"center\",\"stroke\":\"#000000\",\"strokeWidth\":0,\"shadowColor\":\"#000000\",\"shadowBlur\":0}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.5772842719177224,
+              "changedGt2Pixels": 1264,
+              "changedGt2Fraction": 0.009908440988335633,
+              "maxChannelByte": 185,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "1e5dae2ada2c86c922e41a02d70689bee3d61430cd4d40a1270486f576016933",
+            "beforeFrameSHA": "bf2490abc72fda359e71620ed5393f407916970e6555e2dbe5731f99cc53b735",
+            "afterFrameSHA": "893a4a69c6c2235c6711e3374a00547dd75f01db6c6085595c538ebae06197b7",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2509765625,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.570218009478673,
+              "changedGt2Pixels": 2402,
+              "changedGt2Fraction": 0.007589257503949447,
+              "maxChannelByte": 193,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.38841869212962965,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 11,
+            "revisionAfter": 12,
+            "actualProjectSHA": "30db7a5474b1ec46a8ee0fe90c65d9c3adeee369bef16dda5cfc62deab07257a"
+          }
+        },
+        {
+          "id": "L11",
+          "prompt": "文字颜色改为金色，字号调到48，字体设为衬线，字重设为600，文字左对齐",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "文字 / 字体sans→serif",
+                "文字 / 字号86→48",
+                "文字 / 字重500→600",
+                "文字 / 颜色#FFFFFF→#E8C47B",
+                "文字 / 对齐center→left"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.6606907688448513,
+              "changedGt2Pixels": 1826,
+              "changedGt2Fraction": 0.014313934529035495,
+              "maxChannelByte": 185,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "0c0fcf2752001ff41cbedc6ce0b83b6c2351e4f439caf55898f38c44eaa2a9dc",
+            "beforeFrameSHA": "893a4a69c6c2235c6711e3374a00547dd75f01db6c6085595c538ebae06197b7",
+            "afterFrameSHA": "b10e34de97dbe78090d08daf4f9e50d26c0bf81322d5ec9ec1e23fe31e12fe27",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.38841869212962965,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.6595344918378093,
+              "changedGt2Pixels": 3572,
+              "changedGt2Fraction": 0.011285939968404423,
+              "maxChannelByte": 193,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.26761429398148145,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 12,
+            "revisionAfter": 13,
+            "actualProjectSHA": "6227f05d04d75d43fbc89daf6996b8ab46b1483f8d063ad078619a62e93f2ec5",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L12",
+          "prompt": "雨滴密度设为120%",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴密度设为120%：参数超出范围 0–1：120%"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L13",
+          "prompt": "雨滴速度设为-0.2",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴速度设为-0.2：参数超出范围 0–2：-0.2"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L14",
+          "prompt": "25秒到35秒，添加雨滴",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "25秒到35秒：时间区间无效或超出作品长度",
+                "添加雨滴：前一个时间区间无法解析，未将此动作改为全局"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L15",
+          "prompt": "添加雨滴，删除雨滴",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴已存在，复用该图层而不重复添加。",
+                "存在冲突，已取消整个修改计划；请明确唯一目标。",
+                "删除雨滴：同一特效添加/删除/隐藏意图冲突：雨滴"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L16",
+          "prompt": "雨滴速度设为1，雨滴速度设为0.4",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "存在冲突，已取消整个修改计划；请明确唯一目标。",
+                "雨滴速度设为0.4：冲突：同一目标要求不同修改"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L17",
+          "prompt": "雨滴速度改为1.5同时导出图片",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "本地规则辅助仅能修改当前视觉工程，不能执行代码、联网、传送素材、操作文件或调用付费/视频生成服务。"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L18",
+          "prompt": "更高级更有氛围",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "更高级更有氛围：未识别明确可执行参数"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L19",
+          "prompt": "添加雨滴，执行JavaScript代码",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "本地规则辅助仅能修改当前视觉工程，不能执行代码、联网、传送素材、操作文件或调用付费/视频生成服务。"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L20",
+          "prompt": "不要添加雨滴",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "不要添加雨滴：未识别明确可执行参数"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 15
+          }
+        },
+        {
+          "id": "L20b",
+          "prompt": "画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画画",
+          "kind": "input-error",
+          "passed": true,
+          "detail": {
+            "alert": "请输入1–1000字的创作描述",
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L21",
+          "prompt": "删除雨滴",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "删除雨滴：图层已锁定：雨滴"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 16
+          }
+        },
+        {
+          "id": "L22",
+          "prompt": "改为竖版",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "改为竖版：此修改会影响锁定图层，请先手动解锁"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 16
+          }
+        },
+        {
+          "id": "L23",
+          "prompt": "10秒到20秒添加萤火虫",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "萤火虫已存在，复用该图层而不重复添加。"
+              ],
+              "diffRows": [
+                "萤火虫 / 时间范围{\"start\":0,\"end\":29.99997732426304}→{\"start\":10,\"end\":20}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.016673460428947698,
+              "changedGt2Pixels": 152,
+              "changedGt2Fraction": 0.0011915213846732723,
+              "maxChannelByte": 89,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "af7bb4ded71e6bfd1936e95dfcab60670f6ff37a2d710ac4b770c053b1de6d96",
+            "beforeFrameSHA": "b10e34de97dbe78090d08daf4f9e50d26c0bf81322d5ec9ec1e23fe31e12fe27",
+            "afterFrameSHA": "fcbe147025bfb8106efdd0fd5d7c2e498d7821a42499a45606feb367b501d1d0",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.26761429398148145,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.016563454449710375,
+              "changedGt2Pixels": 382,
+              "changedGt2Fraction": 0.00120695102685624,
+              "maxChannelByte": 99,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.26381655092592593,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 17,
+            "revisionAfter": 18,
+            "actualProjectSHA": "faedb2d7cbb3de3399f7fa5ecbf6c96a6b9068ca35becec3ab9c1e1e13c0c91a"
+          }
+        },
+        {
+          "id": "L24",
+          "prompt": "前十秒加入小雨",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴已存在，复用该图层而不重复添加。"
+              ],
+              "diffRows": [
+                "雨滴 / 时间范围{\"start\":0,\"end\":29.99997732426304}→{\"start\":0,\"end\":10}",
+                "雨滴 / 数量 / 密度0.125→0.312",
+                "雨滴 / 大小1→0.65",
+                "雨滴 / 效果强度0.48→0.312"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 12.00s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.02312492161043522,
+              "changedGt2Pixels": 203,
+              "changedGt2Fraction": 0.0015913081650570677,
+              "maxChannelByte": 38,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "bd98744c2c398f2e50a2a785d54121da4f7a561454820b2a206aaa1a52070407",
+            "beforeFrameSHA": "4651320f4a89afebf8f7b1005d7fbf98617b9d07e748a88acf1a9373a28447fc",
+            "afterFrameSHA": "8b80e1896194fc7f4d6865bcdf39427c438e291c6717a5b9e6cec6c605049fa4",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2697120949074074,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.014558188520273829,
+              "changedGt2Pixels": 317,
+              "changedGt2Fraction": 0.0010015797788309638,
+              "maxChannelByte": 38,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.259765625,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 18,
+            "revisionAfter": 19,
+            "actualProjectSHA": "32de75467beefdfafbe4f08b389dd9ee56842c922096332b985584f4f7ecf589"
+          }
+        },
+        {
+          "id": "L25",
+          "prompt": "从5秒到15秒，雨滴密度从20%渐变到80%",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "渐变在首帧前/末帧后保持端点，与中间关键帧连续过渡；请播放核对。"
+              ],
+              "diffRows": [
+                "关键帧轨道[]→[{\"id\":\"ai-track-19-1\",\"target\":{\"layerId\":\"ai-fx-0-1\",\"area\":\"param\",\"key\":\"density\"},\"frames\":[{\"id\":\"ai-frame-19-2\",\"time\":5,\"value\":0.2,\"easing\":\"ease-in-out\"},{\"id\":\"ai-frame-19-3\",\"time\":15,\"value\":0.8,\"easing\":\"ease-in-out\"}]}]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 9.50s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.00989537606087211,
+              "changedGt2Pixels": 140,
+              "changedGt2Fraction": 0.0010974539069359087,
+              "maxChannelByte": 20,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "2fdbcccd10ac0ef9178e04149c30ec21882a2fdc245f102e0349eacd1e856125",
+            "beforeFrameSHA": "780a5f455f053d811a014515a1782dd246296d02dcae4f595ea72ba811ddd86a",
+            "afterFrameSHA": "55efa817f80a59c94ee799a2251203f823828d2526df66c002e6a0ea90cb8022",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2654441550925926,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.006171669299631385,
+              "changedGt2Pixels": 218,
+              "changedGt2Fraction": 0.000688783570300158,
+              "maxChannelByte": 20,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.27021846064814814,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 19,
+            "revisionAfter": 20,
+            "actualProjectSHA": "f5fd34e3010f812e3654008d344e0953f233d8217fbcf216d306d31fd7cacc1d",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L26",
+          "prompt": "雨滴密度设为50%",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴密度设为50%：该参数已有关键帧，普通数值修改不会替代其动画；请手动编辑关键帧"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 22
+          }
+        },
+        {
+          "id": "L27",
+          "prompt": "低频控制雨滴强度",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "音频参数映射[]→[{\"id\":\"ai-map-22-1\",\"target\":{\"layerId\":\"ai-fx-0-1\",\"area\":\"param\",\"key\":\"strength\"},\"feature\":\"low\",\"mode\":\"add\",\"amount\":0.2,\"clampMin\":0,\"clampMax\":1}]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 9.50s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.019649650905138174,
+              "changedGt2Pixels": 446,
+              "changedGt2Fraction": 0.0034961745892386807,
+              "maxChannelByte": 13,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "fa36011b00eb8734c9a62393ac173b180f262d6484f7f2ef7cc1e241aa2591af",
+            "beforeFrameSHA": "55efa817f80a59c94ee799a2251203f823828d2526df66c002e6a0ea90cb8022",
+            "afterFrameSHA": "b04eb1ea98a003bb0b4fba7be889bf64a142dd67487ac25870132beb5d0bfc8a",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.27021846064814814,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.012365455502896262,
+              "changedGt2Pixels": 698,
+              "changedGt2Fraction": 0.0022053712480252763,
+              "maxChannelByte": 12,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2787543402777778,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 22,
+            "revisionAfter": 23,
+            "actualProjectSHA": "8ffb8a8d60c6f081e4c71fb9a8f6d6c2b8d373cdd7b0cd05b86eb7c65c369a70"
+          }
+        },
+        {
+          "id": "L28",
+          "prompt": "高潮时出现流星",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "使用真实音乐最高能量候选 7.88–15.14 秒，并非副歌/高潮结构识别，请核对。"
+              ],
+              "diffRows": [
+                "流星—→{\"id\":\"ai-fx-23-1\",\"name\":\"流星\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":7.88,\"end\":15.14},\"params\":{\"density\":0.64,\"speed\":0.9,\"size\":1,\"color\":\"#C9E8FF\",\"direction\":-30,\"strength\":0.78,\"audioResponse\":0.18,\"startOffset\":0,\"interval\":5,\"tailLength\":0.2},\"kind\":\"effect\",\"effectId\":\"meteors\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 10.50s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.036307433421129645,
+              "changedGt2Pixels": 172,
+              "changedGt2Fraction": 0.001348300514235545,
+              "maxChannelByte": 161,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "78232b573885cfd0c91819294bf69874ea75c4e7a64b84cb6500de9bd58ac822",
+            "beforeFrameSHA": "7f1d53a5eac448475145443bd53c14fa3ef3444b71baac6971421a06ca733d23",
+            "afterFrameSHA": "0d43c8639828c35563d5fc42cab1093b2feadd96f5a62405cba111dc21ba3f75",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2582465277777778,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.036136914165350184,
+              "changedGt2Pixels": 434,
+              "changedGt2Fraction": 0.0013712480252764613,
+              "maxChannelByte": 172,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2634910300925926,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 23,
+            "revisionAfter": 24,
+            "actualProjectSHA": "26d6de33ecc13c4b66137a5ac9943f27acac08f9316e768de33c7a833aebe7a7",
+            "realTemporalVisibilitySweep": [
+              {
+                "time": 1.0,
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 8.28,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.04907003686150606,
+                "changedGt2Pixels": 715,
+                "changedGt2Fraction": 0.002259083728278041,
+                "maxChannelByte": 159,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 9.09,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.012979462875197472,
+                "changedGt2Pixels": 194,
+                "changedGt2Fraction": 0.0006129541864139021,
+                "maxChannelByte": 167,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 9.9,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.004874144286466561,
+                "changedGt2Pixels": 111,
+                "changedGt2Fraction": 0.00035071090047393365,
+                "maxChannelByte": 81,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 10.7,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.03510584518167457,
+                "changedGt2Pixels": 421,
+                "changedGt2Fraction": 0.001330173775671406,
+                "maxChannelByte": 163,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 11.51,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.04613586097946287,
+                "changedGt2Pixels": 560,
+                "changedGt2Fraction": 0.001769352290679305,
+                "maxChannelByte": 189,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 12.32,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.06392733017377566,
+                "changedGt2Pixels": 660,
+                "changedGt2Fraction": 0.002085308056872038,
+                "maxChannelByte": 198,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 13.12,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.04975039494470774,
+                "changedGt2Pixels": 674,
+                "changedGt2Fraction": 0.0021295418641390207,
+                "maxChannelByte": 158,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 13.93,
+                "sameShape": true,
+                "exact": false,
+                "MAEByte": 0.01899210110584518,
+                "changedGt2Pixels": 339,
+                "changedGt2Fraction": 0.0010710900473933649,
+                "maxChannelByte": 139,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 14.74,
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              {
+                "time": 25.0,
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "L29",
+          "prompt": "隐藏雨滴",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 / 可见是→否"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 6.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.018889272126761152,
+              "changedGt2Pixels": 247,
+              "changedGt2Fraction": 0.0019362222500940674,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "ce45cec810be76cbc8396976327163af70fe9df4880dec597ca138ab7e2954f9",
+            "beforeFrameSHA": "cf3ba302f8d9eb7a2e30b7fd6d5c70c2dc56372cfcde21cbc7a0704a94bc07c6",
+            "afterFrameSHA": "fbeed2c02b208faa5bf28b0d925599f47bc50363c43cd1058d2a992b29ba070f",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2608506944444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.012002106371774618,
+              "changedGt2Pixels": 389,
+              "changedGt2Fraction": 0.0012290679304897314,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2522786458333333,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 26,
+            "revisionAfter": 27,
+            "actualProjectSHA": "f5986e1dad6e9b6d2331b4121b8ffcf5b14c625dca2d796654987b5c1d4ac95f"
+          }
+        },
+        {
+          "id": "L30",
+          "prompt": "开启雨滴",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴已存在，复用该图层而不重复添加。"
+              ],
+              "diffRows": [
+                "雨滴 / 可见否→是"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 6.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.018889272126761152,
+              "changedGt2Pixels": 247,
+              "changedGt2Fraction": 0.0019362222500940674,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "59357a023c541ea1370757b310da7e4672158dfb3b051dccaa78968a99885ccd",
+            "beforeFrameSHA": "fbeed2c02b208faa5bf28b0d925599f47bc50363c43cd1058d2a992b29ba070f",
+            "afterFrameSHA": "cf3ba302f8d9eb7a2e30b7fd6d5c70c2dc56372cfcde21cbc7a0704a94bc07c6",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2522786458333333,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.012002106371774618,
+              "changedGt2Pixels": 389,
+              "changedGt2Fraction": 0.0012290679304897314,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2608506944444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 27,
+            "revisionAfter": 28,
+            "actualProjectSHA": "9125af73b3b83373caae72944059074b2fa9072799e7d30859a43b0137a3d83b"
+          }
+        },
+        {
+          "id": "L31",
+          "prompt": "删除雨滴",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴{\"id\":\"ai-fx-0-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":0.4},\"blendMode\":\"screen\",\"range\":{\"start\":0,\"end\":10},\"params\":{\"density\":0.312,\"speed\":0.875,\"size\":0.65,\"color\":\"#AABBCC\",\"direction\":-95,\"strength\":0.312,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}→—",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"雨滴 · ai-fx-0-1\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\"]",
+                "关键帧轨道[{\"id\":\"ai-track-19-1\",\"target\":{\"layerId\":\"ai-fx-0-1\",\"area\":\"param\",\"key\":\"density\"},\"frames\":[{\"id\":\"ai-frame-19-2\",\"time\":5,\"value\":0.2,\"easing\":\"ease-in-out\"},{\"id\":\"ai-frame-19-3\",\"time\":15,\"value\":0.8,\"easing\":\"ease-in-out\"}]}]→[]",
+                "音频参数映射[{\"id\":\"ai-map-22-1\",\"target\":{\"layerId\":\"ai-fx-0-1\",\"area\":\"param\",\"key\":\"strength\"},\"feature\":\"low\",\"mode\":\"add\",\"amount\":0.2,\"clampMin\":0,\"clampMax\":1}]→[]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 6.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.018889272126761152,
+              "changedGt2Pixels": 247,
+              "changedGt2Fraction": 0.0019362222500940674,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "ce45cec810be76cbc8396976327163af70fe9df4880dec597ca138ab7e2954f9",
+            "beforeFrameSHA": "cf3ba302f8d9eb7a2e30b7fd6d5c70c2dc56372cfcde21cbc7a0704a94bc07c6",
+            "afterFrameSHA": "fbeed2c02b208faa5bf28b0d925599f47bc50363c43cd1058d2a992b29ba070f",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2608506944444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.012002106371774618,
+              "changedGt2Pixels": 389,
+              "changedGt2Fraction": 0.0012290679304897314,
+              "maxChannelByte": 23,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2522786458333333,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 28,
+            "revisionAfter": 29,
+            "actualProjectSHA": "ef0630919da31a97afd39ffe4a28826a57b6fa3ec07c18e72c8882f20aa234d0",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L32a",
+          "prompt": "添加细雨，更有氛围",
+          "kind": "partial-cancel",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "更有氛围：请选择要修改的图层"
+              ],
+              "diffRows": [
+                "雨滴—→{\"id\":\"ai-fx-31-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.312,\"speed\":1,\"size\":0.65,\"color\":\"#A9D4E6\",\"direction\":-95,\"strength\":0.312,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.06494575442117145,
+              "changedGt2Pixels": 338,
+              "changedGt2Fraction": 0.0026495672896024083,
+              "maxChannelByte": 59,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "645102fc77f564189577a81ce91864b1f559daeead07e1db79ab56b5e5a7c15f",
+            "beforeFrameSHA": "d3da174c6f56298644c05fc1cc846038af3c9dfb8c8d0680ed4dcc7cf64caa2e",
+            "afterFrameSHA": "6ee92aa81ebf1175154bc95d25c5104479a18e17484c6c313031a6638b222e2c",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.25415943287037035,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L32",
+          "prompt": "添加细雨，更有氛围",
+          "kind": "partial",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "更有氛围：请选择要修改的图层"
+              ],
+              "diffRows": [
+                "雨滴—→{\"id\":\"ai-fx-31-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.312,\"speed\":1,\"size\":0.65,\"color\":\"#A9D4E6\",\"direction\":-95,\"strength\":0.312,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.06494575442117145,
+              "changedGt2Pixels": 338,
+              "changedGt2Fraction": 0.0026495672896024083,
+              "maxChannelByte": 59,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "645102fc77f564189577a81ce91864b1f559daeead07e1db79ab56b5e5a7c15f",
+            "beforeFrameSHA": "d3da174c6f56298644c05fc1cc846038af3c9dfb8c8d0680ed4dcc7cf64caa2e",
+            "afterFrameSHA": "6ee92aa81ebf1175154bc95d25c5104479a18e17484c6c313031a6638b222e2c",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.25415943287037035,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.04010531858873091,
+              "changedGt2Pixels": 519,
+              "changedGt2Fraction": 0.0016398104265402844,
+              "maxChannelByte": 58,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.2802734375,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 31,
+            "revisionAfter": 32,
+            "actualProjectSHA": "54af7a0f30ce2942b9fd93166bb403381b1b4c47c048e7cd9e522853b68c6199"
+          }
+        },
+        {
+          "id": "L33",
+          "prompt": "添加雪花",
+          "kind": "cancel",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雪花—→{\"id\":\"ai-fx-32-1\",\"name\":\"雪花\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.6,\"speed\":0.65,\"size\":1,\"color\":\"#ECF6FF\",\"direction\":-88,\"strength\":0.58,\"audioResponse\":0.2},\"kind\":\"effect\",\"effectId\":\"snow\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\",\"雪花 · ai-fx-32-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.32499790961160585,
+              "changedGt2Pixels": 1352,
+              "changedGt2Fraction": 0.010598269158409633,
+              "maxChannelByte": 116,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "99a5b1d0957d6f3e78cdaf908a706cf837a5abd7d123e2c558e484945d55fea7",
+            "beforeFrameSHA": "6ee92aa81ebf1175154bc95d25c5104479a18e17484c6c313031a6638b222e2c",
+            "afterFrameSHA": "c204400682c193587050d0d97b43faff674be2a098999985f0998c96cbc86520",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2802734375,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L34",
+          "prompt": "添加薄雾",
+          "kind": "edit-cancel",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "薄雾—→{\"id\":\"ai-fx-32-1\",\"name\":\"薄雾\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.53,\"speed\":0.32,\"size\":1,\"color\":\"#B4D2DD\",\"direction\":12,\"strength\":0.51,\"audioResponse\":0.18},\"kind\":\"effect\",\"effectId\":\"fog\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\",\"薄雾 · ai-fx-32-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 4.005105773652745,
+              "changedGt2Pixels": 67442,
+              "changedGt2Fraction": 0.5286749027969396,
+              "maxChannelByte": 36,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "99a5b1d0957d6f3e78cdaf908a706cf837a5abd7d123e2c558e484945d55fea7",
+            "beforeFrameSHA": "6ee92aa81ebf1175154bc95d25c5104479a18e17484c6c313031a6638b222e2c",
+            "afterFrameSHA": "d219f730b90e58cbe3731003f28f95f3161c26df1077ca1ad8218fe0707bbd1a",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2802734375,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L35",
+          "prompt": "改为竖版，保留原来的构图",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "保留构图：不主动修改图层位置、大小、旋转或画布。",
+                "存在冲突，已取消整个修改计划；请明确唯一目标。",
+                "切换模板/画布与保留原构图冲突"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 32
+          }
+        },
+        {
+          "id": "L36",
+          "prompt": "把作品改为适合手机壁纸的竖版，保证主体不被裁切。",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "将原始完整图片设为 contain 并居中放入画布；不进行主体识别，不保证原图未裁切。"
+              ],
+              "diffRows": [
+                "画布尺寸与背景{\"width\":1920,\"height\":1080,\"background\":\"#13191f\"}→{\"width\":1080,\"height\":1920,\"background\":\"#13191f\"}",
+                "QA_SYNTH_IMAGE_NAME_Z6.png / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":1920,\"rotation\":0,\"opacity\":1}",
+                "萤火虫 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "流动光影 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "文字 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1536,\"height\":162,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":864,\"height\":91.125,\"rotation\":0,\"opacity\":1}",
+                "流星 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}",
+                "雨滴 / 位置/大小/旋转/透明度{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1}→{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                268,
+                476
+              ],
+              "afterHW": [
+                268,
+                151
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                151
+              ]
+            },
+            "baseFrameSHA": "99a5b1d0957d6f3e78cdaf908a706cf837a5abd7d123e2c558e484945d55fea7",
+            "beforeFrameSHA": "6ee92aa81ebf1175154bc95d25c5104479a18e17484c6c313031a6638b222e2c",
+            "afterFrameSHA": "507616080df478481a0fe0d3386404e1e8881632749860a19a341d16b3903947",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.2802734375,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                422,
+                750
+              ],
+              "afterHW": [
+                421,
+                237
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.6647278817914831,
+              "grid": [
+                128,
+                227
+              ]
+            },
+            "revisionBefore": 32,
+            "revisionAfter": 33,
+            "actualProjectSHA": "7808b148fb9d7a69633a5805102536e89eb99264b4ac85b2fe71774484ce1718",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                421,
+                237
+              ]
+            }
+          }
+        },
+        {
+          "id": "L37",
+          "prompt": "改为16:9",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "画布尺寸与背景{\"width\":1080,\"height\":1920,\"background\":\"#13191f\"}→{\"width\":1920,\"height\":1080,\"background\":\"#13191f\"}",
+                "QA_SYNTH_IMAGE_NAME_Z6.png / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":1920,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":1080,\"rotation\":0,\"opacity\":1}",
+                "萤火虫 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "流动光影 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "文字 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":864,\"height\":91.125,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":486,\"height\":51.2578125,\"rotation\":0,\"opacity\":1}",
+                "流星 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}",
+                "雨滴 / 位置/大小/旋转/透明度{\"x\":540,\"y\":960,\"width\":1080,\"height\":607.5,\"rotation\":0,\"opacity\":1}→{\"x\":960,\"y\":540,\"width\":607.5,\"height\":341.71875,\"rotation\":0,\"opacity\":1}"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                268,
+                151
+              ],
+              "afterHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "0705ee81a1d9a40b9ff48da416e36b3f59e88540ea261f436ad57b1967dcd301",
+            "beforeFrameSHA": "507616080df478481a0fe0d3386404e1e8881632749860a19a341d16b3903947",
+            "afterFrameSHA": "1005a0c6e0684c40ab55e1861bf9971b6cd97bf710f161c488d275c64ac8ee4d",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.6647278817914831,
+              "grid": [
+                128,
+                227
+              ]
+            },
+            "editorDelta": {
+              "sameShape": false,
+              "beforeHW": [
+                421,
+                237
+              ],
+              "afterHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.3516710069444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 35,
+            "revisionAfter": 36,
+            "actualProjectSHA": "78a4e58a58bb5f49a29943f3e4c9842a64f0e2706f60cf6fc268479af9e9a976"
+          }
+        },
+        {
+          "id": "L38",
+          "prompt": "添加光斑",
+          "kind": "escape-cancel",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "光斑—→{\"id\":\"ai-fx-36-1\",\"name\":\"光斑\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":29.99997732426304},\"params\":{\"density\":0.56,\"speed\":0.38,\"size\":1,\"color\":\"#F4CB9F\",\"direction\":24,\"strength\":0.39,\"audioResponse\":0.25},\"kind\":\"effect\",\"effectId\":\"bokeh\",\"seed\":25683}",
+                "图层顺序[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\"]→[\"QA_SYNTH_IMAGE_NAME_Z6.png · image-71f5c2d7-1c0c-4d3c-87c5-fd4a35042797\",\"萤火虫 · ai-fx-0-2\",\"流动光影 · ai-fx-10-1\",\"文字 · ai-text-11-1\",\"流星 · ai-fx-23-1\",\"雨滴 · ai-fx-31-1\",\"光斑 · ai-fx-36-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 2.4086369622475856,
+              "changedGt2Pixels": 8596,
+              "changedGt2Fraction": 0.06738366988586479,
+              "maxChannelByte": 104,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "52b24848095733733d47e89107d0b50546d4dbf35cc8b9119aee7c50078df69c",
+            "beforeFrameSHA": "1005a0c6e0684c40ab55e1861bf9971b6cd97bf710f161c488d275c64ac8ee4d",
+            "afterFrameSHA": "6fd2c697dc5776f47558a4483965d7e82bfe60d8e96b362c6a7a9ab90df9ebbe",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.3516710069444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "L39",
+          "prompt": "雨滴速度改为0.5",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "雨滴速度改为0.5：有多个同类特效，请先选中目标图层"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 37
+          }
+        },
+        {
+          "id": "L40",
+          "prompt": "雨滴速度改为0.5",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴 副本 / 速度1→0.5"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.013012667753668631,
+              "changedGt2Pixels": 147,
+              "changedGt2Fraction": 0.0011523266022827041,
+              "maxChannelByte": 48,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "18403dc46ab4f1a38f8cc72dd13a113819a64b8ab4684dd03551e495fd5c4aca",
+            "beforeFrameSHA": "c022f9f85435bee933305556564a76ef54f3ba7e76180019202acbc69c665c42",
+            "afterFrameSHA": "2efa28cc823bd78dd3e350e71f8477ba061515beac1f4433f5d3877bd5cd66e0",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.35550491898148145,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.006881516587677725,
+              "changedGt2Pixels": 213,
+              "changedGt2Fraction": 0.0006729857819905213,
+              "maxChannelByte": 50,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.3575303819444444,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 37,
+            "revisionAfter": 38,
+            "actualProjectSHA": "4eff259993963568a78c7985325566c2a3eedbf20a05635041159f28ab7e777c"
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedExternalAttempts": [],
+      "modelResponses": [],
+      "passed": false,
+      "error": "{'sameShape': True, 'exact': False, 'MAEByte': 0.13516061084781464, 'changedGt2Pixels': 1129, 'changedGt2Fraction': 0.0035671406003159557, 'maxChannelByte': 171, 'shapeHW': [422, 750]}"
+    },
+    {
+      "group": "scene",
+      "cases": [
+        {
+          "id": "S01",
+          "prompt": "切换模板为花的独白",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "切换模板将移除旧模板专属关键帧/音频映射和场景封面关联；其他图层保留。"
+              ],
+              "diffRows": [
+                "花的独白luminous-reef→bloom-within",
+                "花的独白 / 名称夜海生灵→花的独白",
+                "花的独白 / 深海水色#245B83→—",
+                "花的独白 / 生灵流光响应0.46→—",
+                "花的独白 / 魟鱼游速0.64→—",
+                "花的独白 / 魟翼摆幅0.58→—",
+                "花的独白 / 水母舒缩0.55→—",
+                "花的独白 / 水母漂游0.44→—",
+                "花的独白 / 鱼群数量0.72→—",
+                "花的独白 / 动态水光0.44→—",
+                "花的独白 / 微光浮游0.25→—",
+                "花的独白 / 海葵轻摆0.36→—",
+                "花的独白 / 音乐响应0.35→0.34",
+                "花的独白 / 花瓣色—→#E8ABA6",
+                "花的独白 / 绽放程度—→0.72",
+                "花的独白 / 呼吸节律—→0.32",
+                "花的独白 / 花瓣微颤—→0.27",
+                "花的独白 / 逆光通透感—→0.66",
+                "花的独白 / 花粉颗粒—→0.24",
+                "花的独白 / 花粉漂移—→0.35",
+                "图层顺序[\"夜海生灵 · scene-deep\"]→[\"花的独白 · scene-deep\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 68.93261110414315,
+              "changedGt2Pixels": 127568,
+              "changedGt2Fraction": 1.0,
+              "maxChannelByte": 252,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "c28ecc1d339b548f35041a9a6a5621ac29507d289599f36a4584a3a956d84be0",
+            "beforeFrameSHA": "eb06d8154f9da7d7ee5576769466e8ce0c34acc6a00856d6fd2b78eeebfaba68",
+            "afterFrameSHA": "261dededa7ec63420be99ea3e2f144f01cdfd2818e4b8c994b9c2ca533834715",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 1.3033492476851851,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 69.16485308056872,
+              "changedGt2Pixels": 316500,
+              "changedGt2Fraction": 1.0,
+              "maxChannelByte": 255,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.9548611111111112,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 0,
+            "revisionAfter": 1,
+            "actualProjectSHA": "477ada9fe6a5ff0252e5e69e17252bf6a3117cd9e2e12369028bc9d6734a377e",
+            "undoExactContent": true,
+            "redoExactContent": true,
+            "undoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redoPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "S02",
+          "prompt": "前五秒保持克制，10秒到20秒让花朵逐渐绽放，结尾慢慢收拢",
+          "kind": "apply",
+          "passed": false,
+          "error": "[{'id': 'ai-frame-3-2', 'time': 0, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-3', 'time': 5, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-4', 'time': 10, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-5', 'time': 20, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-6', 'time': 27, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-7', 'time': 29.999, 'value': 0, 'easing': 'ease-in-out'}]",
+          "trace": "Traceback (most recent call last):\n  File \"<cwd>/tests/browser/v06_assistant_ui_qa.py\", line 951, in main\n    data=driver.local(case);planned.append({\"id\":case.key,\"prompt\":case.prompt,\"kind\":case.kind,\"passed\":True,\"detail\":data})\n         ^^^^^^^^^^^^^^^^^^\n  File \"<cwd>/tests/browser/v06_assistant_ui_qa.py\", line 604, in local\n    self.special_oracle(c,p,q)\n  File \"<cwd>/tests/browser/v06_assistant_ui_qa.py\", line 565, in special_oracle\n    elif c.oracle:c.oracle(p,q)\n                  ^^^^^^^^^^^^^\n  File \"<cwd>/tests/browser/v06_assistant_ui_qa.py\", line 210, in bloom_ramp\n    assert [x[\"time\"] for x in frames]==[0,5,10,20,27,30],frames\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: [{'id': 'ai-frame-3-2', 'time': 0, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-3', 'time': 5, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-4', 'time': 10, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-5', 'time': 20, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-6', 'time': 27, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-7', 'time': 29.999, 'value': 0, 'easing': 'ease-in-out'}]\n"
+        },
+        {
+          "id": "S03",
+          "prompt": "切换模板为双月星穹",
+          "kind": "apply",
+          "passed": null,
+          "reason": "blocked by earlier dependent case"
+        },
+        {
+          "id": "S04",
+          "prompt": "切换模板为破碎星辰",
+          "kind": "reject",
+          "passed": null,
+          "reason": "blocked by earlier dependent case"
+        },
+        {
+          "id": "S05",
+          "prompt": "切换模板为数字回声",
+          "kind": "reject",
+          "passed": null,
+          "reason": "blocked by earlier dependent case"
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedExternalAttempts": [],
+      "modelResponses": [],
+      "passed": false,
+      "error": "[{'id': 'ai-frame-3-2', 'time': 0, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-3', 'time': 5, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-4', 'time': 10, 'value': 0, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-5', 'time': 20, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-6', 'time': 27, 'value': 1, 'easing': 'ease-in-out'}, {'id': 'ai-frame-3-7', 'time': 29.999, 'value': 0, 'easing': 'ease-in-out'}]"
+    },
+    {
+      "group": "silent",
+      "cases": [
+        {
+          "id": "N01",
+          "prompt": "高潮时出现流星",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "高潮时出现流星：没有当前音乐的有效高能量候选，请指定明确秒数"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 0
+          }
+        },
+        {
+          "id": "N02",
+          "prompt": "添加雨滴",
+          "kind": "apply",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "雨滴—→{\"id\":\"ai-fx-0-1\",\"name\":\"雨滴\",\"visible\":true,\"locked\":false,\"transform\":{\"x\":960,\"y\":540,\"width\":1920,\"height\":1080,\"rotation\":0,\"opacity\":1},\"blendMode\":\"normal\",\"range\":{\"start\":0,\"end\":30},\"params\":{\"density\":0.48,\"speed\":1,\"size\":1,\"color\":\"#A9D4E6\",\"direction\":-95,\"strength\":0.48,\"audioResponse\":0.22},\"kind\":\"effect\",\"effectId\":\"rain\",\"seed\":25683}",
+                "图层顺序[\"夜海生灵 · scene-deep\"]→[\"夜海生灵 · scene-deep\",\"雨滴 · ai-fx-0-1\"]"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2740969522137213,
+              "changedGt2Pixels": 784,
+              "changedGt2Fraction": 0.006145741878841089,
+              "maxChannelByte": 101,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "f4898500d19a4531687f88a862cbd2a60d1d15c4ea411e1a9daf12054bf7b95d",
+            "beforeFrameSHA": "8f09742e64215753c563c524be2014c60ffe5bb289fc455db213bc7faa3540e6",
+            "afterFrameSHA": "6e07f75e2b9f2bd1f0bd42669b93068ba4cdc6074d48acba6cde5e406cb955f8",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 1.3032769097222223,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.1747877830437072,
+              "changedGt2Pixels": 1237,
+              "changedGt2Fraction": 0.003908372827804108,
+              "maxChannelByte": 102,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 1.4125072337962963,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "revisionBefore": 0,
+            "revisionAfter": 1,
+            "actualProjectSHA": "141bd995f6f4a4157d66b63c6d48e8aa2ab75bb51c395f127b9708466b017b57"
+          }
+        },
+        {
+          "id": "N03",
+          "prompt": "低频控制雨滴强度",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "低频控制雨滴强度：当前没有音乐；请先导入音频"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 1
+          }
+        },
+        {
+          "id": "N04",
+          "prompt": "副歌，出现流星",
+          "kind": "reject",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [
+                "副歌：没有当前音乐的有效高能量候选，请指定明确秒数",
+                "出现流星：前一个时间区间无法解析，未将此动作改为全局"
+              ],
+              "diffRows": [],
+              "alerts": []
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "revision": 1
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedExternalAttempts": [],
+      "modelResponses": [],
+      "persistedRealProject": {
+        "bundleSHA": "594851b2caa1bfc97cd34767b7853b28806ef7885029f94fca007ba83abdd2ed",
+        "bundleBytes": 1131,
+        "bundleAssetHashes": [],
+        "nativeReplay": {
+          "sameShape": true,
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0,
+          "changedGt2Fraction": 0.0,
+          "maxChannelByte": 0,
+          "shapeHW": [
+            422,
+            750
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "group": "model",
+      "cases": [
+        {
+          "id": "M01",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "noRequest": true,
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "M02",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "promptEditRevokesPreparedPayload": true,
+            "closeNoRequest": true,
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "M03",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "displayedVsActualBody": true,
+            "contextKeys": [
+              "audioMappings",
+              "baseRevision",
+              "canvas",
+              "duration",
+              "effects",
+              "hasAudio",
+              "highEnergyCandidates",
+              "layers",
+              "registry",
+              "selectedLayerId",
+              "templates",
+              "timeline",
+              "tracks"
+            ],
+            "layerAliases": [
+              "layer-1",
+              "layer-2",
+              "layer-3"
+            ],
+            "forbiddenSyntheticCanariesAbsent": 12,
+            "headerTokenOnly": true,
+            "cookieOmitted": true,
+            "refererOmitted": true,
+            "generatedCandidateCount": 1,
+            "requestSHA": "484620470f240d8620d4a542aa0b85686c60556127845b5a6123702a2286ec63"
+          }
+        },
+        {
+          "id": "M04",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "detail": {
+              "warnings": [],
+              "diffRows": [
+                "QA_SYNTH_LAYER_NAME_Z6 / 速度1→0.73"
+              ],
+              "alerts": []
+            },
+            "fixedTime": "真实画面预览 · 3.10s",
+            "previewDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.46833322881391365,
+              "changedGt2Pixels": 1546,
+              "changedGt2Fraction": 0.012119026715163678,
+              "maxChannelByte": 89,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "previewARepeat": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                268,
+                476
+              ]
+            },
+            "baseFrameSHA": "215eb2992b7cb33ecd84cfcf75e672229bd4afe5166ae83415c132d93ee0afcf",
+            "beforeFrameSHA": "3a5fb1446876b23e0d79324e04091b70047b5935827f8270db636aa452acaf82",
+            "afterFrameSHA": "84adb3af75d0bb8c133b2b3855d02f04c6565c85337de51ceb20dd80c1383d49",
+            "previewBeforeVsEditorCoarse": {
+              "meanRGBByte": 0.7043547453703703,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "editorDelta": {
+              "sameShape": true,
+              "exact": false,
+              "MAEByte": 0.2994723538704581,
+              "changedGt2Pixels": 2458,
+              "changedGt2Fraction": 0.007766192733017378,
+              "maxChannelByte": 90,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "previewAfterVsEditorCoarse": {
+              "meanRGBByte": 0.6922019675925926,
+              "grid": [
+                128,
+                72
+              ]
+            },
+            "undo": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "redo": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "onlyOnePost": true
+          }
+        },
+        {
+          "id": "M05",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "invalidJSON": {
+              "alert": [
+                "模型未返回有效JSON，请重试或切换离线规则"
+              ],
+              "unchangedPixels": {
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              "payload": {
+                "displayedVsActualBody": true,
+                "contextKeys": [
+                  "audioMappings",
+                  "baseRevision",
+                  "canvas",
+                  "duration",
+                  "effects",
+                  "hasAudio",
+                  "highEnergyCandidates",
+                  "layers",
+                  "registry",
+                  "selectedLayerId",
+                  "templates",
+                  "timeline",
+                  "tracks"
+                ],
+                "layerAliases": [
+                  "layer-1",
+                  "layer-2",
+                  "layer-3"
+                ],
+                "forbiddenSyntheticCanariesAbsent": 12,
+                "headerTokenOnly": true,
+                "cookieOmitted": true,
+                "refererOmitted": true,
+                "generatedCandidateCount": 1,
+                "requestSHA": "1b1c897e05c15939f8e8dde8420b9d743d8ad518033176e90fdec64d1bb27493"
+              }
+            },
+            "outOfBoundsCommand": {
+              "alert": [
+                "真实模型请求或结构校验失败；没有修改工程"
+              ],
+              "unchangedPixels": {
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              },
+              "payload": {
+                "displayedVsActualBody": true,
+                "contextKeys": [
+                  "audioMappings",
+                  "baseRevision",
+                  "canvas",
+                  "duration",
+                  "effects",
+                  "hasAudio",
+                  "highEnergyCandidates",
+                  "layers",
+                  "registry",
+                  "selectedLayerId",
+                  "templates",
+                  "timeline",
+                  "tracks"
+                ],
+                "layerAliases": [
+                  "layer-1",
+                  "layer-2",
+                  "layer-3"
+                ],
+                "forbiddenSyntheticCanariesAbsent": 12,
+                "headerTokenOnly": true,
+                "cookieOmitted": true,
+                "refererOmitted": true,
+                "generatedCandidateCount": 1,
+                "requestSHA": "336e64a206f8c2f0a2065384feec99046e0c34c97c97321b7507920063602751"
+              }
+            }
+          }
+        },
+        {
+          "id": "M06",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "alert": [
+              "模型服务拒绝请求（HTTP 401）；请检查授权、模型和额度"
+            ],
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            },
+            "payload": {
+              "displayedVsActualBody": true,
+              "contextKeys": [
+                "audioMappings",
+                "baseRevision",
+                "canvas",
+                "duration",
+                "effects",
+                "hasAudio",
+                "highEnergyCandidates",
+                "layers",
+                "registry",
+                "selectedLayerId",
+                "templates",
+                "timeline",
+                "tracks"
+              ],
+              "layerAliases": [
+                "layer-1",
+                "layer-2",
+                "layer-3"
+              ],
+              "forbiddenSyntheticCanariesAbsent": 12,
+              "headerTokenOnly": true,
+              "cookieOmitted": true,
+              "refererOmitted": true,
+              "generatedCandidateCount": 1,
+              "requestSHA": "b90d5dcc8a4d4b84fc31663269b31f507aa7e8b4c1fd7615361c70cf191c0f30"
+            }
+          }
+        },
+        {
+          "id": "M07",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "cancelledAfterAuthorizedPost": true,
+            "noRetryOrLatePlan": true,
+            "payload": {
+              "displayedVsActualBody": true,
+              "contextKeys": [
+                "audioMappings",
+                "baseRevision",
+                "canvas",
+                "duration",
+                "effects",
+                "hasAudio",
+                "highEnergyCandidates",
+                "layers",
+                "registry",
+                "selectedLayerId",
+                "templates",
+                "timeline",
+                "tracks"
+              ],
+              "layerAliases": [
+                "layer-1",
+                "layer-2",
+                "layer-3"
+              ],
+              "forbiddenSyntheticCanariesAbsent": 12,
+              "headerTokenOnly": true,
+              "cookieOmitted": true,
+              "refererOmitted": true,
+              "generatedCandidateCount": 1,
+              "requestSHA": "c0450d1fe050ab1206a67a3853de76ee69f10f9266a6fd10313c2808f6dc382d"
+            },
+            "unchangedPixels": {
+              "sameShape": true,
+              "exact": true,
+              "MAEByte": 0.0,
+              "changedGt2Pixels": 0,
+              "changedGt2Fraction": 0.0,
+              "maxChannelByte": 0,
+              "shapeHW": [
+                422,
+                750
+              ]
+            }
+          }
+        },
+        {
+          "id": "M08",
+          "kind": "loopback-mock",
+          "passed": true,
+          "detail": {
+            "keysAbsentInActualStorageAndBundle": true,
+            "configResetAfterReload": true,
+            "assetBytesVerified": {
+              "expectedFixtureHashes": {
+                "42232869ca315f7d890dc113a20c2ff954da1a2183b85be0dfa95867b067c72e": {
+                  "name": "QA_SYNTH_IMAGE_NAME_Z6.png",
+                  "size": 5110
+                },
+                "46d09626c6157eae02aacad58bff8b541ae996fc1167b32d45855afe20afe87b": {
+                  "name": "QA_SYNTH_AUDIO_NAME_Z6.wav",
+                  "size": 1440044
+                }
+              },
+              "storedUniqueBlobCount": 2
+            },
+            "bundleSHA": "159ab0716d37e21644a04fcc16038e11c1be4f4eb14207bd3ba3374d403d6385",
+            "portableAndReload": {
+              "bundleSHA": "159ab0716d37e21644a04fcc16038e11c1be4f4eb14207bd3ba3374d403d6385",
+              "bundleBytes": 1447949,
+              "bundleAssetHashes": [
+                "42232869ca315f7d890dc113a20c2ff954da1a2183b85be0dfa95867b067c72e",
+                "46d09626c6157eae02aacad58bff8b541ae996fc1167b32d45855afe20afe87b"
+              ],
+              "nativeReplay": {
+                "sameShape": true,
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedGt2Pixels": 0,
+                "changedGt2Fraction": 0.0,
+                "maxChannelByte": 0,
+                "shapeHW": [
+                  422,
+                  750
+                ]
+              }
+            },
+            "actualPOSTs": 5,
+            "realModelCalls": 0,
+            "preflightCount": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "blockedExternalAttempts": [],
+      "modelResponses": [
+        {
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "status": 401,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "distUnchangedDuringRun": true,
+  "loopbackMockEvidence": {
+    "postRequests": [
+      {
+        "path": "/v1/chat/completions",
+        "origin": "http://127.0.0.1:35291",
+        "authDummyMatch": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "484620470f240d8620d4a542aa0b85686c60556127845b5a6123702a2286ec63",
+        "bodyBytes": 26686
+      },
+      {
+        "path": "/v1/chat/completions",
+        "origin": "http://127.0.0.1:35291",
+        "authDummyMatch": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "1b1c897e05c15939f8e8dde8420b9d743d8ad518033176e90fdec64d1bb27493",
+        "bodyBytes": 26693
+      },
+      {
+        "path": "/v1/chat/completions",
+        "origin": "http://127.0.0.1:35291",
+        "authDummyMatch": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "336e64a206f8c2f0a2065384feec99046e0c34c97c97321b7507920063602751",
+        "bodyBytes": 26696
+      },
+      {
+        "path": "/v1/chat/completions",
+        "origin": "http://127.0.0.1:35291",
+        "authDummyMatch": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "b90d5dcc8a4d4b84fc31663269b31f507aa7e8b4c1fd7615361c70cf191c0f30",
+        "bodyBytes": 26693
+      },
+      {
+        "path": "/v1/chat/completions",
+        "origin": "http://127.0.0.1:35291",
+        "authDummyMatch": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "c0450d1fe050ab1206a67a3853de76ee69f10f9266a6fd10313c2808f6dc382d",
+        "bodyBytes": 26696
+      }
+    ],
+    "preflights": [],
+    "realThirdPartyModelCalls": 0,
+    "warning": "Synthetic mock protocol, no actual model service, inference quality or billing verified"
+  },
+  "counts": {
+    "pass": 56,
+    "fail": 1,
+    "blocked": 3
+  },
+  "localCommandPass": 48,
+  "loopbackProtocolCasePass": 8,
+  "unverified": [
+    "Real external provider availability, model output quality, actual billing or provider retention policy",
+    "Physical GPU/device performance, not measured by this script"
+  ]
+}

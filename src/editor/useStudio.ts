@@ -299,6 +299,7 @@ export function useStudio(validation:ValidationContext){
   try{rootError.value='';publish(history.commit(ops));return true}
   catch(e){rootError.value=errorMessage(e);cancelPreview();return false}
  }
+ function applyAssistantCommands(ops:readonly Command[]){if(!ops.length||!project.value)return;pause();cancelPreview();execute(ops)}
  function undo(){if(!history)return;cancelPreview();try{publish(history.undo())}catch(e){rootError.value=errorMessage(e)}}
  function redo(){if(!history)return;cancelPreview();try{publish(history.redo())}catch(e){rootError.value=errorMessage(e)}}
  function selectLayer(id:string,additive=false){
@@ -530,6 +531,7 @@ export function useStudio(validation:ValidationContext){
    finally{exportBusy.value=false;exportCtrl=null}
  }
  const clearPreviewOnEscape=(e:KeyboardEvent)=>{
+  if(e.target instanceof HTMLElement&&e.target.closest('dialog[open]:not(.studio-dialog)'))return
   if(e.key==='Escape'){
    if(exportOpen.value){closeExport();return}
    if(preview.value){cancelPreview();return}
@@ -545,6 +547,6 @@ export function useStudio(validation:ValidationContext){
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport}
 }

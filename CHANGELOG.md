@@ -1,4 +1,10 @@
 # Changelog
+## v0.6.0 — Real editable creative assistance
+- Local rule-based natural language editing, real before/after preview, explicit and partial confirmation and a single reversible project transaction.
+- Configurable optional model adapter with exact one-time approved payload; no default provider or required paid API. Loopback mock checks, not actual commercial model quality.
+- Fixed text CanvasTexture resizing after portrait/landscape reflow; independently reproduced native save/reopen framebuffer now exactly matches.
+- Frozen C2: 306 root unit tests, 52/52 actual local instructions and 8/8 mock protocol checks, no unresolved P0/P1 in this scope.
+
 ## v0.5.0 — Six flagship scenes and fifteen effects
 - Added the approved Under Two Moons, Starry Reverie and Vinyl Memories, bringing the actual flagship renderer to six scenes; editable vinyl cover and legacy whale projects preserved.
 - Fifteen independent editable effects, real audio mappings and layer blending; low-motion exact still frames and higher-range galaxy/star visibility fixed after independent failures.
