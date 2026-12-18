@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.3 extends the local core workflow with an editable layered canvas, keyframe timeline, undo/redo, local autosave, recovery, and portable project files. The first renderer remains the legacy technical preview; the six approved artwork directions are static concept references until their runtime implementations are integrated and verified.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.4 extends the local editor with the first three approved actual dynamic scenes, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. Three remaining approved concepts are still static references in v0.4. The legacy whale scene remains compatible with earlier saved projects.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -39,5 +39,19 @@ Open the loopback URL shown by the development or preview server. Production sta
 - Real canvas transforms, snapping, multi-selection, layer ordering, visibility and lock, with reversible transactions.
 - Five keyframe easing modes, timeline editing, and real image/text composition.
 - Local IndexedDB snapshots with transactional persistence, recovery copy, conflict handling, and portable `.musecanvas` files.
-- A static, approved concept gallery for the six planned flagship scenes. The legacy whale demo remains the only runnable scene in v0.3.
+- A static, approved concept gallery for the six planned flagship scenes. The legacy whale demo was the only runnable scene in v0.3.
 - [Storage design and limitations](docs/storage-v03.md). Visual and independent regression results are documented per release.
+
+
+## v0.4 real flagship integration
+
+- Three approved visual compositions are now real-time scenes: 夜海生灵,
+  日落公路 and 花的独白. Gallery, editor selection and export share their
+  actual scene IDs, geometry, local audio and animation.
+- Time, layer identity, authored parameters and project recovery remain
+  deterministic. Reduced motion stops intrinsic time/music animation
+  without discarding explicitly authored settings.
+- Old whale files retain their original renderer, and the archived concept
+  themes are not presented as playable new templates.
+- [v0.4 release notes](docs/RELEASE-v0.4.md) and
+  [independent technical evidence](docs/qa/v0.4-technical-report.md).

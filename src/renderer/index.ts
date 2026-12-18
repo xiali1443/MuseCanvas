@@ -1,13 +1,14 @@
 import * as THREE from 'three'
-import type {AssetResolver,MotionMode,Project,Renderer,RenderInput,RenderQuality,Transform} from '../contracts/types'
+import type {AssetResolver,MotionMode,Project,Renderer,RenderInput,RenderQuality,Transform,TemplateId} from '../contracts/types'
 import {evaluateProjectAt} from '../contracts/evaluate'
 import {PARAMETER_REGISTRY,IMPLEMENTED_TEMPLATE_IDS,IMPLEMENTED_EFFECT_IDS} from './registry'
-import {Assets,checkAbort,loadBuiltin} from './assets'
+import {Assets,checkAbort} from './assets'
 import {LayerCompositor} from './compositor'
 import {TextTextures} from './text'
 import {BasicEffects} from '../effects/basic'
-import {DeepSeaScene} from '../scenes/deepSea'
-import {DEEP_SEA_ART} from '../scenes/deepSeaAssets'
+import {SCENE_MODULES} from './sceneDefinitions'
+import {ScenePool} from './scenePool'
+import type {SceneRenderStats} from './sceneTypes'
 import {numberParam,colorParam,hash01,fract} from './math'
 export {PARAMETER_REGISTRY,IMPLEMENTED_TEMPLATE_IDS,IMPLEMENTED_EFFECT_IDS} from './registry'
 
@@ -17,6 +18,7 @@ export interface RendererDiagnostics {
  viewport:{width:number;height:number};drawCalls:number;triangles:number;geometries:number;textures:number;
  points:number;imageAssets:number;textTextures:number;submissionMs:number;
  whale?:{vertices:number;landmarks:Record<string,{x:number;y:number;z:number}>};
+ scene?:{templateId:TemplateId;stats:SceneRenderStats};
  colorPrecision?:'rgba16f-linear'|'rgba8-linear';limitations?:readonly string[]
 }
 export interface DiagnosticRenderer extends Renderer { getStats():RendererDiagnostics }
@@ -50,7 +52,7 @@ class GPU implements DiagnosticRenderer{
  private readonly assets:Assets
  private readonly effects=new BasicEffects()
  private readonly texts=new TextTextures()
- private deep?:DeepSeaScene
+ private readonly scenePool=new ScenePool(SCENE_MODULES)
  private stats=initialStats('webgl2')
  private prepared=false;private disposed=false;private generation=0;private lost=false
  private readonly lostHandler=(e:Event)=>{e.preventDefault();this.lost=true;this.prepared=false;this.stats.prepared=false;publishStats(this.canvas,this.stats)}
@@ -66,25 +68,13 @@ class GPU implements DiagnosticRenderer{
  async prepare(project:Project,signal?:AbortSignal){
   this.assertActive();validateSupport(project);const generation=++this.generation
   this.prepared=false;this.stats.prepared=false;publishStats(this.canvas,this.stats)
-  const needed=project.layers.some(l=>l.kind==='scene'&&l.templateId==='deep-sea')
+  const needed=project.layers.find(l=>l.kind==='scene')
+  const id=needed?.kind==='scene'?needed.templateId:undefined
   const current=()=>{checkAbort(signal);this.assertActive();if(generation!==this.generation)throw new DOMException('已切换项目','AbortError')}
-  let candidate:DeepSeaScene|undefined
-  try{
-   await this.assets.prepare(project,signal);current()
-   if(needed&&!this.deep){
-    const env=await loadBuiltin(DEEP_SEA_ART.environment,signal)
-    try{
-     current();const whale=await loadBuiltin(DEEP_SEA_ART.whale,signal)
-     try{current();candidate=new DeepSeaScene(env,whale,DEEP_SEA_ART.variant)}
-     catch(e){whale.texture.dispose();throw e}
-    }catch(e){env.texture.dispose();throw e}
-   }
-   current()
-   if(candidate){this.deep?.dispose();this.deep=candidate;candidate=undefined}
-   if(!needed&&this.deep){this.deep.dispose();this.deep=undefined}
-   this.texts.prune(new Set(project.layers.filter(l=>l.kind==='text').map(l=>l.id)))
-   this.prepared=true;this.stats.prepared=true;this.stats.artStatus=needed?DEEP_SEA_ART.status:'none';publishStats(this.canvas,this.stats)
-  }catch(e){candidate?.dispose();throw e}
+  await this.assets.prepare(project,signal);current()
+  await this.scenePool.prepare(id,signal);current()
+  this.texts.prune(new Set(project.layers.filter(l=>l.kind==='text').map(l=>l.id)))
+  this.prepared=true;this.stats.prepared=true;this.stats.artStatus=id?(SCENE_MODULES.get(id)?.artStatus??'none'):'none';publishStats(this.canvas,this.stats)
  }
  renderAt(input:RenderInput){
   this.assertActive();if(!this.prepared)throw Error('请等待素材加载完成')
@@ -92,7 +82,7 @@ class GPU implements DiagnosticRenderer{
   const frame=evaluateProjectAt(project,input.timeSec,input.audio,PARAMETER_REGISTRY,input.motion)
   this.compositor.resize(v);this.gl.info.reset()
   this.compositor.begin(project.canvas.background)
-  let points=0,whale:RendererDiagnostics['whale']
+  let points=0,whale:RendererDiagnostics['whale'],scene:RendererDiagnostics['scene']
   for(const item of frame.layers){
    if(!item.visibleAtTime)continue
    const t=transformOf(item);if(t.opacity<=0||t.width<=0||t.height<=0)continue
@@ -100,9 +90,10 @@ class GPU implements DiagnosticRenderer{
    const aspect=t.width/t.height,pixelHeight=Math.min(v.height,Math.max(1,t.height*v.height/project.canvas.height))
    const l=item.layer
    if(l.kind==='scene'){
-    if(l.templateId!=='deep-sea'||!this.deep)throw Error('模板尚未完成或准备失败')
-    const v=this.deep.render(this.gl,{timeSec:frame.timeSec,seed:l.seed,params:item.params,audio:frame.audio,aspect,pixelHeight,quality:input.quality,motion:input.motion})
-    points+=v.points;whale={vertices:v.vertices,landmarks:v.landmarks}
+    const prepared=this.scenePool.get(l.templateId)
+    const rendered=prepared.render(this.gl,{timeSec:frame.timeSec,durationSec:project.duration,seed:l.seed,params:item.params,audio:frame.audio,aspect,pixelHeight,quality:input.quality,motion:input.motion,...(l.coverAssetId?{cover:this.assets.image(l.coverAssetId)}:{})})
+    points+=rendered.points;scene={templateId:l.templateId,stats:rendered}
+    if(l.templateId==='deep-sea'&&rendered.vertices!==undefined&&rendered.landmarks)whale={vertices:rendered.vertices,landmarks:rendered.landmarks}
    }else if(l.kind==='effect'){
     points+=this.effects.draw(this.gl,{effectId:l.effectId,seed:l.seed,params:item.params,timeSec:frame.timeSec,audio:frame.audio,aspect,pixelHeight,quality:input.quality,motion:input.motion})
    }else if(l.kind==='image'){
@@ -118,7 +109,7 @@ class GPU implements DiagnosticRenderer{
   const info=this.gl.info
   this.stats={...this.stats,prepared:true,renderFrameCount:this.stats.renderFrameCount+1,quality:input.quality,motion:input.motion,
    viewport:v,drawCalls:info.render.calls,triangles:info.render.triangles,geometries:info.memory.geometries,textures:info.memory.textures,
-   imageAssets:this.assets.stat().images,textTextures:this.texts.count(),points,whale,colorPrecision:this.compositor.colorPrecision,submissionMs:performance.now()-start}
+   imageAssets:this.assets.stat().images,textTextures:this.texts.count(),points,whale,scene,colorPrecision:this.compositor.colorPrecision,submissionMs:performance.now()-start}
   publishStats(this.canvas,this.stats)
  }
  private assertActive(){if(this.disposed)throw Error('渲染器已关闭');if(this.lost)throw Error('图形上下文已丢失，请重新加载图形')}
@@ -127,7 +118,7 @@ class GPU implements DiagnosticRenderer{
  dispose(){
   if(this.disposed)return;this.disposed=true;this.prepared=false;this.generation++
   this.canvas.removeEventListener('webglcontextlost',this.lostHandler);this.canvas.removeEventListener('webglcontextrestored',this.restoredHandler)
-  this.deep?.dispose();this.deep=undefined;this.texts.dispose();this.effects.dispose();this.compositor.dispose();this.assets.dispose()
+  this.scenePool.dispose();this.texts.dispose();this.effects.dispose();this.compositor.dispose();this.assets.dispose()
   this.gl.setRenderTarget(null);this.gl.dispose()
   // Export canvas is detached, so force context release rather than consume a
   // new hardware context on every completed/cancelled independent export.
@@ -145,7 +136,7 @@ class CPU implements DiagnosticRenderer{
  async prepare(project:Project,signal?:AbortSignal){
   const generation=++this.generation;if(this.disposed)throw Error('渲染器已关闭')
   validateSupport(project);this.prepared=false;this.stats.prepared=false;publishStats(this.canvas,this.stats)
-  if(project.layers.some(l=>l.kind==='scene'&&l.visible))throw Error('此设备缺少 WebGL2：请新建图片项目使用简化2D模式；深海动态图形需要WebGL2。')
+  if(project.layers.some(l=>l.kind==='scene'&&l.visible))throw Error('此设备缺少 WebGL2：请新建图片项目使用简化2D模式；旗舰场景需要WebGL2。')
   await this.assets.prepare(project,signal);checkAbort(signal)
   if(this.disposed||generation!==this.generation)throw new DOMException('已切换素材','AbortError')
   this.prepared=true;this.stats.prepared=true;publishStats(this.canvas,this.stats)

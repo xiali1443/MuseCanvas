@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "3.1": {
+      "changedFractionGt2": 0.0005895140193802734,
+      "MAE": 0.0092497556850381,
+      "pass": true
+    },
+    "6.2": {
+      "changedFractionGt2": 0.0006474127177122645,
+      "MAE": 0.01055159914450287,
+      "pass": true
+    }
+  },
+  "failed": [],
+  "abortBeforePrepare": [
+    true,
+    true
+  ],
+  "resources": {
+    "before": {
+      "geometries": 23,
+      "textures": 23
+    },
+    "after": {
+      "geometries": 0,
+      "textures": 0
+    }
+  },
+  "errors": []
+}

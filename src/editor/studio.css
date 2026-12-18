@@ -428,3 +428,9 @@ h1,h2,h3,p{margin:0}
  .stage-edit-tools .plain-icon{width:30px;min-width:30px}
 }
 @media(max-width:390px){.stage-tools-right .motion-control{font-size:9px}.stage-edit-tools{gap:1px}.stage-tools-right{gap:4px}}
+
+/* Active template selector; static thumbnail is an artwork reference, not canvas output. */
+.library-scroll label.lib-caption{display:grid;gap:7px;margin-block:9px 13px}
+.library-scroll label.lib-caption .mc-select{width:100%;min-width:0;font-size:12px}
+.legacy-preview-link{padding-top:0!important;padding-bottom:0!important}
+.legacy-preview-link .mc-button{white-space:normal;text-align:left;min-height:32px}

@@ -11,3 +11,16 @@ Generation rule: choose visual concepts first. Derive reusable background/subjec
 
 - Verified original generated example music **潮汐之间 / Between Tides**, source function `src/audio/demo.ts`, 30s, stereo WAV, 96 BPM. Synthesized entirely in code, no external music or recordings; no user-private samples.
 - Detailed per-template concept origin, prompt and files: `design/template-concepts/manifest.json` and `PROMPTS.md`. v1/v2 concepts remain exploration, especially rejected art 1/4/5. Original static design/reference only; not an AI video or animated functional product.
+
+## v0.4 runtime artwork
+
+The original three approved art directions become independent runtime scenes,
+not full-screen animated concept images:
+
+- Luminous Reef: generated subject-free environment and original isolated RGBA manta and jellyfish; independent geometry, fish school, tentacles, sea fan and GPU light. Provenance and exact asset hashes: `src/assets/scenes/luminous-reef/manifest.json`, technical detail `docs/renderer-luminous-reef.md`.
+- Afterglow Highway: synthesized road/markings/poles/car with static original valley and cirrus layers. Texture/source construction recorded in `experiments/highway-bloom/`. Procedural camera perspective and road movement.
+- Bloom Within: original concept segmented into 19 separate petal/stamen layers with individually anchored deformation; original hidden surface guard pixels and independent particles. Layer masks, origin and hashes recorded in `src/assets/scenes/bloom-within/petals/manifest.json`, generation in `experiments/highway-bloom/`. The retained fully 3D prototype is design process evidence, not default output.
+
+Only the scene modules actually integrated and independently verified are enabled.
+All public fixtures are synthetic; private music/audio/video is never bundled in
+the source repository.

@@ -1,0 +1,90 @@
+{
+  "luminous-reef": [
+    {
+      "file": "normal-revisit.png",
+      "c2SHA256": "70d7a10ce609315bd6f0105fdc2d733e5d7c942d30b61022f83f6e8e4ad46460",
+      "c3SHA256": "70d7a10ce609315bd6f0105fdc2d733e5d7c942d30b61022f83f6e8e4ad46460",
+      "same": true
+    },
+    {
+      "file": "normal0.png",
+      "c2SHA256": "70d7a10ce609315bd6f0105fdc2d733e5d7c942d30b61022f83f6e8e4ad46460",
+      "c3SHA256": "70d7a10ce609315bd6f0105fdc2d733e5d7c942d30b61022f83f6e8e4ad46460",
+      "same": true
+    },
+    {
+      "file": "normal1.png",
+      "c2SHA256": "341d96c941edaa1b596c1034eee7d29f0e641cc4ec01fc3b7ec29961b450f1b4",
+      "c3SHA256": "341d96c941edaa1b596c1034eee7d29f0e641cc4ec01fc3b7ec29961b450f1b4",
+      "same": true
+    },
+    {
+      "file": "normal2.png",
+      "c2SHA256": "667919efff5be0ec3483722948e9031126831fa6114da9c2acb9e8b475f64115",
+      "c3SHA256": "667919efff5be0ec3483722948e9031126831fa6114da9c2acb9e8b475f64115",
+      "same": true
+    },
+    {
+      "file": "normal3.png",
+      "c2SHA256": "e0f0563d62fa2fa3cd07df55be98a4d8560aaf50a66f6ddfddce36294581ce86",
+      "c3SHA256": "e0f0563d62fa2fa3cd07df55be98a4d8560aaf50a66f6ddfddce36294581ce86",
+      "same": true
+    },
+    {
+      "file": "normal4.png",
+      "c2SHA256": "2ea78899e932c318509cd1ccc3858b5c9201cd3bf515ce7c3635582e1a0b38ae",
+      "c3SHA256": "2ea78899e932c318509cd1ccc3858b5c9201cd3bf515ce7c3635582e1a0b38ae",
+      "same": true
+    },
+    {
+      "file": "normal5.png",
+      "c2SHA256": "e8aaf3c1407adc7d5901e965a11366f433afa4da9efceff672cffab0bc259bb2",
+      "c3SHA256": "e8aaf3c1407adc7d5901e965a11366f433afa4da9efceff672cffab0bc259bb2",
+      "same": true
+    }
+  ],
+  "bloom-within": [
+    {
+      "file": "normal-revisit.png",
+      "c2SHA256": "590abf99efa77242dc201924d14b436f61f16db8c3eacda7ce1b233eb8ea2f28",
+      "c3SHA256": "590abf99efa77242dc201924d14b436f61f16db8c3eacda7ce1b233eb8ea2f28",
+      "same": true
+    },
+    {
+      "file": "normal0.png",
+      "c2SHA256": "590abf99efa77242dc201924d14b436f61f16db8c3eacda7ce1b233eb8ea2f28",
+      "c3SHA256": "590abf99efa77242dc201924d14b436f61f16db8c3eacda7ce1b233eb8ea2f28",
+      "same": true
+    },
+    {
+      "file": "normal1.png",
+      "c2SHA256": "e9475a04f9ddc8d822bd7e1ebc4a17bcbe9f800e57ae80e607df3faf22bbff1d",
+      "c3SHA256": "e9475a04f9ddc8d822bd7e1ebc4a17bcbe9f800e57ae80e607df3faf22bbff1d",
+      "same": true
+    },
+    {
+      "file": "normal2.png",
+      "c2SHA256": "5cb74461c700db1f38380f5d832caf54de9faf71e1d18b9fafd55a79ac245a75",
+      "c3SHA256": "5cb74461c700db1f38380f5d832caf54de9faf71e1d18b9fafd55a79ac245a75",
+      "same": true
+    },
+    {
+      "file": "normal3.png",
+      "c2SHA256": "6bb8e30798900ae22c25ca9a94b9de6f6684fb34c08e945e6b99f23455540223",
+      "c3SHA256": "6bb8e30798900ae22c25ca9a94b9de6f6684fb34c08e945e6b99f23455540223",
+      "same": true
+    },
+    {
+      "file": "normal4.png",
+      "c2SHA256": "6fe2b9c40c7e933b0e59e999a628883cb5f3310c99dca4f8d727bca6a294993e",
+      "c3SHA256": "6fe2b9c40c7e933b0e59e999a628883cb5f3310c99dca4f8d727bca6a294993e",
+      "same": true
+    },
+    {
+      "file": "normal5.png",
+      "c2SHA256": "22ac45cc2d61dfed92884720b5389c5cc9a750ee30f0a8d257f9e53a91545b17",
+      "c3SHA256": "22ac45cc2d61dfed92884720b5389c5cc9a750ee30f0a8d257f9e53a91545b17",
+      "same": true
+    }
+  ]
+}

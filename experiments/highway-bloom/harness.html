@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>MuseCanvas original scene isolation</title><style>html,body{margin:0;background:#171119}canvas{display:block}</style><canvas id="canvas"></canvas>
+<script type="module">
+import * as THREE from 'three'
+import {LayerCompositor} from '/src/renderer/compositor.ts'
+import {afterglowHighwayScene} from '/src/scenes/afterglow-highway/index.ts'
+import {bloomWithinScene} from '/src/scenes/bloom-within/index.ts'
+import {silentFeatures} from '/src/contracts/audio.ts'
+const gl=new THREE.WebGLRenderer({canvas:document.querySelector('#canvas'),antialias:true,preserveDrawingBuffer:true,alpha:true})
+gl.outputColorSpace=THREE.SRGBColorSpace
+gl.setPixelRatio(1)
+const compositor=new LayerCompositor(gl)
+const scenes={highway:await afterglowHighwayScene.prepareScene(),bloom:await bloomWithinScene.prepareScene()}
+const canvas=gl.domElement
+const copy=document.createElement('canvas'),cx=copy.getContext('2d',{willReadFrequently:true})
+function hash(){copy.width=canvas.width;copy.height=canvas.height;cx.drawImage(canvas,0,0);let h=2166136261;for(const v of cx.getImageData(0,0,copy.width,copy.height).data){h^=v;h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
+function draw(o={}){
+ const {w=960,h=540,t=0,scene='highway',params={},quality='high',motion='normal',seed=7431,audio={}}=o
+ compositor.resize({width:w,height:h});compositor.begin('#000000');compositor.beginLayer()
+ const prev=gl.getRenderTarget(),before=gl.getClearColor(new THREE.Color()).clone(),beforeAlpha=gl.getClearAlpha(),beforeAuto=gl.autoClear
+ const stats=scenes[scene].render(gl,{timeSec:t,seed,params,audio:{...silentFeatures(t),...audio},aspect:w/h,pixelHeight:h,quality,motion})
+ const targetRestored=gl.getRenderTarget()===prev&&gl.getClearColor(new THREE.Color()).equals(before)&&gl.getClearAlpha()===beforeAlpha&&gl.autoClear===beforeAuto
+ compositor.merge({x:w/2,y:h/2,width:w,height:h,rotation:0,opacity:1},'normal',{width:w,height:h})
+ compositor.present()
+ return {hash:hash(),stats,targetRestored,error:gl.getContext().getError(),precision:compositor.colorPrecision,width:canvas.width,height:canvas.height}
+}
+window.probe={draw,abortCheck:async()=>{const c=new AbortController();c.abort();const result=[];for(const mod of [afterglowHighwayScene,bloomWithinScene]){try{const scene=await mod.prepareScene(c.signal);scene.dispose();result.push(false)}catch(e){result.push(e?.name==='AbortError')}}return result},dispose:()=>{const before={...gl.info.memory};for(const s of Object.values(scenes)){s.dispose();s.dispose()}compositor.dispose();const after={...gl.info.memory};gl.dispose();return {before,after}}};window.__ready=true
+</script></html>

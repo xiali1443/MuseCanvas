@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "scope": "isolated real scene + production compositor; not product QA",
+  "defaultHash": "27d644c",
+  "defaultPlanktonCount": 16,
+  "maxPlanktonCount": 128,
+  "viewport": [
+    581,
+    327
+  ],
+  "seed": 25370,
+  "threshold": {
+    "MAEByte": 0.005,
+    "changedGt2": 0.0005
+  },
+  "cases": [
+    {
+      "timeSec": 3.1,
+      "MAEByte": 0.02033998817462949,
+      "changedGt2": 0.0010527036060362024,
+      "pixelsGt2": 200,
+      "totalPixels": 189987,
+      "maxDelta": 159
+    },
+    {
+      "timeSec": 6.2,
+      "MAEByte": 0.018945155896631524,
+      "changedGt2": 0.0011053387863380127,
+      "pixelsGt2": 210,
+      "totalPixels": 189987,
+      "maxDelta": 178
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

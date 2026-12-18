@@ -1,0 +1,44 @@
+[
+  {
+    "file": "normal-revisit.png",
+    "c2SHA256": "b3dfb205ac76a305983797b0347bdc95900200c80a1a3ff15848054f44e8e4bf",
+    "c3SHA256": "b3dfb205ac76a305983797b0347bdc95900200c80a1a3ff15848054f44e8e4bf",
+    "same": true
+  },
+  {
+    "file": "normal0.png",
+    "c2SHA256": "b3dfb205ac76a305983797b0347bdc95900200c80a1a3ff15848054f44e8e4bf",
+    "c3SHA256": "b3dfb205ac76a305983797b0347bdc95900200c80a1a3ff15848054f44e8e4bf",
+    "same": true
+  },
+  {
+    "file": "normal1.png",
+    "c2SHA256": "78435bd227e9f9a67f7d4888cf5c7b622e2756dac67eeb4be8333331e2cdfc3f",
+    "c3SHA256": "78435bd227e9f9a67f7d4888cf5c7b622e2756dac67eeb4be8333331e2cdfc3f",
+    "same": true
+  },
+  {
+    "file": "normal2.png",
+    "c2SHA256": "23bff566ec48bd0f4762824094375af9eb5f21995ba87e91908a8fef9a174007",
+    "c3SHA256": "23bff566ec48bd0f4762824094375af9eb5f21995ba87e91908a8fef9a174007",
+    "same": true
+  },
+  {
+    "file": "normal3.png",
+    "c2SHA256": "1c25b7aa7a2514ffff25bbb74f6350b6d8e0b007dc8063c719f0b6286f05f05e",
+    "c3SHA256": "1c25b7aa7a2514ffff25bbb74f6350b6d8e0b007dc8063c719f0b6286f05f05e",
+    "same": true
+  },
+  {
+    "file": "normal4.png",
+    "c2SHA256": "5ce8259c5104999e204556c669eb082f19b99813d8f20851c3d75d676a0d1863",
+    "c3SHA256": "5ce8259c5104999e204556c669eb082f19b99813d8f20851c3d75d676a0d1863",
+    "same": true
+  },
+  {
+    "file": "normal5.png",
+    "c2SHA256": "7ecf7d9cd57371edc2064fa3650d290b2667724191415ed882f8d76bd66d7dcb",
+    "c3SHA256": "7ecf7d9cd57371edc2064fa3650d290b2667724191415ed882f8d76bd66d7dcb",
+    "same": true
+  }
+]

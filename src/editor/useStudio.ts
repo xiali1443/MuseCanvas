@@ -1,12 +1,13 @@
 import {computed, onBeforeUnmount, onMounted, ref, shallowRef, watch} from 'vue'
-import type {Asset, AssetResolver, AudioAnalysis, Command, Easing, Keyframe, KeyframeTrack, PropertyRef, TextLayer, Transform, TimeRange, ExportFormat, ExportProgress, ExportSettings, Layer, MotionMode, ParamValue, Project, RenderQuality, ValidationContext} from '../contracts'
+import type {Asset, AssetResolver, AudioAnalysis, Command, Easing, Keyframe, KeyframeTrack, PropertyRef, TextLayer, Transform, TimeRange, TemplateId, ExportFormat, ExportProgress, ExportSettings, Layer, MotionMode, ParamValue, Project, RenderQuality, ValidationContext} from '../contracts'
 import {applyTransaction} from '../contracts'
 import {analyzeDecodedAudio, AudioTransport, createDemoMusicBlobAsync, decodeLocalAudio, DEMO_MUSIC_KEY, DEMO_MUSIC_NAME} from '../audio'
 import type {DecodedAudio} from '../audio'
 import {recommendStyles,sampleAt} from '../analysis'
 import {createRenderer,IMPLEMENTED_TEMPLATE_IDS,IMPLEMENTED_EFFECT_IDS} from '../renderer'
+import {DEFAULT_SCENE_ID} from '../renderer/sceneDefinitions'
 import {exportProjectMedia} from '../export'
-import { addEffectCommand, ASPECTS, audioMime, checkByteSize, cleanName, createProject, decodeImageFile, newId, ProjectHistory, resetParamsCommands } from './projectModel'
+import { addEffectCommand, ASPECTS, audioMime, checkByteSize, cleanName, createProject, decodeImageFile, newId, nameOf, sceneLayer, ProjectHistory, resetParamsCommands } from './projectModel'
 import type {Aspect} from './projectModel'
 import {useStageStatus} from './stageStatus'
 import {getLocalProjectStore,ProjectStorageError,type OpenedProject,type ProjectSnapshot,type StoredProjectSummary} from '../storage'
@@ -31,7 +32,7 @@ export function useStudio(validation:ValidationContext){
  let saveTimer:ReturnType<typeof setTimeout>|undefined,saveFlight:Promise<boolean>|null=null,openCtrl:AbortController|null=null,portableCtrl:AbortController|null=null,listToken=0
  const photo=shallowRef<Photo|null>(null),draftAudio=shallowRef<AudioImport|null>(null)
  const phase=ref<Phase>('idle'),progress=ref(0),phaseLabel=ref(''),photoBusy=ref(false)
- const initAspect=shallowRef<Aspect>(ASPECTS[0])
+ const initAspect=shallowRef<Aspect>(ASPECTS[0]),draftTemplate=ref<TemplateId>(DEFAULT_SCENE_ID)
  const activeAudio=shallowRef<AudioImport|null>(null),project=shallowRef<Project|null>(null),preview=shallowRef<Project|null>(null)
  const projectVersion=computed(()=>preview.value??project.value)
  const dirty=computed(()=>!!project.value&&project.value.revision!==savedRevision.value)
@@ -47,7 +48,7 @@ export function useStudio(validation:ValidationContext){
  const exportOpen=ref(false),exportType=ref<ExportType>('png'),exportBusy=ref(false),exportProgress=shallowRef<ExportProgress|null>(null)
  const exportStart=ref(0),exportLength=ref(3),exportFps=ref(10),exportSize=ref(480)
  const exportError=ref(''),exportSuccess=ref(''),exportOverall=ref(0)
- const homeProject=createProject(validation,{title:'深海来信',id:'home-studio',silentDuration:1800})
+ const homeProject=createProject(validation,{title:'夜海生灵',id:'home-studio',silentDuration:1800,templateId:DEFAULT_SCENE_ID})
  const draftTitle=ref('未命名作品')
  let homeAnchor=performance.now(),homeOffset=0,homeFrozen=0
  const homeTime=()=>Math.min(homeProject.duration,homeOffset+(performance.now()-homeAnchor)/1000)
@@ -212,7 +213,7 @@ export function useStudio(validation:ValidationContext){
  function releaseOldPhoto(){if(photo.value){URL.revokeObjectURL(photo.value.url);photo.value=null}}
  function cancelAudio(){generation++;decodeCtrl?.abort();analysisCtrl?.abort();decodeCtrl=null;analysisCtrl=null}
  function clearDraft(){
-  cancelAudio();photoGeneration++;photoBusy.value=false;releaseOldPhoto();draftAudio.value=null;phase.value='idle';progress.value=0;phaseLabel.value='';audioError.value='';photoError.value='';initAspect.value=ASPECTS[0];draftTitle.value='未命名作品'
+  cancelAudio();photoGeneration++;photoBusy.value=false;releaseOldPhoto();draftAudio.value=null;phase.value='idle';progress.value=0;phaseLabel.value='';audioError.value='';photoError.value='';initAspect.value=ASPECTS[0];draftTemplate.value=DEFAULT_SCENE_ID;draftTitle.value='未命名作品'
  }
  async function setPhoto(file:File){
   const token=++photoGeneration;photoBusy.value=true;photoError.value=''
@@ -256,10 +257,11 @@ export function useStudio(validation:ValidationContext){
    await setAudio(blob,DEMO_MUSIC_NAME,true,autoEnter)
   }catch(e){if(!dead&&!ctl.signal.aborted&&token===generation){audioError.value=errorMessage(e);phase.value='error'}}
  }
- function startCreate(example=false){
+ function startCreate(example=false,templateId:TemplateId=DEFAULT_SCENE_ID){
   if(storageBusy.value)return
   pause();clearDraft();page.value='create';rootError.value=''
-  if(example){draftTitle.value='深海来信 · 潮汐之间';void demoAudio(true)}
+  if(IMPLEMENTED_TEMPLATE_IDS.includes(templateId))draftTemplate.value=templateId
+  if(example){draftTitle.value=(nameOf[templateId]??'夜海生灵')+' · 潮汐之间';void demoAudio(true)}
  }
  function publish(p:Project){
   const old=project.value?.timeline.loop,next=p.timeline.loop
@@ -276,7 +278,7 @@ export function useStudio(validation:ValidationContext){
   storageBusy.value=true;storageProgress.value='保存当前作品'
   try{
    if(!await saveBeforeReplace()||dead||page.value!=='create')return
-   const p=createProject(validation,{image:photo.value?.asset,audio:draftAudio.value?.asset,aspect:initAspect.value,title:cleanName(draftTitle.value,'未命名作品').slice(0,160)})
+   const p=createProject(validation,{image:photo.value?.asset,audio:draftAudio.value?.asset,aspect:initAspect.value,templateId:draftTemplate.value,title:cleanName(draftTitle.value,'未命名作品').slice(0,160)})
    const nextHistory=new ProjectHistory(p,validation),nextAudio=draftAudio.value
    const candidate=nextAudio?new AudioTransport(getCtx(),nextAudio.decoded.buffer):null
    try{candidate?.setMuted(muted.value);candidate?.setVolume(volume.value)}catch(e){candidate?.dispose();throw e}
@@ -308,6 +310,19 @@ export function useStudio(validation:ValidationContext){
   else{selectedIds.value=[...selectedIds.value,id];selectedId.value=id}
  }
  function selectNew(id:string){selectLayer(id);panel.value='layers'}
+ function changeScene(templateId:TemplateId){
+  const p=project.value
+  if(!p||!IMPLEMENTED_TEMPLATE_IDS.includes(templateId))return
+  const l=p.layers.find(x=>x.kind==='scene')
+  if(l?.kind==='scene'){
+   if(l.locked||l.templateId===templateId)return
+   pause();cancelPreview()
+   if(execute([{op:'setTemplate',layerId:l.id,templateId,params:{},seed:l.seed},{op:'updateLayer',layerId:l.id,patch:{name:templateId==='deep-sea'?'深海来信 · 巨鲸（历史）':nameOf[templateId]??templateId}}])){resetPreviewStatus();selectNew(l.id)}
+  }else{
+   pause();cancelPreview();const scene={...sceneLayer(p,templateId),id:newId('scene')}
+   if(execute([{op:'addLayer',layer:scene,index:0}])){resetPreviewStatus();selectNew(scene.id)}
+  }
+ }
  function addEffect(which:'rain'|'fireflies'|'dynamic-light'){
   const p=project.value;if(!p)return
   const c=addEffectCommand(p,which);if(execute([c])&&c.op==='addLayer')selectNew(c.layer.id)
@@ -502,10 +517,10 @@ export function useStudio(validation:ValidationContext){
  }
  onMounted(()=>{void refreshRecent();window.addEventListener('beforeunload',beforeUnload);mediaMotion?.addEventListener('change',motionChanged);document.addEventListener('keydown',clearPreviewOnEscape)})
  onBeforeUnmount(()=>{dead=true;clearTimeout(saveTimer);openCtrl?.abort();portableCtrl?.abort();window.removeEventListener('beforeunload',beforeUnload);storage.close();imageGeneration++;cancelAudio();photoGeneration++;releaseOldPhoto();exportCtrl?.abort();cancelAnimationFrame(uiRaf);transport?.dispose();if(ctx)void ctx.close().catch(()=>{});mediaMotion?.removeEventListener('change',motionChanged);document.removeEventListener('keydown',clearPreviewOnEscape);bytes.clear()})
- return {page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTitle,draftBusy,analysisRecommendations,
+ return {page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport}
 }

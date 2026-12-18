@@ -1,0 +1,1750 @@
+{
+  "scope": "v0.4 independent frozen browser QA; first three production scenes",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-bu105nN1.css": "6367385bbb56b40865c535c1f39f1833a4410a9b27f0e3671c4ee01c1266a231",
+    "assets/index-t3zts-zR.js": "8f37c363d2ebc4ea390de93fa1646ce470398e71aa89b4b6d9a9a4db71aa023d",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "fffd2fc963073e1addbeb9457b6dc0d970de8b978d19a5aac2422b9d3eaffead",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "luminous-reef normal actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "luminous-reef reduced actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "luminous-reef separate intrinsic regions and actual reduced-motion attenuation",
+      "passed": true,
+      "detail": {
+        "normalMAESum": 24.734692373688727,
+        "reducedMAESum": 0.0,
+        "movingRegions": [
+          "ray",
+          "near-jelly",
+          "school",
+          "dark-corner"
+        ],
+        "normalPairs": [
+          {
+            "full": {
+              "mae": 4.8810673010960395,
+              "changedGt2": 0.2073826103891319,
+              "changed": 0.29607288919768193,
+              "exact": false
+            },
+            "ray": {
+              "mae": 11.083766073194857,
+              "changedGt2": 0.4049208704253215,
+              "changed": 0.607875865479723,
+              "exact": false
+            },
+            "near-jelly": {
+              "mae": 12.740032625105119,
+              "changedGt2": 0.5212316483783702,
+              "changed": 0.5660354418067418,
+              "exact": false
+            },
+            "school": {
+              "mae": 4.831317333333334,
+              "changedGt2": 0.184128,
+              "changed": 0.202912,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.08203028046661702,
+              "changedGt2": 0.0026061057334326137,
+              "changed": 0.16008935219657483,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 4.96363961744751,
+              "changedGt2": 0.21051966713511977,
+              "changed": 0.29624132177464774,
+              "exact": false
+            },
+            "ray": {
+              "mae": 13.519916336960106,
+              "changedGt2": 0.4255378338278932,
+              "changed": 0.6281219090009891,
+              "exact": false
+            },
+            "near-jelly": {
+              "mae": 10.312917312582956,
+              "changedGt2": 0.5187391714033861,
+              "changed": 0.5513237484422019,
+              "exact": false
+            },
+            "school": {
+              "mae": 4.910976,
+              "changedGt2": 0.193984,
+              "changed": 0.211616,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.08066517746339041,
+              "changedGt2": 0.00037230081906180194,
+              "changed": 0.16176470588235295,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 5.643679128922856,
+              "changedGt2": 0.21337249390747787,
+              "changed": 0.2960518351255612,
+              "exact": false
+            },
+            "ray": {
+              "mae": 10.55482401912298,
+              "changedGt2": 0.41067012858555885,
+              "changed": 0.6287091988130564,
+              "exact": false
+            },
+            "near-jelly": {
+              "mae": 17.272004214920415,
+              "changedGt2": 0.5499863217726982,
+              "changed": 0.5653363324113195,
+              "exact": false
+            },
+            "school": {
+              "mae": 3.9774613333333333,
+              "changedGt2": 0.196576,
+              "changed": 0.210144,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.07228840903449987,
+              "changedGt2": 0.0022338049143708115,
+              "changed": 0.14333581533879375,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 4.299604709795934,
+              "changedGt2": 0.20187170701153237,
+              "changed": 0.2913778311147605,
+              "exact": false
+            },
+            "ray": {
+              "mae": 7.829490191229805,
+              "changedGt2": 0.3837784371909001,
+              "changed": 0.623732690405539,
+              "exact": false
+            },
+            "near-jelly": {
+              "mae": 11.580605286888153,
+              "changedGt2": 0.5030244080367184,
+              "changed": 0.5291042280920393,
+              "exact": false
+            },
+            "school": {
+              "mae": 4.19904,
+              "changedGt2": 0.20048,
+              "changed": 0.211008,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.07390171258376768,
+              "changedGt2": 0.004281459419210722,
+              "changed": 0.13998510796723754,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 4.946701616426387,
+              "changedGt2": 0.20860901009016405,
+              "changed": 0.2975782553543137,
+              "exact": false
+            },
+            "ray": {
+              "mae": 9.980155786350148,
+              "changedGt2": 0.3897440652818991,
+              "changed": 0.6302237883283878,
+              "exact": false
+            },
+            "near-jelly": {
+              "mae": 12.644629522680527,
+              "changedGt2": 0.5216875892884282,
+              "changed": 0.5501079060153804,
+              "exact": false
+            },
+            "school": {
+              "mae": 4.2387733333333335,
+              "changedGt2": 0.198464,
+              "changed": 0.2104,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.077066269545793,
+              "changedGt2": 0.0024199553239017124,
+              "changed": 0.1537602382725242,
+              "exact": false
+            }
+          }
+        ],
+        "reducedPairs": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "ray": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "near-jelly": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "school": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "ray": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "near-jelly": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "school": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "ray": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "near-jelly": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "school": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "ray": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "near-jelly": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "school": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "ray": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "near-jelly": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "school": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "luminous-reef real scene parameter waterColor min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.574127001672044,
+            "changedGt2": 0.8442577650049741,
+            "changed": 0.938327359240369,
+            "exact": false
+          },
+          "ray": {
+            "mae": 3.7440240685789647,
+            "changedGt2": 0.7058914441147379,
+            "changed": 0.7449307616221563,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 1.6469497553117116,
+            "changedGt2": 0.534970667801453,
+            "changed": 0.9029149822183045,
+            "exact": false
+          },
+          "school": {
+            "mae": 2.445824,
+            "changedGt2": 0.85072,
+            "changed": 0.931936,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 2.303549267808389,
+            "changedGt2": 1.0,
+            "changed": 1.0,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter creatureGlow min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.5230357866590872,
+            "changedGt2": 0.10140693836946739,
+            "changed": 0.16342697131909026,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.5383902077151336,
+            "changedGt2": 0.10524851632047477,
+            "changed": 0.23114490603363008,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 1.473195740498698,
+            "changedGt2": 0.3139913067266482,
+            "changed": 0.48344934496489256,
+            "exact": false
+          },
+          "school": {
+            "mae": 0.4327573333333333,
+            "changedGt2": 0.085856,
+            "changed": 0.151296,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter mantaGlideSpeed min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.1665956091732594,
+            "changedGt2": 0.06597819850831899,
+            "changed": 0.0667519356587556,
+            "exact": false
+          },
+          "ray": {
+            "mae": 18.25317342565117,
+            "changedGt2": 0.37747279920870425,
+            "changed": 0.3807492581602374,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 0.07035674843206988,
+            "changedGt2": 0.003677923341134989,
+            "changed": 0.00471138940393325,
+            "exact": false
+          },
+          "school": {
+            "mae": 4.545088,
+            "changedGt2": 0.07792,
+            "changed": 0.078656,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter mantaWingFlex min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.2733730904395213,
+            "changedGt2": 0.03748677541094917,
+            "changed": 0.04190813055630122,
+            "exact": false
+          },
+          "ray": {
+            "mae": 7.300094790636334,
+            "changedGt2": 0.21266073194856577,
+            "changed": 0.2372959940652819,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 0.06170400316119031,
+            "changedGt2": 0.003465150916441229,
+            "changed": 0.004316240615216268,
+            "exact": false
+          },
+          "school": {
+            "mae": 1.1985386666666666,
+            "changedGt2": 0.047008,
+            "changed": 0.054272,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter jellyPulse min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.7297341397042953,
+            "changedGt2": 0.11813966218741283,
+            "changed": 0.1273508187402296,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.15385962743158588,
+            "changedGt2": 0.006027448071216617,
+            "changed": 0.0062129080118694365,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 13.164797308935428,
+            "changedGt2": 0.5385574029605763,
+            "changed": 0.5693790084805009,
+            "exact": false
+          },
+          "school": {
+            "mae": 0.7572693333333333,
+            "changedGt2": 0.070176,
+            "changed": 0.085952,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter jellyDrift min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 5.574621772366881,
+            "changedGt2": 0.13376178370099007,
+            "changed": 0.1359145625753341,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.6578161061655127,
+            "changedGt2": 0.009118447082096933,
+            "changed": 0.009211177052423343,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 24.78864605813753,
+            "changedGt2": 0.5862184260919785,
+            "changed": 0.5925104106507797,
+            "exact": false
+          },
+          "school": {
+            "mae": 3.326837333333333,
+            "changedGt2": 0.096384,
+            "changed": 0.097312,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter fishSchoolDensity min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.2754012993871511,
+            "changedGt2": 0.005647754846384226,
+            "changed": 0.005684599472595493,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.04417037586547972,
+            "changedGt2": 0.0010200296735905045,
+            "changed": 0.0010200296735905045,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "school": {
+            "mae": 1.6743253333333334,
+            "changedGt2": 0.034336,
+            "changed": 0.03456,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter lightStrength min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.4195637947157788,
+            "changedGt2": 0.055982777769005246,
+            "changed": 0.19721875707285236,
+            "exact": false
+          },
+          "ray": {
+            "mae": 1.3082859380151666,
+            "changedGt2": 0.18719090009891196,
+            "changed": 0.42337413452027695,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 0.014681297303869419,
+            "changedGt2": 0.0,
+            "changed": 0.03756953098878385,
+            "exact": false
+          },
+          "school": {
+            "mae": 0.100928,
+            "changedGt2": 0.0,
+            "changed": 0.21824,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.22331844130057085,
+            "changedGt2": 0.02494415487714073,
+            "changed": 0.27941176470588236,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter planktonDensity min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.020189100657764303,
+            "changedGt2": 0.0010421765699758405,
+            "changed": 0.0013527241337565202,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.01785567095285196,
+            "changedGt2": 0.0008036597428288823,
+            "changed": 0.0010509396636993076,
+            "exact": false
+          },
+          "near-jelly": {
+            "mae": 0.022209388329939107,
+            "changedGt2": 0.001215842426821484,
+            "changed": 0.0018845557615733,
+            "exact": false
+          },
+          "school": {
+            "mae": 0.03237333333333333,
+            "changedGt2": 0.001408,
+            "changed": 0.001856,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef real scene parameter reefSway min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.402848615957934,
+            "changedGt2": 0.014169390537247285,
+            "changed": 0.016006358329780458,
+            "exact": false
+          },
+          "ray": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "near-jelly": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "school": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "luminous-reef actual preview and decoded PNG 16x9",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            581,
+            327
+          ],
+          "p95minusP5": 179.0,
+          "stdRGB": 57.44187229981551,
+          "sha256": "7ce42786b70e230c3397aabf8bdff45d2af26097aaa174d0b9fca88febe77d8d"
+        },
+        "cssBox": {
+          "x": 356.15625,
+          "y": 152,
+          "width": 581.265625,
+          "height": 327.140625
+        },
+        "export": {
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 2750744,
+          "sha256": "6d9916ac6f72b479980d254d4e98547ddc0397bf35eab1491dae6d6c0f6c651e",
+          "coarsePreviewMatch": {
+            "mae": 1.0678530092592593,
+            "changedGt2": 0.2019314236111111,
+            "changed": 0.7022569444444444,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "luminous-reef actual preview and decoded PNG 9x16",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            184,
+            327
+          ],
+          "p95minusP5": 187.0,
+          "stdRGB": 60.747063695726446,
+          "sha256": "afffedddb2fcc13c31278bcfb533a83acff302f165de7f4ee100e70498c55381"
+        },
+        "cssBox": {
+          "x": 554.84375,
+          "y": 152.015625,
+          "width": 183.90625,
+          "height": 326.9375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "bytes": 2655581,
+          "sha256": "a6f5d9ef8ce7bf5a0c0a6fcdaf0fe4d94b6b9966d3c531107899b12591e8966c",
+          "coarsePreviewMatch": {
+            "mae": 2.3586063693098387,
+            "changedGt2": 0.3345952643171806,
+            "changed": 0.7984237334801763,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "luminous-reef actual preview and decoded PNG 1x1",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            327,
+            327
+          ],
+          "p95minusP5": 187.0,
+          "stdRGB": 60.76534018641673,
+          "sha256": "50e36a5ee2688a3a474f43f47c713db93998808bb6c2f182002a2f6ccc7d3874"
+        },
+        "cssBox": {
+          "x": 483.3125,
+          "y": 152,
+          "width": 326.96875,
+          "height": 326.96875
+        },
+        "export": {
+          "dimensions": [
+            1440,
+            1440
+          ],
+          "bytes": 2753014,
+          "sha256": "91aceb6cf0a01b070777b587c82e7fa8182cdb1260fede85f13d842d9b13fbc6",
+          "coarsePreviewMatch": {
+            "mae": 1.7610880533854167,
+            "changedGt2": 0.29150390625,
+            "changed": 0.7913818359375,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "luminous-reef actual preview and decoded PNG 4x5",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            262,
+            328
+          ],
+          "p95minusP5": 189.0,
+          "stdRGB": 61.1428128322276,
+          "sha256": "c8958d2dbd8b7ccfc42d97028f50b38f1cab8fb8eb3380e01d0c4506c64c61b5"
+        },
+        "cssBox": {
+          "x": 516.015625,
+          "y": 152,
+          "width": 261.5625,
+          "height": 327.4375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "bytes": 2089984,
+          "sha256": "f596334113f65a98bf7bb18904b3d3033d87571e6a9697df534019a3d8ee89ee",
+          "coarsePreviewMatch": {
+            "mae": 2.521630859375,
+            "changedGt2": 0.3689453125,
+            "changed": 0.853857421875,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "luminous-reef actual animated GIF",
+      "passed": true,
+      "detail": {
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "distinctFrames": 10,
+        "durationMs": 1000,
+        "sha256": "046bbe61e90effd2c8f146ed05e5452cf5b7fd856914b9910eaa1b6a2c612662",
+        "bytes": 529091
+      }
+    },
+    {
+      "name": "luminous-reef real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "bloom-within normal actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "bloom-within reduced actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "bloom-within separate intrinsic regions and actual reduced-motion attenuation",
+      "passed": true,
+      "detail": {
+        "normalMAESum": 3.1901375708162485,
+        "reducedMAESum": 0.0,
+        "movingRegions": [
+          "heart",
+          "left-petal",
+          "right-petal"
+        ],
+        "normalPairs": [
+          {
+            "full": {
+              "mae": 0.6299957365503955,
+              "changedGt2": 0.07116802728607746,
+              "changed": 0.37999968418891816,
+              "exact": false
+            },
+            "heart": {
+              "mae": 0.37895903630169364,
+              "changedGt2": 0.05027140691476356,
+              "changed": 0.35502958579881655,
+              "exact": false
+            },
+            "left-petal": {
+              "mae": 1.615761729994243,
+              "changedGt2": 0.198051597582038,
+              "changed": 0.6247301381692574,
+              "exact": false
+            },
+            "right-petal": {
+              "mae": 0.5202530697813716,
+              "changedGt2": 0.05418912848158131,
+              "changed": 0.4938791554357592,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.6786604697514391,
+              "changedGt2": 0.07234179180680783,
+              "changed": 0.3710411765015501,
+              "exact": false
+            },
+            "heart": {
+              "mae": 0.4030514939605849,
+              "changedGt2": 0.05917159763313609,
+              "changed": 0.3152721404469656,
+              "exact": false
+            },
+            "left-petal": {
+              "mae": 1.7736578871617732,
+              "changedGt2": 0.19983268566493956,
+              "changed": 0.6098337651122625,
+              "exact": false
+            },
+            "right-petal": {
+              "mae": 0.5445211889787361,
+              "changedGt2": 0.053009883198562445,
+              "changed": 0.49924191374663074,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.689620868796286,
+              "changedGt2": 0.07471563843841947,
+              "changed": 0.3822735239779564,
+              "exact": false
+            },
+            "heart": {
+              "mae": 0.74619785808597,
+              "changedGt2": 0.11227932906254584,
+              "changed": 0.3543938578903614,
+              "exact": false
+            },
+            "left-petal": {
+              "mae": 1.6024665371329878,
+              "changedGt2": 0.17929620034542315,
+              "changed": 0.6101575993091537,
+              "exact": false
+            },
+            "right-petal": {
+              "mae": 0.5537492512728361,
+              "changedGt2": 0.05365566037735849,
+              "changed": 0.5121574573225517,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.6176159421434098,
+              "changedGt2": 0.07229968366256638,
+              "changed": 0.38594745956302273,
+              "exact": false
+            },
+            "heart": {
+              "mae": 0.6836031101765367,
+              "changedGt2": 0.10817154873098929,
+              "changed": 0.38368624382610395,
+              "exact": false
+            },
+            "left-petal": {
+              "mae": 1.293834556706966,
+              "changedGt2": 0.16577612262521588,
+              "changed": 0.6116148531951641,
+              "exact": false
+            },
+            "right-petal": {
+              "mae": 0.5349936358191075,
+              "changedGt2": 0.05466644204851752,
+              "changed": 0.5035938903863432,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.5742445535747183,
+              "changedGt2": 0.06800465294993868,
+              "changed": 0.37183596772410743,
+              "exact": false
+            },
+            "heart": {
+              "mae": 0.2935921886970838,
+              "changedGt2": 0.03178639542275906,
+              "changed": 0.3290625458457626,
+              "exact": false
+            },
+            "left-petal": {
+              "mae": 1.3896534974093264,
+              "changedGt2": 0.18474740932642486,
+              "changed": 0.6100496545768567,
+              "exact": false
+            },
+            "right-petal": {
+              "mae": 0.5119609164420486,
+              "changedGt2": 0.0585411051212938,
+              "changed": 0.47546046720575025,
+              "exact": false
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "reducedPairs": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "heart": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "left-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "right-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "heart": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "left-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "right-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "heart": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "left-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "right-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "heart": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "left-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "right-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "heart": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "left-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "right-petal": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "dark-corner": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "bloom-within real scene parameter petalColor min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 15.585336540570319,
+            "changedGt2": 0.7153068367835694,
+            "changed": 0.7189965629227263,
+            "exact": false
+          },
+          "heart": {
+            "mae": 21.4136143576703,
+            "changedGt2": 0.7718225830113942,
+            "changed": 0.7819453273998729,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 22.00382304260219,
+            "changedGt2": 0.836652633851468,
+            "changed": 0.8397560449050087,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 20.38833670260557,
+            "changedGt2": 0.9828167115902965,
+            "changed": 0.9834905660377359,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter openness min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 11.262819736789009,
+            "changedGt2": 0.5622489959839357,
+            "changed": 0.7067220388763442,
+            "exact": false
+          },
+          "heart": {
+            "mae": 2.395862878380361,
+            "changedGt2": 0.37023815345493666,
+            "changed": 0.6749474301921854,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 23.380721070811745,
+            "changedGt2": 0.8128238341968912,
+            "changed": 0.8660136010362695,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 10.93384995507637,
+            "changedGt2": 0.8169081311769991,
+            "changed": 0.9807951482479784,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter breathingSpeed min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.7627732423797418,
+            "changedGt2": 0.17341186502234363,
+            "changed": 0.5320627200808477,
+            "exact": false
+          },
+          "heart": {
+            "mae": 0.25287300112474936,
+            "changedGt2": 0.01745806640911536,
+            "changed": 0.3242701354589467,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 4.180042818077144,
+            "changedGt2": 0.39928756476683935,
+            "changed": 0.774044689119171,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 1.46170260557053,
+            "changedGt2": 0.18910040431266847,
+            "changed": 0.7711141060197664,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter edgeFlutter min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.535096260972242,
+            "changedGt2": 0.24871701748014338,
+            "changed": 0.557285498481475,
+            "exact": false
+          },
+          "heart": {
+            "mae": 0.4147554077624008,
+            "changedGt2": 0.042936084894126855,
+            "changed": 0.4071103721453372,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 5.713262809441566,
+            "changedGt2": 0.5111992659758203,
+            "changed": 0.7907221502590673,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 2.426362683438155,
+            "changedGt2": 0.3165150494159928,
+            "changed": 0.800398697214735,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter backlight min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 4.161851424922056,
+            "changedGt2": 0.6170580092322107,
+            "changed": 0.7140014843120845,
+            "exact": false
+          },
+          "heart": {
+            "mae": 5.029422791660554,
+            "changedGt2": 0.7580810797594014,
+            "changed": 0.7748545161132574,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 7.556329159470351,
+            "changedGt2": 0.8287186960276338,
+            "changed": 0.8357890759930915,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 4.251413222521713,
+            "changedGt2": 0.8538016621743036,
+            "changed": 0.9824797843665768,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter pollenDensity min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.010269123676883155,
+            "changedGt2": 0.0006053045734708164,
+            "changed": 0.0009948049077042114,
+            "exact": false
+          },
+          "heart": {
+            "mae": 0.007253818442629631,
+            "changedGt2": 0.0007335322020636705,
+            "changed": 0.0016137708445400753,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 0.025160118019573977,
+            "changedGt2": 0.0013762953367875647,
+            "changed": 0.00221286701208981,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 8.423180592991914e-05,
+            "changedGt2": 2.807726864330638e-05,
+            "changed": 2.807726864330638e-05,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within real scene parameter pollenDrift min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.009318181419430452,
+            "changedGt2": 0.0006000410554406354,
+            "changed": 0.0010895482322474696,
+            "exact": false
+          },
+          "heart": {
+            "mae": 0.00014670644041273411,
+            "changedGt2": 0.0,
+            "changed": 0.00029341288082546823,
+            "exact": false
+          },
+          "left-petal": {
+            "mae": 0.013205238917674151,
+            "changedGt2": 0.0012413644214162348,
+            "changed": 0.0027795768566493957,
+            "exact": false
+          },
+          "right-petal": {
+            "mae": 0.0007019317160826595,
+            "changedGt2": 0.00019654088050314466,
+            "changed": 0.0005896226415094339,
+            "exact": false
+          },
+          "dark-corner": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "bloom-within actual preview and decoded PNG 16x9",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            581,
+            327
+          ],
+          "p95minusP5": 192.0,
+          "stdRGB": 64.22065116025225,
+          "sha256": "83e96dd380c9922bf53cd6392fb7b5d63f2d9660f3f37af38a4960ba174a5e13"
+        },
+        "cssBox": {
+          "x": 356.15625,
+          "y": 152,
+          "width": 581.265625,
+          "height": 327.140625
+        },
+        "export": {
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 2449322,
+          "sha256": "8487a7b2d591095a0b7cc88743b74012b6359dcd84e20f86e65c9b77666dad16",
+          "coarsePreviewMatch": {
+            "mae": 0.7078993055555556,
+            "changedGt2": 0.08051215277777778,
+            "changed": 0.6429036458333334,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "bloom-within actual preview and decoded PNG 9x16",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            184,
+            327
+          ],
+          "p95minusP5": 172.0,
+          "stdRGB": 52.400958942718454,
+          "sha256": "2fb83e3d356e418b67b24340a246870a0c369832e36e4c1ed8c5e5d0ddf7ec4b"
+        },
+        "cssBox": {
+          "x": 554.84375,
+          "y": 152.015625,
+          "width": 183.90625,
+          "height": 326.9375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "bytes": 2339730,
+          "sha256": "f4e562dbffdc4053b6062acbee1234b9e61bb9cbf4bcd9925003204a4d19fac0",
+          "coarsePreviewMatch": {
+            "mae": 1.4262688142437592,
+            "changedGt2": 0.17111784140969163,
+            "changed": 0.8371420704845814,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "bloom-within actual preview and decoded PNG 1x1",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            327,
+            327
+          ],
+          "p95minusP5": 179.0,
+          "stdRGB": 54.394750127090646,
+          "sha256": "c7cd846d4c2a1cbd9023234f83706d0af9704c88f20f730a2572e401763bde79"
+        },
+        "cssBox": {
+          "x": 483.3125,
+          "y": 152,
+          "width": 326.96875,
+          "height": 326.96875
+        },
+        "export": {
+          "dimensions": [
+            1440,
+            1440
+          ],
+          "bytes": 2755530,
+          "sha256": "263f26bb690d4bd0c401d7a3e69ecf5fc1b23447626f57995a6cedf5137aa127",
+          "coarsePreviewMatch": {
+            "mae": 1.2302449544270833,
+            "changedGt2": 0.1500244140625,
+            "changed": 0.82440185546875,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "bloom-within actual preview and decoded PNG 4x5",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            262,
+            328
+          ],
+          "p95minusP5": 176.0,
+          "stdRGB": 53.07612954293131,
+          "sha256": "42cd2e5254dcf4d0e2e538184cb0e9372166b1d9b4f595e4a271d183fa80f708"
+        },
+        "cssBox": {
+          "x": 516.015625,
+          "y": 152,
+          "width": 261.5625,
+          "height": 327.4375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "bytes": 1955804,
+          "sha256": "ae0b5c53d09e565c5a142d473552aed0c998ff053e9f79ecffaf3787f02dcbb2",
+          "coarsePreviewMatch": {
+            "mae": 1.65439453125,
+            "changedGt2": 0.21640625,
+            "changed": 0.88369140625,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "bloom-within actual animated GIF",
+      "passed": true,
+      "detail": {
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "distinctFrames": 10,
+        "durationMs": 1000,
+        "sha256": "1c2e2886887f2c76f77e0d6e93ce5b622e3c6a9546f26802858eb152163c74de",
+        "bytes": 573563
+      }
+    },
+    {
+      "name": "bloom-within real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}

@@ -16,16 +16,16 @@ import {authoredTransform,type Point} from './editorCommands'
 import {CONCEPT_THUMBNAIL_LIST,CONCEPT_THUMBNAILS} from '../assets/art/catalog'
 import {IMPLEMENTED_EFFECT_IDS,IMPLEMENTED_TEMPLATE_IDS,PARAMETER_REGISTRY} from '../renderer/registry'
 import {DEMO_MUSIC_KEY} from '../audio'
-import type {EffectId, Layer, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
+import type {EffectId, Layer, TemplateId, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
 import {ASPECTS,nameOf} from './projectModel'
 import {formatTime,useStudio} from './useStudio'
 const editorContext:ValidationContext={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
 const {
- page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTitle,draftBusy,analysisRecommendations,
+ page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
 }=useStudio(editorContext)
 const projectFileInput=ref<HTMLInputElement|null>(null)
@@ -33,12 +33,16 @@ const homeReady=ref(false),homeError=ref(''),exportDialog=ref<HTMLDialogElement|
 const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|null>(null)
 const photoDrop=ref(false),audioDrop=ref(false)
 const availableTemplates=IMPLEMENTED_TEMPLATE_IDS
+const templateOptions=computed(()=>availableTemplates.map(id=>({id,title:id==='deep-sea'?'深海巨鲸（历史技术预览）':CONCEPT_THUMBNAILS[id].title})))
 const availableEffects=IMPLEMENTED_EFFECT_IDS.filter((e):e is 'rain'|'fireflies'|'dynamic-light'=>e==='rain'||e==='fireflies'||e==='dynamic-light')
 const effectInfo:Record<string,{title:string;desc:string;symbol:'wave'|'spark'|'wand'}>={
  rain:{title:'细雨',desc:'层叠雨丝与空间流动',symbol:'wave'},fireflies:{title:'萤火微光',desc:'微小光点，自然漂浮',symbol:'spark'},'dynamic-light':{title:'流动光影',desc:'克制的局部光照变化',symbol:'wand'}
 }
 const aspectIndex=computed(()=>ASPECTS.findIndex(a=>a.width===project.value?.canvas.width&&a.height===project.value?.canvas.height))
 const currentScene=computed(()=>project.value?.layers.find(l=>l.kind==='scene'))
+const currentConcept=computed(()=>currentScene.value?.kind==='scene'?CONCEPT_THUMBNAILS[currentScene.value.templateId]:null)
+const currentCredit=computed(()=>currentScene.value?.kind==='scene'&&currentScene.value.templateId==='deep-sea'?'历史技术预览':'实时动态场景')
+function updateScene(e:Event){changeScene((e.target as HTMLSelectElement).value as TemplateId)}
 const trackName=computed(()=>activeAudio.value?.asset.name??'无音频 · 环境动画')
 const currentPhoto=computed(()=>project.value?.layers.find(l=>l.kind==='image'))
 const sourceName=computed(()=>currentScene.value?.kind==='scene'?nameOf[currentScene.value.templateId]:'自定义图像')
@@ -126,7 +130,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
   <main>
    <section class="home-hero">
     <div class="hero-visual">
-     <LiveCanvas :project="homeProject" :asset-resolver="assetResolver" :analysis="null" :clock="homeClock" :motion="motion" :quality="quality" label="深海来信实时技术预览" ambient @ready="homeReady=$event;if($event)homeError=''" @error="homeError=$event"/>
+     <LiveCanvas :project="homeProject" :asset-resolver="assetResolver" :analysis="null" :clock="homeClock" :motion="motion" :quality="quality" label="夜海生灵实时动态场景" ambient @ready="homeReady=$event;if($event)homeError=''" @error="homeError=$event"/>
     </div>
     <div class="hero-copy">
      <p class="hero-kicker"><i/> A NEW MEDIUM FOR SOUND</p>
@@ -136,8 +140,8 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <div class="hero-note"><Icon name="lock" size="14"/> 音乐与图像仅在此设备处理</div>
     </div>
     <div class="featured-credit">
-     <span class="mc-overline">01 / FEATURED ARTWORK</span><h2>深海来信</h2><p class="mc-mono">Letters from the Deep</p>
-     <div class="live-tag"><i :class="{live:homeReady}"/>{{homeReady?(motion==='reduced'?'技术预览 · 减少动态':'实时渲染 · 美术技术预览'):homeError?'图形预览暂不可用':'实时图形准备中'}}</div>
+     <span class="mc-overline">01 / FEATURED ARTWORK</span><h2>夜海生灵</h2><p class="mc-mono">Luminous Reef</p>
+     <div class="live-tag"><i :class="{live:homeReady}"/>{{homeReady?(motion==='reduced'?'实时渲染 · 减少动态':'实时渲染 · 原创动态场景'):homeError?'图形预览暂不可用':'实时图形准备中'}}</div>
      <button type="button" class="hero-motion" :aria-pressed="motion==='reduced'" @click="motion=motion==='reduced'?'normal':'reduced'">{{motion==='reduced'?'恢复环境动画':'减少动态'}}</button>
     </div>
    </section>
@@ -145,11 +149,12 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <div class="home-section-heading"><div><h2>挑一束光，开始作曲</h2><p class="mc-soft">/ 视觉方向 · 从真实可运行场景开始</p></div><span class="mc-overline">ARTWORK / GALLERY</span></div>
     <div class="concept-grid">
      <article v-for="(item,i) in CONCEPT_THUMBNAIL_LIST" :key="item.id" class="concept-item">
-      <div class="concept-image"><img :src="item.url" :alt="item.alt"/><span class="concept-nr">{{String(i+1).padStart(2,'0')}}</span><span class="concept-badge">{{availableTemplates.includes(item.id)?'静态概念 · 待调整':'静态概念 · 开发中'}}</span></div>
-      <div class="concept-meta"><div><h3>{{item.title}}</h3><p>{{item.subtitle}}</p></div><button v-if="availableTemplates.includes(item.id)" class="mc-button mc-button--quiet mc-button--icon" :aria-label="'体验 '+item.title+' 技术预览'" :data-testid="'template-'+item.id" @click="startCreate(true)"><Icon name="arrow"/></button></div>
+      <div class="concept-image"><img :src="item.url" :alt="item.alt"/><span class="concept-nr">{{String(i+1).padStart(2,'0')}}</span><span class="concept-badge">{{availableTemplates.includes(item.id)?'实时可创作':'静态概念 · 开发中'}}</span></div>
+      <div class="concept-meta"><div><h3>{{item.title}}</h3><p>{{item.subtitle}}</p></div><button v-if="availableTemplates.includes(item.id)" class="mc-button mc-button--quiet mc-button--icon" :aria-label="'体验 '+item.title+' 动态场景'" :data-testid="'template-'+item.id" @click="startCreate(true,item.id)"><Icon name="arrow"/></button></div>
      </article>
     </div>
    </section>
+   <div class="home-gallery legacy-preview-link"><button class="mc-button mc-button--quiet" @click="startCreate(true,'deep-sea')" data-testid="start-legacy-example">打开早期巨鲸技术预览（兼容旧工程）</button></div>
    <section class="recent-works home-gallery" data-testid="recent-projects">
     <div class="home-section-heading"><div><h2>最近作品</h2><p class="mc-soft">/ 仅保存在当前浏览器 · 不上传服务器</p></div><button class="mc-button mc-button--quiet" :disabled="storageBusy" @click="refreshRecent"><Icon name="refresh" size="15"/> 刷新</button></div>
     <div v-if="storageBusy" class="local-load-status" role="status" data-testid="open-progress"><span>{{storageProgress||'读取工程'}}</span><button class="mc-button" @click="cancelOpen">取消</button></div>
@@ -171,7 +176,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
  <div v-else-if="page==='create'" class="mc-create" data-testid="creation">
   <header class="home-header"><button class="brand-link plain-button" @click="goHome" aria-label="返回首页"><Brand/></button><div class="create-header-label mc-overline">01 / NEW ARTWORK</div><button class="mc-button mc-button--quiet" @click="project?resumeEditor():goHome"><Icon name="left"/> {{project?'返回当前作品':'返回首页'}}</button></header>
   <main class="create-main">
-   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><p>让照片、音乐，或深海中的鲸鱼，成为动态画面的第一层。素材无需联网，分析完全在本地进行。</p></div>
+   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><p>让照片、音乐或原创动态场景成为画面的第一层。素材无需联网，分析完全在本地进行。</p></div>
    <form class="create-grid" @submit.prevent="enterEditor">
     <section class="create-materials">
      <div class="section-line"><h2>选择你的素材</h2><span class="mc-overline">MATERIALS</span></div>
@@ -179,7 +184,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       <label class="material-drop" :class="{hover:photoDrop,filled:!!photo}" @dragover.prevent="photoDrop=true" @dragleave="photoDrop=false" @drop.prevent="drop($event,'image')">
        <input class="mc-sr-only" type="file" id="image-file" data-testid="image-upload" accept="image/png,image/jpeg,image/webp" @change="filePick($event,'image')"/>
        <img v-if="photo" :src="photo.url" :alt="photo.asset.name" class="material-photo"/>
-       <Icon v-else name="image" size="29"/><strong>{{photo?'更换图片':'导入本地图片'}}</strong><small>{{photo?photo.asset.name:'拖入或选择 PNG / JPEG / WebP'}}</small><small>{{photoBusy?'正在解码图片…':photo?photo.asset.width+' × '+photo.asset.height:'可选 · 不上传时使用深海技术场景'}}</small>
+       <Icon v-else name="image" size="29"/><strong>{{photo?'更换图片':'导入本地图片'}}</strong><small>{{photo?photo.asset.name:'拖入或选择 PNG / JPEG / WebP'}}</small><small>{{photoBusy?'正在解码图片…':photo?photo.asset.width+' × '+photo.asset.height:'可选 · 不上传时使用 '+CONCEPT_THUMBNAILS[draftTemplate].title}}</small>
       </label>
       <label class="material-drop" :class="{hover:audioDrop,filled:!!draftAudio}" @dragover.prevent="audioDrop=true" @dragleave="audioDrop=false" @drop.prevent="drop($event,'audio')">
        <input class="mc-sr-only" type="file" id="audio-file" data-testid="audio-upload" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac,.aac,.webm" @change="filePick($event,'audio')"/>
@@ -199,15 +204,15 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       <template v-if="draftAudio.analysis">
        <AudioWave :analysis="draftAudio.analysis" :duration="draftAudio.decoded.duration"/>
        <div class="analysis-stats"><div><small>节拍估计</small><strong>{{draftAudio.analysis.bpm===null?'不确定':Math.round(draftAudio.analysis.bpm)+' BPM'}}</strong><span>可信度 {{Math.round(draftAudio.analysis.bpmConfidence*100)}}%</span></div><div><small>低频 / 中频 / 高频</small><strong>{{Math.round(draftAudio.analysis.bandBalance.low*100)}} / {{Math.round(draftAudio.analysis.bandBalance.mid*100)}} / {{Math.round(draftAudio.analysis.bandBalance.high*100)}}%</strong><span>相对频段功率</span></div><div><small>高能片段</small><strong>{{draftAudio.analysis.highEnergySegments.length}}</strong><span>候选片段（非副歌识别）</span></div></div>
-       <p v-if="analysisRecommendations.length" class="recommendation"><Icon name="spark" size="17"/><span><b>风格建议 · {{nameOf[analysisRecommendations[0]!.templateId]}}</b><br/>{{analysisRecommendations[0]!.reason}}<span v-if="!availableTemplates.includes(analysisRecommendations[0]!.templateId)" class="mc-soft">（此模板尚在开发；现在可选深海来信或图片创作。）</span></span></p>
+       <p v-if="analysisRecommendations.length" class="recommendation"><Icon name="spark" size="17"/><span><b>风格建议 · {{nameOf[analysisRecommendations[0]!.templateId]}}</b><br/>{{analysisRecommendations[0]!.reason}}<span v-if="!availableTemplates.includes(analysisRecommendations[0]!.templateId)" class="mc-soft">（此模板尚在开发；现在可选已开放的动态场景或图片创作。）</span></span></p>
       </template>
       <template v-else><p class="mc-muted">音乐可正常播放，但不会伪造音乐特征。此时图像使用自然的环境动画。</p><button class="mc-button" type="button" @click="retryAnalysis">重新分析</button></template>
      </div>
     </section>
     <aside class="creation-summary">
      <div class="section-line"><h2>创作设置</h2><span class="mc-overline">CANVAS</span></div>
-     <div class="summary-art"><img :src="photo?.url??CONCEPT_THUMBNAILS['deep-sea'].url" :alt="photo?'本地原图预览':'深海来信静态概念图'"/><span>{{photo?'本地原图':'静态概念参考 · 待调整'}}</span></div>
-     <div class="summary-title"><h3>{{photo?'从我的图片创作':'深海来信 · 巨鲸'}}</h3><p>{{photo?'保留图片，独立叠加动态特效。':'使用实时渲染的深海场景技术预览，美术方向尚待确认。'}}</p></div>
+     <div class="summary-art"><img :src="photo?.url??CONCEPT_THUMBNAILS[draftTemplate].url" :alt="photo?'本地原图预览':CONCEPT_THUMBNAILS[draftTemplate].alt"/><span>{{photo?'本地原图':'静态概念参考'}}</span></div><label v-if="!photo" class="form-field">动态场景<select class="mc-select" v-model="draftTemplate" data-testid="draft-template"><option v-for="option in templateOptions" :key="option.id" :value="option.id">{{option.title}}</option></select></label>
+     <div class="summary-title"><h3>{{photo?'从我的图片创作':CONCEPT_THUMBNAILS[draftTemplate].title}}</h3><p>{{photo?'保留图片，独立叠加动态特效。':draftTemplate==='deep-sea'?'历史场景技术预览，兼容早期工程。':'实时渲染动态场景；缩略图为静态艺术参考。'}}</p></div>
      <label class="form-field">作品名称<input v-model="draftTitle" class="mc-input" maxlength="160" data-testid="project-title" required/></label>
      <label class="form-field">画布比例<select v-model="initAspect" class="mc-select" data-testid="create-aspect"><option v-for="item in ASPECTS" :key="item.label" :value="item">{{item.label}} · {{item.width}}×{{item.height}}</option></select></label>
      <div class="summary-note"><Icon name="lock"/><span>作品与素材仅保存在当前浏览器。自动保存不能替代工程备份，清理浏览器数据会移除本地作品。</span></div>
@@ -229,7 +234,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <button class="mc-button mc-button--primary" ref="exportTrigger" :disabled="!previewReady" @click="openExport" data-testid="export-open"><Icon name="export" size="17"/> 导出</button>
    </div>
   </header>
-  <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?'美术技术预览':'实时图形工作室'}}</span></div>
+  <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?currentCredit:'实时图形工作室'}}</span></div>
   <main class="studio-workspace">
    <nav class="mobile-editor-tabs" aria-label="移动编辑面板"><button :aria-pressed="mobilePane==='tools'" @click="mobilePane='tools'"><Icon name="layers" size="17"/> 图层与特效</button><button :aria-pressed="mobilePane==='inspector'" @click="mobilePane='inspector'"><Icon name="sliders" size="17"/> 参数调整</button></nav>
    <aside class="library-panel" id="library-panel">
@@ -238,7 +243,8 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <input ref="imageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden-file" aria-label="添加本地图片" data-testid="add-image-file" @change="newImageFile"/>
     <div class="library-scroll mc-scroll">
      <template v-if="panel==='layers'">
-      <div v-if="currentScene" class="scene-tile pro-scene-tile"><img :src="imageUrl('deep-sea')" :alt="CONCEPT_THUMBNAILS['deep-sea'].alt"/><span>静态概念参考 · 待调整</span></div>
+      <div v-if="currentConcept" class="scene-tile pro-scene-tile"><img :src="currentConcept.url" :alt="currentConcept.alt"/><span>静态概念参考</span></div>
+      <label class="lib-caption">动态场景<select class="mc-select" :disabled="currentScene?.locked" :value="currentScene?.kind==='scene'?currentScene.templateId:''" aria-label="切换动态场景" data-testid="switch-scene" @change="updateScene"><option v-if="!currentScene" value="" disabled>添加场景（可选）</option><option v-for="option in templateOptions" :key="option.id" :value="option.id">{{option.title}}</option></select></label>
       <p class="lib-caption">已添加 {{project.layers.length}} 层 · 上方优先显示</p>
       <div class="studio-layer-row" v-for="layer in [...project.layers].reverse()" :key="layer.id" :class="{selected:selectedIds.includes(layer.id),hiddenLayer:!layer.visible,dropTarget:dropLayer===layer.id}" :draggable="layer.kind!=='scene'&&!layer.locked" @dragstart="startLayerDrag(layer,$event)" @dragend="endLayerDrag" @dragover="layerDragOver(layer,$event)" @drop="onLayerDrop(layer,$event)" :data-layer-id="layer.id">
        <button class="layer-select" :aria-pressed="selectedIds.includes(layer.id)" :aria-label="'选择图层 '+layer.name" @click="layerClick(layer,$event)" :data-testid="'layer-'+layer.id"><Icon :name="kindIcon(layer)" size="17"/><span>{{layer.name}}</span></button>
@@ -263,7 +269,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <div class="library-footer"><span class="mc-overline">LOCAL PROJECT</span><button class="mc-button mc-button--quiet" @click="goHome"><Icon name="home" size="15"/> 首页画廊</button></div>
    </aside>
    <section class="stage-panel" :class="{portrait:project.canvas.height>project.canvas.width}" aria-label="编辑器实时画布">
-    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?'技术预览':'实时画面'):'准备图形'}}</span></div><div class="stage-edit-tools" role="group" aria-label="画布工具"><button class="plain-icon" :aria-pressed="stageMode==='select'" title="选择和变换" aria-label="选择和变换" @click="stageMode='select'" data-testid="tool-select"><Icon name="move" size="17"/></button><button class="plain-icon" :aria-pressed="stageMode==='pan'" title="平移画布" aria-label="平移画布" @click="stageMode='pan'" data-testid="tool-pan"><Icon name="hand" size="17"/></button><button class="plain-icon" :aria-pressed="stageSnap" title="吸附对齐" aria-label="吸附对齐" @click="stageSnap=!stageSnap" data-testid="snap-toggle"><Icon name="target" size="17"/></button><button class="plain-icon" :aria-pressed="artPreview" title="纯净预览（隐藏画布编辑框）" aria-label="纯净画面预览" @click="artPreview=!artPreview" data-testid="art-preview"><Icon name="expand" size="16"/></button></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="motion=($event.target as HTMLInputElement).checked?'reduced':'normal'" data-testid="reduce-motion"/> 减少动态</label></div></div>
+    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?currentCredit:'实时画面'):'准备图形'}}</span></div><div class="stage-edit-tools" role="group" aria-label="画布工具"><button class="plain-icon" :aria-pressed="stageMode==='select'" title="选择和变换" aria-label="选择和变换" @click="stageMode='select'" data-testid="tool-select"><Icon name="move" size="17"/></button><button class="plain-icon" :aria-pressed="stageMode==='pan'" title="平移画布" aria-label="平移画布" @click="stageMode='pan'" data-testid="tool-pan"><Icon name="hand" size="17"/></button><button class="plain-icon" :aria-pressed="stageSnap" title="吸附对齐" aria-label="吸附对齐" @click="stageSnap=!stageSnap" data-testid="snap-toggle"><Icon name="target" size="17"/></button><button class="plain-icon" :aria-pressed="artPreview" title="纯净预览（隐藏画布编辑框）" aria-label="纯净画面预览" @click="artPreview=!artPreview" data-testid="art-preview"><Icon name="expand" size="16"/></button></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="motion=($event.target as HTMLInputElement).checked?'reduced':'normal'" data-testid="reduce-motion"/> 减少动态</label></div></div>
     <div class="stage-preview-wrapper">
       <LiveCanvas :project="projectVersion" :view-transform="stageView" :asset-resolver="assetResolver" :analysis="activeAnalysis" :clock="studioClock" :quality="quality" :motion="motion" label="作品实时画布" @ready="reportPreviewReady" @error="reportPreviewError">
        <StageOverlay v-if="evaluatedFrame&&(!artPreview||stageMode==='pan')" :project="projectVersion" :committed-revision="project.revision" :frame="evaluatedFrame" :selected-ids="selectedIds" :mode="stageMode" :snap="stageSnap" :playing="playing" :ready="previewReady" :pan="stagePan" :zoom="stageZoom" @select="selectLayer" @pause="pause" @transform="setTransforms" @cancel="cancelPreview" @pan="panView" @nudge="nudgeSelected"/>
@@ -282,7 +288,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    </section>
    <aside class="inspector-panel" id="inspector-panel">
     <div class="panel-title"><h2>场景 · Inspector</h2><Icon name="sliders" size="16"/></div>
-    <div class="ins-selected" v-if="selectedLayer"><div class="ins-thumb"><img v-if="selectedLayer.kind==='scene'" :src="imageUrl('deep-sea')" alt="静态概念缩略图"/><Icon v-else :name="kindIcon(selectedLayer)" size="22"/></div><div><strong>{{selectedLayer.name}}</strong><small>{{selectedTypeName}}</small></div><button class="plain-icon" @click="setVisible(selectedLayer)" :aria-label="selectedLayer.visible?'隐藏所选层':'显示所选层'"><Icon :name="selectedLayer.visible?'eye':'eyeoff'" size="17"/></button></div>
+    <div class="ins-selected" v-if="selectedLayer"><div class="ins-thumb"><img v-if="selectedLayer.kind==='scene'" :src="imageUrl(selectedLayer.templateId)" alt="静态概念缩略图"/><Icon v-else :name="kindIcon(selectedLayer)" size="22"/></div><div><strong>{{selectedLayer.name}}</strong><small>{{selectedTypeName}}</small></div><button class="plain-icon" @click="setVisible(selectedLayer)" :aria-label="selectedLayer.visible?'隐藏所选层':'显示所选层'"><Icon :name="selectedLayer.visible?'eye':'eyeoff'" size="17"/></button></div>
     <div class="inspector-scroll mc-scroll" v-if="selectedLayer">
       <div v-if="selectedLayer.kind==='image'" class="inspector-section">
        <h3>图像属性</h3><label class="form-field">图像适配<select :value="selectedLayer.fit" class="mc-select" aria-label="图像适配" :disabled="selectedLayer.locked" @change="setImageFit(selectedLayer,($event.target as HTMLSelectElement).value as 'cover'|'contain'|'stretch')"><option value="contain">完整包含</option><option value="cover">填满画布</option><option value="stretch">拉伸</option></select></label>

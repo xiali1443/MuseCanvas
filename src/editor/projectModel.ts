@@ -1,4 +1,4 @@
-import type {Asset, Command, Effect, EffectId, Layer, Project, Scene, Transform, ValidationContext, ImageLayer} from '../contracts'
+import type {Asset, Command, Effect, EffectId, Layer, Project, Scene, Transform, ValidationContext, ImageLayer, TemplateId} from '../contracts'
 import { applyTransaction, assertProject, LIMITS, restoreContent, SCHEMA_VERSION } from '../contracts'
 export const DEEP_ID='scene-deep'
 export const EFFECTS_V02 = ['rain','fireflies','dynamic-light'] as const
@@ -21,17 +21,17 @@ export function stageTransform(canvas:{width:number;height:number}):Transform{
 export function baseLayer(p:Pick<Project,'canvas'|'duration'>,id:string,name:string){
   return {id,name,visible:true,locked:false,transform:stageTransform(p.canvas),blendMode:'normal' as const,range:{start:0,end:p.duration},params:{}}
 }
-export function sceneLayer(p:Pick<Project,'canvas'|'duration'>):Scene{
-  return {...baseLayer(p,DEEP_ID,'深海来信 · 巨鲸'),kind:'scene',templateId:'deep-sea',seed:0x631a}
+export function sceneLayer(p:Pick<Project,'canvas'|'duration'>,templateId:TemplateId='deep-sea'):Scene{
+  return {...baseLayer(p,DEEP_ID,templateId==='deep-sea'?'深海来信 · 巨鲸（历史）':nameOf[templateId]??templateId),kind:'scene',templateId,seed:0x631a}
 }
-export function createProject(ctx:ValidationContext,options:{image?:Asset|null;audio?:Asset|null;aspect?:Aspect;title?:string;id?:string;silentDuration?:number}={}):Project{
+export function createProject(ctx:ValidationContext,options:{image?:Asset|null;audio?:Asset|null;aspect?:Aspect;title?:string;id?:string;silentDuration?:number;templateId?:TemplateId}={}):Project{
   const aspect=options.aspect??ASPECTS[0],duration=options.audio?.duration??options.silentDuration??30;
   const p:Project={schemaVersion:SCHEMA_VERSION,id:options.id??newId('project'),revision:0,title:options.title??'未命名作品',seed:0x63ca,
     canvas:{width:aspect.width,height:aspect.height,background:'#13191f'},duration,
     audioAssetId:options.audio?.id??null,assets:[...(options.image?[options.image]:[]),...(options.audio?[options.audio]:[])],
     layers:[],tracks:[],audioMappings:[],timeline:{loop:{enabled:false,start:0,end:duration}}}
   const image=options.image
-  const layer:Layer=image?{...baseLayer(p,newId('image'),image.name.slice(0,100)),kind:'image',assetId:image.id,fit:'contain'}:sceneLayer(p)
+  const layer:Layer=image?{...baseLayer(p,newId('image'),image.name.slice(0,100)),kind:'image',assetId:image.id,fit:'contain'}:sceneLayer(p,options.templateId)
   const result={...p,layers:[layer]}
   assertProject(result,ctx)
   return result

@@ -1,0 +1,661 @@
+{
+  "highway": {
+    "checks": {
+      "fixedTimeSeek": true,
+      "frameMotion": true,
+      "aspectOutputs": true,
+      "reducedEffect": true,
+      "reducedFixedTimeAndAudio": true,
+      "reducedAuthoredParams": true,
+      "qualityMaterial": true,
+      "audioReactive": true,
+      "zeroAudioControl": true,
+      "seedVariation": true,
+      "param:driveSpeed": true,
+      "param:sunTint": true,
+      "param:sunGlow": true,
+      "param:wetness": true,
+      "param:cloudDrift": true,
+      "param:roadsideDensity": true
+    },
+    "base": {
+      "hash": "26b0c50c",
+      "stats": {
+        "points": 0,
+        "vertices": 4682,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5146117964118337,
+            "y": 0.3663327063470682,
+            "z": 67.32663863309229
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29639598438371445,
+            "z": 12.551000000000004
+          },
+          "roadsidePole": {
+            "x": 0.31061824450821585,
+            "y": 0.48289418491646285,
+            "z": 20.770951641723535
+          }
+        },
+        "details": {
+          "roadTravelM": 17.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.012599999999999998,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "later": {
+      "hash": "efe96d34",
+      "stats": {
+        "points": 0,
+        "vertices": 4574,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5154952609075021,
+            "y": 0.36634860979268113,
+            "z": 64.2552230897543
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.27820982815797407,
+            "z": 9.951000000000002
+          },
+          "roadsidePole": {
+            "x": 0.378308166655382,
+            "y": 0.44662373550122186,
+            "z": 33.47095164172352
+          }
+        },
+        "details": {
+          "roadTravelM": 46.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.0336,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "reduced": {
+      "hash": "5931a4c6",
+      "stats": {
+        "points": 0,
+        "vertices": 4538,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5141521388760286,
+            "y": 0.36632463687744293,
+            "z": 69.00017082605275
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29526888511051735,
+            "z": 12.351
+          },
+          "roadsidePole": {
+            "x": 0.39694678502998554,
+            "y": 0.429608669883005,
+            "z": 38.17095164172351
+          }
+        },
+        "details": {
+          "roadTravelM": 0,
+          "roadReflection": 0.63,
+          "cloudOffset": 0,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "low": {
+      "hash": "96d189b4",
+      "stats": {
+        "points": 0,
+        "vertices": 1946,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5146117964118337,
+            "y": 0.3663327063470682,
+            "z": 67.32663863309229
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29639598438371445,
+            "z": 12.551000000000004
+          },
+          "roadsidePole": {
+            "x": 0.31061824450821585,
+            "y": 0.48289418491646285,
+            "z": 20.770951641723535
+          }
+        },
+        "details": {
+          "roadTravelM": 17.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.012599999999999998,
+          "referenceObjects": 19,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "portrait": {
+      "hash": "707bdcfb",
+      "stats": {
+        "points": 0,
+        "vertices": 4682,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5461804923633262,
+            "y": 0.3663327063470682,
+            "z": 67.32663863309229
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29639598438371445,
+            "z": 12.551000000000004
+          },
+          "roadsidePole": {
+            "x": -0.0985398692086018,
+            "y": 0.48289418491646285,
+            "z": 20.770951641723535
+          }
+        },
+        "details": {
+          "roadTravelM": 17.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.012599999999999998,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 450,
+      "height": 800
+    },
+    "square": {
+      "hash": "1b2eff57",
+      "stats": {
+        "points": 0,
+        "vertices": 4682,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.525976526954371,
+            "y": 0.3663327063470682,
+            "z": 67.32663863309229
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29639598438371445,
+            "z": 12.551000000000004
+          },
+          "roadsidePole": {
+            "x": 0.1633213235701615,
+            "y": 0.48289418491646285,
+            "z": 20.770951641723535
+          }
+        },
+        "details": {
+          "roadTravelM": 17.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.012599999999999998,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 600,
+      "height": 600
+    },
+    "4x5": {
+      "hash": "c2a84414",
+      "stats": {
+        "points": 0,
+        "vertices": 4682,
+        "landmarks": {
+          "sun": {
+            "x": 0.5,
+            "y": 0.547,
+            "z": 0
+          },
+          "car": {
+            "x": 0.5324706586929637,
+            "y": 0.3663327063470682,
+            "z": 67.32663863309229
+          },
+          "dash": {
+            "x": 0.5,
+            "y": 0.29639598438371445,
+            "z": 12.551000000000004
+          },
+          "roadsidePole": {
+            "x": 0.07915165446270184,
+            "y": 0.48289418491646285,
+            "z": 20.770951641723535
+          }
+        },
+        "details": {
+          "roadTravelM": 17.4,
+          "roadReflection": 0.63,
+          "cloudOffset": 0.012599999999999998,
+          "referenceObjects": 35,
+          "geometryRoad": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 480,
+      "height": 600
+    }
+  },
+  "bloom": {
+    "checks": {
+      "fixedTimeSeek": true,
+      "frameMotion": true,
+      "aspectOutputs": true,
+      "reducedEffect": true,
+      "reducedFixedTimeAndAudio": true,
+      "reducedAuthoredParams": true,
+      "qualityMaterial": true,
+      "audioReactive": true,
+      "zeroAudioControl": true,
+      "seedVariation": true,
+      "param:petalColor": true,
+      "param:openness": true,
+      "param:breathingSpeed": true,
+      "param:edgeFlutter": true,
+      "param:backlight": true,
+      "param:pollenDensity": true,
+      "param:pollenDrift": true
+    },
+    "base": {
+      "hash": "765ce393",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.5711344314558979,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": 0.3250067259994371,
+            "y": 0.8731114904411745,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.5253709235033652,
+            "y": 0.6706886224427615,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6138938203391654,
+            "y": 0.5654173092769263,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.7091950951186233,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "later": {
+      "hash": "9fa08544",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.5711344314558979,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": 0.3272222786586183,
+            "y": 0.8686521695010581,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.5256956229655908,
+            "y": 0.6700485543310483,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6104469857669677,
+            "y": 0.6263331295880669,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.6762344708340621,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "reduced": {
+      "hash": "f6895314",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.5711344314558979,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": 0.32545164718384695,
+            "y": 0.871413390010627,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.5253453772582359,
+            "y": 0.6700318809776833,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6164859023099767,
+            "y": 0.5288678170902421,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.72,
+          "edgeFlutter": 0.2025,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "low": {
+      "hash": "db339c47",
+      "stats": {
+        "points": 12,
+        "vertices": 1903,
+        "landmarks": {
+          "heart": {
+            "x": 0.5711344314558979,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": 0.3250067259994371,
+            "y": 0.8731114904411745,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.5253709235033652,
+            "y": 0.6706886224427615,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6138938203391654,
+            "y": 0.5654173092769263,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.7091950951186233,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 12,
+          "foregroundDust": 1,
+          "backgroundDust": 11,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 960,
+      "height": 540
+    },
+    "portrait": {
+      "hash": "c209a9db",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.4867752981461801,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": -0.29110979564214057,
+            "y": 0.8731114904411745,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.3421400137529904,
+            "y": 0.6706886224427615,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6219160827649021,
+            "y": 0.5654173092769263,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.7091950951186233,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 450,
+      "height": 800
+    },
+    "square": {
+      "hash": "a5042acb",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.5382031376645832,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": 0.10064277240865283,
+            "y": 0.8731114904411745,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.456845790193414,
+            "y": 0.6706886224427615,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6142198290126143,
+            "y": 0.5654173092769263,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.7091950951186233,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 600,
+      "height": 600
+    },
+    "4x5": {
+      "hash": "12b7ebe8",
+      "stats": {
+        "points": 35,
+        "vertices": 9251,
+        "landmarks": {
+          "heart": {
+            "x": 0.5193852554981178,
+            "y": 0.4686503719447397,
+            "z": 0
+          },
+          "petalMeshTip": {
+            "x": -0.027565201071795165,
+            "y": 0.8731114904411745,
+            "z": 0
+          },
+          "heartMeshTip": {
+            "x": 0.41768857115915625,
+            "y": 0.6706886224427615,
+            "z": 0
+          },
+          "pollen": {
+            "x": 0.6144061196831567,
+            "y": 0.5654173092769263,
+            "z": 0
+          }
+        },
+        "details": {
+          "independentPetalSurfaces": 18,
+          "independentStamenCluster": true,
+          "openness": 0.7091950951186233,
+          "edgeFlutter": 0.27,
+          "backlight": 0.66,
+          "pollenCount": 35,
+          "foregroundDust": 3,
+          "backgroundDust": 32,
+          "photoLayers": true
+        }
+      },
+      "targetRestored": true,
+      "error": 0,
+      "precision": "rgba16f-linear",
+      "width": 480,
+      "height": 600
+    }
+  },
+  "failed": [],
+  "abortBeforePrepare": [
+    true,
+    true
+  ],
+  "resources": {
+    "before": {
+      "geometries": 45,
+      "textures": 26
+    },
+    "after": {
+      "geometries": 0,
+      "textures": 0
+    }
+  },
+  "errors": []
+}

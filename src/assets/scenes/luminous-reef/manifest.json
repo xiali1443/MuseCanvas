@@ -1,0 +1,59 @@
+[
+  {
+    "file": "environment.webp",
+    "sha256": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "bytes": 179216,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "role": "Independent subject-free water and coral floor environment plate; no baked animal",
+    "source": "Built-in original static image generation, targeted removal of manta, both jellyfish, fish school, and foreground big sea anemones",
+    "referenceAsset": "design/template-concepts/v6/01-ocean-luminous-life-refined.webp"
+  },
+  {
+    "file": "manta.png",
+    "sha256": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "bytes": 870173,
+    "width": 2172,
+    "height": 724,
+    "mode": "RGBA",
+    "role": "Isolated full manta body and both wings; independently deformable mesh, no baked tail",
+    "source": "Built-in original static image generation, genuine transparent isolated illustration using approved concept; tail removed for procedural geometry",
+    "referenceAsset": "design/template-concepts/v6/01-ocean-luminous-life-refined.webp",
+    "alphaPixelCounts": {
+      "transparent": 1097974,
+      "partial": 473892,
+      "opaque": 662
+    },
+    "alphaAtLeast250": 431208,
+    "alphaBounds": [
+      25,
+      7,
+      2156,
+      724
+    ]
+  },
+  {
+    "file": "jelly.png",
+    "sha256": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "bytes": 1600696,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "role": "One isolated moon jellyfish bell and oral-arm tissue; reused as two independently animated mesh instances, no long tentacles",
+    "source": "Built-in original static image generation, genuine transparent outer cutout illustration and separate tissue details",
+    "referenceAsset": "design/template-concepts/v6/01-ocean-luminous-life-refined.webp",
+    "alphaPixelCounts": {
+      "transparent": 722680,
+      "partial": 850380,
+      "opaque": 28
+    },
+    "alphaAtLeast250": 693180,
+    "alphaBounds": [
+      0,
+      0,
+      1199,
+      1312
+    ]
+  }
+]

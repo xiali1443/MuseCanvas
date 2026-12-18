@@ -1,0 +1,103 @@
+{
+  "highway": {
+    "hash": "51244419",
+    "stats": {
+      "points": 0,
+      "vertices": 4898,
+      "landmarks": {
+        "sun": {
+          "x": 0.5,
+          "y": 0.547,
+          "z": 0
+        },
+        "car": {
+          "x": 0.5146117964118337,
+          "y": 0.3663327063470682,
+          "z": 67.32663863309229
+        },
+        "dash": {
+          "x": 0.5,
+          "y": 0.29639598438371445,
+          "z": 12.551000000000004
+        },
+        "roadsidePole": {
+          "x": 0.31061824450821585,
+          "y": 0.48289418491646285,
+          "z": 20.770951641723535
+        }
+      },
+      "details": {
+        "roadTravelM": 17.4,
+        "roadReflection": 0.63,
+        "cloudOffset": 0.012599999999999998,
+        "referenceObjects": 35,
+        "geometryRoad": true
+      }
+    },
+    "targetRestored": true,
+    "error": 0,
+    "precision": "rgba16f-linear",
+    "width": 960,
+    "height": 540
+  },
+  "bloom": {
+    "hash": "e2ec4670",
+    "stats": {
+      "points": 35,
+      "vertices": 9251,
+      "landmarks": {
+        "heart": {
+          "x": 0.5711344314558979,
+          "y": 0.4686503719447397,
+          "z": 0
+        },
+        "petalMeshTip": {
+          "x": 0.3250067259994371,
+          "y": 0.8731114904411745,
+          "z": 0
+        },
+        "heartMeshTip": {
+          "x": 0.5253709235033652,
+          "y": 0.6706886224427615,
+          "z": 0
+        },
+        "pollen": {
+          "x": 0.6138938203391654,
+          "y": 0.5654173092769263,
+          "z": 0
+        }
+      },
+      "details": {
+        "independentPetalSurfaces": 18,
+        "independentStamenCluster": true,
+        "openness": 0.7091950951186233,
+        "edgeFlutter": 0.27,
+        "backlight": 0.66,
+        "pollenCount": 35,
+        "foregroundDust": 3,
+        "backgroundDust": 32,
+        "photoLayers": true
+      }
+    },
+    "targetRestored": true,
+    "error": 0,
+    "precision": "rgba16f-linear",
+    "width": 960,
+    "height": 540
+  },
+  "abortBeforePrepare": [
+    true,
+    true
+  ],
+  "resources": {
+    "before": {
+      "geometries": 26,
+      "textures": 26
+    },
+    "after": {
+      "geometries": 0,
+      "textures": 0
+    }
+  },
+  "errors": []
+}
