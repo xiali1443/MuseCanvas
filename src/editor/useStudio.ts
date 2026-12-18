@@ -7,6 +7,9 @@ import {recommendStyles,sampleAt} from '../analysis'
 import {createRenderer,IMPLEMENTED_TEMPLATE_IDS,IMPLEMENTED_EFFECT_IDS} from '../renderer'
 import {DEFAULT_SCENE_ID} from '../renderer/sceneDefinitions'
 import {exportProjectMedia} from '../export'
+import {exportProjectWebP} from '../export/webp'
+import {exportProjectCard} from '../export/card'
+import {validateExtendedSettings,EXTENDED_EXPORT_LIMITS} from '../export/extended-settings'
 import { addEffectCommand, ASPECTS, audioMime, checkByteSize, cleanName, createProject, decodeImageFile, newId, nameOf, sceneLayer, ProjectHistory, resetParamsCommands } from './projectModel'
 import type {Aspect} from './projectModel'
 import {useStageStatus} from './stageStatus'
@@ -17,7 +20,8 @@ export type Photo={asset:Asset;blob:Blob;url:string}
 export type AudioImport={asset:Asset;blob:Blob;decoded:DecodedAudio;analysis:AudioAnalysis|null}
 type Page='home'|'create'|'editor'
 type Phase='idle'|'decode'|'analyze'|'complete'|'skipped'|'error'
-type ExportType=Extract<ExportFormat,'png'|'jpg'|'gif'>
+type ExportType=Extract<ExportFormat,'png'|'jpg'|'gif'|'webp'|'html'>
+const animatedFormat=(fmt:ExportType)=>fmt==='gif'||fmt==='webp'||fmt==='html'
 const initialMotion=()=>globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'reduced':'normal'
 const errorMessage=(e:unknown)=>e instanceof Error?e.message:String(e)
 export const formatTime=(seconds:number)=>{
@@ -46,7 +50,8 @@ export function useStudio(validation:ValidationContext){
  const {previewReady,stageError,reportPreviewReady,reportPreviewError,resetPreviewStatus,dismissStageError}=useStageStatus(rootError)
  const panel=ref<'layers'|'effects'|'assets'>('layers')
  const exportOpen=ref(false),exportType=ref<ExportType>('png'),exportBusy=ref(false),exportProgress=shallowRef<ExportProgress|null>(null)
- const exportStart=ref(0),exportLength=ref(3),exportFps=ref(10),exportSize=ref(480)
+ const exportStart=ref(0),exportLength=ref(3),exportFps=ref(10),exportSize=ref(480),exportAudioConsent=ref(false),exportImageQuality=ref(.92)
+ const exportAnimated=computed(()=>animatedFormat(exportType.value))
  const exportError=ref(''),exportSuccess=ref(''),exportOverall=ref(0)
  const homeProject=createProject(validation,{title:'夜海生灵',id:'home-studio',silentDuration:1800,templateId:DEFAULT_SCENE_ID})
  const draftTitle=ref('未命名作品')
@@ -202,12 +207,32 @@ export function useStudio(validation:ValidationContext){
  const draftBusy=computed(()=>photoBusy.value||phase.value==='decode'||phase.value==='analyze')
  const exportDimensions=computed(()=>{
   const p=project.value;if(!p)return {width:1,height:1}
-  if(exportType.value!=='gif')return {width:p.canvas.width,height:p.canvas.height}
+  if(!exportAnimated.value)return {width:p.canvas.width,height:p.canvas.height}
   const scale=exportSize.value/Math.max(p.canvas.width,p.canvas.height)
   return {width:Math.max(2,Math.round(p.canvas.width*scale)),height:Math.max(2,Math.round(p.canvas.height*scale))}
  })
  const exportEnd=computed(()=>Math.min(project.value?.duration??0,Math.max(0,exportStart.value)+Math.max(0,exportLength.value)))
  const exportPercent=computed(()=>Math.round(exportOverall.value))
+ const exportFrameEstimate=computed(()=>Math.ceil(Math.max(0,exportEnd.value-exportStart.value)*exportFps.value))
+ const exportSettingsError=computed(()=>{
+  const p=project.value,format=exportType.value
+  if(!p||format!=='webp'&&format!=='html')return ''
+  try{
+   const embedAudio=format==='html'&&exportAudioConsent.value
+   if(embedAudio&&(!activeAudio.value||activeAudio.value.blob.size>EXTENDED_EXPORT_LIMITS.cardAudioBytes))throw Error('音乐卡片音源缺失或超过16 MiB；请取消嵌入音乐或使用较小文件。')
+   validateExtendedSettings({format,viewport:exportDimensions.value,start:Math.min(p.duration,Math.max(0,exportStart.value)),end:exportEnd.value,fps:exportFps.value,quality:quality.value,motion:motion.value,embedAudio,jpegQuality:exportImageQuality.value},p.duration,format)
+   return ''
+  }catch(e){return errorMessage(e)}
+ })
+ function chooseExportFormat(mode:ExportType){
+  if(exportBusy.value)return
+  exportType.value=mode;exportAudioConsent.value=false;exportError.value='';exportSuccess.value=''
+  if(mode==='html'){exportFps.value=20;exportSize.value=360}
+  else if(mode==='webp'){exportFps.value=12;exportSize.value=480}
+  else if(mode==='gif'){exportFps.value=10;exportSize.value=480}
+ }
+ function selectExportDuration(seconds:number){if(!project.value||exportBusy.value)return;exportLength.value=Math.max(0,Math.min(30,seconds,project.value.duration-Math.max(0,exportStart.value)))}
+
  function getCtx(){if(!ctx||ctx.state==='closed'){ctx=new AudioContext()}return ctx}
  function motionChanged(e:MediaQueryListEvent){motion.value=e.matches?'reduced':'normal'}
  function releaseOldPhoto(){if(photo.value){URL.revokeObjectURL(photo.value.url);photo.value=null}}
@@ -512,18 +537,22 @@ export function useStudio(validation:ValidationContext){
  }
  function openExport(){
   if(!project.value||exportBusy.value)return
-  pause();cancelPreview();exportError.value='';exportSuccess.value='';exportOpen.value=true;exportType.value='png';exportStart.value=0;exportLength.value=Math.min(3,project.value.duration);exportProgress.value=null
+  pause();cancelPreview();exportError.value='';exportSuccess.value='';exportOpen.value=true;exportType.value='png';exportAudioConsent.value=false;exportStart.value=0;exportLength.value=Math.min(3,project.value.duration);exportProgress.value=null
  }
  function closeExport(){if(exportBusy.value){exportCtrl?.abort();return}exportOpen.value=false}
  async function runExport(){
    const p=project.value;if(!p||exportBusy.value)return
-   const mode=exportType.value,dimensions=exportDimensions.value,st=Math.min(p.duration,Math.max(0,exportStart.value)),en=exportEnd.value
+   const mode=exportType.value,dimensions=exportDimensions.value,st=Math.min(p.duration,Math.max(0,exportStart.value)),en=exportEnd.value,dynamic=animatedFormat(mode),confirmedAudio=mode==='html'&&exportAudioConsent.value
    const ctl=new AbortController();exportCtrl=ctl;exportBusy.value=true;exportProgress.value=null;exportOverall.value=0;exportError.value='';exportSuccess.value=''
    try{
-    const settings:ExportSettings={format:mode,viewport:dimensions,start:mode==='gif'?st:Math.max(0,Math.min(p.duration,uiTime.value)),
-     end:mode==='gif'?en:Math.max(0,Math.min(p.duration,uiTime.value)),fps:exportFps.value,quality:quality.value,motion:motion.value,embedAudio:false,jpegQuality:.92}
+    if(exportSettingsError.value)throw Error(exportSettingsError.value)
+    const settings:ExportSettings={format:mode,viewport:dimensions,start:dynamic?st:Math.max(0,Math.min(p.duration,uiTime.value)),
+     end:dynamic?en:Math.max(0,Math.min(p.duration,uiTime.value)),fps:exportFps.value,quality:quality.value,motion:motion.value,embedAudio:confirmedAudio,jpegQuality:exportImageQuality.value}
     const analysis=activeAnalysis.value
-    const artifact=await exportProjectMedia({project:p,settings,rendererFactory:()=>createRenderer(document.createElement('canvas'),assetResolver),sampleAudioAt:t=>sampleAt(analysis,t),signal:ctl.signal,onProgress:r=>{exportProgress.value=r;const fraction=Math.max(0,Math.min(1,r.completed/Math.max(1,r.total)));const amount=r.phase==='prepare'?fraction*8:r.phase==='render'||r.phase==='encode'?8+fraction*87:r.phase==='pack'?95+fraction*4:100;exportOverall.value=Math.max(exportOverall.value,amount)}})
+    const job={project:p,settings,rendererFactory:()=>createRenderer(document.createElement('canvas'),assetResolver),sampleAudioAt:(t:number)=>sampleAt(analysis,t),signal:ctl.signal,onProgress:(r:ExportProgress)=>{exportProgress.value=r;const fraction=Math.max(0,Math.min(1,r.completed/Math.max(1,r.total)));const amount=r.phase==='prepare'?fraction*8:r.phase==='render'||r.phase==='encode'?8+fraction*87:r.phase==='pack'?95+fraction*4:100;exportOverall.value=Math.max(exportOverall.value,amount)}}
+    const audioAsset=confirmedAudio?p.assets.find(a=>a.id===p.audioAssetId&&a.kind==='audio'):undefined
+    if(confirmedAudio&&!audioAsset)throw Error('当前工程没有可嵌入的本地音频')
+    const artifact=mode==='webp'?await exportProjectWebP(job):mode==='html'?await exportProjectCard({...job,confirmedEmbedAudio:confirmedAudio,...(audioAsset?{audioBlob:await assetResolver(audioAsset,ctl.signal)}:{})}):await exportProjectMedia(job)
     if(dead||ctl.signal.aborted)return
     const url=URL.createObjectURL(artifact.blob),a=document.createElement('a');a.href=url;a.download=artifact.filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
     exportSuccess.value=`${artifact.filename} · ${artifact.width}×${artifact.height} · ${Math.max(.01,artifact.blob.size/(1024*1024)).toFixed(2)} MB`
@@ -545,7 +574,7 @@ export function useStudio(validation:ValidationContext){
  onBeforeUnmount(()=>{dead=true;clearTimeout(saveTimer);openCtrl?.abort();portableCtrl?.abort();window.removeEventListener('beforeunload',beforeUnload);storage.close();imageGeneration++;cancelAudio();photoGeneration++;releaseOldPhoto();exportCtrl?.abort();cancelAnimationFrame(uiRaf);transport?.dispose();if(ctx)void ctx.close().catch(()=>{});mediaMotion?.removeEventListener('change',motionChanged);document.removeEventListener('keydown',clearPreviewOnEscape);bytes.clear()})
  return {page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
- exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
+ exportOpen,exportType,exportAnimated,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportAudioConsent,exportImageQuality,exportFrameEstimate,exportSettingsError,chooseExportFormat,selectExportDuration,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
  undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport}

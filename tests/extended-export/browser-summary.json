@@ -1,0 +1,394 @@
+{
+  "scope": "production WebGL2 render/export + separate alpha fixture; independent Pillow/libwebp decoding; file:// offline Chromium HTML playback",
+  "status": "PASS",
+  "caseGroupsPassed": 9,
+  "caseGroupsFailed": 0,
+  "pureTestsPassed": 35,
+  "firstAttempt": {
+    "status": "partial, harness failure",
+    "error": "ValueError: relative path can't be expressed as a file URI",
+    "fix": "tests/extended-export/browser_actual.py resolves --out to an absolute Path before as_uri(); no media production implementation changed",
+    "rawLog": "evidence/run1/console.log",
+    "completedWebPGroups": 5
+  },
+  "environment": {
+    "browserExecutable": "/tmp/chromium",
+    "browserMode": "Chromium headless, SwiftShader WebGL2",
+    "offlineHTMLMode": "fresh offline Chromium context, actual file:// URL",
+    "decoder": "independent Pillow/libwebp",
+    "fixture": "original synthesized 24kHz 4s mono WAV; original programmatic picture; actual active luminous-reef scene; separate transparent renderer fixture"
+  },
+  "cases": {
+    "webp-project": {
+      "decoded": {
+        "format": "WEBP",
+        "size": [
+          384,
+          216
+        ],
+        "frameCount": 40,
+        "distinct": 40,
+        "durationMs": 2000,
+        "minDelayMs": 50,
+        "maxDelayMs": 50,
+        "alphaRange": [
+          255,
+          255
+        ],
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 1.0330986368312758
+          },
+          {
+            "index": 13,
+            "mae": 1.0316759902263375
+          },
+          {
+            "index": 26,
+            "mae": 1.03515625
+          },
+          {
+            "index": 39,
+            "mae": 1.0467062114197532
+          }
+        ],
+        "fileBytes": 263316
+      },
+      "artifactSha256": "07431e568ff6ce2690cf4b5f64e001d762b39c6c2852d79887d6ca1ed108cea4",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 40,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 1527.0999999996275,
+      "musicEnergyRange": [
+        0.11473666876554489,
+        0.9175344705581665
+      ]
+    },
+    "alpha": {
+      "decoded": {
+        "format": "WEBP",
+        "size": [
+          160,
+          96
+        ],
+        "frameCount": 12,
+        "distinct": 12,
+        "durationMs": 1000,
+        "minDelayMs": 83,
+        "maxDelayMs": 84,
+        "alphaRange": [
+          0,
+          255
+        ],
+        "referenceMAE": [],
+        "fileBytes": 5208
+      },
+      "artifactSha256": "f1e05955bfe6c26e990923625d296d113a414439ee93418dff099c969d9c493d",
+      "counter": {
+        "renders": 12,
+        "disposed": 1
+      },
+      "elapsedMs": null,
+      "musicEnergyRange": null
+    },
+    "webp-scene": {
+      "decoded": {
+        "format": "WEBP",
+        "size": [
+          384,
+          216
+        ],
+        "frameCount": 40,
+        "distinct": 40,
+        "durationMs": 2000,
+        "minDelayMs": 50,
+        "maxDelayMs": 50,
+        "alphaRange": [
+          255,
+          255
+        ],
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 2.4807420267489713
+          },
+          {
+            "index": 13,
+            "mae": 2.488743409207819
+          },
+          {
+            "index": 26,
+            "mae": 2.486693833590535
+          },
+          {
+            "index": 39,
+            "mae": 2.4905438207304527
+          }
+        ],
+        "fileBytes": 748920
+      },
+      "artifactSha256": "1c1f8641a04d39078c937f34a2b5bd2cd72465a1cce0257120f7c16d5e89be5a",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 40,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 2502.0999999996275,
+      "musicEnergyRange": [
+        0.11473666876554489,
+        0.9175344705581665
+      ]
+    },
+    "webp-15s": {
+      "decoded": {
+        "format": "WEBP",
+        "size": [
+          160,
+          90
+        ],
+        "frameCount": 150,
+        "distinct": 150,
+        "durationMs": 15000,
+        "minDelayMs": 100,
+        "maxDelayMs": 100,
+        "alphaRange": [
+          255,
+          255
+        ],
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 1.5673842592592593
+          },
+          {
+            "index": 50,
+            "mae": 1.6152314814814814
+          },
+          {
+            "index": 100,
+            "mae": 1.5750694444444444
+          },
+          {
+            "index": 149,
+            "mae": 1.5706944444444444
+          }
+        ],
+        "fileBytes": 404080
+      },
+      "artifactSha256": "85542bedaf11209423ddb62833a187a881c7484b358ed3ab3d5289264dfa455a",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 150,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 1504.699999999255,
+      "musicEnergyRange": [
+        0,
+        0
+      ]
+    },
+    "webp-30s": {
+      "decoded": {
+        "format": "WEBP",
+        "size": [
+          160,
+          90
+        ],
+        "frameCount": 300,
+        "distinct": 300,
+        "durationMs": 30000,
+        "minDelayMs": 100,
+        "maxDelayMs": 100,
+        "alphaRange": [
+          255,
+          255
+        ],
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 1.5673842592592593
+          },
+          {
+            "index": 100,
+            "mae": 1.5750694444444444
+          },
+          {
+            "index": 200,
+            "mae": 1.6601388888888888
+          },
+          {
+            "index": 299,
+            "mae": 1.6107638888888889
+          }
+        ],
+        "fileBytes": 806764
+      },
+      "artifactSha256": "483244a31b6c8e7e133cf0c685174ff2d8cc8bfa75d38f96d6d6f97a53b9e36a",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 300,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 2735.0999999996275,
+      "musicEnergyRange": [
+        0,
+        0
+      ]
+    },
+    "html-no-audio": {
+      "decoded": {
+        "frames": 40,
+        "distinct": 40,
+        "durationMs": 2000,
+        "hashMatchedCSP": true,
+        "embeddedAudioBytes": 0,
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 1.0330986368312758
+          },
+          {
+            "index": 13,
+            "mae": 1.0316759902263375
+          },
+          {
+            "index": 26,
+            "mae": 1.03515625
+          },
+          {
+            "index": 39,
+            "mae": 1.0467062114197532
+          }
+        ],
+        "size": [
+          384,
+          216
+        ],
+        "fileBytes": 385545
+      },
+      "artifactSha256": "47326853d0aa07e813872e654ecc0ff1bb1de1f052a0b7d1b1da5eb566629427",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 40,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 1301.7000000001863,
+      "musicEnergyRange": [
+        0.11473666876554489,
+        0.9175344705581665
+      ],
+      "playback": {
+        "offlineFileUri": true,
+        "noAutoplay": true,
+        "pauseStable": true,
+        "seekAndReplay": true,
+        "animationChanged": true,
+        "audioClockSec": 0,
+        "maxClockToDisplayedFrameErrorMs": 43.000000000000036,
+        "clockTimingSamples": 16
+      }
+    },
+    "html-audio": {
+      "decoded": {
+        "frames": 40,
+        "distinct": 40,
+        "durationMs": 2000,
+        "hashMatchedCSP": true,
+        "embeddedAudioBytes": 192044,
+        "referenceMAE": [
+          {
+            "index": 0,
+            "mae": 1.0330986368312758
+          },
+          {
+            "index": 13,
+            "mae": 1.0316759902263375
+          },
+          {
+            "index": 26,
+            "mae": 1.03515625
+          },
+          {
+            "index": 39,
+            "mae": 1.0467062114197532
+          }
+        ],
+        "size": [
+          384,
+          216
+        ],
+        "fileBytes": 641713
+      },
+      "artifactSha256": "0e84bc76d3726faadd96616af56a52071a194673460cce3a3ae1d85d25fd29d9",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 40,
+        "backend": "webgl2"
+      },
+      "elapsedMs": 1446.2000000001863,
+      "musicEnergyRange": [
+        0.11473666876554489,
+        0.9175344705581665
+      ],
+      "playback": {
+        "offlineFileUri": true,
+        "noAutoplay": true,
+        "pauseStable": true,
+        "seekAndReplay": true,
+        "animationChanged": true,
+        "audioClockSec": 1.182465,
+        "maxClockToDisplayedFrameErrorMs": 64.37100000000001,
+        "clockTimingSamples": 16
+      },
+      "embeddedSourceSHA256": "c647cbc7e53a8a7e226e99d56c39f278df46168a9753d0ab8537c97fbe62dd61"
+    },
+    "cancel-webp": {
+      "reason": "AbortError",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 2,
+        "backend": "webgl2"
+      },
+      "returned": false
+    },
+    "cancel-html": {
+      "reason": "AbortError",
+      "counter": {
+        "created": 1,
+        "disposed": 1,
+        "renders": 2,
+        "backend": "webgl2"
+      },
+      "returned": false
+    }
+  },
+  "productionActualFrames": 614,
+  "transparentFixtureFrames": 12,
+  "externalRequests": [],
+  "pageErrors": [],
+  "harnessLocalHTTPRequests": 77,
+  "limitations": [
+    "Standalone subsystem, not product UI acceptance; test uses software WebGL2.",
+    "HTML cards independently decoded/played at 384x216, 2s, 20fps, 16 timing samples each; tests do not establish timing for all browsers/devices, low FPS, 30s HTML cards or all project templates.",
+    "15s/30s WebP tests use 160x90 silence, 10fps, actual image+effect renderer; not maximum-resolution performance proof.",
+    "Alpha test separate Canvas2D fixture because normal renderer composites opaque background.",
+    "No personal user audio or artwork; all original generated fixtures."
+  ],
+  "productionFrameCountBreakdown": {
+    "completedExportFrames": 610,
+    "cancelledRenders": 4,
+    "directPNGReferenceRenders": 24,
+    "independentAlphaFixtureFrames": 12
+  },
+  "productionActualFramesMeaning": "614 export renderer renderAt calls (610 completed + 4 cancelled); additionally 24 direct reference renders were generated separately. Alpha excluded."
+}

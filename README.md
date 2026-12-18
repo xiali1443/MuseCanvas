@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.6 adds actual editable creative assistance to the six approved dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.7 adds actually animated WebP and self-contained offline music cards to the editable creative assistant, six approved dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -76,3 +76,9 @@ Open the loopback URL shown by the development or preview server. Production sta
 - Local rules parse concrete Chinese visual changes into validated, editable transactions with real before/after frames and explicit confirmation. A single undo restores the transaction.
 - Optional user-configured model endpoint uses a separately approved exact request; no default paid service. Local mock verifies the protocol, not an external model’s actual quality.
 - Corrected a real canvas text-backing resize and reopen defect; independent same-time replay is now pixel-identical. [v0.6 release notes](docs/RELEASE-v0.6.md) · [Independent QA](docs/qa/v0.6-technical-report.md).
+
+## v0.7 extended export
+
+- Real animated WebP, including 15/30-second presets and format-specific bounds.
+- Self-contained offline HTML music card, explicit opt-in for the complete local audio source, and real playback, seeking and restart.
+- Actual native PNG/JPG/GIF, progress/cancel/retry, save and reopen regression. [Release notes](docs/RELEASE-v0.7.md) · [Independent QA](docs/qa/v0.7-technical-report.md).

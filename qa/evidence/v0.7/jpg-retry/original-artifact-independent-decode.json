@@ -1,0 +1,13 @@
+{
+  "actualOriginalArtifactRechecked": true,
+  "independentDecoderOnly": true,
+  "format": "JPEG",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "secondFrameEOF": true,
+  "nativeMAE": 1.2514106035232544,
+  "sha256": "d36fd6d5200f6c3cbfbb49b411a7a14135580ee1a16270a01fb9be149c18a528",
+  "fileBytes": 648696
+}

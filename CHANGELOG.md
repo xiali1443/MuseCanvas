@@ -1,4 +1,9 @@
 # Changelog
+## v0.7.0 — Extended local media export
+- Actual animated WebP up to 30s, self-contained offline HTML card with optional explicitly embedded local audio, correct frame timing and export budgets.
+- Real cancel/retry, actual legacy PNG/JPG/GIF, project download/reopen retained.
+- Independent 14/14 actual product UI checks and 341/341 root unit tests; sampled software sync difference ≤71.421ms, not physical A/V hardware certification.
+
 ## v0.6.0 — Real editable creative assistance
 - Local rule-based natural language editing, real before/after preview, explicit and partial confirmation and a single reversible project transaction.
 - Configurable optional model adapter with exact one-time approved payload; no default provider or required paid API. Loopback mock checks, not actual commercial model quality.

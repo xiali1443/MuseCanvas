@@ -13,4 +13,5 @@
 - [x] v0.4 approved marine-life, sunset highway and flower templates integrated, exact C3 independent technical acceptance and old-version regression.
 - [x] v0.5 remaining three approved templates and all 15 effects; independent C4 technical acceptance.
 - [x] v0.6 actual editable assistant, controlled model protocol and independent C2 acceptance.
-- [ ] Continue v0.7→v1.0 (PRODUCT.md).
+- [x] v0.7 true extended animated WebP and offline HTML card with independent product QA.
+- [ ] Continue v0.8→v1.0 (PRODUCT.md).

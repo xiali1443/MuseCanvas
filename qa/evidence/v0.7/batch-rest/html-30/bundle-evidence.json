@@ -1,0 +1,10 @@
+{
+  "bundleSHA256": "44dca57bdd91a867037fc5206b6b56451a07ab1220bf4f87fc4dde44d478e37a",
+  "bundleBytes": 1701063,
+  "bundleAssetHashes": [
+    "249feb3bc2b5b6507d9e353b832ff85795df88f5e86f0537211ba2d162513dd1",
+    "df11ef879da7882eaf59292424ecbeb7b417107f69a29f1b10b6635c47bd8aff"
+  ],
+  "savedProjectExact": true,
+  "nativeReplayMAE": 0.0
+}
