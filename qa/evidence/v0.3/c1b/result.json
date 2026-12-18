@@ -1,0 +1,383 @@
+{
+  "scope": "v0.3 independent frozen production UI, synthetic local assets only",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-CN0UwgbG.css": "befb6f5d6bb13c100e315930adb4fb0102327e2cf23c14631d57e7e45b19ad24",
+    "assets/index-DYFWY1a-.js": "3dcba55a2ce9bb597042d1445e5b5f0dac9a90d9828dfe2246bb627b553fd284",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "6c4b6d49788a359823761ce6454f4de1569b1481ce5436ff274f48ddfc80085b",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "markerOracle": {
+    "a": {
+      "size": [
+        160,
+        96
+      ],
+      "base": [
+        245,
+        12,
+        220
+      ],
+      "spot": [
+        12,
+        235,
+        245
+      ],
+      "spotBox": [
+        12,
+        8,
+        36,
+        24
+      ],
+      "file": "qa-marker-a.png",
+      "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+      "spotCenterPixel": [
+        24.0,
+        16.0
+      ]
+    },
+    "b": {
+      "size": [
+        120,
+        84
+      ],
+      "base": [
+        12,
+        240,
+        60
+      ],
+      "spot": [
+        250,
+        120,
+        12
+      ],
+      "spotBox": [
+        14,
+        10,
+        32,
+        28
+      ],
+      "file": "qa-marker-b.png",
+      "sha256": "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479",
+      "spotCenterPixel": [
+        23.0,
+        19.0
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "keyboard and pointer splitters, left/right folding view-only",
+      "passed": true,
+      "detail": {
+        "initial": [
+          204.890625,
+          277.296875,
+          215.03125
+        ],
+        "resized": [
+          241.890625,
+          289.296875,
+          227.03125
+        ]
+      }
+    },
+    {
+      "name": "pure preview hides controls without changing true compositor",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "native canvas keyboard nudge and input text shortcut isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "panels actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual physical storage quota exhaustion",
+      "passed": null,
+      "detail": {
+        "reason": "Browser CDP override did not force observed save rejection",
+        "head": {
+          "id": "project-aab34d0d-0ffa-4229-84ca-5324335689b8",
+          "title": "QA quota and atomic save",
+          "revision": 1,
+          "savedAt": 1797623909536,
+          "createdAt": 1797623908476,
+          "lastManualSavedAt": null,
+          "lastManualRevision": null,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 30,
+          "assetCount": 2,
+          "assetBytes": 3756
+        }
+      }
+    },
+    {
+      "name": "explicit injected quota fault aborts real IndexedDB transaction atomically; edit stays in actual UI",
+      "passed": true,
+      "detail": "浏览器本地空间不足，原已保存工程未被覆盖。请导出工程包备份或清理不需要的本地工程。\n重试保存\n关闭"
+    },
+    {
+      "name": "automatic project/editor time and explicit manual save persist exact real original bytes, keyframe and selection",
+      "passed": true,
+      "detail": {
+        "revision": 7,
+        "editor": {
+          "timeSec": 3,
+          "selectedLayerId": "image-131e3670-4c28-4275-9040-55b9cf71cce2",
+          "analysisEnabled": true
+        },
+        "bytes": {
+          "expectedFixtureHashes": {
+            "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015": {
+              "name": "orientation-alpha.png",
+              "size": 3396
+            },
+            "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+              "name": "rhythm-120bpm.wav",
+              "size": 3072044
+            },
+            "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b": {
+              "name": "qa-marker-a.png",
+              "size": 360
+            }
+          },
+          "storedUniqueBlobCount": 3
+        }
+      }
+    },
+    {
+      "name": "actual portable file independent binary parse and exact asset SHA",
+      "passed": true,
+      "detail": {
+        "byteLength": 3078892,
+        "sha256": "96fd90472f138383da8bfb11c57e038f6209877c7d74629ad6a12fbf1f003f1c",
+        "records": {
+          "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015": {
+            "sha256": "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015",
+            "mime": "image/png",
+            "byteLength": 3396,
+            "offset": 3092,
+            "actualSha256": "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015"
+          },
+          "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+            "sha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11",
+            "mime": "audio/wav",
+            "byteLength": 3072044,
+            "offset": 6488,
+            "actualSha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11"
+          },
+          "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b": {
+            "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+            "mime": "image/png",
+            "byteLength": 360,
+            "offset": 3078532,
+            "actualSha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b"
+          }
+        }
+      }
+    },
+    {
+      "name": "browser reload → real recent works → saved position / media / tracks / compositor / exported PNG exact",
+      "passed": true,
+      "detail": {
+        "framebuffer": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "pngSHA": "b238316952bd609d041a21011c7d34b9a7e2a91564d9632eb8d1f4089f0fec4b"
+      }
+    },
+    {
+      "name": "multiple projects remain isolated; identical actual media content deduplicates",
+      "passed": true,
+      "detail": {
+        "original": "project-88c6cf18-32a8-4c8c-bd46-8068a2f9e34b",
+        "other": "project-517660e0-b484-4cc4-b0d1-78f094019222",
+        "uniqueBlobs": 3
+      }
+    },
+    {
+      "name": "actual portable import new ID preserves exact project and pixels",
+      "passed": true,
+      "detail": {
+        "distinctId": "project-a6e99e60-9e68-4ea7-a509-85aa79a90c58",
+        "framebuffer": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "pngSHA": "b238316952bd609d041a21011c7d34b9a7e2a91564d9632eb8d1f4089f0fec4b"
+      }
+    },
+    {
+      "name": "actual malformed project rejection: bad-magic",
+      "passed": true,
+      "detail": "不是支持的 MuseCanvas 工程文件或文件版本。"
+    },
+    {
+      "name": "actual malformed project rejection: unsupported-header-version",
+      "passed": true,
+      "detail": "不是支持的 MuseCanvas 工程文件或文件版本。"
+    },
+    {
+      "name": "actual malformed project rejection: truncated-one-byte",
+      "passed": true,
+      "detail": "工程素材记录截断、重复或无效。"
+    },
+    {
+      "name": "actual malformed project rejection: payload-sha-mismatch",
+      "passed": true,
+      "detail": "素材 orientation-alpha.png 无法通过实际解码/完整性校验。"
+    },
+    {
+      "name": "actual malformed project rejection: unsupported-project-schema",
+      "passed": true,
+      "detail": "无法读取或校验工程文件。 project.schemaVersion: unsupported schema version"
+    },
+    {
+      "name": "storage actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:43791/30c30b25-b359-45ce-ac14-a46469e9f1db",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/5dac2ab7-afdd-40ae-92f7-f8375c77561d",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/e9cf0bfb-5439-4615-8edf-c39642940669",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/54f510c0-9a4b-40f0-b2e7-49afbde4ff3a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/083701ac-e19a-48cf-bbf5-94d353e52496",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/7a7f2e43-690f-4ccf-bbba-4c6fa78b5759",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/93d9e45e-92ab-45ea-a6cf-d9cf73e32f11",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/eb81b2a8-274c-47c9-958a-cc5cd322a848",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/85a4462c-c481-48f6-818a-702114c3017f",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43791/b2b48175-74a6-4148-befa-e6bd5e7c52d8",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual corrupted IDB asset is rejected, original head remains",
+      "passed": true,
+      "detail": "已保存素材记录不一致：qa-marker-b.png。"
+    },
+    {
+      "name": "actual recovery opens previous valid project as distinct saved fork, no silent overwrite",
+      "passed": true,
+      "detail": {
+        "previousRevision": 0,
+        "recoveredId": "project-9ba8555c-e60d-480d-847a-c04ca63ce103",
+        "pixels": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "recovery actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "concurrent real editor tabs CAS prevents stale overwrite; preserve conflicted edit as separate copy",
+      "passed": true,
+      "detail": {
+        "firstId": "project-0b7a5979-6483-4c19-862a-ff029d657034",
+        "copyId": "project-6c948db2-84b5-42f7-80ec-079c49c90b87",
+        "winnerRevision": 1
+      }
+    },
+    {
+      "name": "conflict actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    }
+  ],
+  "failures": [
+    {
+      "case": "atomic-save",
+      "error": "Error('Page.evaluate: TypeError: Illegal invocation\\n    at UtilityScript.evaluate (<anonymous>:318:18)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')",
+      "trace": "Traceback (most recent call last):\n  File \"<project>/tests/browser/v03_editor_qa.py\", line 751, in <module>\n    page.set_default_timeout(15000);cases[case](page,ctx,origin,folder)\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project>/tests/browser/v03_editor_qa.py\", line 683, in case_atomic_save\n    page.evaluate(\"window.__qaRestorePut()\")\n  File \"<python-site-packages>/playwright/sync_api/_generated.py\", line 9385, in evaluate\n    self._sync(\n  File \"<python-site-packages>/playwright/_impl/_sync_base.py\", line 115, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"<python-site-packages>/playwright/_impl/_page.py\", line 472, in evaluate\n    return await self._main_frame.evaluate(expression, arg)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-site-packages>/playwright/_impl/_frame.py\", line 345, in evaluate\n    await self._channel.send(\n  File \"<python-site-packages>/playwright/_impl/_connection.py\", line 76, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<python-site-packages>/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.Error: Page.evaluate: TypeError: Illegal invocation\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n",
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": []
+    },
+    {
+      "case": "mobile",
+      "error": "AssertionError((690, 655, 8))",
+      "trace": "Traceback (most recent call last):\n  File \"<project>/tests/browser/v03_editor_qa.py\", line 751, in <module>\n    seek(page,5);tid(page,\"key-property\").select_option(label=\"位置 X\");action(page,\"add-keyframe\")\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project>/tests/browser/v03_editor_qa.py\", line 627, in case_mobile\n    near(t2[\"x\"],t[\"x\"]+120,8);near(t2[\"y\"],t[\"y\"]+115,8)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project>/tests/browser/v03_editor_qa.py\", line 117, in near\n    assert abs(actual-expected)<=epsilon,(actual,expected,epsilon)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (690, 655, 8)\n",
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": []
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

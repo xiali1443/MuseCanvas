@@ -44,3 +44,18 @@ describe('fixed-time authored evaluation shared by renderer and exporter',()=>{
  it('settles authored frame then applies bounded actual audio mapping; reduced reduces only modulation',()=>{const p=applyTransaction(project,0,[{op:'upsertKeyframe',trackId:'t1',target:{layerId:'rain1',area:'param',key:'strength'},frame:{id:'f1',time:0,value:.4,easing:'linear'}},{op:'putMapping',mapping:{id:'map',target:{layerId:'rain1',area:'param',key:'strength'},feature:'low',amount:.5,mode:'add',clampMin:0,clampMax:1}}],context).project;const a={...silentFeatures(0),low:1};expect(evaluateProjectAt(p,3,a,registry).layers[1]?.params.strength).toBe(.9);expect(evaluateProjectAt(p,3,a,registry,'reduced').layers[1]?.params.strength).toBeCloseTo(.475);expect(evaluateProjectAt(p,3,silentFeatures(3),registry).layers[1]?.params.strength).toBe(.4);expect(p.layers[1]?.params.strength).toBe(.5)})
  it('exact export grid excludes repeated endpoint',()=>{expect(exportFrameTimes(2,3,4)).toEqual([2,2.25,2.5,2.75]);expect(exportFrameTimes(0,15,30)).toHaveLength(450);expect(()=>exportFrameTimes(0,60,60)).toThrow()})
 })
+
+describe('production renderer scope and persisted legacy scene compatibility',()=>{
+ it('rejects schema-known but inactive scene IDs with exact support set',()=>{
+   const production={...context,supportedTemplateIds:new Set(['deep-sea']),supportedEffectIds:new Set(['rain'])}
+   assertProject(project,production)
+   expect(validateProject({...project,layers:[{...cleanScene,templateId:'starry-reverie'}]},production).ok).toBe(false)
+   expect(()=>applyTransaction(project,0,[{op:'setTemplate',layerId:'scene1',templateId:'starry-reverie',params:{},seed:7}],production)).toThrow(/not supported/)
+ })
+ it('legacy scene stays valid when real newer art is also activated',()=>{
+   const production={...context,supportedTemplateIds:new Set(['deep-sea','luminous-reef']),supportedEffectIds:new Set(['rain'])}
+   assertProject(project,production)
+   const newProject={...project,layers:[{...cleanScene,templateId:'luminous-reef'}]}
+   assertProject(newProject,production)
+ })
+})

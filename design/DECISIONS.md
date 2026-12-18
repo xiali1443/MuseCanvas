@@ -45,3 +45,6 @@ User requested #01 focus on marine organisms and try a different art style; v5 l
 
 ## Author final approval · two visual concepts (2026-12-19 local time)
 The user selected the luminous marine life A direction; requested fewer creatures to ease real independent motion. Revised single ray, two jellyfish, modest fish school, simple coral (v6/01-ocean-luminous-life-refined.webp) shown. For #05 user abandoned the digital/CPU direction for Van Gogh's starry night; original painterly coast (v6/05-starry-reverie-coast-B.webp) shown. User explicitly replied 「这俩个可以，定稿」. Both concepts approved for production; preserve former concepts as process evidence. #04 remains pending final style choice (v6 cinematic A/B).
+
+## Later author direction change (after v0.2)
+The user developed a two-moon concept, first requesting the aftermath of a collision (v9), then explicitly said 「也不要破碎了，重新定一版星空主题吧，awa」. All broken planet/two-moon collision concepts are retained as rejected exploration. Replace #04 direction with a realistic cinematic starry alien sky (provisional 双月星穹, two unbroken moons in different depths and horizon for scale). Distinguish #05 approved painterly 『流动的星夜』, which stays Van Gogh-inspired. The user explicitly approved v10 「可以，定稿」. The approved intact double-moon concept is now final; old collision imagery is historical. Approved #01 and #05 remain final.

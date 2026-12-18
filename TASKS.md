@@ -6,7 +6,8 @@
 - [x] 6 distinct flagship still art concepts; asset provenance, static-only generation.
 - [ ] Technical verification: render, real PCM, editor command logic, export/project/AI.
 - [ ] Independent QA plan + preliminary checks; report actual browser limits.
-- [x] User reviewed concepts and chose B; later finalized refined marine-life and original painterly starry night art, 04 final style under review. Formal v0.2 authorized.
+- [x] User reviewed concepts and chose B; later finalized refined marine-life and original painterly starry night art, 04 finalized as Under Two Moons (intact moons, no collision). Formal v0.2 authorized.
 - [x] v0.1 version snapshot and GitHub public approval, push and verified remote.
 - [x] v0.2 core workflow, render/audio/export and independent C2/C3 targeted regression; provisional art remains.
-- [ ] v0.3 editor and project storage; v0.4 real approved marine-life/hardware-independent artistic templates; continue v0.5→v1.0 (PRODUCT.md).
+- [x] v0.3 actual editable canvas, keyframe timeline, local project snapshots and portable files; independent technical QA.
+- [ ] v0.4 approved marine-life, sunset highway and flower templates; v0.5 remaining three approved templates and all 15 effects; continue v0.6→v1.0 (PRODUCT.md).

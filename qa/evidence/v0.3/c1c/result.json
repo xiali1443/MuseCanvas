@@ -1,0 +1,304 @@
+{
+  "scope": "v0.3 independent frozen production UI, synthetic local assets only",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/index-CN0UwgbG.css": "befb6f5d6bb13c100e315930adb4fb0102327e2cf23c14631d57e7e45b19ad24",
+    "assets/index-DYFWY1a-.js": "3dcba55a2ce9bb597042d1445e5b5f0dac9a90d9828dfe2246bb627b553fd284",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "6c4b6d49788a359823761ce6454f4de1569b1481ce5436ff274f48ddfc80085b",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "markerOracle": {
+    "a": {
+      "size": [
+        160,
+        96
+      ],
+      "base": [
+        245,
+        12,
+        220
+      ],
+      "spot": [
+        12,
+        235,
+        245
+      ],
+      "spotBox": [
+        12,
+        8,
+        36,
+        24
+      ],
+      "file": "qa-marker-a.png",
+      "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+      "spotCenterPixel": [
+        24.0,
+        16.0
+      ]
+    },
+    "b": {
+      "size": [
+        120,
+        84
+      ],
+      "base": [
+        12,
+        240,
+        60
+      ],
+      "spot": [
+        250,
+        120,
+        12
+      ],
+      "spotBox": [
+        14,
+        10,
+        32,
+        28
+      ],
+      "file": "qa-marker-b.png",
+      "sha256": "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479",
+      "spotCenterPixel": [
+        23.0,
+        19.0
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "native timeline trim gates actual layer contribution at real seek times",
+      "passed": true,
+      "detail": {
+        "range": {
+          "start": 3,
+          "end": 30
+        },
+        "inside": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.135769156092856,
+            0.2602314155909968
+          ],
+          "actual": {
+            "rawSize": [
+              581,
+              327
+            ],
+            "sha256": "ccb2d8e62db18d2336cea484aaf020b4b0033ae3ceed3fccda71b90292106171",
+            "witnesses": {
+              "a-base": {
+                "count": 8587,
+                "centroid": [
+                  291.70426225689994,
+                  164.18824967974845
+                ],
+                "bboxEdges": [
+                  230,
+                  127,
+                  351,
+                  200
+                ]
+              },
+              "a-spot": {
+                "count": 198,
+                "centroid": [
+                  248.0,
+                  139.5
+                ],
+                "bboxEdges": [
+                  239,
+                  134,
+                  257,
+                  145
+                ]
+              },
+              "b-base": null,
+              "b-spot": null
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              291.58627136752136,
+              164.12108262108262
+            ],
+            "spotCentroid": [
+              248.13541666666666,
+              139.27777777777777
+            ],
+            "outerBBox": [
+              229.97916666666666,
+              127.16666666666667,
+              351.0208333333333,
+              199.83333333333334
+            ],
+            "areaRasterPx": 8795.694444444445
+          },
+          "tolerancePx": 4.0
+        }
+      }
+    },
+    {
+      "name": "actual key timestamp collision rejected; unique track identity and time uncorrupted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual undo after deleting animated layer restores linked IDs/frames and pixels",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "range actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual physical storage quota exhaustion",
+      "passed": null,
+      "detail": {
+        "reason": "Browser CDP override did not force observed save rejection",
+        "head": {
+          "id": "project-f7b919b3-1c76-466d-9819-2b6b3585f547",
+          "title": "QA quota and atomic save",
+          "revision": 1,
+          "savedAt": 1797623986889,
+          "createdAt": 1797623985842,
+          "lastManualSavedAt": null,
+          "lastManualRevision": null,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 30,
+          "assetCount": 2,
+          "assetBytes": 3756
+        }
+      }
+    },
+    {
+      "name": "explicit injected quota fault aborts real IndexedDB transaction atomically; edit stays in actual UI",
+      "passed": true,
+      "detail": "浏览器本地空间不足，原已保存工程未被覆盖。请导出工程包备份或清理不需要的本地工程。\n重试保存\n关闭"
+    },
+    {
+      "name": "real user retry persisted prior failed edit and actual new asset hash",
+      "passed": true,
+      "detail": {
+        "expectedFixtureHashes": {
+          "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479": {
+            "name": "qa-marker-b.png",
+            "size": 311
+          }
+        },
+        "storedUniqueBlobCount": 3
+      }
+    },
+    {
+      "name": "atomic-save actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual 390px emulated touch drag moves image in logical coordinates",
+      "passed": true,
+      "detail": {
+        "marker": "a",
+        "centroidErrorsPx": [
+          0.28804409566223543,
+          0.4059911702181959
+        ],
+        "actual": {
+          "rawSize": [
+            341,
+            192
+          ],
+          "sha256": "e2a955a003d312862fe615b213c94b2bca86ac2553d93c7880d42c637a86ee27",
+          "witnesses": {
+            "a-base": {
+              "count": 4591,
+              "centroid": [
+                192.33707253321717,
+                116.99401001960358
+              ],
+              "bboxEdges": [
+                147,
+                90,
+                236,
+                143
+              ]
+            },
+            "a-spot": {
+              "count": 104,
+              "centroid": [
+                160.5,
+                99.0
+              ],
+              "bboxEdges": [
+                154,
+                95,
+                167,
+                103
+              ]
+            },
+            "b-base": null,
+            "b-spot": null
+          }
+        },
+        "expected": {
+          "baseCentroid": [
+            192.60944177350427,
+            116.9002849002849
+          ],
+          "spotCentroid": [
+            160.73177083333334,
+            98.66666666666667
+          ],
+          "outerBBox": [
+            147.41145833333334,
+            89.77777777777777,
+            236.21354166666666,
+            143.11111111111111
+          ],
+          "areaRasterPx": 4736.111111111111
+        },
+        "tolerancePx": 12
+      }
+    },
+    {
+      "name": "mobile actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}

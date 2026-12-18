@@ -1,0 +1,548 @@
+{
+  "scope": "Production local IDB/project file + actual image/audio decode and same production WebGL exporter; isolated Chromium origin, not editor UI acceptance",
+  "cases": {
+    "save-autosave-portable": {
+      "first": {
+        "id": "persist-probe",
+        "title": "工程原稿",
+        "revision": 0,
+        "savedAt": 1797623428572,
+        "createdAt": 1797623428572,
+        "lastManualSavedAt": 1797623428572,
+        "previousRevision": null,
+        "width": 1920,
+        "height": 1080,
+        "duration": 2,
+        "assetCount": 2,
+        "assetBytes": 153767
+      },
+      "head": {
+        "id": "persist-probe",
+        "title": "已编辑的工程",
+        "revision": 1,
+        "savedAt": 1797623428585,
+        "createdAt": 1797623428572,
+        "lastManualSavedAt": 1797623428572,
+        "previousRevision": 0,
+        "width": 1920,
+        "height": 1080,
+        "duration": 2,
+        "assetCount": 2,
+        "assetBytes": 153767
+      },
+      "stats": {
+        "heads": 1,
+        "revisions": 2,
+        "blobs": 2,
+        "revisionNumbers": [
+          0,
+          1
+        ],
+        "sha": [
+          "916485ea75ae1cd672fb1e5bbd69a10b5e0797fff3bc03c3abc95dc498cafc5d",
+          "9a7a7a08f3bf559d3e5e8d509d759675b6fc4384de7d17351aef30650c9fba8e"
+        ]
+      },
+      "renderBefore": {
+        "sha256": "75b7555d0816d9f15b7203dc3d9ae4d1ac5b40bba48ef45731cd4d337086ab72",
+        "bytes": 123949,
+        "width": 480,
+        "height": 270
+      },
+      "portable": {
+        "bytes": 155695,
+        "assetCount": 2,
+        "importId": "project-f6cf51d1-e09d-4afb-a3a9-585140bcb8ab",
+        "rejectedTamper": {
+          "code": "corrupt",
+          "message": "素材 audio.wav 无法通过实际解码/完整性校验。",
+          "actualRevision": null,
+          "recoverable": true
+        }
+      },
+      "expectedEditor": {
+        "timeSec": 1.15,
+        "selectedLayerId": "rain",
+        "analysisEnabled": false
+      }
+    },
+    "actual-refresh-open": {
+      "revision": 1,
+      "editor": {
+        "timeSec": 1.15,
+        "selectedLayerId": "rain",
+        "analysisEnabled": false
+      },
+      "renderAfter": {
+        "sha256": "75b7555d0816d9f15b7203dc3d9ae4d1ac5b40bba48ef45731cd4d337086ab72",
+        "bytes": 123949,
+        "width": 480,
+        "height": 270
+      },
+      "assetHashes": [
+        "9a7a7a08f3bf559d3e5e8d509d759675b6fc4384de7d17351aef30650c9fba8e",
+        "916485ea75ae1cd672fb1e5bbd69a10b5e0797fff3bc03c3abc95dc498cafc5d"
+      ],
+      "recent": [
+        {
+          "id": "persist-probe",
+          "title": "已编辑的工程",
+          "revision": 1,
+          "savedAt": 1797623428585,
+          "createdAt": 1797623428572,
+          "lastManualSavedAt": 1797623428572,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 2,
+          "assetCount": 2,
+          "assetBytes": 153767
+        }
+      ]
+    },
+    "concurrency-atomic-abort-corrupt-recovery-delete": {
+      "concurrent": [
+        "fulfilled",
+        "rejected"
+      ],
+      "stale": {
+        "code": "conflict",
+        "message": "本地已保存版本已变化，请重新打开工程或保存为新副本。",
+        "actualRevision": 2,
+        "recoverable": null
+      },
+      "sameRev": {
+        "code": "conflict",
+        "message": "相同修订包含不同工程内容，拒绝覆盖。",
+        "actualRevision": 2,
+        "recoverable": null
+      },
+      "manual": {
+        "id": "persist-probe",
+        "title": "并发版本 A",
+        "revision": 2,
+        "savedAt": 1797623429464,
+        "createdAt": 1797623428572,
+        "lastManualSavedAt": 1797623429464,
+        "previousRevision": 1,
+        "width": 1920,
+        "height": 1080,
+        "duration": 2,
+        "assetCount": 2,
+        "assetBytes": 153767
+      },
+      "aborted": {
+        "code": "aborted",
+        "message": "本地工程操作已取消，未提交本次事务。",
+        "actualRevision": null,
+        "recoverable": null
+      },
+      "afterAbort": {
+        "heads": 1,
+        "revisions": 3,
+        "blobs": 2,
+        "revisionNumbers": [
+          0,
+          1,
+          2
+        ],
+        "sha": [
+          "916485ea75ae1cd672fb1e5bbd69a10b5e0797fff3bc03c3abc95dc498cafc5d",
+          "9a7a7a08f3bf559d3e5e8d509d759675b6fc4384de7d17351aef30650c9fba8e"
+        ]
+      },
+      "rev3": {
+        "id": "persist-probe",
+        "title": "之后的新版",
+        "revision": 3,
+        "savedAt": 1797623429531,
+        "createdAt": 1797623428572,
+        "lastManualSavedAt": 1797623429464,
+        "previousRevision": 2,
+        "width": 1920,
+        "height": 1080,
+        "duration": 2,
+        "assetCount": 2,
+        "assetBytes": 152867
+      },
+      "missing": {
+        "code": "missing-asset",
+        "message": "已保存工程缺少素材：cover-b.png。",
+        "actualRevision": null,
+        "recoverable": true
+      },
+      "recoveredFrom": {
+        "id": "persist-probe",
+        "revision": 2
+      },
+      "recoveredId": "project-bc677958-dfc1-4aa7-a533-8a694ec02b60",
+      "afterDelete": {
+        "heads": 1,
+        "revisions": 1,
+        "blobs": 2,
+        "revisionNumbers": [
+          0
+        ],
+        "sha": [
+          "916485ea75ae1cd672fb1e5bbd69a10b5e0797fff3bc03c3abc95dc498cafc5d",
+          "9a7a7a08f3bf559d3e5e8d509d759675b6fc4384de7d17351aef30650c9fba8e"
+        ]
+      },
+      "empty": {
+        "heads": 0,
+        "revisions": 0,
+        "blobs": 0,
+        "revisionNumbers": [],
+        "sha": []
+      }
+    },
+    "revision-retention-gc": {
+      "stats": {
+        "heads": 1,
+        "revisions": 7,
+        "blobs": 7,
+        "revisionNumbers": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "sha": [
+          "277e23f5a4ee5aab39cbeb8f321c57b2806c1bf074f97ce27b4bbf45252929e7",
+          "5af73c3aa1bebbd30e3be13232b8bdb7fbfc6a3ca51e6101a3c11da24ad79110",
+          "67052a385f039b70c5f17e53eeaa84c92b6c250f148886e4fe83e51a5bd14fb6",
+          "a56af9d1d300e49621de57ee93cb4267d4e1f4e0a2c50d9615b3276868ff66f2",
+          "baeff1b36376dc6c11fb332467f6a3c8a7c87167c21e40b4f19ac94d77cd1412",
+          "d303cb09c657f945b0c1a81e5a7008c12e135df03b98514f546ea1ca23caf16e",
+          "dd663dbd3d868a1e73f953c0ee0da7e450da6aeb513ea74b0929c089ed9bf62a"
+        ]
+      },
+      "manualRetained": 0
+    },
+    "quota": {
+      "actualError": null,
+      "head": {
+        "id": "quota-probe",
+        "title": "工程 quota-probe",
+        "revision": 1,
+        "savedAt": 1797623429702,
+        "createdAt": 1797623429669,
+        "lastManualSavedAt": 1797623429669,
+        "previousRevision": 0,
+        "width": 1920,
+        "height": 1080,
+        "duration": 2,
+        "assetCount": 1,
+        "assetBytes": 800000
+      },
+      "stats": {
+        "heads": 1,
+        "revisions": 2,
+        "blobs": 1,
+        "revisionNumbers": [
+          0,
+          1
+        ],
+        "sha": [
+          "f60fc73ba3d3f7306957037ceb04c0c55f564c20789c93c54e19ae78d248d269"
+        ]
+      },
+      "estimate": {
+        "quota": 10738290688,
+        "usage": 872448,
+        "usageDetails": {
+          "indexedDB": 872448
+        }
+      },
+      "requestedQuota": 139264,
+      "before": {
+        "stats": {
+          "heads": 1,
+          "revisions": 1,
+          "blobs": 0,
+          "revisionNumbers": [
+            0
+          ],
+          "sha": []
+        },
+        "estimate": {
+          "quota": 10737491968,
+          "usage": 73728,
+          "usageDetails": {
+            "indexedDB": 73728
+          }
+        }
+      },
+      "cdpBefore": {
+        "usage": 73728,
+        "quota": 590479041,
+        "overrideActive": false,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 73728
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "cdpAfter": {
+        "usage": 73728,
+        "quota": 139264,
+        "overrideActive": true,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 73728
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "status": "not-verified",
+      "reason": "Chromium quota override did not produce expected quota rejection"
+    },
+    "quotaFaultInjection": {
+      "status": "typed-quota-fault-injected-real-db-rollback",
+      "failure": {
+        "code": "quota",
+        "message": "浏览器本地空间不足，原已保存工程未被覆盖。请导出工程包备份或清理不需要的本地工程。",
+        "actualRevision": null,
+        "recoverable": null
+      },
+      "attempted": 2,
+      "firstBlobWriteSucceeded": true,
+      "before": {
+        "heads": 1,
+        "revisions": 1,
+        "blobs": 0,
+        "revisionNumbers": [
+          0
+        ],
+        "sha": []
+      },
+      "after": {
+        "heads": 1,
+        "revisions": 1,
+        "blobs": 0,
+        "revisionNumbers": [
+          0
+        ],
+        "sha": []
+      }
+    }
+  },
+  "pageErrors": [],
+  "externalRequests": [],
+  "persistentQuotaProbe": [
+    {
+      "choice": "usage+65536",
+      "requested": 70289,
+      "before": {
+        "usage": 4753,
+        "quota": 3135420825,
+        "overrideActive": false,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 4753
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "after": {
+        "usage": 4753,
+        "quota": 70289,
+        "overrideActive": true,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 4753
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "navigatorEstimateOverride": {
+        "quota": 5368713873,
+        "usage": 4753,
+        "usageDetails": {
+          "indexedDB": 4753
+        }
+      },
+      "result": {
+        "actualError": null,
+        "head": {
+          "id": "quota-probe",
+          "title": "工程 quota-probe",
+          "revision": 1,
+          "savedAt": 1797623377825,
+          "createdAt": 1797623377589,
+          "lastManualSavedAt": 1797623377589,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 2,
+          "assetCount": 1,
+          "assetBytes": 800000
+        },
+        "stats": {
+          "heads": 1,
+          "revisions": 2,
+          "blobs": 1,
+          "revisionNumbers": [
+            0,
+            1
+          ],
+          "sha": [
+            "f60fc73ba3d3f7306957037ceb04c0c55f564c20789c93c54e19ae78d248d269"
+          ]
+        },
+        "estimate": {
+          "quota": 5369517504,
+          "usage": 808384,
+          "usageDetails": {
+            "indexedDB": 808384
+          }
+        }
+      }
+    },
+    {
+      "choice": "one-byte",
+      "requested": 1,
+      "before": {
+        "usage": 9896,
+        "quota": 3135420825,
+        "overrideActive": false,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 9896
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "after": {
+        "usage": 9896,
+        "quota": 1,
+        "overrideActive": true,
+        "usageBreakdown": [
+          {
+            "storageType": "file_systems",
+            "usage": 0
+          },
+          {
+            "storageType": "indexeddb",
+            "usage": 9896
+          },
+          {
+            "storageType": "cache_storage",
+            "usage": 0
+          },
+          {
+            "storageType": "service_workers",
+            "usage": 0
+          }
+        ]
+      },
+      "navigatorEstimateOverride": {
+        "quota": 5368719016,
+        "usage": 9896,
+        "usageDetails": {
+          "indexedDB": 9896
+        }
+      },
+      "result": {
+        "actualError": null,
+        "head": {
+          "id": "quota-probe",
+          "title": "工程 quota-probe",
+          "revision": 1,
+          "savedAt": 1797623378073,
+          "createdAt": 1797623377835,
+          "lastManualSavedAt": 1797623377835,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 2,
+          "assetCount": 1,
+          "assetBytes": 800000
+        },
+        "stats": {
+          "heads": 1,
+          "revisions": 2,
+          "blobs": 1,
+          "revisionNumbers": [
+            0,
+            1
+          ],
+          "sha": [
+            "f60fc73ba3d3f7306957037ceb04c0c55f564c20789c93c54e19ae78d248d269"
+          ]
+        },
+        "estimate": {
+          "quota": 5369522647,
+          "usage": 813527,
+          "usageDetails": {
+            "indexedDB": 813527
+          }
+        }
+      }
+    }
+  ]
+}

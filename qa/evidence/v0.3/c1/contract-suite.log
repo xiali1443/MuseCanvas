@@ -1,0 +1,10 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+ RUN  v5.1.2 <project>
+
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  05:02:37
+   Duration  265ms (tests 48%, import 26%, transform 21%, worker 6%)
+

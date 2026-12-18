@@ -9,6 +9,9 @@ export interface ValidationContext {
   readonly registry: ParameterRegistry
   /** Exact compiled-in keys for built-in assets, never URI schemes or paths from imported data. */
   readonly builtinKeys?: ReadonlySet<string>
+  /** Production import/editor may restrict allowed IDs to those actually supported by its renderer. */
+  readonly supportedTemplateIds?: ReadonlySet<string>
+  readonly supportedEffectIds?: ReadonlySet<string>
 }
 export class ContractError extends Error { constructor(readonly path:string, detail:string) { super(path + ': ' + detail); this.name='ContractError' } }
 type Dict=Record<string,unknown>
@@ -123,8 +126,8 @@ function layerCheck(x:unknown,p:string,project:Project,assets:Map<string,Asset>,
   const d=object(x,p,[...BASE,...extra],kind==='text'?['lyricsAssetId','lyricAnimation']:kind==='scene'?['coverAssetId']:[])
   id(d.id,p+'.id');text(d.name,p+'.name',100,1);bool(d.visible,p+'.visible');bool(d.locked,p+'.locked')
   transformCheck(d.transform,p+'.transform',project);one(d.blendMode,p+'.blendMode',['normal','screen','multiply','add']);range(d.range,p+'.range',project.duration)
-  if(kind==='scene'){one(d.templateId,p+'.templateId',TEMPLATE_IDS);seed(d.seed,p+'.seed');if(own(d,'coverAssetId')&&(d.templateId!=='vinyl-memories'||assets.get(id(d.coverAssetId,p+'.coverAssetId'))?.kind!=='image'))die(p+'.coverAssetId','cover image binding requires vinyl scene and existing image asset')}
-  if(kind==='effect'){one(d.effectId,p+'.effectId',EFFECT_IDS);seed(d.seed,p+'.seed')}
+  if(kind==='scene'){const key=one(d.templateId,p+'.templateId',TEMPLATE_IDS);if(c.supportedTemplateIds&&!c.supportedTemplateIds.has(key))die(p+'.templateId','template not supported by this build');seed(d.seed,p+'.seed');if(own(d,'coverAssetId')&&(d.templateId!=='vinyl-memories'||assets.get(id(d.coverAssetId,p+'.coverAssetId'))?.kind!=='image'))die(p+'.coverAssetId','cover image binding requires vinyl scene and existing image asset')}
+  if(kind==='effect'){const key=one(d.effectId,p+'.effectId',EFFECT_IDS);if(c.supportedEffectIds&&!c.supportedEffectIds.has(key))die(p+'.effectId','effect not supported by this build');seed(d.seed,p+'.seed')}
   if(kind==='image'){if(assets.get(id(d.assetId,p+'.assetId'))?.kind!=='image')die(p+'.assetId','missing or non-image asset');one(d.fit,p+'.fit',['cover','contain','stretch'])}
   if(kind==='text'){
     text(d.text,p+'.text',LIMITS.textLength,0,true);one(d.fontFamily,p+'.fontFamily',['sans','serif','mono']);num(d.fontSize,p+'.fontSize',4,2048)
@@ -272,7 +275,7 @@ export function assertCommandValues(cmd:Command,project:Project,c:ValidationCont
     case 'setCanvas':size(cmd.canvas,p+'.canvas',true);break
     case 'setTemplate':{
       const l=lookup(cmd.layerId);if(l.kind!=='scene')return die(p+'.layerId','expected scene')
-      one(cmd.templateId,p+'.templateId',TEMPLATE_IDS);seed(cmd.seed,p+'.seed')
+      one(cmd.templateId,p+'.templateId',TEMPLATE_IDS);if(c.supportedTemplateIds&&!c.supportedTemplateIds.has(cmd.templateId))die(p+'.templateId','template not supported by this build');seed(cmd.seed,p+'.seed')
       paramsCheck(cmd.params,p+'.params',{...l,templateId:cmd.templateId},c);break
     }
     case 'setSceneCover':{

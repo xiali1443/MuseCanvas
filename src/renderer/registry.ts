@@ -89,9 +89,12 @@ export const PARAMETER_REGISTRY: ParameterRegistry = {
       "animatable": true
     }
   },
+  "luminous-reef": {},
+  "starry-reverie": {},
   "afterglow-highway": {},
   "bloom-within": {},
   "shattered-orbit": {},
+  "two-moons": {},
   "digital-echo": {},
   "vinyl-memories": {},
   "rain": {

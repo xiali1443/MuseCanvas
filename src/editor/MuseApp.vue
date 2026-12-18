@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {computed,nextTick,ref,watch} from 'vue'
+import {computed,nextTick,onBeforeUnmount,ref,watch} from 'vue'
 import '../theme/index.css'
 import './studio.css'
 import Brand from '../theme/Brand.vue'
@@ -7,20 +7,28 @@ import Icon from '../theme/Icon.vue'
 import LiveCanvas from '../components/LiveCanvas.vue'
 import AudioWave from '../components/AudioWave.vue'
 import SpectrumBars from '../components/SpectrumBars.vue'
+import StageOverlay from '../components/StageOverlay.vue'
+import TimelineEditor from '../components/TimelineEditor.vue'
+import LayerInspector from '../components/LayerInspector.vue'
+import {evaluateProjectAt,type ValidationContext} from '../contracts'
+import {sampleAt} from '../analysis'
+import {authoredTransform,type Point} from './editorCommands'
 import {CONCEPT_THUMBNAIL_LIST,CONCEPT_THUMBNAILS} from '../assets/art/catalog'
 import {IMPLEMENTED_EFFECT_IDS,IMPLEMENTED_TEMPLATE_IDS,PARAMETER_REGISTRY} from '../renderer/registry'
 import {DEMO_MUSIC_KEY} from '../audio'
 import type {EffectId, Layer, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
 import {ASPECTS,nameOf} from './projectModel'
 import {formatTime,useStudio} from './useStudio'
+const editorContext:ValidationContext={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
 const {
- page,motion,quality,rootError,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTitle,draftBusy,analysisRecommendations,
- activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
+ page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTitle,draftBusy,analysisRecommendations,
+ activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,addEffect,setVisible,removeLayer,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,
- studioClock,homeClock,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
-}=useStudio({registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY])})
+ undo,redo,selectLayer,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
+}=useStudio(editorContext)
+const projectFileInput=ref<HTMLInputElement|null>(null)
 const homeReady=ref(false),homeError=ref(''),exportDialog=ref<HTMLDialogElement|null>(null),exportTrigger=ref<HTMLButtonElement|null>(null)
 const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|null>(null)
 const photoDrop=ref(false),audioDrop=ref(false)
@@ -36,7 +44,6 @@ const currentPhoto=computed(()=>project.value?.layers.find(l=>l.kind==='image'))
 const sourceName=computed(()=>currentScene.value?.kind==='scene'?nameOf[currentScene.value.templateId]:'自定义图像')
 const selectedParamList=computed(()=>Object.entries(selectedDefs.value??{}))
 const pageGallery=ref<HTMLElement|null>(null),homeGuide=ref<HTMLElement|null>(null),mobilePane=ref<'tools'|'inspector'>('tools')
-const rulerTicks=computed(()=>{const duration=project.value?.duration??30;const count=duration>=10?7:duration>=1?5:3;return Array.from({length:count},(_,i)=>{const time=duration*i/(count-1);const label=duration>=10?formatTime(time).slice(0,5):duration<1?formatTime(time):Math.abs(time-Math.round(time))<.001?formatTime(time).slice(0,5):formatTime(time).slice(0,7);return {time,label}})})
 const exportPhaseNames:Record<string,string>={prepare:'准备画面',render:'渲染画面',encode:'编码',pack:'打包',complete:'完成'}
 const selectedTypeName=computed(()=>selectedLayer.value?.kind==='scene'?'旗舰场景':selectedLayer.value?.kind==='effect'?'动态特效':selectedLayer.value?.kind==='image'?'图片素材':selectedLayer.value?.kind==='text'?'文字':'')
 function kindIcon(l:Layer){return l.kind==='scene'?'image' as const:l.kind==='effect'?'spark' as const:l.kind==='image'?'image' as const:'type' as const}
@@ -55,7 +62,7 @@ function onParamInput(e:Event,layer:Layer,key:string,d:ParamDescriptor,preview:b
  if(preview)previewParam(layer.id,key,val)
  else commitParam(layer.id,key,val)
 }
-function currentParam(key:string,d:ParamDescriptor):ParamValue{return selectedLayer.value?.params[key]??d.default}
+function currentParam(key:string,d:ParamDescriptor):ParamValue{return selectedLayer.value?valueAt({layerId:selectedLayer.value.id,area:'param',key})??d.default:d.default}
 function paramText(k:string,d:ParamDescriptor){const v=currentParam(k,d);if(typeof v==='number'){return Number(v.toFixed(2)).toString()}return String(v)}
 function clickNav(section:'home'|'gallery'|'guide'){if(section==='home'){window.scrollTo({top:0,behavior:'auto'});return}const el=section==='gallery'?pageGallery.value:homeGuide.value;el?.scrollIntoView({behavior:'auto'})}
 function imageUrl(id:string){return CONCEPT_THUMBNAILS[id as keyof typeof CONCEPT_THUMBNAILS]?.url??''}
@@ -63,6 +70,37 @@ function chooseAspect(e:Event){setAspect(Number((e.target as HTMLSelectElement).
 function updateQuality(e:Event){quality.value=(e.target as HTMLSelectElement).value as RenderQuality}
 function openEffects(){panel.value='effects';mobilePane.value='tools'}
 function addEffectAndInspect(which:'rain'|'fireflies'|'dynamic-light'){addEffect(which);mobilePane.value='inspector'}
+const leftCollapsed=ref(false),rightCollapsed=ref(false),leftSize=ref<number|null>(null),rightSize=ref<number|null>(null),timelineSize=ref<number|null>(null)
+const artPreview=ref(false)
+const workspaceStyle=computed(()=>({...leftSize.value&&{'--mc-left-width':leftSize.value+'px'},...rightSize.value&&{'--mc-inspector-width':rightSize.value+'px'},...timelineSize.value&&{'--mc-timeline-height':timelineSize.value+'px'}}))
+let splitDrag:{kind:'left'|'right'|'timeline';start:number;size:number;id:number;el:HTMLElement}|null=null
+function splitValue(kind:'left'|'right'|'timeline',value:number){if(kind==='left')leftSize.value=Math.max(160,Math.min(310,value));else if(kind==='right')rightSize.value=Math.max(230,Math.min(385,value));else timelineSize.value=Math.max(156,Math.min(Math.min(340,window.innerHeight*.48),value))}
+function splitCurrent(kind:'left'|'right'|'timeline'){const selector=kind==='left'?'.library-panel':kind==='right'?'.inspector-panel':'.timeline-panel',box=document.querySelector(selector)?.getBoundingClientRect();return kind==='timeline'?(box?.height??220):(box?.width??260)}
+function splitStart(e:PointerEvent,kind:'left'|'right'|'timeline'){if(e.button!==0)return;const el=e.currentTarget as HTMLElement;el.setPointerCapture(e.pointerId);splitDrag={kind,start:kind==='timeline'?e.clientY:e.clientX,size:splitCurrent(kind),id:e.pointerId,el};e.preventDefault()}
+function splitMove(e:PointerEvent){const g=splitDrag;if(!g||g.id!==e.pointerId)return;const d=(g.kind==='timeline'?e.clientY:e.clientX)-g.start;splitValue(g.kind,g.size+(g.kind==='left'?d:-d))}
+function splitFinish(cancel=false){const g=splitDrag;if(!g)return;splitDrag=null;if(cancel)splitValue(g.kind,g.size);if(g.el.hasPointerCapture(g.id))g.el.releasePointerCapture(g.id)}
+function splitKey(e:KeyboardEvent,kind:'left'|'right'|'timeline'){const d=(e.key==='ArrowLeft'||e.key==='ArrowUp')?-12:(e.key==='ArrowRight'||e.key==='ArrowDown')?12:0;if(d){e.preventDefault();splitValue(kind,splitCurrent(kind)+(kind==='left'?d:-d))}}
+onBeforeUnmount(()=>splitFinish())
+const stageMode=ref<'select'|'pan'>('select'),stageSnap=ref(true),stageZoom=ref(1),stagePan=ref<Point>({x:0,y:0})
+const stageView=computed(()=>({x:stagePan.value.x,y:stagePan.value.y,zoom:stageZoom.value}))
+const evaluatedFrame=computed(()=>projectVersion.value?evaluateProjectAt(projectVersion.value,uiTime.value,sampleAt(activeAnalysis.value,uiTime.value),PARAMETER_REGISTRY,motion.value):null)
+const selectedTransform=computed(()=>projectVersion.value&&selectedLayer.value?authoredTransform(projectVersion.value,selectedLayer.value,uiTime.value,editorContext):null)
+const canAlign=computed(()=>!!project.value?.layers.some(l=>selectedIds.value.includes(l.id)&&!l.locked&&l.visible&&uiTime.value>=l.range.start&&(uiTime.value<l.range.end||(uiTime.value===project.value?.duration&&l.range.end===project.value.duration))))
+const imageInput=ref<HTMLInputElement|null>(null),dragLayer=ref(''),dropLayer=ref('')
+function setZoom(value:number){stageZoom.value=Math.max(.5,Math.min(3,value));if(stageZoom.value===1)stagePan.value={x:0,y:0}}
+function resetView(){stageZoom.value=1;stagePan.value={x:0,y:0};stageMode.value='select';artPreview.value=false}
+function panView(point:Point){stagePan.value={x:Math.max(-1200,Math.min(1200,point.x)),y:Math.max(-900,Math.min(900,point.y))}}
+function openProjectFile(e:Event){const input=e.target as HTMLInputElement,f=input.files?.[0];if(f)void importPortable(f);input.value=''}
+const localSaveLabel=computed(()=>storageState.value==='saving'?'正在本地保存':storageState.value==='error'?'保存异常':dirty.value?'未保存修改':savedRevision.value!==null?'已保存 · r'+savedRevision.value:'本地工程')
+function savedDate(ms:number){return new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(ms)}
+function newImageFile(e:Event){const input=e.target as HTMLInputElement,f=input.files?.[0];if(f)void addImage(f);input.value=''}
+function addTextAndInspect(){addText();mobilePane.value='inspector'}
+function layerClick(l:Layer,e:MouseEvent){selectLayer(l.id,e.shiftKey||e.ctrlKey||e.metaKey)}
+function startLayerDrag(l:Layer,e:DragEvent){if(l.kind==='scene'||l.locked){e.preventDefault();return}dragLayer.value=l.id;if(e.dataTransfer){e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',l.id)}}
+function endLayerDrag(){dragLayer.value='';dropLayer.value=''}
+function onLayerDrop(l:Layer,e:DragEvent){e.preventDefault();const p=project.value,id=dragLayer.value;endLayerDrag();if(!p||!id||id===l.id)return;reorderLayer(id,p.layers.findIndex(a=>a.id===l.id))}
+function layerDragOver(l:Layer,e:DragEvent){if(dragLayer.value&&dragLayer.value!==l.id){e.preventDefault();dropLayer.value=l.id;if(e.dataTransfer)e.dataTransfer.dropEffect='move'}}
+watch(()=>project.value?.id,resetView)
 function downloadFormatLabel(f:string){return f==='png'?'高清 PNG':f==='jpg'?'高清 JPG':'动态 GIF'}
 watch(page,async value=>{
  await nextTick()
@@ -78,11 +116,12 @@ watch(exportOpen,async open=>{
 function ensureCancel(e:Event){e.preventDefault();closeExport()}
 </script>
 <template>
+ <input ref="projectFileInput" type="file" accept=".muse,.musecanvas,application/octet-stream" class="hidden-file" data-testid="project-file-input" aria-label="导入本地工程" @change="openProjectFile"/>
  <div v-if="page==='home'" class="mc-home" data-testid="home">
   <header class="home-header">
    <a class="brand-link" href="#" @click.prevent="clickNav('home')" aria-label="MuseCanvas 首页"><Brand/></a>
    <nav class="home-nav" aria-label="首页导航"><button class="home-nav-active" @click="clickNav('home')">工作室</button><button @click="clickNav('gallery')">模板</button><button @click="clickNav('guide')">创作指南</button></nav>
-   <div class="home-top-right"><span class="home-local-pill"><Icon name="lock" size="13"/> 本地创作</span><button class="mc-button mc-button--primary" @click="startCreate(false)" data-testid="new-project"><Icon name="plus"/> 新建作品</button></div>
+   <div class="home-top-right"><button class="mc-button" :disabled="storageBusy" @click="projectFileInput?.click()" data-testid="open-project-file"><Icon name="folder" size="16"/> 打开工程</button><span class="home-local-pill"><Icon name="lock" size="13"/> 本地创作</span><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="new-project"><Icon name="plus"/> 新建作品</button></div>
   </header>
   <main>
    <section class="home-hero">
@@ -93,7 +132,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <p class="hero-kicker"><i/> A NEW MEDIUM FOR SOUND</p>
      <h1 class="mc-display">让声音，<br/>有自己的形状。</h1>
      <p class="hero-text">让图像与旋律共同流动。<br/>给一首歌，做一件属于自己的动态视觉作品。</p>
-     <div class="hero-actions"><button class="mc-button mc-button--primary" @click="startCreate(false)" data-testid="start-creation"><Icon name="plus" size="20"/> 开始创作</button><button class="mc-button" @click="startCreate(true)" data-testid="start-example"><Icon name="play" size="17"/> 体验示例</button></div>
+     <div class="hero-actions"><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="start-creation"><Icon name="plus" size="20"/> 开始创作</button><button class="mc-button" @click="startCreate(true)" :disabled="storageBusy" data-testid="start-example"><Icon name="play" size="17"/> 体验示例</button></div>
      <div class="hero-note"><Icon name="lock" size="14"/> 音乐与图像仅在此设备处理</div>
     </div>
     <div class="featured-credit">
@@ -103,13 +142,25 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     </div>
    </section>
    <section ref="pageGallery" class="home-gallery">
-    <div class="home-section-heading"><div><h2>挑一束光，开始作曲</h2><p class="mc-soft">/ 六个视觉方向 · 从真实可运行场景开始</p></div><span class="mc-overline">ARTWORK 01 — 06</span></div>
+    <div class="home-section-heading"><div><h2>挑一束光，开始作曲</h2><p class="mc-soft">/ 视觉方向 · 从真实可运行场景开始</p></div><span class="mc-overline">ARTWORK / GALLERY</span></div>
     <div class="concept-grid">
      <article v-for="(item,i) in CONCEPT_THUMBNAIL_LIST" :key="item.id" class="concept-item">
       <div class="concept-image"><img :src="item.url" :alt="item.alt"/><span class="concept-nr">{{String(i+1).padStart(2,'0')}}</span><span class="concept-badge">{{availableTemplates.includes(item.id)?'静态概念 · 待调整':'静态概念 · 开发中'}}</span></div>
       <div class="concept-meta"><div><h3>{{item.title}}</h3><p>{{item.subtitle}}</p></div><button v-if="availableTemplates.includes(item.id)" class="mc-button mc-button--quiet mc-button--icon" :aria-label="'体验 '+item.title+' 技术预览'" :data-testid="'template-'+item.id" @click="startCreate(true)"><Icon name="arrow"/></button></div>
      </article>
     </div>
+   </section>
+   <section class="recent-works home-gallery" data-testid="recent-projects">
+    <div class="home-section-heading"><div><h2>最近作品</h2><p class="mc-soft">/ 仅保存在当前浏览器 · 不上传服务器</p></div><button class="mc-button mc-button--quiet" :disabled="storageBusy" @click="refreshRecent"><Icon name="refresh" size="15"/> 刷新</button></div>
+    <div v-if="storageBusy" class="local-load-status" role="status" data-testid="open-progress"><span>{{storageProgress||'读取工程'}}</span><button class="mc-button" @click="cancelOpen">取消</button></div>
+    <p v-if="storageError||rootError" class="mc-error-text" role="alert">{{storageError||rootError}}</p>
+    <label v-if="dirty&&storageError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改并打开其他作品（建议先导出工程）</label>
+    <div v-if="recentProjects.length" class="recent-grid">
+     <article v-for="r in recentProjects" :key="r.id" class="recent-card" :data-testid="'recent-'+r.id">
+      <div class="recent-symbol"><Icon name="file" size="23"/></div><div class="recent-meta"><h3>{{r.title}}</h3><p>{{r.width}}×{{r.height}} · {{formatTime(r.duration)}} · r{{r.revision}}</p><small>{{savedDate(r.savedAt)}} · {{r.assetCount}} 个素材</small></div><div class="recent-actions"><button class="mc-button mc-button--primary mc-button--compact" :disabled="storageBusy" @click="openStored(r.id)" :data-testid="'open-'+r.id">打开</button><button v-if="r.previousRevision!==null" class="mc-button mc-button--quiet mc-button--compact" :disabled="storageBusy" @click="openStored(r.id,true)" :data-testid="'recover-'+r.id">恢复副本</button></div>
+     </article>
+    </div>
+    <div v-else class="recent-empty"><Icon name="folder" size="22"/><span>完成第一次本地保存后，作品将显示在这里。也可从工程文件恢复。</span></div>
    </section>
    <section ref="homeGuide" class="home-guide">
     <div v-if="project" class="continue-draft"><Icon name="clock"/><span>当前会话：<strong>{{project.title}}</strong></span><button class="mc-button mc-button--quiet" @click="resumeEditor">继续编辑 <Icon name="arrow"/></button></div><span v-else class="continue-draft"><Icon name="lock"/> 免登录 · 无须云端渲染</span>
@@ -159,37 +210,44 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <div class="summary-title"><h3>{{photo?'从我的图片创作':'深海来信 · 巨鲸'}}</h3><p>{{photo?'保留图片，独立叠加动态特效。':'使用实时渲染的深海场景技术预览，美术方向尚待确认。'}}</p></div>
      <label class="form-field">作品名称<input v-model="draftTitle" class="mc-input" maxlength="160" data-testid="project-title" required/></label>
      <label class="form-field">画布比例<select v-model="initAspect" class="mc-select" data-testid="create-aspect"><option v-for="item in ASPECTS" :key="item.label" :value="item">{{item.label}} · {{item.width}}×{{item.height}}</option></select></label>
-     <div class="summary-note"><Icon name="lock"/><span>当前版本为本地编辑会话。开始新作品将替换当前会话；未导出的作品不会被云端保存。</span></div>
-     <p v-if="rootError" class="mc-error-text" role="alert">{{rootError}}</p>
-     <button class="mc-button mc-button--primary enter-editor" type="submit" :disabled="draftBusy" data-testid="enter-editor">{{draftBusy?'等待素材处理':'进入编辑器'}} <Icon name="arrow"/></button>
+     <div class="summary-note"><Icon name="lock"/><span>作品与素材仅保存在当前浏览器。自动保存不能替代工程备份，清理浏览器数据会移除本地作品。</span></div>
+     <p v-if="rootError||storageError" class="mc-error-text" role="alert">{{rootError||storageError}}</p>
+     <label v-if="dirty&&storageError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改（建议返回导出工程）</label>
+     <button class="mc-button mc-button--primary enter-editor" type="submit" :disabled="draftBusy||storageBusy" data-testid="enter-editor">{{storageBusy?storageProgress:draftBusy?'等待素材处理':'进入编辑器'}} <Icon name="arrow"/></button>
     </aside>
    </form>
   </main>
  </div>
- <div v-else-if="page==='editor'&&project&&projectVersion" class="mc-studio" :data-mobile-pane="mobilePane" data-testid="editor">
+ <div v-else-if="page==='editor'&&project&&projectVersion" class="mc-studio" :class="{'collapse-left':leftCollapsed,'collapse-right':rightCollapsed}" :style="workspaceStyle" :data-mobile-pane="mobilePane" data-testid="editor">
   <header class="studio-topbar">
-   <div class="studio-title"><button class="plain-button brand-link" @click="goHome" aria-label="返回首页"><Brand compact/></button><i class="divider"/><input ref="titleInput" :value="project.title" aria-label="作品名称" class="project-title-input" @change="setTitle(($event.target as HTMLInputElement).value)" maxlength="160"/><span class="session-label"><Icon name="lock" size="13"/> 本地会话</span></div>
+   <div class="studio-title"><button class="plain-button brand-link" @click="goHome" aria-label="返回首页"><Brand compact/></button><i class="divider"/><input ref="titleInput" :value="project.title" aria-label="作品名称" class="project-title-input" @change="setTitle(($event.target as HTMLInputElement).value)" maxlength="160"/><span class="session-label local-save-label" :class="{saving:storageState==='saving',bad:storageState==='error'}" role="status" data-testid="save-status"><Icon :name="storageState==='saved'&&!dirty?'check':storageState==='error'?'alert':'lock'" size="13"/> {{localSaveLabel}}</span></div>
    <div class="studio-top-actions">
+    <div class="toolbar-group local-project-tools"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="storageState==='saving'||storageBusy" @click="saveCurrent('manual')" aria-label="保存工程" title="保存到本地浏览器" data-testid="save-project"><Icon name="file" size="17"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="portableBusy||storageBusy" @click="downloadProject" aria-label="下载工程文件" title="下载可再次编辑的工程文件" data-testid="download-project"><Icon :name="portableBusy?'clock':'download'" size="17"/></button></div>
     <div class="toolbar-group"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasUndo" @click="undo" aria-label="撤销" title="撤销 Ctrl+Z" data-testid="undo"><Icon name="undo"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasRedo" @click="redo" aria-label="重做" title="重做 Ctrl+Shift+Z" data-testid="redo"><Icon name="redo"/></button></div>
     <select :value="aspectIndex" aria-label="画布比例" class="mc-select ratio-select" @change="chooseAspect" data-testid="canvas-ratio"><option v-for="(a,i) in ASPECTS" :value="i" :key="a.label">{{a.label}}</option></select>
     <span class="toolbar-dim mc-mono">{{project.canvas.width}} × {{project.canvas.height}}</span>
     <button class="mc-button mc-button--primary" ref="exportTrigger" :disabled="!previewReady" @click="openExport" data-testid="export-open"><Icon name="export" size="17"/> 导出</button>
    </div>
   </header>
-  <div class="studio-modebar"><span class="mc-overline">STUDIO / 01</span><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><i/> {{sourceName}} <b>/</b> {{currentScene?'美术技术预览':'实时图形工作室'}}</span></div>
+  <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?'美术技术预览':'实时图形工作室'}}</span></div>
   <main class="studio-workspace">
    <nav class="mobile-editor-tabs" aria-label="移动编辑面板"><button :aria-pressed="mobilePane==='tools'" @click="mobilePane='tools'"><Icon name="layers" size="17"/> 图层与特效</button><button :aria-pressed="mobilePane==='inspector'" @click="mobilePane='inspector'"><Icon name="sliders" size="17"/> 参数调整</button></nav>
    <aside class="library-panel" id="library-panel">
     <div class="panel-title"><h2>画廊</h2><span class="mc-overline">LIBRARY</span></div>
     <div class="pane-tabs" role="group" aria-label="素材面板选择"><button :class="{active:panel==='layers'}" :aria-pressed="panel==='layers'" @click="panel='layers'"><Icon name="layers" size="15"/> 图层</button><button :class="{active:panel==='effects'}" :aria-pressed="panel==='effects'" @click="panel='effects'"><Icon name="spark" size="15"/> 特效</button><button :class="{active:panel==='assets'}" :aria-pressed="panel==='assets'" @click="panel='assets'"><Icon name="folder" size="15"/> 素材</button></div>
+    <input ref="imageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden-file" aria-label="添加本地图片" data-testid="add-image-file" @change="newImageFile"/>
     <div class="library-scroll mc-scroll">
      <template v-if="panel==='layers'">
-      <div v-if="currentScene" class="scene-tile"><img :src="imageUrl('deep-sea')" :alt="CONCEPT_THUMBNAILS['deep-sea'].alt"/><span>静态概念参考 · 待调整</span></div>
+      <div v-if="currentScene" class="scene-tile pro-scene-tile"><img :src="imageUrl('deep-sea')" :alt="CONCEPT_THUMBNAILS['deep-sea'].alt"/><span>静态概念参考 · 待调整</span></div>
       <p class="lib-caption">已添加 {{project.layers.length}} 层 · 上方优先显示</p>
-      <div class="studio-layer-row" v-for="layer in [...project.layers].reverse()" :key="layer.id" :class="{selected:selectedId===layer.id,hiddenLayer:!layer.visible}">
-       <button class="layer-select" :aria-pressed="selectedId===layer.id" :aria-label="'选择图层 '+layer.name" @click="selectLayer(layer.id)" :data-testid="'layer-'+layer.id"><Icon :name="kindIcon(layer)" size="17"/><span>{{layer.name}}</span></button>
+      <div class="studio-layer-row" v-for="layer in [...project.layers].reverse()" :key="layer.id" :class="{selected:selectedIds.includes(layer.id),hiddenLayer:!layer.visible,dropTarget:dropLayer===layer.id}" :draggable="layer.kind!=='scene'&&!layer.locked" @dragstart="startLayerDrag(layer,$event)" @dragend="endLayerDrag" @dragover="layerDragOver(layer,$event)" @drop="onLayerDrop(layer,$event)" :data-layer-id="layer.id">
+       <button class="layer-select" :aria-pressed="selectedIds.includes(layer.id)" :aria-label="'选择图层 '+layer.name" @click="layerClick(layer,$event)" :data-testid="'layer-'+layer.id"><Icon :name="kindIcon(layer)" size="17"/><span>{{layer.name}}</span></button>
        <button class="plain-icon" :aria-label="(layer.visible?'隐藏 ':'显示 ')+layer.name" :title="layer.visible?'隐藏':'显示'" @click="setVisible(layer)" :data-testid="'visibility-'+layer.id"><Icon :name="layer.visible?'eye':'eyeoff'" size="15"/></button>
+       <button class="plain-icon" :aria-label="(layer.locked?'解锁 ':'锁定 ')+layer.name" :title="layer.locked?'解锁':'锁定'" @click="toggleLock(layer)" :data-testid="'lock-'+layer.id"><Icon :name="layer.locked?'lock':'unlock'" size="14"/></button>
       </div>
+      <div v-if="selectedLayer" class="layer-actions" aria-label="图层操作"><button class="mc-button mc-button--compact" title="上移一层" aria-label="上移一层" :disabled="selectedLayer.kind==='scene'||selectedLayer.locked||project.layers.at(-1)?.id===selectedId" @click="reorderBy(selectedLayer,1)" data-testid="layer-up">↑</button><button class="mc-button mc-button--compact" title="下移一层" aria-label="下移一层" :disabled="selectedLayer.kind==='scene'||selectedLayer.locked||project.layers.findIndex(l=>l.id===selectedId)<=(project.layers[0]?.kind==='scene'?1:0)" @click="reorderBy(selectedLayer,-1)" data-testid="layer-down">↓</button><button class="mc-button mc-button--compact" :disabled="selectedLayer.kind==='scene'||selectedLayer.locked" @click="duplicateLayer(selectedLayer)" data-testid="duplicate-layer">复制</button><button class="mc-button mc-button--compact" :disabled="!project.layers.some(l=>selectedIds.includes(l.id)&&l.kind!=='scene'&&!l.locked)" @click="removeSelected" data-testid="delete-selection">删除</button></div>
+      <div class="layer-add-row"><button class="mc-button" data-testid="add-image" :disabled="addingImage" @click="imageInput?.click()"><Icon name="image" size="15"/> {{addingImage?'导入中':'图片'}}</button><button class="mc-button" data-testid="add-text" @click="addTextAndInspect"><Icon name="type" size="16"/> 文字</button></div>
+      <p class="lib-caption">{{selectedIds.length>1?'已选 '+selectedIds.length+' 层':'Shift 多选 · 拖动调整顺序'}}</p>
       <button class="mc-button add-effects-link" @click="openEffects" data-testid="effects-tab"><Icon name="plus"/> 添加特效</button>
      </template>
      <template v-else-if="panel==='effects'">
@@ -197,19 +255,21 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       <button class="effect-card" v-for="e in availableEffects" :key="e" :data-testid="'add-'+e" :aria-label="'添加'+effectInfo[e]!.title" @click="addEffectAndInspect(e)"><span class="effect-symbol"><Icon :name="effectInfo[e]!.symbol" size="21"/></span><span><strong>{{effectInfo[e]!.title}}</strong><small>{{effectInfo[e]!.desc}}</small></span><Icon name="plus" size="16"/></button>
      </template>
      <template v-else>
-      <div class="asset-row" v-for="a in project.assets" :key="a.id"><Icon :name="a.kind==='audio'?'music':'image'" size="16"/><span><strong>{{a.name}}</strong><small>{{a.source==='builtin'?'原创示例':'本地素材'}} · {{Math.max(.01,a.byteLength/(1024*1024)).toFixed(2)}} MB</small></span></div>
+      <div class="asset-row" v-for="a in project.assets" :key="a.id"><Icon :name="a.kind==='audio'?'music':'image'" size="16"/><span><strong>{{a.name}}</strong><small>{{a.source==='builtin'?'原创示例':'本地素材'}} · {{Math.max(.01,a.byteLength/(1024*1024)).toFixed(2)}} MB</small></span><button v-if="a.kind==='image'" class="plain-icon" :aria-label="'添加素材 '+a.name" @click="addAssetLayer(a)"><Icon name="plus" size="15"/></button></div>
       <p v-if="!project.assets.length" class="lib-caption">没有导入素材。画面依赖程序化场景与特效。</p>
-      <button class="mc-button add-effects-link" @click="startCreate(false)"><Icon name="plus"/> 从新素材创作</button>
+      <button class="mc-button add-effects-link" @click="imageInput?.click()" :disabled="addingImage"><Icon name="plus"/> 导入图片素材</button>
      </template>
     </div>
-    <div class="library-footer"><span class="mc-overline">LOCAL SESSION</span><button class="mc-button mc-button--quiet" @click="goHome"><Icon name="home" size="15"/> 首页画廊</button></div>
+    <div class="library-footer"><span class="mc-overline">LOCAL PROJECT</span><button class="mc-button mc-button--quiet" @click="goHome"><Icon name="home" size="15"/> 首页画廊</button></div>
    </aside>
    <section class="stage-panel" :class="{portrait:project.canvas.height>project.canvas.width}" aria-label="编辑器实时画布">
-    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?'技术预览':'实时画面'):'准备图形'}}</span></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="motion=($event.target as HTMLInputElement).checked?'reduced':'normal'" data-testid="reduce-motion"/> 减少动态</label></div></div>
+    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?'技术预览':'实时画面'):'准备图形'}}</span></div><div class="stage-edit-tools" role="group" aria-label="画布工具"><button class="plain-icon" :aria-pressed="stageMode==='select'" title="选择和变换" aria-label="选择和变换" @click="stageMode='select'" data-testid="tool-select"><Icon name="move" size="17"/></button><button class="plain-icon" :aria-pressed="stageMode==='pan'" title="平移画布" aria-label="平移画布" @click="stageMode='pan'" data-testid="tool-pan"><Icon name="hand" size="17"/></button><button class="plain-icon" :aria-pressed="stageSnap" title="吸附对齐" aria-label="吸附对齐" @click="stageSnap=!stageSnap" data-testid="snap-toggle"><Icon name="target" size="17"/></button><button class="plain-icon" :aria-pressed="artPreview" title="纯净预览（隐藏画布编辑框）" aria-label="纯净画面预览" @click="artPreview=!artPreview" data-testid="art-preview"><Icon name="expand" size="16"/></button></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="motion=($event.target as HTMLInputElement).checked?'reduced':'normal'" data-testid="reduce-motion"/> 减少动态</label></div></div>
     <div class="stage-preview-wrapper">
-      <LiveCanvas :project="projectVersion" :asset-resolver="assetResolver" :analysis="activeAnalysis" :clock="studioClock" :quality="quality" :motion="motion" label="作品实时画布" @ready="reportPreviewReady" @error="reportPreviewError"/>
+      <LiveCanvas :project="projectVersion" :view-transform="stageView" :asset-resolver="assetResolver" :analysis="activeAnalysis" :clock="studioClock" :quality="quality" :motion="motion" label="作品实时画布" @ready="reportPreviewReady" @error="reportPreviewError">
+       <StageOverlay v-if="evaluatedFrame&&(!artPreview||stageMode==='pan')" :project="projectVersion" :committed-revision="project.revision" :frame="evaluatedFrame" :selected-ids="selectedIds" :mode="stageMode" :snap="stageSnap" :playing="playing" :ready="previewReady" :pan="stagePan" :zoom="stageZoom" @select="selectLayer" @pause="pause" @transform="setTransforms" @cancel="cancelPreview" @pan="panView" @nudge="nudgeSelected"/>
+      </LiveCanvas>
     </div>
-    <div class="stage-caption"><span><Icon name="grid" size="14"/> {{project.canvas.width}} × {{project.canvas.height}}</span><span>{{activeAnalysis?'音乐响应已启用':activeAudio?'未分析 · 环境动画':'环境动画'}}</span></div>
+    <div class="stage-caption"><span><Icon name="grid" size="14"/> {{project.canvas.width}} × {{project.canvas.height}}</span><div class="stage-zoom-controls"><button class="plain-icon" aria-label="缩小画布" :disabled="stageZoom<=.5" @click="setZoom(stageZoom-.25)" data-testid="zoom-out"><Icon name="minus" size="14"/></button><button class="view-percent" @click="resetView" title="适配窗口并重置平移" aria-label="重置画布视图" data-testid="zoom-reset">{{Math.round(stageZoom*100)}}%</button><button class="plain-icon" aria-label="放大画布" :disabled="stageZoom>=3" @click="setZoom(stageZoom+.25)" data-testid="zoom-in"><Icon name="plus" size="14"/></button></div><span class="stage-analysis-label">{{activeAnalysis?'音乐响应已启用':activeAudio?'未分析 · 环境动画':'环境动画'}}</span></div>
     <div class="transport">
       <button class="mc-button mc-button--quiet mc-button--icon" aria-label="返回起点" @click="seek(0)" title="返回起点"><Icon name="skip" class="reverse-icon" size="18"/></button>
       <button class="transport-play" :aria-label="playing?'暂停':'播放'" @click="togglePlay" data-testid="play-pause"><Icon :name="playing?'pause':'play'" size="20"/></button>
@@ -218,24 +278,25 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       <div class="volume-control"><button class="plain-icon" :disabled="!activeAudio" :aria-label="muted?'取消静音':'静音'" @click="toggleMuted"><Icon :name="muted?'mute':'volume'" size="18"/></button><input :disabled="!activeAudio" type="range" min="0" max="1" step=".01" :value="volume" class="mc-range volume-range" aria-label="音量" @input="setVolume(Number(($event.target as HTMLInputElement).value))"/></div>
     </div>
     <p v-if="stageError" class="stage-error" role="alert">{{stageError}} <button class="plain-button" @click="dismissStageError">关闭</button></p>
+    <div v-else-if="storageError" class="stage-error storage-error" role="alert" data-testid="storage-error"><span>{{storageError}}</span><button v-if="storageConflict" class="mc-button mc-button--compact" @click="saveAsCopy" data-testid="save-as-copy">保存副本</button><button v-else class="plain-button" :disabled="storageState==='saving'" @click="saveCurrent('manual')">重试保存</button><button class="plain-button" @click="storageError=''">关闭</button></div>
    </section>
    <aside class="inspector-panel" id="inspector-panel">
     <div class="panel-title"><h2>场景 · Inspector</h2><Icon name="sliders" size="16"/></div>
     <div class="ins-selected" v-if="selectedLayer"><div class="ins-thumb"><img v-if="selectedLayer.kind==='scene'" :src="imageUrl('deep-sea')" alt="静态概念缩略图"/><Icon v-else :name="kindIcon(selectedLayer)" size="22"/></div><div><strong>{{selectedLayer.name}}</strong><small>{{selectedTypeName}}</small></div><button class="plain-icon" @click="setVisible(selectedLayer)" :aria-label="selectedLayer.visible?'隐藏所选层':'显示所选层'"><Icon :name="selectedLayer.visible?'eye':'eyeoff'" size="17"/></button></div>
     <div class="inspector-scroll mc-scroll" v-if="selectedLayer">
       <div v-if="selectedLayer.kind==='image'" class="inspector-section">
-       <h3>图像属性</h3><label class="form-field">图像适配<select :value="selectedLayer.fit" class="mc-select" aria-label="图像适配" @change="setImageFit(selectedLayer,($event.target as HTMLSelectElement).value as 'cover'|'contain'|'stretch')"><option value="contain">完整包含</option><option value="cover">填满画布</option><option value="stretch">拉伸</option></select></label>
-       <label class="param-row"><span class="param-label">透明度 <code>{{Math.round(selectedLayer.transform.opacity*100)}}%</code></span><input type="range" min="0" max="1" step=".05" class="mc-range" :value="selectedLayer.transform.opacity" aria-label="图片透明度" @change="setOpacity(selectedLayer,Number(($event.target as HTMLInputElement).value))"/></label>
+       <h3>图像属性</h3><label class="form-field">图像适配<select :value="selectedLayer.fit" class="mc-select" aria-label="图像适配" :disabled="selectedLayer.locked" @change="setImageFit(selectedLayer,($event.target as HTMLSelectElement).value as 'cover'|'contain'|'stretch')"><option value="contain">完整包含</option><option value="cover">填满画布</option><option value="stretch">拉伸</option></select></label>
       </div>
       <div v-if="selectedParamList.length" class="inspector-section">
-       <div class="ins-group-title"><h3>{{selectedLayer.kind==='scene'?'场景动态':'效果控制'}}</h3><button class="mc-button mc-button--quiet mc-button--compact" @click="resetParams(selectedLayer)" aria-label="恢复默认参数"><Icon name="refresh" size="13"/> 重置</button></div>
+       <div class="ins-group-title"><h3>{{selectedLayer.kind==='scene'?'场景动态':'效果控制'}}</h3><button class="mc-button mc-button--quiet mc-button--compact" @click="resetParams(selectedLayer)" :disabled="selectedLayer.locked" aria-label="恢复默认参数"><Icon name="refresh" size="13"/> 重置</button></div>
        <template v-for="[key,d] in selectedParamList" :key="selectedLayer.id+'-'+key">
-        <label class="param-row" v-if="d.kind==='number'"><span class="param-label">{{d.label}} <code>{{paramText(key,d)}}</code></span><input class="mc-range" type="range" :aria-label="d.label" :data-testid="'param-'+key" :min="d.min" :max="d.max" :step="d.step" :value="currentParam(key,d)" :disabled="key==='audioResponse'&&!activeAnalysis" @input="onParamInput($event,selectedLayer!,key,d,true)" @change="onParamInput($event,selectedLayer!,key,d,false)" @pointercancel="cancelPreview"/></label>
-        <label class="param-row color-param" v-else-if="d.kind==='color'"><span>{{d.label}}</span><span><code>{{paramText(key,d)}}</code><input :aria-label="d.label" type="color" :data-testid="'param-'+key" :value="String(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></span></label>
-        <label class="param-row check-param" v-else-if="d.kind==='boolean'"><span>{{d.label}}</span><input :aria-label="d.label" type="checkbox" :checked="Boolean(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></label>
-        <label class="param-row check-param" v-else><span>{{d.label}}</span><select class="mc-select" :value="currentParam(key,d)" :aria-label="d.label" @change="onParamInput($event,selectedLayer!,key,d,false)"><option v-for="option in d.options" :key="option" :value="option">{{option}}</option></select></label>
+        <label class="param-row" v-if="d.kind==='number'"><span class="param-label">{{d.label}} <code>{{paramText(key,d)}}</code></span><input class="mc-range" type="range" :aria-label="d.label" :data-testid="'param-'+key" :min="d.min" :max="d.max" :step="d.step" :value="currentParam(key,d)" :disabled="selectedLayer.locked||(key==='audioResponse'&&!activeAnalysis)" @input="onParamInput($event,selectedLayer!,key,d,true)" @change="onParamInput($event,selectedLayer!,key,d,false)" @pointercancel="cancelPreview"/></label>
+        <label class="param-row color-param" v-else-if="d.kind==='color'"><span>{{d.label}}</span><span><code>{{paramText(key,d)}}</code><input :aria-label="d.label" type="color" :disabled="selectedLayer.locked" :data-testid="'param-'+key" :value="String(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></span></label>
+        <label class="param-row check-param" v-else-if="d.kind==='boolean'"><span>{{d.label}}</span><input :aria-label="d.label" type="checkbox" :disabled="selectedLayer.locked" :checked="Boolean(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></label>
+        <label class="param-row check-param" v-else><span>{{d.label}}</span><select class="mc-select" :value="currentParam(key,d)" :disabled="selectedLayer.locked" :aria-label="d.label" @change="onParamInput($event,selectedLayer!,key,d,false)"><option v-for="option in d.options" :key="option" :value="option">{{option}}</option></select></label>
        </template>
       </div>
+      <LayerInspector v-if="selectedTransform" :key="selectedLayer.id" :layer="selectedLayer" :project="projectVersion" :transform="selectedTransform" :multiple="selectedIds.length>1" :can-align="canAlign" :value-at="valueAt" @rename="renameLayer(selectedLayer!, $event)" @transform="(key,value,temporary)=>setTransformValue(selectedLayer!,key,value,temporary)" @range="setRange(selectedLayer!,$event)" @align="alignSelected" @text="selectedLayer?.kind==='text'&&setText(selectedLayer,$event)" @property="setProperty" @add-key="addKeyframe" @cancel="cancelPreview"/>
       <div class="inspector-section">
        <h3>音画联动</h3><p v-if="activeAnalysis" class="ins-note">真实音乐特征已连接到实时图形。{{activeAnalysis.bpm===null?'节拍估计不确定':Math.round(activeAnalysis.bpm)+' BPM · 可信度 '+Math.round(activeAnalysis.bpmConfidence*100)+'%'}}。</p><p v-else class="ins-note">无分析数据，当前场景使用自然环境运动。</p>
        <SpectrumBars :analysis="activeAnalysis" :time="uiTime"/>
@@ -243,21 +304,12 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       </div>
     </div>
     <div v-else class="inspector-scroll empty-inspector">从图层列表选择一个图层。</div>
-    <div class="inspector-footer"><button v-if="selectedLayer&&selectedLayer.kind!=='scene'" class="mc-button mc-button--quiet" @click="removeLayer(selectedLayer)" data-testid="remove-layer"><Icon name="delete" size="15"/> 删除层</button><button class="mc-button" @click="openEffects"><Icon name="plus" size="15"/> 添加特效</button></div>
+    <div class="inspector-footer"><button v-if="selectedLayer&&selectedLayer.kind!=='scene'" class="mc-button mc-button--quiet" :disabled="selectedLayer.locked" @click="removeLayer(selectedLayer)" data-testid="remove-layer"><Icon name="delete" size="15"/> 删除层</button><button class="mc-button" @click="openEffects"><Icon name="plus" size="15"/> 添加特效</button></div>
    </aside>
+   <div v-if="!leftCollapsed" class="workspace-splitter left" role="separator" tabindex="0" aria-orientation="vertical" aria-label="调整图层面板宽度" data-testid="resize-library" @pointerdown="splitStart($event,'left')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'left')"/>
+   <div v-if="!rightCollapsed" class="workspace-splitter right" role="separator" tabindex="0" aria-orientation="vertical" aria-label="调整属性面板宽度" data-testid="resize-inspector" @pointerdown="splitStart($event,'right')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'right')"/>
   </main>
-  <section class="timeline-panel" aria-label="音乐时间轴">
-   <div class="timeline-head"><h2>时间轴 <span class="mc-overline">TIME / {{formatTime(project.duration)}}</span></h2><span class="timeline-note">拖动指针 · 固定时间采样</span><span class="mc-overline">LOCAL PCM</span></div>
-   <div class="timeline-body">
-    <div class="timeline-label-column"><div class="timeline-ruler-label">轨道</div><div class="timeline-audio-label"><Icon name="music" size="15"/><span :title="trackName">{{trackName}}</span></div><button v-for="l in [...project.layers].reverse()" class="timeline-label" :class="{active:l.id===selectedId}" :key="l.id" @click="selectLayer(l.id)"><Icon :name="kindIcon(l)" size="15"/><span>{{l.name}}</span></button></div>
-    <div class="timeline-tracks">
-     <div class="timeline-ruler"><span v-for="tick in rulerTicks" :key="tick.time">{{tick.label}}</span></div>
-     <div class="timeline-audio"><AudioWave :analysis="activeAnalysis" :time="uiTime" :duration="project.duration" compact/><input type="range" class="timeline-seek" min="0" :max="project.duration" step=".001" :value="uiTime" aria-label="时间轴播放位置" data-testid="timeline-seek" @pointerdown="beginSeek" @input="seek(Number(($event.target as HTMLInputElement).value))" @pointerup="finishSeek(false)" @pointercancel="finishSeek(true)" @change="scrubbing&&finishSeek(false)" @blur="scrubbing&&finishSeek(true)"/></div>
-     <div v-for="l in [...project.layers].reverse()" :key="l.id" class="timeline-track" :class="{active:l.id===selectedId}"><button :class="['track-clip',l.kind,{selected:l.id===selectedId}]" :style="{left:(100*l.range.start/project.duration)+'%',width:(100*(l.range.end-l.range.start)/project.duration)+'%',opacity:l.visible?1:.4}" @click="selectLayer(l.id)">{{l.name}}</button></div>
-     <div class="timeline-indicator" :style="{left:(100*uiTime/project.duration)+'%'}" aria-hidden="true"/>
-    </div>
-   </div>
-  </section>
+  <TimelineEditor :project="projectVersion" :committed="project" :selected-id="selectedId" :selected-ids="selectedIds" :analysis="activeAnalysis" :time="uiTime" :track-name="trackName" :context="editorContext" :scrubbing="scrubbing" @select="selectLayer" @pause="pause" @seek="seek" @begin-seek="beginSeek" @finish-seek="finishSeek" @cancel="cancelPreview" @add-key="addKeyframe" @move-key="moveKeyframe" @edit-key="editKeyframe" @remove-key="deleteKeyframe" @range="setRange"><template #resize><div class="timeline-splitter" role="separator" tabindex="0" aria-orientation="horizontal" aria-label="调整时间轴高度" data-testid="resize-timeline" @pointerdown="splitStart($event,'timeline')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'timeline')"/></template></TimelineEditor>
   <dialog ref="exportDialog" class="studio-dialog" @cancel="ensureCancel" data-testid="export-dialog">
    <div class="dialog-title"><div><span class="mc-overline">OUTPUT / EXPORT</span><h2>让作品离开画布。</h2></div><button class="mc-button mc-button--quiet mc-button--icon" aria-label="关闭导出" @click="closeExport"><Icon name="close"/></button></div>
    <div class="export-format-list" role="group" aria-label="导出格式">

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "v6/04-fractured-world-cinematic-A.webp",
+    "sha256": "eab74abd92f7d58e962811dbe780c1da6d20de9940162020c12781f06a550623",
+    "bytes": 335818,
+    "width": 1672,
+    "height": 941,
+    "source": "Original built-in static image generation",
+    "purpose": "Revised static concept, not real-time output",
+    "releaseStatus": "Concept exploration, direction pending confirmation",
+    "referenceAsset": "v5/04-fractured-world-ink.webp"
+  },
+  {
+    "file": "v6/04-fractured-world-cinematic-B.webp",
+    "sha256": "d9c33e06bd926ab1fae05b88b95b0c069f492f1502004f566af6492e80dad221",
+    "bytes": 273924,
+    "width": 1672,
+    "height": 941,
+    "source": "Original built-in static image generation",
+    "purpose": "Revised static concept, not real-time output",
+    "releaseStatus": "Concept exploration, direction pending confirmation",
+    "referenceAsset": "v5/04-fractured-world-ink.webp"
+  }
+]

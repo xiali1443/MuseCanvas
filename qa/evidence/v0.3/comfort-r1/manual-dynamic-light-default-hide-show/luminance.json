@@ -1,0 +1,173 @@
+{
+  "schema": "musecanvas.luminance/v1",
+  "width": 1366,
+  "height": 768,
+  "frames": 3,
+  "durationMs": 1230.0,
+  "meanGuard": 0.1,
+  "rectangles": {
+    "full": [
+      0,
+      0,
+      1366,
+      768
+    ],
+    "canvas": [
+      357,
+      152,
+      580,
+      327
+    ]
+  },
+  "statistics": {
+    "full": {
+      "maxAdjacentMeanYDelta": 0.006230376660823822,
+      "p95AdjacentMeanYDelta": 0.006227919273078442,
+      "meanAdjacentMeanYDelta": 0.006205802783370018,
+      "largeMeanJumpCount": 0,
+      "largeJumpDirectionReversalCount": 0,
+      "largestPixelAreaChange": 0.005871766715470962,
+      "worstAdjacentFrames": [
+        {
+          "index": 1,
+          "previousFrame": "frame-000000.png",
+          "frame": "frame-000001.png",
+          "previousTsMs": 9370.400000000373,
+          "tsMs": 9980.599999999627,
+          "gapMs": 610.1999999992549,
+          "yBefore": 0.046407051384449005,
+          "yAfter": 0.04017667472362518,
+          "deltaSigned": -0.006230376660823822,
+          "deltaAbs": 0.006230376660823822,
+          "meanAbsPixelYDelta": 0.0064372653141617775,
+          "pixelAreaAbsDeltaGteGuard": 0.005871766715470962
+        },
+        {
+          "index": 2,
+          "previousFrame": "frame-000001.png",
+          "frame": "frame-000002.png",
+          "previousTsMs": 9980.599999999627,
+          "tsMs": 10600.400000000373,
+          "gapMs": 619.8000000007451,
+          "yBefore": 0.04017667472362518,
+          "yAfter": 0.0463579036295414,
+          "deltaSigned": 0.006181228905916214,
+          "deltaAbs": 0.006181228905916214,
+          "meanAbsPixelYDelta": 0.006243805401027203,
+          "pixelAreaAbsDeltaGteGuard": 0.005399928318692045
+        }
+      ],
+      "largeJumps": [],
+      "gapsOver120ms": 2,
+      "maxGapMs": 619.8000000007451,
+      "p95GapMs": 619.3200000006706
+    },
+    "canvas": {
+      "maxAdjacentMeanYDelta": 0.027704700827598572,
+      "p95AdjacentMeanYDelta": 0.027704700827598572,
+      "meanAdjacentMeanYDelta": 0.027704700827598572,
+      "largeMeanJumpCount": 0,
+      "largeJumpDirectionReversalCount": 0,
+      "largestPixelAreaChange": 0.005952757566171043,
+      "worstAdjacentFrames": [
+        {
+          "index": 1,
+          "previousFrame": "frame-000000.png",
+          "frame": "frame-000001.png",
+          "previousTsMs": 9370.400000000373,
+          "tsMs": 9980.599999999627,
+          "gapMs": 610.1999999992549,
+          "yBefore": 0.09314056485891342,
+          "yAfter": 0.06543586403131485,
+          "deltaSigned": -0.027704700827598572,
+          "deltaAbs": 0.027704700827598572,
+          "meanAbsPixelYDelta": 0.027925115078687668,
+          "pixelAreaAbsDeltaGteGuard": 0.005952757566171043
+        },
+        {
+          "index": 2,
+          "previousFrame": "frame-000001.png",
+          "frame": "frame-000002.png",
+          "previousTsMs": 9980.599999999627,
+          "tsMs": 10600.400000000373,
+          "gapMs": 619.8000000007451,
+          "yBefore": 0.06543586403131485,
+          "yAfter": 0.09314056485891342,
+          "deltaSigned": 0.027704700827598572,
+          "deltaAbs": 0.027704700827598572,
+          "meanAbsPixelYDelta": 0.027925115078687668,
+          "pixelAreaAbsDeltaGteGuard": 0.005952757566171043
+        }
+      ],
+      "largeJumps": [],
+      "gapsOver120ms": 2,
+      "maxGapMs": 619.8000000007451,
+      "p95GapMs": 619.3200000006706
+    }
+  },
+  "pairs": {
+    "full": [
+      {
+        "index": 1,
+        "previousFrame": "frame-000000.png",
+        "frame": "frame-000001.png",
+        "previousTsMs": 9370.400000000373,
+        "tsMs": 9980.599999999627,
+        "gapMs": 610.1999999992549,
+        "yBefore": 0.046407051384449005,
+        "yAfter": 0.04017667472362518,
+        "deltaSigned": -0.006230376660823822,
+        "deltaAbs": 0.006230376660823822,
+        "meanAbsPixelYDelta": 0.0064372653141617775,
+        "pixelAreaAbsDeltaGteGuard": 0.005871766715470962
+      },
+      {
+        "index": 2,
+        "previousFrame": "frame-000001.png",
+        "frame": "frame-000002.png",
+        "previousTsMs": 9980.599999999627,
+        "tsMs": 10600.400000000373,
+        "gapMs": 619.8000000007451,
+        "yBefore": 0.04017667472362518,
+        "yAfter": 0.0463579036295414,
+        "deltaSigned": 0.006181228905916214,
+        "deltaAbs": 0.006181228905916214,
+        "meanAbsPixelYDelta": 0.006243805401027203,
+        "pixelAreaAbsDeltaGteGuard": 0.005399928318692045
+      }
+    ],
+    "canvas": [
+      {
+        "index": 1,
+        "previousFrame": "frame-000000.png",
+        "frame": "frame-000001.png",
+        "previousTsMs": 9370.400000000373,
+        "tsMs": 9980.599999999627,
+        "gapMs": 610.1999999992549,
+        "yBefore": 0.09314056485891342,
+        "yAfter": 0.06543586403131485,
+        "deltaSigned": -0.027704700827598572,
+        "deltaAbs": 0.027704700827598572,
+        "meanAbsPixelYDelta": 0.027925115078687668,
+        "pixelAreaAbsDeltaGteGuard": 0.005952757566171043
+      },
+      {
+        "index": 2,
+        "previousFrame": "frame-000001.png",
+        "frame": "frame-000002.png",
+        "previousTsMs": 9980.599999999627,
+        "tsMs": 10600.400000000373,
+        "gapMs": 619.8000000007451,
+        "yBefore": 0.06543586403131485,
+        "yAfter": 0.09314056485891342,
+        "deltaSigned": 0.027704700827598572,
+        "deltaAbs": 0.027704700827598572,
+        "meanAbsPixelYDelta": 0.027925115078687668,
+        "pixelAreaAbsDeltaGteGuard": 0.005952757566171043
+      }
+    ]
+  },
+  "caveat": "Mean/pixel-region linear-sRGB change estimates not measured screen nits or medical safety. All adjacent captured frames counted, including large gaps.",
+  "timestampBasis": "observed timestamps (ms)",
+  "gatesFailed": []
+}

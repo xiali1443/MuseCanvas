@@ -3,7 +3,7 @@
  * objects in the project. All time is seconds. Stage transforms are logical pixels. */
 export const SCHEMA_VERSION = 1 as const
 export const CONTRACT_VERSION = '0.1.0' as const
-export const TEMPLATE_IDS = ['deep-sea', 'afterglow-highway', 'bloom-within', 'shattered-orbit', 'digital-echo', 'vinyl-memories'] as const
+export const TEMPLATE_IDS = ['deep-sea', 'luminous-reef', 'afterglow-highway', 'bloom-within', 'shattered-orbit', 'two-moons', 'starry-reverie', 'digital-echo', 'vinyl-memories'] as const
 export type TemplateId = typeof TEMPLATE_IDS[number]
 export const EFFECT_IDS = ['rain', 'snow', 'fireflies', 'petals', 'bokeh', 'grain', 'ripple', 'stars', 'spectrum', 'edge-glow', 'dynamic-light', 'meteors', 'fog', 'aurora', 'dust'] as const
 export type EffectId = typeof EFFECT_IDS[number]

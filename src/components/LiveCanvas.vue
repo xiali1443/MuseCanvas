@@ -6,14 +6,14 @@ import { createRenderer } from '../renderer'
 const props=defineProps<{
   project:Project; assetResolver:AssetResolver; analysis:AudioAnalysis|null;
   clock:()=>{time:number;transport:TransportState}; quality:RenderQuality; motion:MotionMode;
-  label:string; ambient?:boolean
+  label:string; ambient?:boolean; viewTransform?:{x:number;y:number;zoom:number}
 }>()
 const emit=defineEmits<{ready:[boolean];error:[string]}>()
 const cnv=ref<HTMLCanvasElement|null>(null),host=ref<HTMLElement|null>(null),visible=ref(false),prepared=ref(false),errorText=ref(''),working=ref(true)
 const canvasEpoch=ref(0)
 const backing=ref<Viewport>({width:480,height:270})
 const ratio=computed(()=>props.project.canvas.width/props.project.canvas.height)
-const aspectStyle=computed(()=>({aspectRatio: String(ratio.value),'--canvas-ratio':String(ratio.value)}))
+const aspectStyle=computed(()=>({aspectRatio: String(ratio.value),'--canvas-ratio':String(ratio.value),...(props.viewTransform?{transform:`translate(${props.viewTransform.x}px,${props.viewTransform.y}px) scale(${props.viewTransform.zoom})`,overflow:'visible'}:{})}))
 let renderer:Renderer|undefined, epoch=0, prepareCtrl:AbortController|null=null, lifeCtrl:AbortController|null=null, raf=0, resizeObs:ResizeObserver|undefined, intersectObs:IntersectionObserver|undefined, dead=false, lastRender=''
 const features=createFeatureFrame()
 const key=computed(()=>props.project.id+'|'+props.project.assets.map(a=>a.id+':'+a.byteLength).join(',')+'|'+props.project.layers.filter(l=>l.kind==='scene').map(l=>l.templateId+':'+l.coverAssetId).join(','))
@@ -92,6 +92,7 @@ defineExpose({retry:rebuild})
  <div ref="host" class="live-canvas-host" :data-render-ready="prepared&&!working&&!errorText?'true':'false'" :aria-label="label">
   <div class="live-canvas-ratio" :style="aspectStyle">
    <canvas :key="canvasEpoch" ref="cnv" @webglcontextlost="contextLost" :aria-label="label" class="mc-live-canvas" data-testid="live-canvas" :class="{pending:working||!!errorText}" />
+   <slot v-if="prepared&&!working&&!errorText"/>
    <div v-if="errorText" class="live-canvas-status" role="alert"><b>暂时无法预览</b><p>{{errorText}}</p><button class="mc-button" type="button" @click="rebuild">重新加载图形</button></div>
    <div v-else-if="working" class="live-canvas-status" aria-live="polite"><span class="live-loader"/><span>加载实时图形</span></div>
   </div>

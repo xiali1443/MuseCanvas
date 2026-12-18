@@ -39,11 +39,12 @@ p.add_argument("--output",required=True,type=Path)
 p.add_argument("--chromium",default="/tmp/chromium")
 p.add_argument("--only",default="")
 p.add_argument("--capture-frames",action="store_true",help="Actual CDP comfort sequence; run isolated from other browser load")
+p.add_argument("--native-buffer",action="store_true",help="For later editor regressions with selection overlay: read actual canvas framebuffer, not CSS composite; UI screenshots still separately captured")
 a=p.parse_args()
 a.dist=a.dist.resolve();a.fixtures=a.fixtures.resolve();a.output=a.output.resolve()
 a.output.mkdir(parents=True,exist_ok=True)
 oracle=json.loads((a.fixtures/"oracle.json").read_text())
-results={"scope":"v0.2 actual user-entry stage QA", "distManifest":freeze_manifest(a.dist),"checks":[],"failures":[]}
+results={"scope":"v0.2 actual user-entry stage QA / regression", "nativeBufferSampling":a.native_buffer, "distManifest":freeze_manifest(a.dist),"checks":[],"failures":[]}
 
 def good(case,detail=None):
     results["checks"].append({"name":case,"passed":True,"detail":detail})
@@ -67,6 +68,12 @@ def set_seek(page,time):
     return actual
 
 def snap(page,folder,name):
+    if a.native_buffer:
+        loc=page.get_by_test_id("live-canvas")
+        raw=loc.evaluate("c=>({png:c.toDataURL('image/png'),width:c.width,height:c.height})")
+        assert raw["png"].startswith("data:image/png;base64,")
+        data=base64.b64decode(raw["png"].split(",",1)[1]);(folder/name).write_bytes(data)
+        return {"file":name,"actualNativeBuffer":[raw["width"],raw["height"]]}
     return capture_canvas(page,'[data-testid="live-canvas"]',folder/name)
 
 def start_example(page,base):
@@ -167,7 +174,7 @@ def case_whale(page,ctx,base,folder):
     assert not delta["exact"] and delta["changedPixelFraction"]>.003,delta
     good("whale-home actual live pixels",delta)
     # Concept previews other than deep-sea cannot have active "try" placeholder.
-    for id in ('afterglow-highway','bloom-within','shattered-orbit','digital-echo','vinyl-memories'):
+    for id in ('afterglow-highway','bloom-within','shattered-orbit','digital-echo','vinyl-memories','luminous-reef','starry-reverie','two-moons'):
         assert page.get_by_test_id("template-"+id).count()==0
     good("only implemented template active; others marked concept")
     page.get_by_test_id("start-example").click()

@@ -10,8 +10,8 @@ export const ASPECTS = [
 ] as const
 export type Aspect=typeof ASPECTS[number]
 export const nameOf:Readonly<Record<string,string>>={
-  'deep-sea':'深海来信',rain:'细雨',fireflies:'萤火微光','dynamic-light':'流动光影',
-  'afterglow-highway':'日落公路','bloom-within':'花的独白','shattered-orbit':'破碎星辰','digital-echo':'数字回声','vinyl-memories':'黑胶时代'
+  'deep-sea':'深海来信','luminous-reef':'夜海生灵','starry-reverie':'流动的星夜',rain:'细雨',fireflies:'萤火微光','dynamic-light':'流动光影',
+  'afterglow-highway':'日落公路','bloom-within':'花的独白','shattered-orbit':'破碎星辰（历史）','two-moons':'双月星穹','digital-echo':'数字回声','vinyl-memories':'黑胶时代'
 }
 let fallbackIds=0
 export function newId(prefix:string){return prefix+'-'+(globalThis.crypto?.randomUUID?.()??('local-'+Date.now().toString(36)+'-'+ ++fallbackIds))}
@@ -31,7 +31,7 @@ export function createProject(ctx:ValidationContext,options:{image?:Asset|null;a
     audioAssetId:options.audio?.id??null,assets:[...(options.image?[options.image]:[]),...(options.audio?[options.audio]:[])],
     layers:[],tracks:[],audioMappings:[],timeline:{loop:{enabled:false,start:0,end:duration}}}
   const image=options.image
-  const layer:Layer=image?{...baseLayer(p,newId('image'),image.name),kind:'image',assetId:image.id,fit:'contain'}:sceneLayer(p)
+  const layer:Layer=image?{...baseLayer(p,newId('image'),image.name.slice(0,100)),kind:'image',assetId:image.id,fit:'contain'}:sceneLayer(p)
   const result={...p,layers:[layer]}
   assertProject(result,ctx)
   return result
