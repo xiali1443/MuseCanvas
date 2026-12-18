@@ -1,0 +1,5 @@
+# MuseCanvas 1.0 · Local-first music visual studio
+
+Six approved default dynamic templates and fifteen composable effects, actual local audio analysis, song-specific optional model/image workflows, true local image and timed-lyric editing, Quick Studio and professional views on one project, plus local still/animated export and optional offline music cards.
+
+The executable distribution being evaluated for 1.0 is byte-identical to the accepted 0.9 C5 build; see the [exact build equivalence](qa/v1.0-build-equivalence.md), [0.9 technical refinement](qa/v1.0-template-refinement-preflight-report.md), [stability report](qa/v0.9-stability-report.md), [song and mode report](qa/v0.9-song-lite-report.md), and [final independent rubric](qa/v1.0-rubric.md). Final release authorization relies on actual independent exact-candidate regression, technical score and validated delivered artifacts in the separate final verification record. No paid provider is selected or called by default; controlled local mock verifies the implementation, not commercial model quality or physical performance.
