@@ -1,0 +1,942 @@
+{
+  "schema": "musecanvas.visual-pre-review-source-manifest/v1",
+  "status": "actual C1 visual source hashes; preliminary independent review, not overall acceptance",
+  "sourcePathScope": "Each file key is a logical relative path within the independent synthetic QA actual-main run; not all originals are copied into this repository. Public contact sheets and execution report are separately published.",
+  "provenance": "QA-only program-generated synthetic fixture/music and existing approved project artwork; no user tracks, personal audio, keys, or private machine paths.",
+  "publicRunSummary": "qa/evidence/v1.0-final-template/actual-main/result.json",
+  "sourceRunSummarySHA256": "5b4e84c4c67b9b3336eb4114701e5b823877af0d795fac3c7f0b4eae8cdd8c92",
+  "publicContactSheets": "qa/evidence/v1.0-final-template/visual-review/",
+  "distJS_SHA256": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+  "distCSS_SHA256": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+  "sourceCount": 95,
+  "files": {
+    "luminous-reef/export-16x9.png": {
+      "sha256": "d27dfcb3039fb8229d486808cc52e81a5b9390bd71de3affa1a6f67c2d2d3685",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/export-9x16.png": {
+      "sha256": "859962aa5921eed771eb21639e600187d93668e7798b0b5e0e0b529216b4bc9f",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/export-1x1.png": {
+      "sha256": "148d5a0d32b245e64e5af54641a9fa742cb66ef616991c8bee83e4a29eaaf0a7",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/export-4x5.png": {
+      "sha256": "56f68d14b06fbedb164346f0c7fb0f52dbfc45fd59c1631385d6b016ba8b9e02",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/luminous-reef-actual.gif": {
+      "sha256": "1f5a860784216ec3cd5c6dfc5d8225deb0c3e1fc5b332c7dc821f3385758bd00",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "84893fc7a2fb1730c20e16e08fea861f003f0d821f7b239743e8bd52f028ab5c",
+        "699158a3d7a45cfa256de83e5635304564c489120fa7a58c36a31fb38e2cb8c6",
+        "b07d43c0453b137d85f23ac2cb2ad8df1f178049381fcd580e3ff7aaad76e742",
+        "68bfab2933cc0049c8aa386663a25af383dd8d93d4780e3cbe8d5b88965bc289",
+        "b0e3c456214b0ee344183ac62be1f25d39ff216932f2a0ec675302f39810fc0e",
+        "9874f21246c7ebf678d487662a5e0f10b189bc8b1f045f9d6cd409f47267c6d6",
+        "879c3ef4a4b6b8c691ee7dadf13a3777c1e68bf41c2aa7d5594cd7b4ddfe8d09",
+        "1b8142d5d1f97466a6fe48e6f932d179c65fcd0dc11ceb02702b88a664ae7624",
+        "d24a6bbcac4e55c78b31647c33d10b27e92565e39c164b5c33d17259e93bef72",
+        "7f432af49542876bdc3187f3ad3ff6efff4f1dbc2b6721409b9cb06f54110c9f"
+      ]
+    },
+    "luminous-reef/normal0.png": {
+      "sha256": "a9adb3f1f89d293e3cd622325b3b0bb3cdc9dc2dc20ce91cca5dc749a5109c45",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/normal1.png": {
+      "sha256": "84b9c4dfa5236ab90c56b910f7477bbb008ca403f1ab7761301ec61f60341771",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/normal2.png": {
+      "sha256": "57b33a452f62dce8f7316cb57ded9afa7a7d029a1d82658a01b3fc1075c57bc9",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/normal3.png": {
+      "sha256": "1bfe6d8e970dbf48fb0913980d3cacdbb6a3a64949295eb18754b9013073b7c9",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/normal4.png": {
+      "sha256": "c7efe9b78aff7fbcd9645c883406b2862b8d944e5feee298df18720ebff4a22e",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/normal5.png": {
+      "sha256": "ad1062e4a8f64c5d9a0cee1a5a4f23f46fa4c3381b3dba3b9297e400d23592a2",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/export-16x9.png": {
+      "sha256": "60a98e81e556ef149dac68b8092c85660831624068fdf37bcae35a818e2b6615",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/export-9x16.png": {
+      "sha256": "88e3b483a25e684973f54adbf68ffcd7549118fb77f0b9d23ab07759e85ba989",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/export-1x1.png": {
+      "sha256": "5f8461e850687342cd8b70fd5df7fbdebf7251e26e425bdec495b31a5fd68795",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/export-4x5.png": {
+      "sha256": "bc2ab2f474f01365f89899a3ad44def66a3cf22a355015784e5157103afaeadf",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/afterglow-highway-actual.gif": {
+      "sha256": "8c906af162b1472575e1756791a0cb6c095a2d056180a7f0ade533f4b2bf6387",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "5bd144f056bb14307a94c70d88581c2a51948dfaf34271d33075aab2e628030f",
+        "b43ae2df53afb5c7347667c7d543396ab81cb9de0e60cc32efeb9961ca663013",
+        "6cfaae7ed40db3663de429f4afdd45004b69ab2e940245327b34f5aa91b8bf25",
+        "2daa07ae0bd842d5daa75d69428d0d3660166b1d39c96c388e5fb69891fc5b05",
+        "7ec277e650d39c1fa9516359f2f8684576ac2f912a00cedca6f63bf4bc1d2ba1",
+        "74f1b0986565df28d9f2fa4b8348a3c55e5f3a254e0da5821832c5523c57a746",
+        "be54d334e3cbe14926a3badf5d82b9c0b5e447245a02122a2914077a0b07dfc7",
+        "b6bf1ed9e0d95763ebc451a06a856cd59af5e510a407cf66c398dd50c325b058",
+        "29c3455232b67d5c7bf0e13fcfdb0994ded85c40af3c36c578734cc5245594a8",
+        "f834c78e85af3421cc5fca302e0a55e3b7b2343f7bc3c29e2c3262577a0e3e20"
+      ]
+    },
+    "afterglow-highway/normal0.png": {
+      "sha256": "5c1c2f14ea5f7c1884bb8b2459bd268120cabd2a202e51089204b8982812b4cb",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/normal1.png": {
+      "sha256": "5f78bb2fccc3b116ae0a4a730fa660203ebbce6dd5d4dabd5f5e37692261e8e3",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/normal2.png": {
+      "sha256": "aae394fcfdcee56ef60c8cb87c1df722af15b6318e272dcff6adc8663170fb8b",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/normal3.png": {
+      "sha256": "dce0c4bffae705898caac92a8b62486b491446b14ef88eb68f85124573e54c61",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/normal4.png": {
+      "sha256": "be333c17a98f0a413fba1c970bdb7a4f5f14e3ce9233d7b198fddd29376a9076",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/normal5.png": {
+      "sha256": "9a2052c2e151cc69c5bf5b85567ed18c71592211e9347a5b90a253fae180e6b1",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/export-16x9.png": {
+      "sha256": "e0c6c7d70d5a0e7c71c0a9434a38beabd944b95e395fca4db5258000f1b2d800",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/export-9x16.png": {
+      "sha256": "9dbc24d45cd6dc6835222b0fa44865d3b089bb68e095c736258f01a631f5537a",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/export-1x1.png": {
+      "sha256": "bdd76114ef4fffac9444e96560e27f77a2c2062601e08dc90030aaf3737fdd77",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/export-4x5.png": {
+      "sha256": "d4762e98e942c4fcfdaea904ab6b2c55899c5b0a4ffebc3b82530d3cbc342fe8",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/bloom-within-actual.gif": {
+      "sha256": "e807db5378e6d3f61210d01680d5ffe784d526689ee7094bb797e930470c967f",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "4522f73df563d6f7850020b46376e01ffd0638a5c755cd814f2d78ae1e787ca7",
+        "1c677472d5536fe465f1fbbdf7f9dd7ada95db5975546447905d052b751ee009",
+        "03f145be1c09ff8ec625246ba655daa7fcb962727477a640a9e22bfa66c7d032",
+        "f56043a65d7c70eb14fa82e19d33836d1d4ad48aa6ef4436c320ec129a28130c",
+        "f755059f115799530892241042ced1e5abaccfc5454bbc1fbfa4cb7a1275faf6",
+        "2669865a2173d388aa890c80021e04101d4e945d99d53542fe2237ff45dcc9b3",
+        "ac0a9d4a5bb76fa753d2606935f33b7f372bbf0a55febc6474d9092c4fe6068d",
+        "29b67da16e3043c0508cd619abb6a15a182e3b62913979f36fc26b51f6785748",
+        "0c744834e662a5568792ecaf7b8009a3539b9c1ce5695a59d5c6dd5ff946bbd0",
+        "680ed66939cf23866542ca03d9a4b8c8749bdf211c682c31ef2ff240312cab3b"
+      ]
+    },
+    "bloom-within/normal0.png": {
+      "sha256": "a635657e3877d2702c20d990f83040188a37fc3b9821b9feb8cf1d8ca2f459d9",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/normal1.png": {
+      "sha256": "40bd1e9c23b9495789af1b3fa066c735a1816671772ff84ce77cae9e45a69c2d",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/normal2.png": {
+      "sha256": "e14d42a0fc5acfb16a5d0ab810c3e88eecd1f4d94125a0f8e958a3f4af18598e",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/normal3.png": {
+      "sha256": "10c56f9982a3d6b6a73c9e222088f34680d2ebb24bce5b0ce5fe151e81b94b40",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/normal4.png": {
+      "sha256": "b9b5ead89890fa8b0e26a8132059ccf0f1357d8a9bc4b23098094316be5980d1",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/normal5.png": {
+      "sha256": "2220e9a306237ec0aebed199df00470c88b7e24db69ecc58ceb3bd628b92e982",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/export-16x9.png": {
+      "sha256": "911540b62b98aad64590f388c560855cd0372ebdc2da1ba8397de91a56934632",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "two-moons/export-9x16.png": {
+      "sha256": "b2837cc18e7480fac00c0f347fc8273a97cacd395959735a650bd1a3204c109b",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "two-moons/export-1x1.png": {
+      "sha256": "88a40290eb92a3028ba7967c436c531bd22e3276995e8f09243e96bc6362d499",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "two-moons/export-4x5.png": {
+      "sha256": "559982294c437a77dad6ec446e085b61c9c80ce75ee9c7287f80b7e3cd602f84",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "two-moons/two-moons-actual.gif": {
+      "sha256": "07c11b05e3489c31b83e59d2d0879f096e23b0813c6076d89265f93659e755c0",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "4a4adc292cdee629002dbec25481d02ec63b4241d0ad3676e4a893a05e9bae60",
+        "70679697c9a19da64bdca8fe817752569770b09ca07011d4c7f0db34ecdec69e",
+        "4d7e8da82c1b22b4c8db02a85f3e89f037eb7e0bafdd5e48619c8d8ecb614874",
+        "481d5cf8b2d192b8ba99ee9add14a68b3856069c329c109c9676585489ee096e",
+        "7c36e48c021d767337705370692716710eed7baf9d614f7311206df58e280d3d",
+        "9006b48212d6d7fd1abec02bd4b9061ac37872e74a3938aaf8c7a436717bc852",
+        "70fa14a5d64e8fd48f69e36f115ce8421a13f43be23369f4a57184b95412a5c2",
+        "506931bc937a6a0a7509b140316412e4d52fb9fa58867ce4d7931a2229827a90",
+        "e2eed9b2e52f232997ebf616cf2ef8029c7fe8f82a8e2e9cb4b36f8c0c880601",
+        "76005e67a041d1d6a4c4f06daae2cbc71ee77de0546b5b2cc20a54a4b81296e0"
+      ]
+    },
+    "two-moons/normal0.png": {
+      "sha256": "a87d3af4d199c818116e9787a2b3320dc06f050e7140c069bf95555ca77fffed",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/normal1.png": {
+      "sha256": "5adeca036bea0bdff5bd64f8dd083ad9be4183193d117fa572b308f51b69af1f",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/normal2.png": {
+      "sha256": "5ca325859b01d0b36f173ab43f43d72eec2900203aa26bfe0ab86fe13c318eae",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/normal3.png": {
+      "sha256": "4f1adf452a94b993c6d564c793938ea64608d06f792ef0b4c27fc74b0d8d0700",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/normal4.png": {
+      "sha256": "db43bcb7badc5419f6f247de47b4cf2bbb4b07b8ecc784bf5eb17eef29930a91",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/normal5.png": {
+      "sha256": "894d57136cc9258d072e35ff2ae6031714dbf0b7ec4c8b5aae67df7244d916ac",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/export-16x9.png": {
+      "sha256": "eb15b85be2a9eba999014ac5a9976834e622587d1a196e98c7311d8e751b10bd",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/export-9x16.png": {
+      "sha256": "732f44c79db75e966f062aab0a2b26fff48093d25743cbb8203848d0ac91dfec",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/export-1x1.png": {
+      "sha256": "a62297f30af73427fd983e2c74cd031fce320c82a8b6d0d6f305004f3cdcbc46",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/export-4x5.png": {
+      "sha256": "ddf56352b76821260bf612cd22293b48abd7894f3133baadd28aed80f61b458e",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/starry-reverie-actual.gif": {
+      "sha256": "ad5cf7b86cba508b5dd270cc63b65855ff3fc5a7662ee164bd3197df12ed2a58",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "616ada377230071837999ce06e24df46f2765ecb678cd467a64791e91ffc93a3",
+        "052f1f6bc65e26a22db8a40654fa2d1c9136e2a7369ae9dd917f98b6a078f6d5",
+        "56274bf806f1259c9246b93d38871e2701da7b45ef86db3283d131d5ad4949b3",
+        "c35d1bd134b5f663f9839986d836888352279cc8ea6d738456f641b8cf213306",
+        "b1c800fb806774b1681acedbe1ade3e2458afa22b5552afe2fe81d22bba8e8af",
+        "5b0fb621862bf697ea65c1766446b04972f67bba334876e1cb6ef9c516ee294d",
+        "64b21edce3537076e3a37ee9000b226dd13b52a6862a332ec07dd80a038d911d",
+        "d2ef41e4e6f172bafc1148ccc795d7e379e9eaa7963f7e969051efee0c0ebb14",
+        "719152d8c6c936c21ff3cf2d562fda4317ac970dad5607f6fca6e9e5e6521a66",
+        "df4d73b69c1e6cf0b73db9194709612ac7c5b5b1c62900c5cb2fb304624b19aa"
+      ]
+    },
+    "starry-reverie/normal0.png": {
+      "sha256": "390aa575fb177df854783e073288b8dbf44a70c4593e3d37a1b0840cd12b7b32",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/normal1.png": {
+      "sha256": "87f4905a2d466e1db5369d222dd4ecaa4d7c27a8dfe45b9edd9bda9db73e09f4",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/normal2.png": {
+      "sha256": "7ffccd4a4b0c72d5ac71d7effb11a8fec1aa9b0ac3b6e9dc8b46b36b3f6ecc70",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/normal3.png": {
+      "sha256": "38f9dee46fec41d7946ad4e92f7a8f51c9d3682d12aa7d1f650d2290ed443adf",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/normal4.png": {
+      "sha256": "30e4eb4292d31aaa4dd2a167c97e465d1ab1813c20d684e434aee004c1ac1918",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/normal5.png": {
+      "sha256": "5cdef9de97825d4fa9ee7bbc7b65a280ebcec1e78275565d2ea02aae24f0586b",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/export-16x9.png": {
+      "sha256": "a087de2efa4bb5608ed36f7e5924ad9841e5c819821a5b8d67d925be198be405",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/export-9x16.png": {
+      "sha256": "ff58c7474c7eaf284690e613a6af15c9821c4ac962a8c854c6f07397790a5b54",
+      "size": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/export-1x1.png": {
+      "sha256": "8a36ea1f5b1754a3dc2f4899e48ca4bc52698700a276306b1441bc4bbdd3f18c",
+      "size": [
+        1440,
+        1440
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/export-4x5.png": {
+      "sha256": "cb3e69e2dbdc5708c744d7de3a84937fda04d558aa7760b7ebe0ea9de7330148",
+      "size": [
+        1080,
+        1350
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/vinyl-memories-actual.gif": {
+      "sha256": "66fb35fff19dce9f22194145320b3f2325afab8d1917fec7a855fc1815fa5d96",
+      "size": [
+        480,
+        270
+      ],
+      "format": "GIF",
+      "frames": 10,
+      "durationMs": 1000,
+      "delaysMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": 0,
+      "uniqueDecodedFrames": 10,
+      "decodedRGB_SHA256": [
+        "10a68b2665e879ff866b6b45cfac06a4677583981be1a0e277553367c167f94e",
+        "219d47eebc5a88acc8b883c7d480bf1677ecfcf5b086321007496bc1f264b498",
+        "2a94045b7b650e44180e88a3edbf829ef5a6954a07b65bc75544f7bfa05c7d9a",
+        "1701a6257b16a0330963b0da84cd5275c28335ed65d85905f1475fb1b5e3e9e8",
+        "4a5ab44072c6b620cc1e65697375c0777bd520e3fe95d38f52d2f9a2c2aab726",
+        "43c97e3442813c15f03c7d6cd6264ee65f1f0acffcd4b8b84f6892523b5d7495",
+        "fbf749372e08c82374e2bf4cbcc104b2871bff0cbd88271ab274009a426dd91a",
+        "50fa814d3ce67641a4755a2b23fd8b56da1f07a001607a91883c8defa6cce225",
+        "3b6ae1010ae446937527a87286ecacfa8833c7a7141252d32748b3596dbaaa49",
+        "6fff47e3039ae8c980f407f573bf530558e7c831133f5b54310a98577918f936"
+      ]
+    },
+    "vinyl-memories/normal0.png": {
+      "sha256": "0b834cc0f1e6a302c2a1962fa62b52ba7b4c8aadb8c1e1c7a5333c3162769d77",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/normal1.png": {
+      "sha256": "8c623c5ccf16033627ff865b81a67e3b4c23da898c00257f6fa1209d0377d7bd",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/normal2.png": {
+      "sha256": "e7f3b4481dd1a77d5662566ea895934e9cbc42141a67b6ca572cc8f354695b8c",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/normal3.png": {
+      "sha256": "8bc739c83a07a0c220e0391a1b213433a8a36caf5bfe2ab4b29399346ffa484b",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/normal4.png": {
+      "sha256": "98285fa5516270c7621e7404f922d646e153073c9748f5784e7aeb5c595467bd",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/normal5.png": {
+      "sha256": "0c5b4249a4bc11be060a92d01652afade4f01edb44f13eda50f0df6084ce0c63",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/luminous-reef-gallery-created.png": {
+      "sha256": "26f44f408ffd188bd7c08d7f1198e2fb8097ee6dc007b78483f0ed6775e4848a",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/home-live-B.png": {
+      "sha256": "73839c30127c6aafb29831709343193682b8eed22c2a3d0e326122d13836a95b",
+      "size": [
+        867,
+        488
+      ],
+      "format": "PNG"
+    },
+    "gallery/afterglow-highway-gallery-created.png": {
+      "sha256": "22e3912ac1e02f282304cfa0d60be920ec1cc9e15dc1078955e386e08a99004f",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/home-live-A.png": {
+      "sha256": "3e9e7b015b4eec63ab55ec2e327bc7a6095205968a72eae8056c4d4de7a1e5af",
+      "size": [
+        867,
+        488
+      ],
+      "format": "PNG"
+    },
+    "gallery/bloom-within-gallery-created.png": {
+      "sha256": "cbaf423c14ff9f5f75cb1ab86369ec3c49975176571f7f894acd2e7c4b36ceae",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/vinyl-memories-gallery-created.png": {
+      "sha256": "9d63d46280ffbb265b80c31fae0238420401ae813d26374eb55c0d29ea709c06",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/starry-reverie-gallery-created.png": {
+      "sha256": "4b2edc9063e7659e07abc6d2350414a27c7d8140e41b8ca843d17951713e9a5e",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/two-moons-gallery-created.png": {
+      "sha256": "724c874b961f065045a0564f1459ee97d7fb6128140ee23414bb64d7f0b98b4e",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "gallery/root-gallery.png": {
+      "sha256": "28f361460dad5cf724a02cf2276e90c5735cd464198a6d67e3b3b2b40ee532a4",
+      "size": [
+        1366,
+        768
+      ],
+      "format": "PNG"
+    },
+    "luminous-reef/ui-16x9.png": {
+      "sha256": "4dd214c6303908a063a518b87d99bd036f9af0a7f3f1ab60d303344423576a4d",
+      "size": [
+        1366,
+        768
+      ],
+      "format": "PNG"
+    },
+    "starry-reverie/ui-9x16.png": {
+      "sha256": "a2a14eea86daa5385f330fe26e6d18aeb2a84856ee23e4dbbcab08972aa5bc90",
+      "size": [
+        1366,
+        768
+      ],
+      "format": "PNG"
+    },
+    "vinyl-memories/ui-1x1.png": {
+      "sha256": "e199b21f14a8066cce0961253cc9489cc648079f722db8ce31e380e58220c966",
+      "size": [
+        1366,
+        768
+      ],
+      "format": "PNG"
+    },
+    "mobile/luminous-reef-mobile-16x9.png": {
+      "sha256": "55726a477e24dd8711d4e3051c1a44fb15ee1110786f924250c33a58ff8296b1",
+      "size": [
+        320,
+        180
+      ],
+      "format": "PNG"
+    },
+    "mobile/starry-reverie-mobile-9x16.png": {
+      "sha256": "f1951cb4223836de7a60c3eee4be7570ebebb0f01ee7a9392069017aabd8f705",
+      "size": [
+        127,
+        226
+      ],
+      "format": "PNG"
+    },
+    "mobile/vinyl-memories-phone.png": {
+      "sha256": "6ec3f301db4e38f25f739993b0f196f2b951c66df47d619206afc259e3b610c4",
+      "size": [
+        390,
+        844
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/cloudDrift-0-lo.png": {
+      "sha256": "664ec96e36b39327dd966f912285e4f1df74edb9f197f8c29840790cd55cdd1d",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/cloudDrift-0-hi.png": {
+      "sha256": "15530c95b3100b6adf68769986ab3e04c3731ad4156e0d57ecad840c32c70cb3",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "afterglow-highway/wetness-0-hi.png": {
+      "sha256": "335453afa3023b83f0f9374afa6e049159c4ceb596a1a555214a80cd53e07f69",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/openness-0-lo.png": {
+      "sha256": "10babb7984bf1f72dd4a31019496a85853625c3ba02b7a428fe44ea9b44a2109",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/openness-0-hi.png": {
+      "sha256": "b542ac9b4bcbeda4e6036b0d8aefba71a10f9378b2616a38a0082fc1887cb5cd",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bloom-within/edgeFlutter-0-hi.png": {
+      "sha256": "bea1195050b3975ea455fe337810453dcfceed69f1a403dafe2fda9a925cb39f",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/galaxyDrift-0-hi.png": {
+      "sha256": "54ce85f2a45d573b9c2347694630237f0ee804ce550217ff5066a39e6315523a",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/moonScale-0-hi.png": {
+      "sha256": "226a528dc54cdb41202174415743636f47e3fd09d2c4d673b2b901bdc3a9085c",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "two-moons/moonLibration-0-hi.png": {
+      "sha256": "3225acb5c72b53c32a31b32d2c017ca6fef5311404240eed0dafe8d93e24bb65",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bands/two-moons-strong-high.png": {
+      "sha256": "594ce9ba62743ee8cd7bed9bbf99af37c46aac6cc026a1613ba60283317c4fba",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bands/two-moons-strong-low.png": {
+      "sha256": "5b2d4ec74baebe8b8c40ba2e237c8dc37b8b98c689dc488934d9afad587c85c6",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bands/vinyl-memories-strong-high.png": {
+      "sha256": "ba1ec8728fb16f8d8c3ba31f5e5f2809b737b1a8046c78310d9328886ac87054",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bands/vinyl-memories-strong-low.png": {
+      "sha256": "c0054a5e7a0392430465a06761f32242b7e74c2d7f16f3e770b0a16dde751d05",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    },
+    "bands/vinyl-memories-zero-low.png": {
+      "sha256": "f9d6f871674844eec23d339436643702dd93a963f2659744e0ae0f6d40ddfa3a",
+      "size": [
+        507,
+        285
+      ],
+      "format": "PNG"
+    }
+  }
+}

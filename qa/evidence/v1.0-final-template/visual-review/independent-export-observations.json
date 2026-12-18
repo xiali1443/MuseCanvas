@@ -1,0 +1,162 @@
+{
+  "schema": "musecanvas.visual-pre-review-export-observations/v1",
+  "status": "independent CPU actual-export byte/decode verification and reported preview metric cross-check; no final scoring",
+  "publicRunSummary": "qa/evidence/v1.0-final-template/actual-main/result.json",
+  "sourceRunSummarySHA256": "5b4e84c4c67b9b3336eb4114701e5b823877af0d795fac3c7f0b4eae8cdd8c92",
+  "provenance": "Independent synthetic QA outputs only, no real user materials",
+  "measurements": "Original true export hashes/decode independently verified; pngCoarseMAE and native motion MAE reproduced from actual C1 run record, not physical display measures.",
+  "sourceManifest": "independent-source-manifest.json",
+  "scenes": {
+    "luminous-reef": {
+      "pngCoarseMAE": {
+        "16x9": 1.36585,
+        "9x16": 2.93491,
+        "1x1": 2.20677,
+        "4x5": 2.49824
+      },
+      "nativeNormalMAESum": 24.29986043346367,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "ray",
+        "near-jelly",
+        "school",
+        "dark-corner"
+      ],
+      "gif": {
+        "sha256": "1f5a860784216ec3cd5c6dfc5d8225deb0c3e1fc5b332c7dc821f3385758bd00",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    },
+    "afterglow-highway": {
+      "pngCoarseMAE": {
+        "16x9": 0.83268,
+        "9x16": 1.81755,
+        "1x1": 1.25486,
+        "4x5": 1.42463
+      },
+      "nativeNormalMAESum": 6.135520260216616,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "sky",
+        "sun",
+        "road",
+        "references"
+      ],
+      "gif": {
+        "sha256": "8c906af162b1472575e1756791a0cb6c095a2d056180a7f0ade533f4b2bf6387",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    },
+    "bloom-within": {
+      "pngCoarseMAE": {
+        "16x9": 1.05418,
+        "9x16": 1.92474,
+        "1x1": 1.51917,
+        "4x5": 1.62868
+      },
+      "nativeNormalMAESum": 2.983360439230885,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "heart",
+        "left-petal",
+        "right-petal"
+      ],
+      "gif": {
+        "sha256": "e807db5378e6d3f61210d01680d5ffe784d526689ee7094bb797e930470c967f",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    },
+    "two-moons": {
+      "pngCoarseMAE": {
+        "16x9": 1.68471,
+        "9x16": 2.67247,
+        "1x1": 2.05711,
+        "4x5": 2.23379
+      },
+      "nativeNormalMAESum": 0.5131480904760257,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "big-moon",
+        "small-moon"
+      ],
+      "gif": {
+        "sha256": "07c11b05e3489c31b83e59d2d0879f096e23b0813c6076d89265f93659e755c0",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    },
+    "starry-reverie": {
+      "pngCoarseMAE": {
+        "16x9": 4.60728,
+        "9x16": 6.96118,
+        "1x1": 5.19513,
+        "4x5": 5.66351
+      },
+      "nativeNormalMAESum": 6.320982271589559,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "sky",
+        "star-halo",
+        "water"
+      ],
+      "gif": {
+        "sha256": "ad5cf7b86cba508b5dd270cc63b65855ff3fc5a7662ee164bd3197df12ed2a58",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    },
+    "vinyl-memories": {
+      "pngCoarseMAE": {
+        "16x9": 1.02973,
+        "9x16": 1.63243,
+        "1x1": 1.21653,
+        "4x5": 1.43534
+      },
+      "nativeNormalMAESum": 2.722377936952836,
+      "nativeReducedMAESum": 0.0,
+      "normalMovingRegions": [
+        "record-outer",
+        "label",
+        "needle"
+      ],
+      "gif": {
+        "sha256": "66fb35fff19dce9f22194145320b3f2325afab8d1917fec7a855fc1815fa5d96",
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "durationMs": 1000,
+        "loop": 0
+      }
+    }
+  }
+}

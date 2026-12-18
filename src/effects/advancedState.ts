@@ -207,10 +207,21 @@ export function meteorEvent(s:AdvancedState,index:number):{cycle:number;age:numb
  const cycle=Math.floor(relative/s.interval),age=relative-cycle*s.interval
  return {cycle,age,life,visible:age<life}
 }
+/** Supplemental authored endpoint only, without changing the actual
+ * band/onset weighting or the default .18 meteor appearance. The soft knee
+ * preserves zero signal and avoids excessive trails at very strong onsets. */
+export function meteorAudioAccent(s:Pick<AdvancedState,'response'|'strengthAudio'|'motion'>):number{
+ const signal=unit(s.strengthAudio)
+ if(s.motion==='reduced'||s.response<=.18||signal===0)return 0
+ return smooth((s.response-.18)/.82)*(.40*signal/(signal+.18))
+}
 function meteors(s:AdvancedState,out:Float32Array):number{
  if(s.density===0)return 0
  const possible=Math.max(1,Math.round(15*s.density*s.quality)),widthScale=.0060*s.size
- const c=Math.cos(s.angle),d=Math.sin(s.angle),streakLength=s.tailLength*(1+.14*s.strengthAudio)
+ const accent=meteorAudioAccent(s)
+ // Only the already-live meteor trails receive the measured audio accent.
+ // The seeded event count, life, flight tip and width are unchanged.
+ const c=Math.cos(s.angle),d=Math.sin(s.angle),streakLength=s.tailLength*(1+.14*s.strengthAudio+.36*accent)
  let count=0
  for(let i=0;i<possible;i++){
   const {cycle,age,life,visible}=meteorEvent(s,i)
@@ -224,7 +235,7 @@ function meteors(s:AdvancedState,out:Float32Array):number{
   const distance=age*(.13+.18*s.speed)*(.72+.48*r(43))
   const length=streakLength*(.72+.48*r(44)),half=length*.62
   const tipX=x+c*distance,tipY=y+d*distance
-  const alpha=s.strength*fade*(.55+.40*r(46))*(1+.16*s.strengthAudio)*(s.motion==='reduced'?.46:1)
+  const alpha=s.strength*fade*(.55+.40*r(46))*(1+.16*s.strengthAudio+.60*accent)*(s.motion==='reduced'?.46:1)
   put(out,count++,tipX-c*half*.75,tipY-d*half*.75,half,widthScale*(.65+.48*r(45)),s.angle,alpha,r(47),.8)
  }
  return count

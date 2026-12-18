@@ -1,11 +1,12 @@
 import {describe,expect,it} from 'vitest'
 import type {EffectFrame} from '../../src/effects/basic'
 import {ADVANCED_EFFECT_IDS,ADVANCED_EFFECT_PARAMS,isAdvancedEffect} from '../../src/effects/advancedParams'
-import {aggregateSpectrum,buildEffectInstances,INSTANCE_STRIDE,MAX_INSTANCES,meteorEvent,readAdvancedState} from '../../src/effects/advancedState'
+import {aggregateSpectrum,buildEffectInstances,INSTANCE_STRIDE,MAX_INSTANCES,meteorEvent,meteorAudioAccent,readAdvancedState} from '../../src/effects/advancedState'
 import {silentFeatures} from '../../src/contracts/audio'
 import {analyzePCM} from '../../src/analysis/analysis'
 import {sampleAt} from '../../src/analysis/sample'
 import {EFFECT_IDS,type EffectId} from '../../src/contracts/types'
+import {hash01} from '../../src/renderer/math'
 const frame=(id:EffectId,over:Partial<EffectFrame>={}):EffectFrame => ({
  effectId:id,seed:1934,timeSec:3,aspect:16/9,pixelHeight:720,quality:'high',motion:'normal',params:{},
  audio:silentFeatures(3),...over,
@@ -125,6 +126,60 @@ describe('advanced independent effect invariants',()=>{
   expect(build({...f,params:{...f.params,startOffset:7}})).toHaveLength(0)
   expect(build({...f,motion:'reduced',params:{...f.params,startOffset:7}})).toHaveLength(0)
   expect(build({...f,params:{...f.params,speed:0}})).toEqual(build({...f,timeSec:8,params:{...f.params,speed:0}}))
+ })
+ it('v1.0 meteor endpoint accent preserves authored default and real event timing while increasing only visible tail/alpha',()=>{
+  const params={startOffset:2.5,density:.64,speed:.9,size:1,color:'#C9E8FF',direction:-30,interval:5,tailLength:.20,strength:1}
+  // Exact CPU offline production-analyzer values for independent QA's
+  // own quiet/loud fixture PCM at the two authored times. Not browser
+  // measurements and not claimed as a pixel-level acceptance test.
+  const fixtures=[
+   {time:3.1,quietHigh:.00019792797684203833,quietEnergy:.00055942393373698,high:.3530620336532593,energy:.9971887469291687},
+   {time:6.2,quietHigh:2.77314726737643e-10,quietEnergy:7.838023563522256e-10,high:.353056937456131,energy:.9971622228622437},
+  ]
+  // Legacy record formula for the same fixed authored seed/events. Assert
+  // byte-identical default/zero/silence/reduced outputs before/after accent.
+  const legacy=(f:EffectFrame)=>{
+   const s=readAdvancedState(f),rows:number[]=[],c=Math.cos(s.angle),d=Math.sin(s.angle),length=s.tailLength*(1+.14*s.strengthAudio)
+   const smooth=(x:number)=>{const q=Math.max(0,Math.min(1,x));return q*q*(3-2*q)}
+   for(let i=0;i<Math.max(1,Math.round(15*s.density*s.quality));i++){
+    const {cycle,age,life,visible}=meteorEvent(s,i);if(!visible)continue
+    const p=age/life,fade=smooth(p/.11)*smooth((1-p)/.20);if(fade<.001)continue
+    const r=(ch:number)=>hash01(s.seed,Math.imul(i+1,1000003)^cycle,ch)
+    const x=(r(41)-.5)*s.aspect*.72-c*.18,y=.20+(r(42)-.5)*.35-d*.16
+    const distance=age*(.13+.18*s.speed)*(.72+.48*r(43)),half=length*(.72+.48*r(44))*.62
+    const tx=x+c*distance,ty=y+d*distance
+    const alpha=s.strength*fade*(.55+.40*r(46))*(1+.16*s.strengthAudio)*(s.motion==='reduced'?.46:1)
+    rows.push(tx-c*half*.75,ty-d*half*.75,half,.006*s.size*(.65+.48*r(45)),s.angle,Math.max(0,Math.min(1,alpha)),r(47),.8)
+   }
+   return Array.from(Float32Array.from(rows))
+  }
+  for(const a of fixtures){
+   const highAudio={...silentFeatures(a.time),energy:a.energy,high:a.high,onset:0}
+   const quietAudio={...silentFeatures(a.time),energy:a.quietEnergy,high:a.quietHigh,onset:0}
+   const base=frame('meteors',{seed:26265,timeSec:a.time,pixelHeight:285,aspect:507/285,quality:'balanced',params,audio:highAudio})
+   const active={...base,params:{...params,audioResponse:1}},quiet={...active,audio:quietAudio}
+   const state=readAdvancedState(active)
+   expect(state.strengthAudio).toBeCloseTo(.32*a.high,10)
+   expect(meteorAudioAccent(state)).toBeGreaterThan(.15)
+   const now=build(active),old=legacy(active),calm=build(quiet)
+   expect(now.length).toBe(old.length);expect(now.length).toBe(calm.length);expect(now.length).toBeGreaterThan(0)
+   let brighter=0
+   for(let j=0;j<now.length;j+=INSTANCE_STRIDE){
+    expect(now[j+2]!).toBeGreaterThan(old[j+2]!*1.045)
+    for(const k of [3,4,6,7])expect(now[j+k]).toBe(old[j+k])
+    const c=Math.cos(state.angle),d=Math.sin(state.angle)
+    expect(now[j]!+c*now[j+2]!*.75).toBeCloseTo(old[j]!+c*old[j+2]!*.75,6)
+    expect(now[j+1]!+d*now[j+2]!*.75).toBeCloseTo(old[j+1]!+d*old[j+2]!*.75,6)
+    if(now[j+5]!>old[j+5]!+.02)brighter++
+   }
+   expect(brighter).toBeGreaterThan(0)
+   for(const f of [base,{...active,params:{...params,audioResponse:.18}},{...active,params:{...params,audioResponse:0}},{...active,audio:silentFeatures(a.time)},{...active,motion:'reduced' as const}]){
+    expect(meteorAudioAccent(readAdvancedState(f))).toBe(0);expect(build(f)).toEqual(legacy(f))
+   }
+   expect(build({...active,params:{...params,audioResponse:0}})).toEqual(build({...quiet,params:{...params,audioResponse:0}}))
+   expect(build({...active,motion:'reduced'})).toEqual(build({...quiet,motion:'reduced'}))
+  }
+  expect(meteorAudioAccent({response:1,strengthAudio:1,motion:'normal'})).toBeLessThan(.34)
  })
  it('quality limits actual geometry; one tiny buffer is explicitly rejected',()=>{
   for(const id of ['snow','petals','bokeh','stars','dust'] as const){
