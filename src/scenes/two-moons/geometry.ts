@@ -12,6 +12,33 @@ export function galaxyFlowBoost(drift:number,motion:0|1):number{
 export function starTwinkleBoost(twinkle:number,motion:number):number{
  return motion>0?smooth(.50,1,twinkle):0
 }
+/** Optional authored upper terrain-glow motion. The approved <=.32 path
+ * and reduced motion do not execute the supplemental reflection pass. */
+export function terrainReflectionState(glow:number,motion:0|1,timeSec:number):Readonly<{boost:number;phase:number}>{
+ const boost=motion*smooth(.32,1,glow)
+ return {boost,phase:boost>0&&Number.isFinite(timeSec)?timeSec*.115:0}
+}
+/** Optional upper-author musical accents, each tied to an actual analyzed
+ * feature. This does not replace the original author response or invent
+ * rhythm: quiet/low bands affect lunar regolith, dominant high bands affect
+ * silver star/galactic highlights, and real beat/onset affects the lit rim. */
+export function moonAudioAccents(frame:SceneFrame):Readonly<{lunar:number;galaxy:number;beat:number}>{
+ const response=numberParam(frame.params,'audioResponse',.25)
+ const boost=frame.motion==='reduced'?0:smooth(.25,1,response)
+ if(boost===0)return {lunar:0,galaxy:0,beat:0}
+ const unit=(v:number)=>Number.isFinite(v)?clamp(v,0,1):0
+ const low=unit(frame.audio.low),mid=unit(frame.audio.mid),high=unit(frame.audio.high),energy=unit(frame.audio.energy)
+ // Gentle soft knee for weaker real low-frequency signals. The very strong
+ // bass endpoint already had a readable response; taper extra gain to zero.
+ const lunar=.085*boost*(low/(low+.12))*smooth(0,.015,low)*(1-smooth(.40,.75,low))
+ const strength=low+mid+high,dominance=strength>0?high/strength:0
+ const galaxy=.09*boost*(high/(high+.12))*smooth(.46,.82,dominance)
+ // The precomputed actual analyzer pulses supply timing. No fabricated
+ // sinusoidal beat or ambient flash, and no pulse without audible carrier.
+ const pulse=Math.max(unit(frame.audio.beatPulse),.75*unit(frame.audio.onset))
+ const beat=.035*boost*pulse*smooth(.015,.23,Math.max(low,mid))*smooth(.005,.10,energy)
+ return {lunar,galaxy,beat}
+}
 export interface MoonMotion {
  readonly time:number;readonly motion:0|1;readonly seed:number;readonly phase:number;readonly scale:number;
  readonly speed:number;readonly libration:number;readonly glow:number;readonly audio:number;

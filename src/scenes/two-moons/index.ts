@@ -3,7 +3,7 @@ import type {SceneModule,PreparedScene,SceneFrame,SceneRenderStats,SceneImages} 
 import {loadSceneImages,disposeSceneImages} from '../../renderer/sceneTypes'
 import {clamp,numberParam,colorParam} from '../../renderer/math'
 import {params} from './params'
-import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,starTwinkleBoost,type MoonPose} from './geometry'
+import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,starTwinkleBoost,terrainReflectionState,moonAudioAccents,type MoonPose} from './geometry'
 import {quadV,discV,skyF,groundF,moonF,haloF,starV,starF} from './shaders'
 
 const art={
@@ -29,17 +29,17 @@ class LunarBody{
    blending:THREE.NormalBlending,depthTest:false,depthWrite:false,toneMapped:false,
    uniforms:{uDisc:{value:texture},uTextureCenter:{value:center},uTextureRadius:{value:radius},
     uLightDir:{value:new THREE.Vector3(.84,.18,.44)},uTint:{value:far?new THREE.Color('#DFE7F2'):new THREE.Color('#F3EEEB')},
-    uYaw:{value:0},uPitch:{value:0},uRoll:{value:0},uBrightness:{value:.54},uEnergy:{value:0},uFar:{value:far?1:0}}})
+    uYaw:{value:0},uPitch:{value:0},uRoll:{value:0},uBrightness:{value:.54},uEnergy:{value:0},uFar:{value:far?1:0},uLunarAccent:{value:0},uBeatAccent:{value:0}}})
   this.haloMaterial=new THREE.ShaderMaterial({vertexShader:discV,fragmentShader:haloF,transparent:true,
    blending:THREE.NormalBlending,depthTest:false,depthWrite:false,toneMapped:false,uniforms:{uStrength:{value:.54}}})
   this.halo=quad(geometry,this.haloMaterial,order);this.disc=quad(geometry,this.discMaterial,order+1)
  }
- update(p:MoonPose,brightness:number,energy:number){
+ update(p:MoonPose,brightness:number,energy:number,lunarAccent=0,beatAccent=0){
   this.halo.position.set(p.x,p.y,0);this.halo.scale.setScalar(p.radius*1.42)
   this.disc.position.set(p.x,p.y,0);this.disc.scale.setScalar(p.radius)
   const u=this.discMaterial.uniforms
   ;(u.uLightDir!.value as THREE.Vector3).set(p.lightX,p.lightY,p.lightZ)
-  u.uYaw!.value=p.yaw;u.uPitch!.value=p.pitch;u.uRoll!.value=p.roll;u.uBrightness!.value=brightness;u.uEnergy!.value=energy
+  u.uYaw!.value=p.yaw;u.uPitch!.value=p.pitch;u.uRoll!.value=p.roll;u.uBrightness!.value=brightness;u.uEnergy!.value=energy;u.uLunarAccent!.value=lunarAccent;u.uBeatAccent!.value=beatAccent
   this.haloMaterial.uniforms.uStrength!.value=brightness+.12*energy
  }
  dispose(){this.discMaterial.dispose();this.haloMaterial.dispose()}
@@ -62,10 +62,10 @@ class LiveStars{
   for(const [key,v] of [['position',this.positions],['aStar',this.data],['aColor',this.colors],['aSparkle',this.sparks]] as const)this.geometry.setAttribute(key,v)
   this.material=new THREE.ShaderMaterial({vertexShader:starV,fragmentShader:starF,transparent:true,
    blending:THREE.NormalBlending,depthTest:false,depthWrite:false,toneMapped:false,
-   uniforms:{uTime:{value:0},uMotion:{value:1},uTwinkle:{value:.38},uTwinkleBoost:{value:0},uEnergy:{value:0},uHeight:{value:720}}})
+   uniforms:{uTime:{value:0},uMotion:{value:1},uTwinkle:{value:.38},uTwinkleBoost:{value:0},uEnergy:{value:0},uHeight:{value:720},uHighAccent:{value:0}}})
   this.points=new THREE.Points(this.geometry,this.material);this.points.frustumCulled=false;this.points.renderOrder=10
  }
- update(frame:SceneFrame,t:number,motion:number,energy:number){
+ update(frame:SceneFrame,t:number,motion:number,energy:number,highAccent=0){
   const cap=frame.quality==='high'?this.capacity:frame.quality==='balanced'?260:110,
    count=Math.round(numberParam(frame.params,'starDensity',.36)*cap),aspect=clamp(frame.aspect,.1,8)
   const key=[frame.seed,aspect,count].join('|')
@@ -83,7 +83,7 @@ class LiveStars{
   this.points.visible=count>0
   const u=this.material.uniforms
   const twinkle=numberParam(frame.params,'starTwinkle',.38)
-  u.uTime!.value=t;u.uMotion!.value=motion;u.uTwinkle!.value=twinkle;u.uTwinkleBoost!.value=starTwinkleBoost(twinkle,motion);u.uEnergy!.value=energy;u.uHeight!.value=frame.pixelHeight
+  u.uTime!.value=t;u.uMotion!.value=motion;u.uTwinkle!.value=twinkle;u.uTwinkleBoost!.value=starTwinkleBoost(twinkle,motion);u.uEnergy!.value=energy;u.uHeight!.value=frame.pixelHeight;u.uHighAccent!.value=highAccent
  }
  dispose(){this.geometry.dispose();this.material.dispose()}
 }
@@ -108,10 +108,10 @@ export class TwoMoonsScene implements PreparedScene{
   this.skyMaterial=new THREE.ShaderMaterial({vertexShader:quadV,fragmentShader:skyF,depthTest:false,depthWrite:false,toneMapped:false,
    uniforms:{uSky:{value:images.sky.texture},uFit:{value:new THREE.Vector2(1,1)},uCenter:{value:new THREE.Vector2(.5,.5)},
     uSkyColor:{value:new THREE.Color(params.skyColor.default)},uDefaultColor:{value:new THREE.Color(params.skyColor.default)},
-    uTime:{value:0},uMotion:{value:1},uGlow:{value:.40},uDrift:{value:.40},uEnergy:{value:0},uFlowBoost:{value:0}}})
+    uTime:{value:0},uMotion:{value:1},uGlow:{value:.40},uDrift:{value:.40},uEnergy:{value:0},uFlowBoost:{value:0},uHighAccent:{value:0}}})
   this.groundMaterial=new THREE.ShaderMaterial({vertexShader:quadV,fragmentShader:groundF,transparent:true,
    depthTest:false,depthWrite:false,blending:THREE.NormalBlending,toneMapped:false,uniforms:{uGround:{value:images.ground.texture},
-    uGroundFitX:{value:1},uGroundCenterX:{value:.5},uGroundScale:{value:1},uLight:{value:.32},uTime:{value:0},uMotion:{value:1},uEnergy:{value:0}}})
+    uGroundFitX:{value:1},uGroundCenterX:{value:.5},uGroundScale:{value:1},uLight:{value:.32},uTime:{value:0},uMotion:{value:1},uEnergy:{value:0},uReflectionBoost:{value:0},uReflectionPhase:{value:0}}})
   this.far=new LunarBody(images.far.texture,this.geometry,true,20)
   this.near=new LunarBody(images.near.texture,this.geometry,false,30)
   this.scene.add(quad(this.geometry,this.skyMaterial,0),this.stars.points,this.far.halo,this.far.disc,
@@ -125,13 +125,15 @@ export class TwoMoonsScene implements PreparedScene{
   ;(s.uFit!.value as THREE.Vector2).set(fr.fitX,fr.fitY)
   ;(s.uCenter!.value as THREE.Vector2).set(fr.centerX,fr.centerY)
   ;(s.uSkyColor!.value as THREE.Color).set(colorParam(p,'skyColor',params.skyColor.default))
-  const galaxyDrift=numberParam(p,'galaxyDrift',.40)
-  s.uTime!.value=m.time;s.uMotion!.value=m.motion;s.uEnergy!.value=m.mid;s.uGlow!.value=numberParam(p,'galaxyGlow',.40);s.uDrift!.value=galaxyDrift;s.uFlowBoost!.value=galaxyFlowBoost(galaxyDrift,m.motion)
+  const galaxyDrift=numberParam(p,'galaxyDrift',.40),accents=moonAudioAccents(frame)
+  s.uTime!.value=m.time;s.uMotion!.value=m.motion;s.uEnergy!.value=m.mid;s.uGlow!.value=numberParam(p,'galaxyGlow',.40);s.uDrift!.value=galaxyDrift;s.uFlowBoost!.value=galaxyFlowBoost(galaxyDrift,m.motion);s.uHighAccent!.value=accents.galaxy
   const g=this.groundMaterial.uniforms
   g.uGroundFitX!.value=fr.groundFitX;g.uGroundScale!.value=fr.groundScale;g.uGroundCenterX!.value=fr.groundCenterX
-  g.uLight!.value=numberParam(p,'terrainGlow',.32);g.uTime!.value=m.time;g.uMotion!.value=m.motion;g.uEnergy!.value=m.low
-  this.near.update(poses.near,m.glow,m.low);this.far.update(poses.far,m.glow,m.mid)
-  this.stars.update(frame,m.time,m.motion,m.high)
+  const terrainGlow=numberParam(p,'terrainGlow',.32),reflection=terrainReflectionState(terrainGlow,m.motion,m.time)
+  g.uLight!.value=terrainGlow;g.uTime!.value=m.time;g.uMotion!.value=m.motion;g.uEnergy!.value=m.low
+  g.uReflectionBoost!.value=reflection.boost;g.uReflectionPhase!.value=reflection.phase
+  this.near.update(poses.near,m.glow,m.low,accents.lunar,accents.beat);this.far.update(poses.far,m.glow,m.mid)
+  this.stars.update(frame,m.time,m.motion,m.high,accents.galaxy)
   gl.render(this.scene,this.camera)
   return {points:this.stars.count,vertices:4*6+this.stars.count,landmarks:{
    nearCenter:{x:poses.near.x,y:poses.near.y,z:0},farCenter:{x:poses.far.x,y:poses.far.y,z:0},

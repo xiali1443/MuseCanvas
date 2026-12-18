@@ -1,0 +1,30 @@
+[
+  {
+    "expectedBpm": 60,
+    "observedIntegerUiBpm": 60,
+    "relativeError": 0.0,
+    "fixtureSha256": "0692b3f3d5d564cb052b31245be9a9f1f55360b7b0b8a3d3a35319d9a7dc7c1b",
+    "actualUi": "节拍估计\n60 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+  },
+  {
+    "expectedBpm": 90,
+    "observedIntegerUiBpm": 90,
+    "relativeError": 0.0,
+    "fixtureSha256": "2cfa6c03893ea5e7097dd9c66aa10ebe284a58d5763fc712e271afc8baf8a1c4",
+    "actualUi": "节拍估计\n90 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+  },
+  {
+    "expectedBpm": 120,
+    "observedIntegerUiBpm": 120,
+    "relativeError": 0.0,
+    "fixtureSha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11",
+    "actualUi": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+  },
+  {
+    "expectedBpm": 150,
+    "observedIntegerUiBpm": 150,
+    "relativeError": 0.0,
+    "fixtureSha256": "6b84527d7cd547527ce962f8d3f69069dcc142c74d3bfefc47ca1dfdd7973d28",
+    "actualUi": "节拍估计\n150 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+  }
+]

@@ -53,13 +53,69 @@ describe('Vinyl Memories mechanical motion',()=>{
   expect(vinylMotion(frame({audio:loud,params:{audioResponse:0}})).musicLift).toBe(0)
   expect(vinylMotion(frame()).musicLift).toBe(0)
  })
+ it('keeps the approved default path, literal silence and disabled response free of supplemental groove light',()=>{
+  for(const response of [undefined,0,.15,.3]){
+   const f=frame({audio:loud,params:response===undefined?{}:{audioResponse:response}})
+   const m=vinylMotion(f)
+   expect([m.grooveLift,m.trebleLift,m.beatLift]).toEqual([0,0,0])
+   expect(m.musicLift).toBe((.76*1+.24*1)*(response??.3)*.085)
+  }
+  const lifts=(audio:SceneFrame['audio'])=>{
+   const m=vinylMotion(frame({audio,params:{audioResponse:1}}))
+   return [m.grooveLift,m.trebleLift,m.beatLift]
+  }
+  expect(lifts(frame().audio)).toEqual([0,0,0])
+  const invalid={...loud,energy:NaN,low:Infinity,mid:-5,high:NaN}
+  expect(lifts(invalid)).toEqual([0,0,0])
+  // A lone onset/beat pulse must not create a flash on a silent envelope.
+  const pulse={...frame().audio,onset:1,beatPulse:1}
+  expect(lifts(pulse)).toEqual([0,0,0])
+ })
+ it('responds locally and boundedly to smoothed quiet, treble and rhythmic envelopes, without changing physical motion',()=>{
+  // Representative frames diagnosed with the production analysis on C3
+  // QA source PCM at t=3.16s (48 kHz input; actual browser resampling differs).
+  const inputs=[
+   {energy:.267,low:.222,mid:.131,high:.070},
+   {energy:1,low:0,mid:0,high:1},
+   {energy:.374,low:.192,mid:.323,high:0,onset:.921,beatPulse:.975},
+   {energy:1,low:.808,mid:.505,high:.302}
+  ]
+  const motion=vinylMotion(frame())
+  const lifts=inputs.map(input=>{
+   const audio={...frame().audio,...input}
+   const at=(response:number)=>vinylMotion(frame({audio,params:{audioResponse:response}}))
+   const hi=at(1),middle=at(.65)
+   expect(hi.grooveLift).toBeGreaterThan(.10)
+   expect(hi.grooveLift).toBeLessThan(.24)
+   expect(middle.grooveLift).toBeCloseTo(hi.grooveLift*.5,12)
+   expect(middle.trebleLift).toBeCloseTo(hi.trebleLift*.5,12)
+   expect(middle.beatLift).toBeCloseTo(hi.beatLift*.5,12)
+   expect(at(.300001).grooveLift).toBeLessThan(.000001)
+   expect(hi.platter).toBe(motion.platter)
+   expect(hi.stylus).toEqual(motion.stylus)
+   expect(hi.daylight).toBe(motion.daylight)
+   expect(hi.trebleLift).toBeGreaterThanOrEqual(0)
+   expect(hi.trebleLift).toBeLessThanOrEqual(.22)
+   expect(hi.beatLift).toBeGreaterThanOrEqual(0)
+   expect(hi.beatLift).toBeLessThanOrEqual(.06)
+   return hi
+  })
+  const [quiet,treble,rhythm,peak]=lifts
+  expect(treble!.grooveLift).toBeGreaterThan(quiet!.grooveLift)
+  expect(treble!.trebleLift).toBeGreaterThan(quiet!.trebleLift*10)
+  expect(treble!.trebleLift).toBeGreaterThan(peak!.trebleLift)
+  expect(rhythm!.grooveLift).toBeGreaterThan(quiet!.grooveLift)
+  expect(rhythm!.beatLift).toBeGreaterThan(.02)
+  expect([quiet!.beatLift,treble!.beatLift,peak!.beatLift]).toEqual([0,0,0])
+  expect(peak!.grooveLift).toBeGreaterThan(treble!.grooveLift)
+ })
  it('reduced presentation freezes every autonomous time/audio channel and still honors static authored parameters',()=>{
   const a=vinylMotion(frame({timeSec:.75,motion:'reduced',audio:loud,params:{audioResponse:1}})),
     b=vinylMotion(frame({timeSec:90,motion:'reduced',params:{audioResponse:1}}))
   expect(a).toEqual(b)
   expect(a.time).toBe(0);expect(a.platter).toBe(0);expect(a.rpm).toBe(0)
   expect(a.stylus).toEqual(stylusAt(0,120))
-  expect(a.daylight).toBe(0);expect(a.musicLift).toBe(0)
+  expect(a.daylight).toBe(0);expect(a.musicLift).toBe(0);expect([a.grooveLift,a.trebleLift,a.beatLift]).toEqual([0,0,0])
   expect(dustAt(42,2,0,true)).toEqual(dustAt(42,2,100,true))
   const normal=vinylMotion(frame({timeSec:90}))
   expect(normal.stylus.radius).toBeLessThan(a.stylus.radius)

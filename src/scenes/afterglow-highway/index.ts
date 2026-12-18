@@ -1,7 +1,7 @@
 import * as THREE from 'three'
 import {disposeSceneImages,loadSceneImages,type SceneFrame,type SceneModule,type PreparedScene,type SceneRenderStats} from '../../renderer/sceneTypes'
 import {checkAbort} from '../../renderer/assets'
-import {afterglowParams,roadFrame,ROAD_EYE,ROAD_FOCAL,ROAD_HALF_WIDTH,ROAD_HORIZON,projectRoad} from './state'
+import {afterglowParams,roadFrame,cirrusSolarExclusion,CIRRUS_SUN_MASK,ROAD_EYE,ROAD_FOCAL,ROAD_HALF_WIDTH,ROAD_HORIZON,projectRoad} from './state'
 
 const urls={
  valley:new URL('../../assets/scenes/afterglow-highway/valley.webp',import.meta.url).href,
@@ -12,7 +12,7 @@ const quadVertex=`varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.
 const screenFragment=`
 varying vec2 vUv;
 uniform sampler2D uValley,uCirrus;
-uniform float uAspect,uCloud,uGlow,uSeed,uCloudAmount;
+uniform float uAspect,uCloud,uGlow,uSeed,uCloudAmount,uCloudSolarExclusion;
 uniform vec3 uTint;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
@@ -25,7 +25,17 @@ void main(){
   float pin=smoothstep(0.,.12,uv.x)*(1.-smoothstep(.88,1.,uv.x));
   float dx=uCloud*(vUv.y>.76?1.:.53)*pin;
   vec2 cuv=vec2(uv.x+dx*941./1672.,1.-(1.-vUv.y)*941./340.);
-  if(cuv.x>=0.&&cuv.x<=1.){vec4 layer=texture2D(uCirrus,cuv);c=mix(c,layer.rgb,layer.a);}
+  if(cuv.x>=0.&&cuv.x<=1.){
+   vec4 layer=texture2D(uCirrus,cuv);
+   if(uCloudSolarExclusion>0.){
+    // Map translated source coordinates back to the fixed original valley,
+    // excluding the captured solar cap; the real stationary sun is untouched.
+    vec2 sourceSun=vec2((cuv.x-.5)*1672./941.,1.-(1.-cuv.y)*340./941.-.547);
+    float keep=smoothstep(${CIRRUS_SUN_MASK.inner.toFixed(3)},${CIRRUS_SUN_MASK.outer.toFixed(3)},length(sourceSun));
+    layer.a*=mix(1.,keep,uCloudSolarExclusion);
+   }
+   c=mix(c,layer.rgb,layer.a);
+  }
  }
  vec2 sun=p-vec2(0.,.547);
  float halo=exp(-dot(sun,sun)*25.)*smoothstep(.395,.50,p.y);
@@ -204,7 +214,7 @@ function makeScene(images:Awaited<ReturnType<typeof loadSceneImages<typeof urls>
  const tex=images.asphalt.texture
  tex.colorSpace=THREE.NoColorSpace;tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.minFilter=THREE.LinearMipmapLinearFilter;tex.generateMipmaps=true;tex.needsUpdate=true
  const aspect={value:16/9},glow={value:0},tint={value:new THREE.Color(afterglowParams.sunTint.default)},seed={value:0}
- const sky=shader(quadVertex,screenFragment,{uValley:{value:images.valley.texture},uCirrus:{value:images.cirrus.texture},uAspect:aspect,uCloud:{value:0},uGlow:glow,uTint:tint,uSeed:seed,uCloudAmount:{value:.8}})
+ const sky=shader(quadVertex,screenFragment,{uValley:{value:images.valley.texture},uCirrus:{value:images.cirrus.texture},uAspect:aspect,uCloud:{value:0},uGlow:glow,uTint:tint,uSeed:seed,uCloudAmount:{value:.8},uCloudSolarExclusion:{value:0}})
  const road=shader(roadVertex,roadFragment,{uAsphalt:{value:tex},uValley:{value:images.valley.texture},uAspect:aspect,uTravel:{value:0},uReflection:{value:0},uGlow:glow,uTint:tint,uCarX:{value:0},uCarZ:{value:80},uCarPulse:{value:1},uSeed:seed})
  const props=shader(fixtureVertex,fixtureFragment,{uValley:{value:images.valley.texture},uAspect:aspect});props.transparent=true;props.blending=THREE.NormalBlending
  const skyGeo=new THREE.PlaneGeometry(2,2)
@@ -227,6 +237,7 @@ function makeScene(images:Awaited<ReturnType<typeof loadSceneImages<typeof urls>
    aspect.value=frame.aspect;glow.value=state.glow;tint.value.set(state.sunTint)
    seed.value=(Math.floor(frame.seed)>>>0)%313*.014
    sky.uniforms.uCloud!.value=state.drift
+   sky.uniforms.uCloudSolarExclusion!.value=cirrusSolarExclusion(frame)
    sky.uniforms.uCloudAmount!.value=.35+.65*Math.min(1,Math.abs(state.drift)+.3)
    road.uniforms.uTravel!.value=state.travel;road.uniforms.uReflection!.value=state.reflection
    road.uniforms.uCarX!.value=state.carX;road.uniforms.uCarZ!.value=state.carZ;road.uniforms.uCarPulse!.value=state.carPulse

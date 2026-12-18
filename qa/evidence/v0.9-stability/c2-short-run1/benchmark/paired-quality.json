@@ -1,0 +1,86 @@
+[
+  {
+    "template": "luminous-reef",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 0,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "luminous-reef",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 3,
+    "balancedPixels": 462570,
+    "lowPixels": 230400,
+    "lowFewerPixels": true
+  }
+]

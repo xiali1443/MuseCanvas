@@ -29,6 +29,9 @@ uniform float uLight;
 uniform float uWarmth;
 uniform float uShift;
 uniform float uAudio;
+uniform float uGrooveLift;
+uniform float uTrebleLift;
+uniform float uBeatLift;
 uniform float uPatina;
 uniform bool uLabel;
 uniform bool uCover;
@@ -207,6 +210,14 @@ void main(){
    float vinylBase=.0039+.0033*ridges+.0006*mastering+vinylMicro;
    result=vec3(vinylBase*.96,vinylBase,vinylBase*1.025)*(.65+.42*sky)
         +hot*reflection*gloss*shadow+vec3(.014,.016,.021)*pow(az2,17.)*(.44+.45*ridges);
+   // Preserve the approved path exactly when the authored supplementary
+   // response is off. Modulate only the real, shadowed groove reflection.
+   if(uGrooveLift>0.)result+=hot*reflection*gloss*shadow*uGrooveLift;
+   // Treble brings out the existing blue-grey secondary groove reflection;
+   // genuine beats only slightly lift the playable outer grooves.
+   if(uTrebleLift>0.)result+=vec3(.014,.016,.021)*pow(az2,17.)*(.44+.45*ridges)*uTrebleLift;
+   if(uBeatLift>0.)result+=hot*reflection*gloss*shadow*uBeatLift
+        *smoothstep(1.02,1.38,radius)*(1.-smoothstep(1.53,1.64,radius));
    result+=hot*pow(spec,38.)*.022*sun;
  }else if(uKind==5){
    vec4 fallback=texture2D(uFallbackArt,vUV);

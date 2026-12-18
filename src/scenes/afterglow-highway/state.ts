@@ -5,6 +5,7 @@ export const ROAD_HORIZON=.366
 export const ROAD_EYE=.78
 export const ROAD_FOCAL=1.12
 export const ROAD_HALF_WIDTH=4.6
+export const CIRRUS_SUN_MASK={inner:.128,outer:.155} as const
 export const afterglowParams={
  driveSpeed:{kind:'number',label:'行驶速度（米/秒）',default:5.8,min:0,max:18,step:.2,animatable:true},
  sunTint:{kind:'color',label:'夕阳光色',default:'#FF8950',animatable:true},
@@ -23,6 +24,19 @@ function num<K extends Exclude<keyof typeof afterglowParams,'sunTint'>>(frame:Sc
  return typeof v==='number'&&Number.isFinite(v)?clamp(v,d.min,d.max):d.default
 }
 function feature(v:number){return Number.isFinite(v)?clamp(v,0,1):0}
+// The real translated cirrus cutout includes part of the source sun. At
+// high author strengths suppress the source cap; at other strengths guard
+// actual large low-cloud travel to avoid a delayed duplicate in long songs.
+// The approved short default witnesses (≤26.4s) and reduced state are exact.
+export function cirrusSolarExclusion(frame:SceneFrame){
+ if(frame.motion==='reduced')return 0
+ const {default:start,step}=afterglowParams.cloudDrift,value=num(frame,'cloudDrift')
+ const a=clamp((value-start)/step,0,1)
+ const moved=Math.max(0,Number.isFinite(frame.timeSec)?frame.timeSec:0)*value*.012*.53
+ const b=clamp((moved-.065)/.035,0,1)
+ return Math.max(a*a*(3-2*a),b*b*(3-2*b))
+}
+
 
 export function projectRoad(x:number,height:number,z:number,aspect:number){
  return {x:.5+x*ROAD_FOCAL/(z*aspect),y:ROAD_HORIZON+(height-ROAD_EYE)*ROAD_FOCAL/z,z}
@@ -41,7 +55,15 @@ export function roadFrame(frame:SceneFrame){
  const pulse=feature(frame.audio.beatPulse)*response
  const glow=clamp(num(frame,'sunGlow')*(1+.13*energy),0,1)
  const wet=num(frame,'wetness')
- const reflection=wet*(1+.18*low+.07*pulse)
+ // Preserve the original response through its authored default (.32). At
+ // stronger author settings, weighted real energy/bands reinforce only the
+ // existing asphalt reflection. The extra lift never reduces a real beat or
+ // exceeds the old 25% material-response ceiling, and is zero in actual silence.
+ const highAuthor=clamp((response-afterglowParams.audioResponse.default)/(1-afterglowParams.audioResponse.default),0,1)
+ const legacyLift=.18*low+.07*pulse
+ const materialLift=Math.min(.24,.24*low+.09*feature(frame.audio.high)*response+.075*energy*(2-energy))
+ const extra=highAuthor*Math.max(0,materialLift-legacyLift)
+ const reflection=wet*(1+.18*low+.07*pulse+extra)
  const drift=t*num(frame,'cloudDrift')*.012
  const density=num(frame,'roadsideDensity')
  const markers:RoadMarker[]=[]

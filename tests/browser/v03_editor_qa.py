@@ -53,10 +53,10 @@ def ready(page):
  expect(tid(page,"live-canvas")).to_be_visible();page.wait_for_timeout(150)
 def action(page,name):tid(page,name).click()
 def input_data(page,name,value):
- node=tid(page,name);node.fill(format(value,'g') if isinstance(value,(int,float)) else str(value));node.press("Tab")
+ node=tid(page,name);node.fill(format(value,'.12g') if isinstance(value,(int,float)) else str(value));node.press("Tab")
 def seek(page,t):
- tid(page,"timeline-seek").fill(format(t,"g"))
- expect(tid(page,"timeline-seek")).to_have_value(str(t) if isinstance(t,int) else format(t,'g'))
+ tid(page,"timeline-seek").fill(format(t,".12g"))
+ expect(tid(page,"timeline-seek")).to_have_value(str(t) if isinstance(t,int) else format(t,'.12g'))
  page.wait_for_timeout(160)
 def framebuffer(page,folder,name):
  node=tid(page,"live-canvas");data=node.evaluate("c=>({w:c.width,h:c.height,png:c.toDataURL('image/png')})")

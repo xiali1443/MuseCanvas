@@ -15,4 +15,5 @@
 - [x] v0.6 actual editable assistant, controlled model protocol and independent C2 acceptance.
 - [x] v0.7 true extended animated WebP and offline HTML card with independent product QA.
 - [x] v0.8 comfortable editing, actual lyrics/loop/timeline, independent scoped QA (one native zoom limit documented).
-- [ ] Continue v0.9→v1.0 (PRODUCT.md).
+- [x] v0.9 song AI/local image creative flow and same-project Lite/Pro, real template refinement and continuous stability QA.
+- [ ] v1.0 exact independent regression, conservative score, final artifacts and tag verification.

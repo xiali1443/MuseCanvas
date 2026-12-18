@@ -45,7 +45,7 @@ export class VinylMemories implements PreparedScene{
   minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter,generateMipmaps:false})
  private readonly shared={
   uWalnut:{value:null as THREE.Texture|null},uBrush:{value:null as THREE.Texture|null},
-  uLight:{value:.65},uWarmth:{value:.72},uPatina:{value:.62},uShift:{value:0},uAudio:{value:0},
+  uLight:{value:.65},uWarmth:{value:.72},uPatina:{value:.62},uShift:{value:0},uAudio:{value:0},uGrooveLift:{value:0},uTrebleLift:{value:0},uBeatLift:{value:0},
   uStylus:{value:new THREE.Vector3()},uSleeve:{value:new THREE.Vector3()},uSleeveVisible:{value:true},
   uLabelTint:{value:new THREE.Color(params.labelColor.default)},uShadowMap:{value:null as THREE.DepthTexture|null},
   uShadowMatrix:{value:new THREE.Matrix4()},uShadowTexel:{value:1/1024}
@@ -243,7 +243,8 @@ export class VinylMemories implements PreparedScene{
   this.shared.uLight.value=numberParam(p,'lightStrength',params.lightStrength.default)
   this.shared.uWarmth.value=numberParam(p,'warmth',params.warmth.default)
   this.shared.uPatina.value=numberParam(p,'patina',params.patina.default)
-  this.shared.uShift.value=m.daylight;this.shared.uAudio.value=m.musicLift
+  this.shared.uShift.value=m.daylight;this.shared.uAudio.value=m.musicLift;this.shared.uGrooveLift.value=m.grooveLift
+  this.shared.uTrebleLift.value=m.trebleLift;this.shared.uBeatLift.value=m.beatLift
   for(const [mat,source] of [[this.labelMat,this.images.label],[this.sleeveMat,this.images.sleeve]] as const){
    mat.uniforms.uCover!.value=!!frame.cover
    mat.uniforms.uArt!.value=frame.cover?.texture??source.texture
@@ -295,7 +296,7 @@ export class VinylMemories implements PreparedScene{
    pivot:landmark(V(PIVOT.x,PIVOT.y,PIVOT.z)),labelMarker:landmark(labelMarker),
    sleeveCenter:landmark(V(layout.sleeveX,.058,layout.sleeveZ))
   },details:{platterRadians:m.platter,rpm:m.rpm,needleRadius:m.stylus.radius,progress:m.stylus.progress,
-   sleeveVisible:this.sleeve.visible,coverBound:!!frame.cover,windowOffset:m.daylight,musicLift:m.musicLift,
+   sleeveVisible:this.sleeve.visible,coverBound:!!frame.cover,windowOffset:m.daylight,musicLift:m.musicLift,grooveLift:m.grooveLift,trebleLift:m.trebleLift,beatLift:m.beatLift,
    dustCount,depthWidth:rw,depthHeight:rh}}
  }
  dispose(){

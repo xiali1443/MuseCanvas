@@ -120,7 +120,8 @@ def download(page,folder,kind,timeout=180000,seconds=None):
     d=entry.value;out=folder/("actual."+kind)
     d.save_as(str(out))
     expect(page.get_by_test_id("export-success")).to_be_visible(timeout=timeout)
-    size=page.locator(".export-info").inner_text();notice=page.locator(".export-note").inner_text()
+    dialog=page.get_by_test_id("export-dialog")
+    size=dialog.locator(".export-info").inner_text();notice="\n".join(dialog.locator(".export-note").all_inner_texts())
     page.get_by_role("button",name="关闭导出",exact=True).click()
     return out,{"bytes":out.stat().st_size,"uiSpecs":size,"notice":notice,"suggestedFilename":d.suggested_filename}
 

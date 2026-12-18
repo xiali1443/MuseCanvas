@@ -1,0 +1,1072 @@
+{
+  "pro": [
+    {
+      "atWallMonotonic": 12044.963512509,
+      "forcedGc": true,
+      "gcResult": {},
+      "heapUsage": {
+        "usedSize": 8954624,
+        "totalSize": 10055680,
+        "embedderHeapUsedSize": 3922160,
+        "backingStorageSize": 7539315
+      },
+      "domCounters": {
+        "documents": 2,
+        "nodes": 2700,
+        "jsEventListeners": 390
+      },
+      "performanceMetrics": {
+        "JSEventListeners": 390,
+        "Nodes": 2700,
+        "LayoutCount": 67,
+        "RecalcStyleCount": 262,
+        "LayoutDuration": 0.249566,
+        "ScriptDuration": 0.165842,
+        "TaskDuration": 6.728592,
+        "JSHeapUsedSize": 8954624,
+        "JSHeapTotalSize": 10055680
+      },
+      "productGlHandleEstimate": {
+        "buffer": 63,
+        "texture": 10,
+        "program": 11,
+        "shader": 0,
+        "framebuffer": 6,
+        "renderbuffer": 0,
+        "vertexArray": 17,
+        "query": 0,
+        "sampler": 0,
+        "sync": 0,
+        "transformFeedback": 0
+      },
+      "nativeCoreHandleCoverage": true,
+      "activeConnectedProductGlContexts": 1,
+      "reachableDetachedUnlostGlContexts": 0,
+      "nativeProbe": {
+        "weakRefSupported": true,
+        "patched": [
+          "HTMLCanvasElement.getContext",
+          "OffscreenCanvas.getContext",
+          "WebGLRenderingContext.createBuffer",
+          "WebGLRenderingContext.deleteBuffer",
+          "WebGLRenderingContext.createTexture",
+          "WebGLRenderingContext.deleteTexture",
+          "WebGLRenderingContext.createProgram",
+          "WebGLRenderingContext.deleteProgram",
+          "WebGLRenderingContext.createShader",
+          "WebGLRenderingContext.deleteShader",
+          "WebGLRenderingContext.createFramebuffer",
+          "WebGLRenderingContext.deleteFramebuffer",
+          "WebGLRenderingContext.createRenderbuffer",
+          "WebGLRenderingContext.deleteRenderbuffer",
+          "WebGL2RenderingContext.createBuffer",
+          "WebGL2RenderingContext.deleteBuffer",
+          "WebGL2RenderingContext.createTexture",
+          "WebGL2RenderingContext.deleteTexture",
+          "WebGL2RenderingContext.createProgram",
+          "WebGL2RenderingContext.deleteProgram",
+          "WebGL2RenderingContext.createShader",
+          "WebGL2RenderingContext.deleteShader",
+          "WebGL2RenderingContext.createFramebuffer",
+          "WebGL2RenderingContext.deleteFramebuffer",
+          "WebGL2RenderingContext.createRenderbuffer",
+          "WebGL2RenderingContext.deleteRenderbuffer",
+          "WebGL2RenderingContext.createVertexArray",
+          "WebGL2RenderingContext.deleteVertexArray",
+          "WebGL2RenderingContext.createQuery",
+          "WebGL2RenderingContext.deleteQuery",
+          "WebGL2RenderingContext.createSampler",
+          "WebGL2RenderingContext.deleteSampler",
+          "WebGL2RenderingContext.fenceSync",
+          "WebGL2RenderingContext.deleteSync",
+          "WebGL2RenderingContext.createTransformFeedback",
+          "WebGL2RenderingContext.deleteTransformFeedback",
+          "BaseAudioContext.createBufferSource",
+          "AudioBufferSourceNode.start",
+          "AudioScheduledSourceNode.start",
+          "AudioScheduledSourceNode.stop"
+        ],
+        "unavailable": [],
+        "contextRecords": [
+          {
+            "id": 1,
+            "backend": "webgl2",
+            "allocationObservedMs": 156.40000000037253,
+            "reachable": true,
+            "canvasReachable": true,
+            "connected": false,
+            "canvasTestId": "live-canvas",
+            "contextLost": true,
+            "lostSeen": 1,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 53,
+              "texture": 10,
+              "program": 8,
+              "shader": 16,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 14,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 53,
+              "texture": 6,
+              "program": 8,
+              "shader": 16,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 14,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          },
+          {
+            "id": 2,
+            "backend": "webgl2",
+            "allocationObservedMs": 3150.800000000745,
+            "reachable": false,
+            "canvasReachable": false,
+            "connected": null,
+            "canvasTestId": null,
+            "contextLost": null,
+            "lostSeen": 1,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          },
+          {
+            "id": 3,
+            "backend": "webgl2",
+            "allocationObservedMs": 6313.300000000745,
+            "reachable": false,
+            "canvasReachable": false,
+            "connected": null,
+            "canvasTestId": null,
+            "contextLost": null,
+            "lostSeen": 1,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          },
+          {
+            "id": 4,
+            "backend": "webgl2",
+            "allocationObservedMs": 9094.700000001118,
+            "reachable": true,
+            "canvasReachable": true,
+            "connected": true,
+            "canvasTestId": "live-canvas",
+            "contextLost": false,
+            "lostSeen": 0,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 22,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 0,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          }
+        ],
+        "observedContexts": 4,
+        "overflowContexts": 0,
+        "overflowAudio": 0,
+        "activeAudioClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "audioLifecycle": {
+          "sourcesObserved": 0,
+          "observedStarts": 0,
+          "observedStops": 0,
+          "observedEnded": 0,
+          "reachableSources": 0
+        },
+        "visibility": [
+          {
+            "at": 40.40000000037253,
+            "hidden": false,
+            "state": "visible"
+          }
+        ],
+        "caveat": "JavaScript page-thread native API observation only; workers, driver internals, deferred deletion, allocation sizes and physical GPU memory are not measured."
+      },
+      "processes": [
+        {
+          "pid": 27,
+          "type": "browser",
+          "cpuTimeSec": 0.71,
+          "procSmapsRollup": {
+            "RssBytes": 114659328,
+            "PssBytes": 59929600,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 39755776,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 85,
+          "type": "renderer",
+          "cpuTimeSec": 4.07,
+          "procSmapsRollup": {
+            "RssBytes": 280973312,
+            "PssBytes": 223511552,
+            "Private_CleanBytes": 5103616,
+            "Private_DirtyBytes": 188473344,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 51,
+          "type": "GPU",
+          "cpuTimeSec": 34.02,
+          "procSmapsRollup": {
+            "RssBytes": 260853760,
+            "PssBytes": 213326848,
+            "Private_CleanBytes": 12288,
+            "Private_DirtyBytes": 190234624,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 53,
+          "type": "network.mojom.NetworkService",
+          "cpuTimeSec": 0.17,
+          "procSmapsRollup": {
+            "RssBytes": 74903552,
+            "PssBytes": 30856192,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 18014208,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 115,
+          "type": "audio.mojom.AudioService",
+          "cpuTimeSec": 0.09,
+          "procSmapsRollup": {
+            "RssBytes": 52350976,
+            "PssBytes": 16957440,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 8118272,
+            "SwapPssBytes": 0
+          }
+        }
+      ],
+      "processInfoUnavailable": null,
+      "sumPssBytesAvailableAllListed": 544581632,
+      "pssCoverage": {
+        "available": 5,
+        "total": 5
+      },
+      "caveat": "PSS/RSS are OS process memory incl. shared/cached allocations, not VRAM. Live handle counts are page-thread create/delete estimates; no object retention by probe.",
+      "mode": "pro",
+      "label": "warm",
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      },
+      "canvas": {
+        "w": 676,
+        "h": 380,
+        "connected": true,
+        "count": 3,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 675.546875,
+          "h": 379.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 10978
+      },
+      "sameModeReferenceMaeBytes": 0.0,
+      "retiredContexts": [
+        {
+          "contextId": 2,
+          "connected": null,
+          "reachable": false,
+          "contextLost": null,
+          "lostEvents": 1,
+          "created": {
+            "buffer": 63,
+            "texture": 10,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 6,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "deleted": {
+            "buffer": 63,
+            "texture": 6,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "liveEstimate": {
+            "buffer": 0,
+            "texture": 0,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 0,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "invalidatedOnLoss": {
+            "buffer": 0,
+            "texture": 4,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "afterGc": true,
+          "passed": true,
+          "reason": "old context no longer weakly reachable"
+        },
+        {
+          "contextId": 3,
+          "connected": null,
+          "reachable": false,
+          "contextLost": null,
+          "lostEvents": 1,
+          "created": {
+            "buffer": 63,
+            "texture": 10,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 6,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "deleted": {
+            "buffer": 63,
+            "texture": 6,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "liveEstimate": {
+            "buffer": 0,
+            "texture": 0,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 0,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "invalidatedOnLoss": {
+            "buffer": 0,
+            "texture": 4,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "afterGc": true,
+          "passed": true,
+          "reason": "old context no longer weakly reachable"
+        }
+      ]
+    }
+  ],
+  "lite": [
+    {
+      "atWallMonotonic": 12042.869175481,
+      "forcedGc": true,
+      "gcResult": {},
+      "heapUsage": {
+        "usedSize": 8641676,
+        "totalSize": 9793536,
+        "embedderHeapUsedSize": 3576648,
+        "backingStorageSize": 7539114
+      },
+      "domCounters": {
+        "documents": 2,
+        "nodes": 3215,
+        "jsEventListeners": 435
+      },
+      "performanceMetrics": {
+        "JSEventListeners": 435,
+        "Nodes": 3215,
+        "LayoutCount": 60,
+        "RecalcStyleCount": 224,
+        "LayoutDuration": 0.233563,
+        "ScriptDuration": 0.144346,
+        "TaskDuration": 5.744718,
+        "JSHeapUsedSize": 8641676,
+        "JSHeapTotalSize": 9793536
+      },
+      "productGlHandleEstimate": {
+        "buffer": 63,
+        "texture": 10,
+        "program": 11,
+        "shader": 0,
+        "framebuffer": 6,
+        "renderbuffer": 0,
+        "vertexArray": 17,
+        "query": 0,
+        "sampler": 0,
+        "sync": 0,
+        "transformFeedback": 0
+      },
+      "nativeCoreHandleCoverage": true,
+      "activeConnectedProductGlContexts": 1,
+      "reachableDetachedUnlostGlContexts": 0,
+      "nativeProbe": {
+        "weakRefSupported": true,
+        "patched": [
+          "HTMLCanvasElement.getContext",
+          "OffscreenCanvas.getContext",
+          "WebGLRenderingContext.createBuffer",
+          "WebGLRenderingContext.deleteBuffer",
+          "WebGLRenderingContext.createTexture",
+          "WebGLRenderingContext.deleteTexture",
+          "WebGLRenderingContext.createProgram",
+          "WebGLRenderingContext.deleteProgram",
+          "WebGLRenderingContext.createShader",
+          "WebGLRenderingContext.deleteShader",
+          "WebGLRenderingContext.createFramebuffer",
+          "WebGLRenderingContext.deleteFramebuffer",
+          "WebGLRenderingContext.createRenderbuffer",
+          "WebGLRenderingContext.deleteRenderbuffer",
+          "WebGL2RenderingContext.createBuffer",
+          "WebGL2RenderingContext.deleteBuffer",
+          "WebGL2RenderingContext.createTexture",
+          "WebGL2RenderingContext.deleteTexture",
+          "WebGL2RenderingContext.createProgram",
+          "WebGL2RenderingContext.deleteProgram",
+          "WebGL2RenderingContext.createShader",
+          "WebGL2RenderingContext.deleteShader",
+          "WebGL2RenderingContext.createFramebuffer",
+          "WebGL2RenderingContext.deleteFramebuffer",
+          "WebGL2RenderingContext.createRenderbuffer",
+          "WebGL2RenderingContext.deleteRenderbuffer",
+          "WebGL2RenderingContext.createVertexArray",
+          "WebGL2RenderingContext.deleteVertexArray",
+          "WebGL2RenderingContext.createQuery",
+          "WebGL2RenderingContext.deleteQuery",
+          "WebGL2RenderingContext.createSampler",
+          "WebGL2RenderingContext.deleteSampler",
+          "WebGL2RenderingContext.fenceSync",
+          "WebGL2RenderingContext.deleteSync",
+          "WebGL2RenderingContext.createTransformFeedback",
+          "WebGL2RenderingContext.deleteTransformFeedback",
+          "BaseAudioContext.createBufferSource",
+          "AudioBufferSourceNode.start",
+          "AudioScheduledSourceNode.start",
+          "AudioScheduledSourceNode.stop"
+        ],
+        "unavailable": [],
+        "contextRecords": [
+          {
+            "id": 1,
+            "backend": "webgl2",
+            "allocationObservedMs": 156.40000000037253,
+            "reachable": true,
+            "canvasReachable": true,
+            "connected": false,
+            "canvasTestId": "live-canvas",
+            "contextLost": true,
+            "lostSeen": 1,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 53,
+              "texture": 10,
+              "program": 8,
+              "shader": 16,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 14,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 53,
+              "texture": 6,
+              "program": 8,
+              "shader": 16,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 14,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          },
+          {
+            "id": 2,
+            "backend": "webgl2",
+            "allocationObservedMs": 3150.800000000745,
+            "reachable": true,
+            "canvasReachable": true,
+            "connected": false,
+            "canvasTestId": "live-canvas",
+            "contextLost": true,
+            "lostSeen": 1,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          },
+          {
+            "id": 3,
+            "backend": "webgl2",
+            "allocationObservedMs": 6313.300000000745,
+            "reachable": true,
+            "canvasReachable": true,
+            "connected": true,
+            "canvasTestId": "live-canvas",
+            "contextLost": false,
+            "lostSeen": 0,
+            "restoredSeen": 0,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 22,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 0,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            }
+          }
+        ],
+        "observedContexts": 3,
+        "overflowContexts": 0,
+        "overflowAudio": 0,
+        "activeAudioClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "audioLifecycle": {
+          "sourcesObserved": 0,
+          "observedStarts": 0,
+          "observedStops": 0,
+          "observedEnded": 0,
+          "reachableSources": 0
+        },
+        "visibility": [
+          {
+            "at": 40.40000000037253,
+            "hidden": false,
+            "state": "visible"
+          }
+        ],
+        "caveat": "JavaScript page-thread native API observation only; workers, driver internals, deferred deletion, allocation sizes and physical GPU memory are not measured."
+      },
+      "processes": [
+        {
+          "pid": 27,
+          "type": "browser",
+          "cpuTimeSec": 0.58,
+          "procSmapsRollup": {
+            "RssBytes": 111931392,
+            "PssBytes": 57207808,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 37040128,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 85,
+          "type": "renderer",
+          "cpuTimeSec": 3.47,
+          "procSmapsRollup": {
+            "RssBytes": 259997696,
+            "PssBytes": 202554368,
+            "Private_CleanBytes": 5103616,
+            "Private_DirtyBytes": 167534592,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 51,
+          "type": "GPU",
+          "cpuTimeSec": 27.94,
+          "procSmapsRollup": {
+            "RssBytes": 267894784,
+            "PssBytes": 220380160,
+            "Private_CleanBytes": 12288,
+            "Private_DirtyBytes": 197300224,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 53,
+          "type": "network.mojom.NetworkService",
+          "cpuTimeSec": 0.16,
+          "procSmapsRollup": {
+            "RssBytes": 74907648,
+            "PssBytes": 30860288,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 18018304,
+            "SwapPssBytes": 0
+          }
+        },
+        {
+          "pid": 115,
+          "type": "audio.mojom.AudioService",
+          "cpuTimeSec": 0.07,
+          "procSmapsRollup": {
+            "RssBytes": 52350976,
+            "PssBytes": 16957440,
+            "Private_CleanBytes": 0,
+            "Private_DirtyBytes": 8118272,
+            "SwapPssBytes": 0
+          }
+        }
+      ],
+      "processInfoUnavailable": null,
+      "sumPssBytesAvailableAllListed": 527960064,
+      "pssCoverage": {
+        "available": 5,
+        "total": 5
+      },
+      "caveat": "PSS/RSS are OS process memory incl. shared/cached allocations, not VRAM. Live handle counts are page-thread create/delete estimates; no object retention by probe.",
+      "mode": "lite",
+      "label": "warm",
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      },
+      "canvas": {
+        "w": 667,
+        "h": 375,
+        "connected": true,
+        "count": 3,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 666.65625,
+          "h": 374.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 8896
+      },
+      "sameModeReferenceMaeBytes": 0.0,
+      "retiredContexts": [
+        {
+          "contextId": 2,
+          "connected": false,
+          "reachable": true,
+          "contextLost": true,
+          "lostEvents": 1,
+          "created": {
+            "buffer": 63,
+            "texture": 10,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 6,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "deleted": {
+            "buffer": 63,
+            "texture": 6,
+            "program": 11,
+            "shader": 22,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 17,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "liveEstimate": {
+            "buffer": 0,
+            "texture": 0,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 0,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "invalidatedOnLoss": {
+            "buffer": 0,
+            "texture": 4,
+            "program": 0,
+            "shader": 0,
+            "framebuffer": 3,
+            "renderbuffer": 0,
+            "vertexArray": 0,
+            "query": 0,
+            "sampler": 0,
+            "sync": 0,
+            "transformFeedback": 0
+          },
+          "afterGc": true,
+          "passed": true,
+          "reason": "old native context explicitly or actually lost"
+        }
+      ]
+    }
+  ]
+}

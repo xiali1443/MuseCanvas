@@ -1,0 +1,20 @@
+[
+  {
+    "publicRelativePath": "c2-modes-run1/result.json",
+    "originalSha256": "763522eb9763faf9deb007c89dd3ddd3b48109b9fcad30ecb85e87f554e41010",
+    "publicSha256": "17d12f6876c62373582bb7da6b28ea36c89b31a534cfe1754ec82d788085f334",
+    "redaction": "host path prefixes only; byte-exact original retained separately; no metric or error altered"
+  },
+  {
+    "publicRelativePath": "c2-modes-run2/result.json",
+    "originalSha256": "819209a422f020a85915e3a8d43f185d0ee4907bd9e0291a8ce0a6ae4b922f22",
+    "publicSha256": "dd67d1128ac4b443097e7824a6e68aa962cc8d7503333e4f527a7feb879b9cd3",
+    "redaction": "host path prefixes only; byte-exact original retained separately; no metric or error altered"
+  },
+  {
+    "publicRelativePath": "c2-stress-run1/result.json",
+    "originalSha256": "60a9f2d066702c062c5fcb540f9c1d59cb46ca5623ff863897dd988194e356da",
+    "publicSha256": "772a2aeb0ecabda6eeb158c5ddbcdb74d373da2a93f57b63b41d16e6685b8c59",
+    "redaction": "host path prefixes only; byte-exact original retained separately; no metric or error altered"
+  }
+]

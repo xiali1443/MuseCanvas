@@ -4,8 +4,15 @@ MuseCanvas is a client-side Vue/TypeScript real-time graphics application.
 It needs no application server, account database, purchased domain, music
 server or mandatory AI API. Local user image/music bytes and IndexedDB project
 files remain in the user's browser unless the user explicitly exports them.
-The planned optional true-model mode (not yet exposed in v0.4), if configured
-by the owner in a later version, requires a separate one-time confirmation before sending anonymized parameters and prompt text.
+The optional model adapters (introduced in v0.6, expanded in v0.9) require
+the owner to configure compatible service endpoints and explicitly confirm
+each exact outgoing request. For the song-specific visual path the audio is
+decoded and analyzed locally; a bounded numerical profile and user-entered
+brief can be sent to the separately approved text endpoint. A subsequent
+image request has its own confirmation and sends the approved prompt, not
+the original audio. The project renderer animates the validated local image
+with real editable effects. No paid account or provider is selected by default;
+the local template and local-rule workflows work without either service.
 
 ## Local build (Windows, macOS, Linux)
 

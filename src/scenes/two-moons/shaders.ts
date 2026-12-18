@@ -2,7 +2,7 @@ export const quadV=`varying vec2 vUV;void main(){vUV=uv;gl_Position=vec4(positio
 export const discV=`varying vec2 vUV;void main(){vUV=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`
 export const skyF=`
 varying vec2 vUV;uniform sampler2D uSky;uniform vec2 uFit,uCenter;uniform vec3 uSkyColor,uDefaultColor;
-uniform float uTime,uMotion,uGlow,uDrift,uEnergy,uFlowBoost;
+uniform float uTime,uMotion,uGlow,uDrift,uEnergy,uFlowBoost,uHighAccent;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453123);}
 float noise(vec2 p){vec2 i=floor(p);vec2 f=fract(p);vec2 u=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),u.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),u.x),u.y);}
 // Spatially averaged source color isolates diffuse galactic structure;
@@ -45,11 +45,17 @@ void main(){
   float diffuseMask=band*core*(1.-smoothstep(.10,.32,gray));
   c+=clamp(shift*mix(vec3(1.),tint,.42)*.35,vec3(-.004),vec3(.004))*diffuseMask*uFlowBoost;
  }
+ // Dominant measured high-band energy at upper authored response only
+ // illuminates actual textured galactic highlights, never whole-screen.
+ if(uHighAccent>.00001){
+  float detail=.48+.52*smoothstep(.015,.10,gray);
+  c*=1.+uHighAccent*band*core*detail*vec3(.88,.95,1.);
+ }
  gl_FragColor=vec4(max(c,vec3(0.)),1.);
 }`
 export const groundF=`
 varying vec2 vUV;uniform sampler2D uGround;
-uniform float uGroundFitX,uGroundCenterX,uGroundScale,uLight,uTime,uMotion,uEnergy;
+uniform float uGroundFitX,uGroundCenterX,uGroundScale,uLight,uTime,uMotion,uEnergy,uReflectionBoost,uReflectionPhase;
 void main(){
  vec2 uv=vec2((vUV.x-.5)*uGroundFitX+uGroundCenterX,vUV.y/uGroundScale);
  if(uv.y>.238||uv.y<0.)discard;
@@ -62,13 +68,23 @@ void main(){
  float highlights=smoothstep(.025,.18,lum);
  float glint=(.035+.13*uLight+.014*uEnergy)*saltMask*highlights*(.95+.05*uMotion*sin(uv.x*7.+uTime*.06));
  vec3 c=p.rgb*vec3(1.+glint,1.+glint*.97,1.+glint*.90);
+ // Upper authored terrain glow only: slow, broad reflected light travels
+ // over the existing salt-flat highlights, not the terrain UV or observer.
+ // The original/default pass is unchanged; no additional audio coupling.
+ if(uReflectionBoost>.00001){
+  float wetBand=exp(-pow((uv.y-.074)/.042,2.))*smoothstep(.29,.49,uv.x)*(1.-smoothstep(.985,1.,uv.x));
+  float mineral=smoothstep(.018,.125,lum);
+  float reflectedWave=.65*sin(uv.x*11.+uv.y*32.-uReflectionPhase)+.35*sin(uv.x*21.-uv.y*15.+uReflectionPhase*.62);
+  float reflection=.08*(1.+reflectedWave)*wetBand*mineral*uReflectionBoost;
+  c+=min(p.rgb*vec3(.94,.98,1.)*reflection,vec3(.018));
+ }
  float alpha=p.a*smoothstep(.035,.24,p.a);
  gl_FragColor=vec4(c,alpha);
 }`
 export const moonF=`
 varying vec2 vUV;uniform sampler2D uDisc;
 uniform vec2 uTextureCenter;uniform float uTextureRadius;
-uniform vec3 uLightDir,uTint;uniform float uYaw,uPitch,uRoll,uBrightness,uEnergy,uFar;
+uniform vec3 uLightDir,uTint;uniform float uYaw,uPitch,uRoll,uBrightness,uEnergy,uFar,uLunarAccent,uBeatAccent;
 mat3 ry(float a){float c=cos(a),s=sin(a);return mat3(c,0.,-s,0.,1.,0.,s,0.,c);}
 mat3 rx(float a){float c=cos(a),s=sin(a);return mat3(1.,0.,0.,0.,c,s,0.,-s,c);}
 mat3 rz(float a){float c=cos(a),s=sin(a);return mat3(c,s,0.,-s,c,0.,0.,0.,1.);}
@@ -101,6 +117,15 @@ void main(){
  float night=.009+.012*uBrightness;
  vec3 c=raw.rgb*uTint*day + raw.rgb*vec3(.56,.72,1.)*night*(1.-terminator);
  c*=1.+uEnergy*.038*terminator;
+ // Real weak low-frequency energy receives a gentle local tone response
+ // only at strong authored settings. Existing lunar shading stays intact.
+ if(uLunarAccent>.00001)c*=1.+uLunarAccent*(.65+.35*smoothstep(.12,.82,direct))*terminator;
+ // Actual analyzer beat/onset pulse, with audible carrier, confined to
+ // a softly lit narrow lunar rim. Not a generated rhythmic flash.
+ if(uBeatAccent>.00001){
+  float litRim=smoothstep(.55,.94,r)*terminator*smoothstep(.15,.80,direct);
+  c*=1.+uBeatAccent*litRim;
+ }
  // Dark hemisphere occludes the underlying stars, but blue-black
  // reflected ambient illumination makes the silhouette feel atmospheric.
  c+=vec3(.0032,.0051,.0105)*(1.-terminator)*(.66+.34*n.z);
@@ -121,7 +146,7 @@ void main(){
 export const starV=`
 attribute vec4 aStar;attribute vec3 aColor;attribute float aSparkle;
 varying vec3 vColor;varying float vAlpha,vSparkle;
-uniform float uTime,uMotion,uTwinkle,uTwinkleBoost,uEnergy,uHeight;
+uniform float uTime,uMotion,uTwinkle,uTwinkleBoost,uEnergy,uHeight,uHighAccent;
 void main(){
  float phase=aStar.x+uTime*aStar.y;
  float flicker=sin(phase)*.63+sin(phase*.61+aStar.x*1.7)*.37;
@@ -133,6 +158,9 @@ void main(){
   varyingBrightness=clamp(varyingBrightness+uTwinkleBoost*.22*selected*flicker,.58,1.42);
  }
  vAlpha=aStar.w*varyingBrightness*(1.+uEnergy*.075);
+ // High measured band highlights existing real points, not a new
+ // particle system or higher-frequency twinkle oscillator.
+ if(uHighAccent>.00001)vAlpha*=1.+1.25*uHighAccent*smoothstep(.27,.60,aStar.w);
  vColor=aColor;vSparkle=aSparkle;
  gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
  gl_PointSize=clamp(aStar.z*uHeight,1.4,12.);

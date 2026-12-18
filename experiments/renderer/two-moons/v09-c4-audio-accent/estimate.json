@@ -1,0 +1,436 @@
+{
+  "scope": "CPU local brightness approximation on original actual independent QA captures, NOT GPU renderer or new acceptance; high point-star enhancement omitted from estimate",
+  "frames": {
+    "low-energy/3.16": {
+      "offlineFeatures": {
+        "energy": 0.2670059204,
+        "low": 0.2215574384,
+        "mid": 0.1305770874,
+        "high": 0.069904387,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.05513679442092924,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.03725157733254899,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.13851459681419195,
+        "changedGt2": 0.03067234160351569,
+        "maxDelta": 6.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 1.1505529021987007,
+        "changedGt2": 0.2860462114366852,
+        "maxDelta": 6.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.02269486692015209,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      }
+    },
+    "low-energy/6.16": {
+      "offlineFeatures": {
+        "energy": 0.2668515444,
+        "low": 0.2214292884,
+        "mid": 0.130501464,
+        "high": 0.0698637962,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.05512558574632229,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.0373138632247944,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.1384776866558243,
+        "changedGt2": 0.03076923076923077,
+        "maxDelta": 6.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 1.1499505184802719,
+        "changedGt2": 0.2869497870143281,
+        "maxDelta": 6.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.022744375792141953,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      }
+    },
+    "high-frequency/3.16": {
+      "offlineFeatures": {
+        "energy": 0.999968648,
+        "low": 0.000269152,
+        "mid": 4e-10,
+        "high": 0.9999679327,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 1.815389246337488e-07,
+        "galaxy": 0.08035686675960128,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.0011396011396011395,
+        "changedGt2": 0.00013841309387868092,
+        "maxDelta": 7.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.14241784606157076,
+        "changedGt2": 0.010851586560088585,
+        "maxDelta": 10.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.09803795017426101,
+        "changedGt2": 0.011617400283980896,
+        "maxDelta": 5.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.23215700253485425,
+        "changedGt2": 0.01310004752851711,
+        "maxDelta": 8.0
+      }
+    },
+    "high-frequency/6.16": {
+      "offlineFeatures": {
+        "energy": 0.9993712306,
+        "low": 0.0009919001,
+        "mid": 0,
+        "high": 0.9993574619,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 8.738254599686963e-06,
+        "galaxy": 0.08035160762526382,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.0012641729240919525,
+        "changedGt2": 0.00014533374857261496,
+        "maxDelta": 8.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.1423717083636112,
+        "changedGt2": 0.010823903941312848,
+        "maxDelta": 11.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.09784432683619465,
+        "changedGt2": 0.011617400283980896,
+        "maxDelta": 5.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.23193916349809887,
+        "changedGt2": 0.013040636882129277,
+        "maxDelta": 8.0
+      }
+    },
+    "strong-beat/3.16": {
+      "offlineFeatures": {
+        "energy": 0.3740653396,
+        "low": 0.1915374845,
+        "mid": 0.323379606,
+        "high": 0,
+        "onset": 0.9213656187,
+        "beatPulse": 0.9754889011
+      },
+      "accents": {
+        "lunar": 0.05225915657831538,
+        "galaxy": 0.0,
+        "beat": 0.034142111538500004
+      },
+      "oldFull": {
+        "MAEByte": 0.05356817421594749,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.17165069148874817,
+        "changedGt2": 0.02960656078064985,
+        "maxDelta": 9.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 1.2883481777892518,
+        "changedGt2": 0.27610688008261264,
+        "maxDelta": 9.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.05618266793409379,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      }
+    },
+    "strong-beat/6.16": {
+      "offlineFeatures": {
+        "energy": 0.4077346623,
+        "low": 0.2280309796,
+        "mid": 0.3484744728,
+        "high": 0,
+        "onset": 0.9919813275,
+        "beatPulse": 0.9953280091
+      },
+      "accents": {
+        "lunar": 0.05569226420095392,
+        "galaxy": 0.0,
+        "beat": 0.0348364803185
+      },
+      "oldFull": {
+        "MAEByte": 0.06003667946987785,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.1845646331476291,
+        "changedGt2": 0.031184470050866813,
+        "maxDelta": 10.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 1.3821694419345123,
+        "changedGt2": 0.29082225377565507,
+        "maxDelta": 10.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.06047013624841572,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      }
+    },
+    "peak/3.16": {
+      "offlineFeatures": {
+        "energy": 0.9999694228,
+        "low": 0.8079320192,
+        "mid": 0.5046579242,
+        "high": 0.3024083078,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.0,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.138302363403578,
+        "changedGt2": 0.0049759507249385795,
+        "maxDelta": 3.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.138302363403578,
+        "changedGt2": 0.0049759507249385795,
+        "maxDelta": 3.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.7466976464007573,
+        "changedGt2": 0.0464050600232348,
+        "maxDelta": 3.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.08790795310519645,
+        "changedGt2": 0.0,
+        "maxDelta": 2.0
+      }
+    },
+    "peak/6.16": {
+      "offlineFeatures": {
+        "energy": 0.999387145,
+        "low": 0.8074845672,
+        "mid": 0.5043662786,
+        "high": 0.3022334874,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.0,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.13801861656112668,
+        "changedGt2": 0.00482369632167203,
+        "maxDelta": 3.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.13801861656112668,
+        "changedGt2": 0.00482369632167203,
+        "maxDelta": 3.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.7439223785551397,
+        "changedGt2": 0.044920614431392794,
+        "maxDelta": 3.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.08803667617237008,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      }
+    },
+    "silence/3.16": {
+      "offlineFeatures": {
+        "energy": 0,
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.0,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      }
+    },
+    "silence/6.16": {
+      "offlineFeatures": {
+        "energy": 0,
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "accents": {
+        "lunar": 0.0,
+        "galaxy": 0.0,
+        "beat": 0.0
+      },
+      "oldFull": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedFull": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedMoonROI": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      },
+      "estimatedGalaxyROI": {
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0.0
+      }
+    }
+  },
+  "distinction": {
+    "high-frequency-vs-low-energy/3.16": {
+      "old": {
+        "MAEByte": 0.03804053196765747,
+        "changedGt2": 0.00011073047510294474,
+        "maxDelta": 6.0
+      },
+      "estimated": {
+        "MAEByte": 0.2679169982813708,
+        "changedGt2": 0.041039482335028896,
+        "maxDelta": 9.0
+      }
+    },
+    "peak-vs-low-energy/3.16": {
+      "old": {
+        "MAEByte": 0.10105078607102899,
+        "changedGt2": 1.3841309387868093e-05,
+        "maxDelta": 3.0
+      },
+      "estimated": {
+        "MAEByte": 0.10728860283516153,
+        "changedGt2": 0.006726876362503893,
+        "maxDelta": 4.0
+      }
+    },
+    "strong-beat-vs-low-energy/3.16": {
+      "old": {
+        "MAEByte": 0.022854308684268198,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimated": {
+        "MAEByte": 0.04184227827952524,
+        "changedGt2": 0.0017647669469531817,
+        "maxDelta": 3.0
+      }
+    },
+    "high-frequency-vs-low-energy/6.16": {
+      "old": {
+        "MAEByte": 0.037992087384799936,
+        "changedGt2": 0.00013841309387868092,
+        "maxDelta": 7.0
+      },
+      "estimated": {
+        "MAEByte": 0.26759864816544976,
+        "changedGt2": 0.04108792691788643,
+        "maxDelta": 10.0
+      }
+    },
+    "peak-vs-low-energy/6.16": {
+      "old": {
+        "MAEByte": 0.10070475333633229,
+        "changedGt2": 1.3841309387868093e-05,
+        "maxDelta": 3.0
+      },
+      "estimated": {
+        "MAEByte": 0.10737857134618269,
+        "changedGt2": 0.006560780649849476,
+        "maxDelta": 4.0
+      }
+    },
+    "strong-beat-vs-low-energy/6.16": {
+      "old": {
+        "MAEByte": 0.02285200179937022,
+        "changedGt2": 0.0,
+        "maxDelta": 1.0
+      },
+      "estimated": {
+        "MAEByte": 0.04621613204609156,
+        "changedGt2": 0.0036817882971729127,
+        "maxDelta": 4.0
+      }
+    }
+  },
+  "fixtureSHA256": {
+    "low-energy": "234ba55d370de54e7ec3247507c6a4c82e51e6708ab77f4bd0a7d13ad56ffe1f",
+    "high-frequency": "1b9fb959ef81b5fcd2a5b6aa49fcbaeee5f88284211e07ac308b447615e306fc",
+    "strong-beat": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+    "peak": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+    "silence": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d"
+  }
+}

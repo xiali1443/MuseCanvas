@@ -12,6 +12,9 @@ import TimelineEditor from '../components/TimelineEditor.vue'
 import LayerInspector from '../components/LayerInspector.vue'
 import LyricsInspector from '../components/LyricsInspector.vue'
 import StudioAssistant from '../components/StudioAssistant.vue'
+import SongVisualStudio from '../components/SongVisualStudio.vue'
+import LiteStudio from '../components/LiteStudio.vue'
+import type {SongVisualPlan} from '../song-ai'
 import StudioGuide from '../components/StudioGuide.vue'
 import AudioStory from '../components/AudioStory.vue'
 import LoopRangeDialog from '../components/LoopRangeDialog.vue'
@@ -33,7 +36,7 @@ const {
  page,motion,setMotionMode,quality,rootError,recentProjects,storageState,storageError,saveError,openError,recentError,portableError,portableMessage,manualSaveAnnouncement,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportAnimated,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportAudioConsent,exportImageQuality,exportFrameEstimate,exportSettingsError,chooseExportFormat,selectExportDuration,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
- assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
+ assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,createSongVisual,goHome,resumeEditor,
  undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,bindLyrics,clearLyrics,useAudioFilename,lyricsBusy,lyricsError,lyricsNotice,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,setLoopRegion,openExport,closeExport,runExport
 }=useStudio(editorContext)
@@ -49,6 +52,35 @@ const homeGuideDialog=ref<InstanceType<typeof StudioGuide>|null>(null)
 const assistantOpen=ref(false),assistantTrigger=ref<HTMLButtonElement|null>(null)
 function showAssistant(){pause();cancelPreview();assistantOpen.value=true}
 function hideAssistant(){assistantOpen.value=false;void nextTick(()=>assistantTrigger.value?.focus({preventScroll:true}))}
+const editorMode=ref<'pro'|'lite'>('pro')
+const songVisualOpen=ref(false),songVisualTrigger=ref<HTMLButtonElement|null>(null)
+const songVisualError=ref('')
+const songAspect=computed<'16:9'|'9:16'|'1:1'|'4:5'>(()=>initAspect.value.width===initAspect.value.height?'1:1':initAspect.value.width>initAspect.value.height?'16:9':initAspect.value.width/initAspect.value.height>.7?'4:5':'9:16')
+function showSongVisual(){if(draftAudio.value?.analysis&&phase.value==='complete'&&!draftBusy.value&&!storageBusy.value){songVisualError.value='';songVisualOpen.value=true}}
+function hideSongVisual(){if(storageBusy.value)return;songVisualOpen.value=false;void nextTick(()=>songVisualTrigger.value?.focus({preventScroll:true}))}
+async function applySongVisual(result:{file:File;plan:SongVisualPlan;imageSource:'generated'|'local'}){
+ if(!songVisualOpen.value||storageBusy.value||!draftAudio.value?.analysis)return
+ songVisualError.value=''
+ const ok=await createSongVisual(result.file,result.plan)
+ if(ok)songVisualOpen.value=false
+ else songVisualError.value=rootError.value||saveError.value||'未创建作品；请核对图片与方案后重试。'
+}
+watch(()=>draftAudio.value?.decoded,()=>{if(songVisualOpen.value&&!storageBusy.value)hideSongVisual()})
+async function selectEditorMode(mode:'pro'|'lite'){
+ if(mode===editorMode.value||storageBusy.value||exportBusy.value||exportOpen.value)return
+ if(page.value==='editor'){
+  if(document.fullscreenElement&&document.fullscreenElement===fullscreenStage.value)await document.exitFullscreen().catch(()=>{})
+  pause();cancelPreview();reportPreviewReady(false)
+ }
+ editorMode.value=mode
+ await nextTick()
+ if(page.value==='editor'){
+  if(mode==='pro')editorHeading.value?.focus({preventScroll:true})
+  else document.querySelector<HTMLElement>('[data-testid="lite-studio"]')?.focus({preventScroll:true})
+ }
+}
+function openLiteExport(format:'png'|'webp'|'gif'|'html'){if(!previewReady.value||exportBusy.value)return;openExport();chooseExportFormat(format);if(format!=='png'&&project.value){exportStart.value=Math.max(0,Math.min(uiTime.value,project.value.duration-5));selectExportDuration(5)}}
+
 const photoDrop=ref(false),audioDrop=ref(false)
 const availableTemplates=IMPLEMENTED_TEMPLATE_IDS
 const templateOptions=computed(()=>availableTemplates.map(id=>({id,title:id==='deep-sea'?'深海巨鲸（历史技术预览）':CONCEPT_THUMBNAILS[id].title})))
@@ -230,15 +262,16 @@ function downloadFormatLabel(f:string){return f==='png'?'高清 PNG':f==='jpg'?'
 watch(page,async value=>{
  await nextTick()
  if(value!=='editor')assistantOpen.value=false
+ if(value!=='create')songVisualOpen.value=false
  if(value!=='editor')window.scrollTo({top:0,behavior:'auto'})
  if(value==='create')createHeading.value?.focus({preventScroll:true})
- if(value==='editor'){mobilePane.value='tools';editorHeading.value?.focus({preventScroll:true})}
+ if(value==='editor'){mobilePane.value='tools';if(editorMode.value==='lite')document.querySelector<HTMLElement>('[data-testid="lite-studio"]')?.focus({preventScroll:true});else editorHeading.value?.focus({preventScroll:true})}
  if(value==='home')homeHeading.value?.focus({preventScroll:true})
 })
 watch(exportOpen,async open=>{
  await nextTick();const d=exportDialog.value
  if(open&&!d?.open){d?.showModal();d?.querySelector<HTMLElement>('#export-title')?.focus({preventScroll:true})}
- else if(!open&&d?.open){d.close();const back=exportTrigger.value;if(back?.isConnected&&!back.disabled)back.focus({preventScroll:true});else editorHeading.value?.focus({preventScroll:true})}
+ else if(!open&&d?.open){d.close();const back=exportTrigger.value;if(back?.isConnected&&!back.disabled)back.focus({preventScroll:true});else if(editorMode.value==='lite')document.querySelector<HTMLElement>('[data-testid="lite-export"]')?.focus({preventScroll:true});else editorHeading.value?.focus({preventScroll:true})}
 })
 function ensureCancel(e:Event){e.preventDefault();closeExport()}
 </script>
@@ -260,7 +293,8 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <h1 class="mc-display" ref="homeHeading" tabindex="-1">让声音，<br/>有自己的形状。</h1>
      <p class="hero-text">让图像与旋律共同流动。<br/>给一首歌，做一件属于自己的动态视觉作品。</p>
      <div class="hero-actions"><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="start-creation"><Icon name="plus" size="20"/> 开始创作</button><button class="mc-button" @click="startCreate(true)" :disabled="storageBusy" data-testid="start-example"><Icon name="play" size="17"/> 体验示例</button><StudioGuide ref="homeGuideDialog" compact/></div>
-     <div class="hero-note"><Icon name="lock" size="14"/> 音乐与图像仅在此设备处理</div>
+     <div class="creation-mode-choice" role="group" aria-label="创作模式"><button type="button" data-testid="mode-lite" :aria-pressed="editorMode==='lite'" @click="selectEditorMode('lite')"><strong>轻量创作</strong><small>选歌 · 动效 · 一键导出</small></button><button type="button" data-testid="mode-pro" :aria-pressed="editorMode==='pro'" @click="selectEditorMode('pro')"><strong>专业编辑</strong><small>图层 · 关键帧 · 全部参数</small></button></div>
+     <div class="hero-note"><Icon name="lock" size="14"/> 默认本地创作，可选 AI 服务需确认</div>
     </div>
     <div class="featured-credit">
      <span class="mc-overline">01 / FEATURED ARTWORK</span><h2>夜海生灵</h2><p class="mc-mono">Luminous Reef</p>
@@ -296,10 +330,10 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    </section>
   </main>
  </div>
- <div v-else-if="page==='create'" class="mc-create" data-testid="creation">
+ <div v-else-if="page==='create'" class="mc-create" :class="{'lite-creation':editorMode==='lite'}" :data-creation-mode="editorMode" data-testid="creation">
   <header class="home-header"><button class="brand-link plain-button" @click="goHome" aria-label="返回首页"><Brand/></button><div class="create-header-label mc-overline">01 / NEW ARTWORK</div><button class="mc-button mc-button--quiet" @click="project?resumeEditor():goHome"><Icon name="left"/> {{project?'返回当前作品':'返回首页'}}</button></header>
   <main class="create-main">
-   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><div class="create-intro-title"><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><StudioGuide compact/></div><p>让照片、音乐或原创动态场景成为画面的第一层。素材无需联网，分析完全在本地进行。</p></div>
+   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><div class="create-intro-title"><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><StudioGuide compact/></div><p>让照片、音乐或原创动态场景成为画面的第一层。素材默认无需联网，音乐分析完全在本地进行。</p></div>
    <form class="create-grid" @submit.prevent="enterEditor">
     <section class="create-materials">
      <div class="section-line"><h2>选择你的素材</h2><span class="mc-overline">MATERIALS</span></div>
@@ -325,15 +359,19 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <div v-if="draftAudio&&phase!=='decode'&&phase!=='analyze'" class="analysis-result" data-testid="analysis-result">
       <div class="section-line"><h3>音乐分析</h3><span class="mc-overline">{{draftAudio.analysis?'LOCAL DSP / 已完成':phase==='skipped'?'已跳过':'未完成'}}</span></div>
       <template v-if="draftAudio.analysis">
-       <AudioWave :analysis="draftAudio.analysis" :duration="draftAudio.decoded.duration"/>
-       <div class="analysis-stats"><div><small>节拍估计</small><strong>{{draftAudio.analysis.bpm===null?'不确定':Math.round(draftAudio.analysis.bpm)+' BPM'}}</strong><span>可信度 {{Math.round(draftAudio.analysis.bpmConfidence*100)}}%</span></div><div><small>低频 / 中频 / 高频</small><strong>{{Math.round(draftAudio.analysis.bandBalance.low*100)}} / {{Math.round(draftAudio.analysis.bandBalance.mid*100)}} / {{Math.round(draftAudio.analysis.bandBalance.high*100)}}%</strong><span>相对频段功率</span></div><div><small>高能片段</small><strong>{{draftAudio.analysis.highEnergySegments.length}}</strong><span>候选片段（非副歌识别）</span></div></div>
-       <AudioStory :analysis="draftAudio.analysis" :recommendations="analysisRecommendations" :available-templates="availableTemplates"/>
+       <AudioWave v-if="editorMode==='pro'" :analysis="draftAudio.analysis" :duration="draftAudio.decoded.duration"/>
+       <div v-if="editorMode==='pro'" class="analysis-stats"><div><small>节拍估计</small><strong>{{draftAudio.analysis.bpm===null?'不确定':Math.round(draftAudio.analysis.bpm)+' BPM'}}</strong><span>可信度 {{Math.round(draftAudio.analysis.bpmConfidence*100)}}%</span></div><div><small>低频 / 中频 / 高频</small><strong>{{Math.round(draftAudio.analysis.bandBalance.low*100)}} / {{Math.round(draftAudio.analysis.bandBalance.mid*100)}} / {{Math.round(draftAudio.analysis.bandBalance.high*100)}}%</strong><span>相对频段功率</span></div><div><small>高能片段</small><strong>{{draftAudio.analysis.highEnergySegments.length}}</strong><span>候选片段（非副歌识别）</span></div></div>
+       <AudioStory v-if="editorMode==='pro'" :analysis="draftAudio.analysis" :recommendations="analysisRecommendations" :available-templates="availableTemplates"/>
       </template>
       <template v-else><p class="mc-muted">音乐可正常播放，但不会伪造音乐特征。此时图像使用自然的环境动画。</p><button class="mc-button" type="button" @click="retryAnalysis">重新分析</button></template>
      </div>
+     <section class="song-visual-entry" aria-label="歌曲专属画面"><span class="mc-overline">CREATE FROM YOUR SONG / 02</span><h3>让这首歌拥有自己的画面</h3><p>基于真实本地音乐特征，生成视觉方案；可选择自己的图片或配置 AI 生图服务。生成后图层与动效仍可编辑。</p>
+      <button class="mc-button mc-button--primary" type="button" ref="songVisualTrigger" data-testid="song-visual-open" :disabled="!draftAudio?.analysis||phase!=='complete'||draftBusy||storageBusy" @click="showSongVisual"><Icon name="spark" size="18"/> 歌曲专属 AI 创作</button>
+      <small v-if="!draftAudio?.analysis">先选择音乐并完成本地分析。无需使用 AI，也可以直接从六套默认模板创作。</small>
+     </section>
     </section>
     <aside class="creation-summary">
-     <div class="section-line"><h2>创作设置</h2><span class="mc-overline">CANVAS</span></div>
+     <div class="section-line"><h2>创作设置</h2><button type="button" class="mc-button mc-button--quiet mc-button--compact" data-testid="create-switch-mode" @click="selectEditorMode(editorMode==='pro'?'lite':'pro')">{{editorMode==='pro'?'切换轻量版':'切换专业版'}}</button></div>
      <div class="summary-art"><img :src="photo?.url??CONCEPT_THUMBNAILS[draftTemplate].url" :alt="photo?'本地原图预览':CONCEPT_THUMBNAILS[draftTemplate].alt"/><span>{{photo?'本地原图':'静态概念参考'}}</span></div><label v-if="!photo" class="form-field">动态场景<select class="mc-select" v-model="draftTemplate" data-testid="draft-template"><option v-for="option in templateOptions" :key="option.id" :value="option.id">{{option.title}}</option></select></label>
      <div class="summary-title"><h3>{{photo?'从我的图片创作':CONCEPT_THUMBNAILS[draftTemplate].title}}</h3><p>{{photo?'保留图片，独立叠加动态特效。':draftTemplate==='deep-sea'?'历史场景技术预览，兼容早期工程。':'实时渲染动态场景；缩略图为静态艺术参考。'}}</p></div>
      <label class="form-field">作品名称<input v-model="draftTitle" class="mc-input" maxlength="160" data-testid="project-title" required/></label>
@@ -346,6 +384,10 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    </form>
   </main>
  </div>
+ <LiteStudio v-else-if="page==='editor'&&project&&projectVersion&&editorMode==='lite'"
+  :project="project" :project-version="projectVersion" :asset-resolver="assetResolver" :analysis="activeAnalysis" :clock="studioClock" :motion="motion" :quality="quality"
+  :playing="playing" :time="uiTime" :muted="muted" :preview-ready="previewReady" :storage-state="storageState" :storage-busy="storageBusy" :portable-busy="portableBusy" :dirty="dirty" :root-error="rootError" :storage-error="storageError" :stage-error="stageError" :storage-conflict="storageConflict" :has-undo="hasUndo" :has-redo="hasRedo" :export-busy="exportBusy" :audio-name="trackName" :export-formats="['webp','png','gif','html']"
+  @ready="reportPreviewReady" @error="reportPreviewError" @home="goHome" @pro="selectEditorMode('pro')" @play="togglePlay" @seek="seek" @begin-seek="beginSeek" @finish-seek="finishSeek" @mute="toggleMuted" @motion="setMotionMode" @undo="undo" @redo="redo" @save="saveFromToolbar" @download="downloadProject" @retry-save="saveCurrent('manual')" @save-copy="saveAsCopy" @dismiss-stage-error="dismissStageError" @title="setTitle" @aspect="setAspect" @scene="changeScene" @add-effect="addEffect" @edit="setProperty" @cancel-preview="cancelPreview" @export="openLiteExport"/>
  <div v-else-if="page==='editor'&&project&&projectVersion" class="mc-studio" :class="{'collapse-left':leftCollapsed,'collapse-right':rightCollapsed,'short-mobile':shortMobile}" :style="workspaceStyle" :data-mobile-pane="mobilePane" data-testid="editor">
   <header class="studio-topbar">
    <h1 ref="editorHeading" tabindex="-1" class="mc-sr-only">MuseCanvas 创作编辑器：{{project.title}}</h1>
@@ -355,11 +397,11 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <div class="toolbar-group"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasUndo" @click="undo" aria-label="撤销" aria-keyshortcuts="Control+Z Meta+Z" title="撤销 Ctrl+Z" data-testid="undo"><Icon name="undo"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasRedo" @click="redo" aria-label="重做" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z" title="重做 Ctrl+Shift+Z" data-testid="redo"><Icon name="redo"/></button></div>
     <select :value="aspectIndex" aria-label="画布比例" class="mc-select ratio-select" @change="chooseAspect" data-testid="canvas-ratio"><option v-for="(a,i) in ASPECTS" :value="i" :key="a.label">{{a.label}}</option></select>
     <span class="toolbar-dim mc-mono">{{project.canvas.width}} × {{project.canvas.height}}</span>
-    <button class="mc-button assistant-trigger" ref="assistantTrigger" :disabled="!previewReady||storageBusy||exportBusy" @click="showAssistant" title="AI 创作助手" aria-label="AI 创作助手" data-testid="assistant-open"><Icon name="spark" size="17"/><span>创作助手</span></button>
+    <button type="button" class="mc-button mc-button--quiet mc-button--compact" data-testid="pro-switch-lite" :disabled="storageBusy||exportBusy" @click="selectEditorMode('lite')">轻量版</button><button class="mc-button assistant-trigger" ref="assistantTrigger" :disabled="!previewReady||storageBusy||exportBusy" @click="showAssistant" title="AI 创作助手" aria-label="AI 创作助手" data-testid="assistant-open"><Icon name="spark" size="17"/><span>创作助手</span></button>
     <button class="mc-button mc-button--primary" ref="exportTrigger" :disabled="!previewReady" @click="openExport" data-testid="export-open"><Icon name="export" size="17"/> 导出</button>
    </div>
   </header>
-  <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?currentCredit:'实时图形工作室'}}</span></div>
+  <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">PRO STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 专业编辑</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?currentCredit:'实时图形工作室'}}</span></div>
   <main class="studio-workspace">
    <nav class="studio-skip-links" aria-label="跳转到编辑区域"><button type="button" @click="documentFocus('stage')">跳到画布</button><button type="button" @click="documentFocus('timeline')">跳到时间轴</button><button type="button" @click="documentFocus('layers')">跳到图层</button><button type="button" @click="documentFocus('inspector')">跳到属性</button></nav>
    <nav class="mobile-editor-tabs" aria-label="移动编辑面板"><button :aria-pressed="mobilePane==='tools'" @click="mobilePane='tools'"><Icon name="layers" size="17"/> 图层与特效</button><button :aria-pressed="mobilePane==='inspector'" @click="mobilePane='inspector'"><Icon name="sliders" size="17"/> 参数调整</button></nav>
@@ -467,28 +509,29 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    <div v-else class="feedback-idle"><span><Icon :name="storageState==='error'?'alert':storageState==='saving'||portableBusy?'clock':'lock'" size="14"/> {{portableBusy?'正在生成本地工程备份…':storageState==='saving'?'正在本地保存作品…':storageState==='error'?'当前工程保存异常，请手动保存或下载备份':previewReady?'本地创作 · 作品与素材仅存于此浏览器':'图形准备中；编辑数据仍保留'}}</span><small>{{motion==='reduced'?'减少动态 · 同一设置用于导出':'Ctrl / ⌘ + S 保存 · 指南可查看快捷操作'}}</small></div>
   </div>
   <StudioAssistant v-if="assistantOpen" :project="project" :validation="editorContext" :selected-layer-id="selectedId" :analysis="activeAnalysis" :time="uiTime" :quality="quality" :motion="motion" :asset-resolver="assetResolver" @apply="applyAssistantCommands" @close="hideAssistant"/>
-  <dialog ref="exportDialog" class="studio-dialog" aria-labelledby="export-title" aria-describedby="export-description" @keydown.stop @cancel="ensureCancel" data-testid="export-dialog">
+ </div>
+ <SongVisualStudio v-if="songVisualOpen&&page==='create'&&draftAudio?.analysis" :decoded="draftAudio.decoded" :analysis="draftAudio.analysis" :aspect="songAspect" :applying="storageBusy" :apply-error="songVisualError" @close="hideSongVisual" @apply="applySongVisual"/>
+ <dialog v-if="page==='editor'&&project" ref="exportDialog" class="studio-dialog" aria-labelledby="export-title" aria-describedby="export-description" @keydown.stop @cancel="ensureCancel" data-testid="export-dialog">
    <div class="dialog-title"><div><span class="mc-overline">OUTPUT / EXPORT</span><h2 id="export-title" tabindex="-1">让作品离开画布。</h2></div><button class="mc-button mc-button--quiet mc-button--icon" aria-label="关闭导出" @click="closeExport"><Icon name="close"/></button></div>
    <div class="export-format-list" role="group" aria-label="导出格式">
     <button v-for="f in ['png','jpg','gif','webp','html'] as const" :key="f" class="export-format-choice" :class="{active:exportType===f}" :aria-pressed="exportType===f" :disabled="exportBusy" @click="chooseExportFormat(f)" :data-testid="'export-format-'+f"><Icon :name="f==='html'?'music':f==='gif'||f==='webp'?'wave':'image'" size="20"/><span>{{downloadFormatLabel(f)}}<small>{{f==='html'?'离线播放 · 可选音频':f==='gif'||f==='webp'?'多帧 · 无音频':'当前画面'}}</small></span></button>
    </div>
-   <div v-if="exportAnimated" class="export-fields">
+   <div v-if="exportAnimated&&editorMode==='pro'" class="export-fields">
     <label class="form-field">开始（秒）<input class="mc-input" type="number" min="0" :max="project.duration" step=".1" v-model.number="exportStart" :disabled="exportBusy" data-testid="gif-start"/></label>
     <label class="form-field">时长（秒）<input class="mc-input" type="number" min="1" :max="Math.min(30,project.duration)" step=".5" v-model.number="exportLength" :disabled="exportBusy" data-testid="gif-duration"/></label>
     <label class="form-field">帧率<select class="mc-select" v-model.number="exportFps" :disabled="exportBusy"><option :value="5">5 FPS</option><option :value="10">10 FPS</option><option :value="12">12 FPS</option><option :value="15">15 FPS</option><template v-if="exportType!=='gif'"><option :value="20">20 FPS</option><option :value="24">24 FPS</option><option :value="30">30 FPS</option></template></select></label>
     <label class="form-field">长边<select class="mc-select" v-model.number="exportSize" :disabled="exportBusy"><option :value="360">360 px</option><option :value="480">480 px</option><option :value="720">720 px</option><option v-if="exportType!=='gif'" :value="960">960 px</option><option v-if="exportType==='webp'" :value="1280">1280 px</option></select></label>
    </div>
-   <div v-if="exportAnimated" class="layer-add-row"><button class="mc-button mc-button--compact" :disabled="exportBusy" @click="selectExportDuration(15)">15 秒</button><button class="mc-button mc-button--compact" :disabled="exportBusy" @click="selectExportDuration(30)">30 秒</button></div>
-   <label v-if="exportType==='jpg'||exportType==='webp'||exportType==='html'" class="form-field">图像编码质量 {{Math.round(exportImageQuality*100)}}%<input type="range" class="mc-range" min=".4" max="1" step=".02" v-model.number="exportImageQuality" :disabled="exportBusy"/></label>
+   <div v-if="exportAnimated" class="layer-add-row"><button v-if="editorMode==='lite'" class="mc-button mc-button--compact" :disabled="exportBusy" @click="selectExportDuration(5)">5 秒</button><button class="mc-button mc-button--compact" :disabled="exportBusy" @click="selectExportDuration(15)">15 秒</button><button class="mc-button mc-button--compact" :disabled="exportBusy" @click="selectExportDuration(30)">30 秒</button></div>
+   <label v-if="editorMode==='pro'&&(exportType==='jpg'||exportType==='webp'||exportType==='html')" class="form-field">图像编码质量 {{Math.round(exportImageQuality*100)}}%<input type="range" class="mc-range" min=".4" max="1" step=".02" v-model.number="exportImageQuality" :disabled="exportBusy"/></label>
    <div v-if="exportType==='html'" class="export-audio-box"><label><input type="checkbox" v-model="exportAudioConsent" :disabled="!activeAudio||exportBusy" data-testid="embed-card-audio"/> 明确同意嵌入完整本地音乐文件</label><p>默认无音频；选中后，离线卡片可提取完整原始音乐文件，播放器仅播放选定区间。请确认有权分享该音源。配乐卡片推荐20–24 FPS。</p></div>
    <p v-if="exportSettingsError" class="mc-error-text" role="alert" data-testid="export-budget-error">{{exportSettingsError}}</p>
    <div class="export-info"><span>{{exportDimensions.width}} × {{exportDimensions.height}}</span><span>{{exportAnimated?Math.max(0,exportEnd-exportStart).toFixed(2)+' 秒 · 约 '+exportFrameEstimate+' 帧':'时间 '+formatTime(uiTime)}}</span><span>本地编码 · {{quality==='high'?'高清':quality==='low'?'节能':'均衡'}}画质</span></div>
-   <p id="export-description" class="export-note"><Icon name="info" size="15"/> {{exportType==='html'?'生成自包含离线动效卡片，打开后由本人控制播放；文件大小取决于实际图像和所选音频。':exportAnimated?'GIF 和动态 WebP 是无声多帧图像，使用同一实时渲染引擎逐帧采样。':'静态导出采用当前帧的原始画布分辨率，而非页面截图。'}}</p>
+   <p v-if="editorMode==='lite'&&exportAnimated" class="export-note">本次将从 {{formatTime(exportStart)}} 开始导出。更多画质、帧率及精确区间设置可切换专业编辑。</p><p id="export-description" class="export-note"><Icon name="info" size="15"/> {{exportType==='html'?'生成自包含离线动效卡片，打开后由本人控制播放；文件大小取决于实际图像和所选音频。':exportAnimated?'GIF 和动态 WebP 是无声多帧图像，使用同一实时渲染引擎逐帧采样。':'静态导出采用当前帧的原始画布分辨率，而非页面截图。'}}</p>
    <p v-if="motion==='reduced'" class="export-note"><Icon name="info" size="15"/> 本次导出将使用当前减少动态设置。</p>
    <p v-if="activeAudio&&!activeAnalysis" class="export-note"><Icon name="info" size="15"/> 已跳过或未完成分析，导出基础环境动画，不生成音乐响应数据。</p>
    <div v-if="exportBusy" class="export-progress" data-testid="export-progress"><div class="section-line"><span role="status">{{exportProgress?exportPhaseNames[exportProgress.phase]:'准备编码'}}</span><span class="mc-mono">{{exportPercent}}%</span></div><progress :value="exportPercent" max="100" aria-label="导出进度"/></div>
    <p v-if="exportError" class="mc-error-text" role="alert">{{exportError}}</p><p v-if="exportSuccess" class="export-success" role="status" data-testid="export-success"><Icon name="check" size="16"/> {{exportSuccess}}</p>
    <div class="export-dialog-actions"><button v-if="exportBusy" class="mc-button" @click="closeExport" data-testid="cancel-export">取消导出</button><button v-else class="mc-button" @click="closeExport">关闭</button><button class="mc-button mc-button--primary" :disabled="exportBusy||!!exportSettingsError||(exportAnimated&&exportEnd-exportStart<1)" @click="runExport" data-testid="download-artwork"><Icon name="download" size="18"/> {{exportBusy?'正在导出':'下载作品'}}</button></div>
-  </dialog>
- </div>
+ </dialog>
 </template>

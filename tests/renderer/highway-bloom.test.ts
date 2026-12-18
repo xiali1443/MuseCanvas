@@ -1,7 +1,7 @@
 import {describe,expect,it} from 'vitest'
 import type {SceneFrame} from '../../src/renderer/sceneTypes'
 import {silentFeatures} from '../../src/contracts/audio'
-import {afterglowParams,roadFrame,projectRoad,ROAD_HORIZON} from '../../src/scenes/afterglow-highway/state'
+import {afterglowParams,roadFrame,projectRoad,ROAD_HORIZON,cirrusSolarExclusion,CIRRUS_SUN_MASK} from '../../src/scenes/afterglow-highway/state'
 import {bloomFrame,bloomParticles,bloomParams} from '../../src/scenes/bloom-within/state'
 import {makePetals,PETAL_COUNT} from '../../src/scenes/bloom-within/geometry'
 import {layerGrid,layerDeform,bloomCamera,projectLayer,PETAL_LAYER_COUNT} from '../../src/scenes/bloom-within/layerGeometry'
@@ -41,7 +41,68 @@ describe('Afterglow Highway — fixed physical route',()=>{
   const no=roadFrame(f({params:{audioResponse:0},audio:loud})),silent=roadFrame(f({params:{audioResponse:0}}))
   expect(no).toEqual(silent)
  })
- it('quality changes object counts without moving camera; invalid values use bounds or defaults',()=>{
+ it('high authored reflection responds to real quiet and treble features without lowering existing beats',()=>{
+  // C3 independent PCM fixture values from analyzePCM/sampleAt at 3.16s
+  // (48 kHz source; browser may natively decode to another rate).
+  const quiet={...silentFeatures(3.16),energy:.26700592041015625,low:.22155743837356567,high:.0699043869972229}
+  const treble={...silentFeatures(3.16),energy:.9999686479568481,low:.0002691520203370601,high:.9999679327011108}
+  const beat={...silentFeatures(3.16),energy:.3740653395652771,low:.19153748452663422,beatPulse:.9754889011383057}
+  const peak={...silentFeatures(3.16),energy:.9999694228172302,low:.8079320192337036,high:.3024083077907562}
+  const wet=afterglowParams.wetness.default
+  const states=[quiet,treble,beat,peak].map(audio=>roadFrame(f({timeSec:3.16,params:{audioResponse:1},audio})))
+  expect(states[0]!.reflection).toBeCloseTo(.6893265682711003,10)
+  expect(states[1]!.reflection).toBeCloseTo(.7339888775231835,10)
+  expect(states[2]!.reflection).toBe(wet*(1+.18*beat.low+.07*beat.beatPulse))
+  expect(states[3]!.reflection).toBeCloseTo(.7812,10)
+  for(const [i,audio] of [quiet,treble,beat,peak].entries()){
+   const s=states[i]!,legacy=wet*(1+.18*audio.low+.07*audio.beatPulse)
+   expect(s.reflection).toBeGreaterThanOrEqual(legacy)
+   expect(s.reflection).toBeLessThanOrEqual(wet*1.25)
+   expect(s.glow).toBe(afterglowParams.sunGlow.default*(1+.13*audio.energy))
+   expect(s.carPulse).toBe(1+.18*audio.beatPulse+.08*audio.energy)
+   const silent=roadFrame(f({timeSec:3.16,params:{audioResponse:1}}))
+   for(const key of ['travel','markers','carX','carZ','dashZ','sunTint','drift'] as const)expect(s[key]).toEqual(silent[key])
+  }
+ })
+ it('keeps exact legacy low/default response and exact no-audio/reduced gates',()=>{
+  const profile={...silentFeatures(5),low:.23,energy:.27,high:.07,beatPulse:.19}
+  const wet=afterglowParams.wetness.default
+  for(const response of [0,.1,.32]){
+   const s=roadFrame(f({params:{audioResponse:response},audio:profile}))
+   expect(s.reflection).toBe(wet*(1+.18*(profile.low*response)+.07*(profile.beatPulse*response)))
+  }
+  expect(roadFrame(f({audio:profile}))).toEqual(roadFrame(f({params:{audioResponse:.32},audio:profile})))
+  expect(roadFrame(f({params:{audioResponse:1}}))).toEqual(roadFrame(f({params:{audioResponse:0}})))
+  expect(roadFrame(f({params:{audioResponse:1},motion:'reduced',audio:loud}))).toEqual(roadFrame(f({params:{audioResponse:1},motion:'reduced'})))
+  expect(roadFrame(f({params:{audioResponse:1,wetness:0},audio:loud})).reflection).toBe(0)
+  expect(roadFrame(f({params:{audioResponse:1},audio:loud})).reflection).toBe(wet*1.25)
+  const invalid={...silentFeatures(5),high:Infinity,energy:NaN,low:-1,beatPulse:NaN}
+  expect(roadFrame(f({params:{audioResponse:1},audio:invalid}))).toEqual(roadFrame(f({params:{audioResponse:1}})))
+ })
+  it('excludes only the shifted source solar cap with authored or long-travel gating',()=>{
+  const value=(cloudDrift:number,motion:SceneFrame['motion']='normal',timeSec=5)=>cirrusSolarExclusion(f({params:{cloudDrift},motion,timeSec}))
+  expect(cirrusSolarExclusion(f())).toBe(0)
+  for(const v of [0,.2,.35,NaN,Infinity])expect(value(v)).toBe(0)
+  expect(value(.375)).toBeCloseTo(.5,12)
+  expect(value(.4)).toBeCloseTo(1,12)
+  expect(value(1)).toBe(1)
+  expect(value(1,'reduced',120)).toBe(0)
+  expect(value(0,'normal',120)).toBe(0)
+  for(const t of [0,3.16,6.16,12,22.5,26.4])expect(value(.35,'normal',t)).toBe(0)
+  expect(value(.35,'normal',64.29)).toBe(1)
+  expect(value(.2,'normal',120)).toBe(1)
+  expect(value(.35,'normal',38)).toBeGreaterThan(0)
+  expect(value(.35,'normal',38)).toBeLessThan(1)
+  // Actual alpha-visible solar cap from original immutable cutout.
+  const cap=(x:number,y:number)=>Math.hypot((x+.5-836)/941,1-(y+.5)/941-.547)
+  for(const [x,y] of [[825,313],[843,313],[777,328],[892,328],[784,324],[884,324]])expect(cap(x!,y!)).toBeLessThan(CIRRUS_SUN_MASK.inner)
+  expect(.121213+2/941).toBeLessThan(CIRRUS_SUN_MASK.inner)
+  expect(cap(500,314)).toBeGreaterThan(CIRRUS_SUN_MASK.outer)
+  expect(cap(1000,320)).toBeGreaterThan(CIRRUS_SUN_MASK.outer)
+  expect(cap(836,230)).toBeGreaterThan(CIRRUS_SUN_MASK.outer)
+  expect(CIRRUS_SUN_MASK.outer).toBeGreaterThan(CIRRUS_SUN_MASK.inner)
+ })
+  it('quality changes object counts without moving camera; invalid values use bounds or defaults',()=>{
   const high=roadFrame(f({params:{roadsideDensity:1}})),low=roadFrame(f({quality:'low',params:{roadsideDensity:1}}))
   expect(high.markers.length).toBeGreaterThan(low.markers.length)
   expect(high.carZ).toBe(low.carZ)

@@ -1,0 +1,7375 @@
+[
+  {
+    "template": "luminous-reef",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.001799999998882,
+    "completedRenderAtCountDelta": 37,
+    "applicationRenderSubmissionsPerSecond": 7.397336958696523,
+    "domObservationEventCount": 37,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 37,
+      "intervalCount": 36,
+      "meanMs": 133.69444444444446,
+      "p95Ms": 246.07500000018626,
+      "p99Ms": 389.1499999995341,
+      "maxMs": 458.7999999988824,
+      "gt16_7ms": 35,
+      "gt33_3ms": 35,
+      "low1PercentInverseMs": 2.1795989537978113
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 37,
+      "intervalCount": 36,
+      "meanMs": 133.79166666666666,
+      "p95Ms": 237.4749999999998,
+      "p99Ms": 390.85500000000013,
+      "maxMs": 466.7000000000007,
+      "gt16_7ms": 35,
+      "gt33_3ms": 35,
+      "low1PercentInverseMs": 2.1427040925648133
+    },
+    "raw": {
+      "start": 3790.2000000011176,
+      "end": 8792,
+      "n0": 22,
+      "n1": 59,
+      "events": [
+        {
+          "at": 3885.7000000011176,
+          "count": 23,
+          "delta": 1
+        },
+        {
+          "at": 3901.7000000011176,
+          "count": 24,
+          "delta": 1
+        },
+        {
+          "at": 4143.200000001118,
+          "count": 25,
+          "delta": 1
+        },
+        {
+          "at": 4602,
+          "count": 26,
+          "delta": 1
+        },
+        {
+          "at": 4780.0999999996275,
+          "count": 27,
+          "delta": 1
+        },
+        {
+          "at": 5039.9000000003725,
+          "count": 28,
+          "delta": 1
+        },
+        {
+          "at": 5171.0999999996275,
+          "count": 29,
+          "delta": 1
+        },
+        {
+          "at": 5242.4000000003725,
+          "count": 30,
+          "delta": 1
+        },
+        {
+          "at": 5415.200000001118,
+          "count": 31,
+          "delta": 1
+        },
+        {
+          "at": 5590.4000000003725,
+          "count": 32,
+          "delta": 1
+        },
+        {
+          "at": 5784.9000000003725,
+          "count": 33,
+          "delta": 1
+        },
+        {
+          "at": 5987.200000001118,
+          "count": 34,
+          "delta": 1
+        },
+        {
+          "at": 6176.700000001118,
+          "count": 35,
+          "delta": 1
+        },
+        {
+          "at": 6256.5,
+          "count": 36,
+          "delta": 1
+        },
+        {
+          "at": 6352.700000001118,
+          "count": 37,
+          "delta": 1
+        },
+        {
+          "at": 6449.0999999996275,
+          "count": 38,
+          "delta": 1
+        },
+        {
+          "at": 6542.4000000003725,
+          "count": 39,
+          "delta": 1
+        },
+        {
+          "at": 6656.800000000745,
+          "count": 40,
+          "delta": 1
+        },
+        {
+          "at": 6776.0999999996275,
+          "count": 41,
+          "delta": 1
+        },
+        {
+          "at": 6891.5,
+          "count": 42,
+          "delta": 1
+        },
+        {
+          "at": 7004.5999999996275,
+          "count": 43,
+          "delta": 1
+        },
+        {
+          "at": 7076.300000000745,
+          "count": 44,
+          "delta": 1
+        },
+        {
+          "at": 7178.9000000003725,
+          "count": 45,
+          "delta": 1
+        },
+        {
+          "at": 7276.700000001118,
+          "count": 46,
+          "delta": 1
+        },
+        {
+          "at": 7364.5999999996275,
+          "count": 47,
+          "delta": 1
+        },
+        {
+          "at": 7464,
+          "count": 48,
+          "delta": 1
+        },
+        {
+          "at": 7567.4000000003725,
+          "count": 49,
+          "delta": 1
+        },
+        {
+          "at": 7688.700000001118,
+          "count": 50,
+          "delta": 1
+        },
+        {
+          "at": 7785.0999999996275,
+          "count": 51,
+          "delta": 1
+        },
+        {
+          "at": 7866.4000000003725,
+          "count": 52,
+          "delta": 1
+        },
+        {
+          "at": 7961.5999999996275,
+          "count": 53,
+          "delta": 1
+        },
+        {
+          "at": 8069.0999999996275,
+          "count": 54,
+          "delta": 1
+        },
+        {
+          "at": 8152.800000000745,
+          "count": 55,
+          "delta": 1
+        },
+        {
+          "at": 8282.200000001118,
+          "count": 56,
+          "delta": 1
+        },
+        {
+          "at": 8434.800000000745,
+          "count": 57,
+          "delta": 1
+        },
+        {
+          "at": 8537.599999999627,
+          "count": 58,
+          "delta": 1
+        },
+        {
+          "at": 8698.700000001118,
+          "count": 59,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        3875.9,
+        3892.6,
+        4125.9,
+        4592.6,
+        4775.9,
+        5025.9,
+        5159.2,
+        5225.8,
+        5409.2,
+        5575.9,
+        5775.8,
+        5975.9,
+        6159.2,
+        6242.5,
+        6342.5,
+        6442.5,
+        6525.9,
+        6642.5,
+        6759.1,
+        6875.9,
+        6992.5,
+        7059.2,
+        7159.1,
+        7259.1,
+        7359.1,
+        7459.2,
+        7542.4,
+        7675.8,
+        7775.8,
+        7859.1,
+        7959.1,
+        8042.4,
+        8142.5,
+        8275.8,
+        8425.8,
+        8525.8,
+        8692.4
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "luminous-reef",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.001699999999255,
+    "completedRenderAtCountDelta": 51,
+    "applicationRenderSubmissionsPerSecond": 10.196533178720754,
+    "domObservationEventCount": 51,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 51,
+      "intervalCount": 50,
+      "meanMs": 98.67,
+      "p95Ms": 172.48499999986953,
+      "p99Ms": 257.25600000001486,
+      "maxMs": 269.80000000074506,
+      "gt16_7ms": 49,
+      "gt33_3ms": 46,
+      "low1PercentInverseMs": 3.706449221635428
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 51,
+      "intervalCount": 50,
+      "meanMs": 98.662,
+      "p95Ms": 168.3150000000005,
+      "p99Ms": 250.38300000000012,
+      "maxMs": 266.7000000000007,
+      "gt16_7ms": 49,
+      "gt33_3ms": 47,
+      "low1PercentInverseMs": 3.7495313085864166
+    },
+    "raw": {
+      "start": 10211.300000000745,
+      "end": 15213,
+      "n0": 73,
+      "n1": 124,
+      "events": [
+        {
+          "at": 10262.099999999627,
+          "count": 74,
+          "delta": 1
+        },
+        {
+          "at": 10361.800000000745,
+          "count": 75,
+          "delta": 1
+        },
+        {
+          "at": 10473.900000000373,
+          "count": 76,
+          "delta": 1
+        },
+        {
+          "at": 10588.300000000745,
+          "count": 77,
+          "delta": 1
+        },
+        {
+          "at": 10679.800000000745,
+          "count": 78,
+          "delta": 1
+        },
+        {
+          "at": 10811.200000001118,
+          "count": 79,
+          "delta": 1
+        },
+        {
+          "at": 11055.400000000373,
+          "count": 80,
+          "delta": 1
+        },
+        {
+          "at": 11128.700000001118,
+          "count": 81,
+          "delta": 1
+        },
+        {
+          "at": 11207.800000000745,
+          "count": 82,
+          "delta": 1
+        },
+        {
+          "at": 11393.200000001118,
+          "count": 83,
+          "delta": 1
+        },
+        {
+          "at": 11528.599999999627,
+          "count": 84,
+          "delta": 1
+        },
+        {
+          "at": 11594.800000000745,
+          "count": 85,
+          "delta": 1
+        },
+        {
+          "at": 11688.700000001118,
+          "count": 86,
+          "delta": 1
+        },
+        {
+          "at": 11789.200000001118,
+          "count": 87,
+          "delta": 1
+        },
+        {
+          "at": 11853,
+          "count": 88,
+          "delta": 1
+        },
+        {
+          "at": 11975.400000000373,
+          "count": 89,
+          "delta": 1
+        },
+        {
+          "at": 12120.099999999627,
+          "count": 90,
+          "delta": 1
+        },
+        {
+          "at": 12237.300000000745,
+          "count": 91,
+          "delta": 1
+        },
+        {
+          "at": 12394,
+          "count": 92,
+          "delta": 1
+        },
+        {
+          "at": 12486.300000000745,
+          "count": 93,
+          "delta": 1
+        },
+        {
+          "at": 12596,
+          "count": 94,
+          "delta": 1
+        },
+        {
+          "at": 12696.200000001118,
+          "count": 95,
+          "delta": 1
+        },
+        {
+          "at": 12712.099999999627,
+          "count": 96,
+          "delta": 1
+        },
+        {
+          "at": 12795.400000000373,
+          "count": 97,
+          "delta": 1
+        },
+        {
+          "at": 12873.400000000373,
+          "count": 98,
+          "delta": 1
+        },
+        {
+          "at": 12961.5,
+          "count": 99,
+          "delta": 1
+        },
+        {
+          "at": 13055.200000001118,
+          "count": 100,
+          "delta": 1
+        },
+        {
+          "at": 13146.900000000373,
+          "count": 101,
+          "delta": 1
+        },
+        {
+          "at": 13229.099999999627,
+          "count": 102,
+          "delta": 1
+        },
+        {
+          "at": 13311.900000000373,
+          "count": 103,
+          "delta": 1
+        },
+        {
+          "at": 13395.900000000373,
+          "count": 104,
+          "delta": 1
+        },
+        {
+          "at": 13495.099999999627,
+          "count": 105,
+          "delta": 1
+        },
+        {
+          "at": 13574,
+          "count": 106,
+          "delta": 1
+        },
+        {
+          "at": 13661.900000000373,
+          "count": 107,
+          "delta": 1
+        },
+        {
+          "at": 13931.700000001118,
+          "count": 108,
+          "delta": 1
+        },
+        {
+          "at": 14028.800000000745,
+          "count": 109,
+          "delta": 1
+        },
+        {
+          "at": 14112.200000001118,
+          "count": 110,
+          "delta": 1
+        },
+        {
+          "at": 14245.599999999627,
+          "count": 111,
+          "delta": 1
+        },
+        {
+          "at": 14375.5,
+          "count": 112,
+          "delta": 1
+        },
+        {
+          "at": 14456.900000000373,
+          "count": 113,
+          "delta": 1
+        },
+        {
+          "at": 14479.5,
+          "count": 114,
+          "delta": 1
+        },
+        {
+          "at": 14561.099999999627,
+          "count": 115,
+          "delta": 1
+        },
+        {
+          "at": 14620.900000000373,
+          "count": 116,
+          "delta": 1
+        },
+        {
+          "at": 14714.099999999627,
+          "count": 117,
+          "delta": 1
+        },
+        {
+          "at": 14798.900000000373,
+          "count": 118,
+          "delta": 1
+        },
+        {
+          "at": 14879.200000001118,
+          "count": 119,
+          "delta": 1
+        },
+        {
+          "at": 15023.5,
+          "count": 120,
+          "delta": 1
+        },
+        {
+          "at": 15089.800000000745,
+          "count": 121,
+          "delta": 1
+        },
+        {
+          "at": 15116.700000001118,
+          "count": 122,
+          "delta": 1
+        },
+        {
+          "at": 15171.300000000745,
+          "count": 123,
+          "delta": 1
+        },
+        {
+          "at": 15195.599999999627,
+          "count": 124,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        10259,
+        10359,
+        10459,
+        10575.7,
+        10675.6,
+        10809,
+        11042.4,
+        11125.7,
+        11192.3,
+        11375.6,
+        11525.6,
+        11575.6,
+        11675.6,
+        11775.6,
+        11842.2,
+        11959,
+        12109,
+        12225.7,
+        12375.6,
+        12475.6,
+        12592.3,
+        12692.3,
+        12708.9,
+        12792.3,
+        12858.9,
+        12958.9,
+        13042.3,
+        13142.2,
+        13225.5,
+        13308.9,
+        13392.3,
+        13492.2,
+        13558.9,
+        13658.9,
+        13925.6,
+        14025.6,
+        14108.9,
+        14242.2,
+        14358.9,
+        14442.2,
+        14475.5,
+        14542.2,
+        14608.8,
+        14708.9,
+        14792.2,
+        14875.5,
+        15008.9,
+        15075.5,
+        15108.8,
+        15158.8,
+        15192.1
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 56,
+    "applicationRenderSubmissionsPerSecond": 11.199328040315912,
+    "domObservationEventCount": 56,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 56,
+      "intervalCount": 55,
+      "meanMs": 89.58909090909768,
+      "p95Ms": 166.64000000003722,
+      "p99Ms": 183.27599999982863,
+      "maxMs": 183.59999999962747,
+      "gt16_7ms": 52,
+      "gt33_3ms": 45,
+      "low1PercentInverseMs": 5.446623093692969
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 56,
+      "intervalCount": 55,
+      "meanMs": 89.39090909090909,
+      "p95Ms": 171.68000000000023,
+      "p99Ms": 183.3460000000003,
+      "maxMs": 183.40000000000146,
+      "gt16_7ms": 51,
+      "gt33_3ms": 49,
+      "low1PercentInverseMs": 5.452562704471058
+    },
+    "raw": {
+      "start": 16857.400000000373,
+      "end": 21857.700000001118,
+      "n0": 140,
+      "n1": 196,
+      "events": [
+        {
+          "at": 16860.800000000745,
+          "count": 141,
+          "delta": 1
+        },
+        {
+          "at": 16944.300000000745,
+          "count": 142,
+          "delta": 1
+        },
+        {
+          "at": 17033.200000001118,
+          "count": 143,
+          "delta": 1
+        },
+        {
+          "at": 17057.599999999627,
+          "count": 144,
+          "delta": 1
+        },
+        {
+          "at": 17085.300000000745,
+          "count": 145,
+          "delta": 1
+        },
+        {
+          "at": 17099.099999999627,
+          "count": 146,
+          "delta": 1
+        },
+        {
+          "at": 17113,
+          "count": 147,
+          "delta": 1
+        },
+        {
+          "at": 17189.200000001118,
+          "count": 148,
+          "delta": 1
+        },
+        {
+          "at": 17304,
+          "count": 149,
+          "delta": 1
+        },
+        {
+          "at": 17487.599999999627,
+          "count": 150,
+          "delta": 1
+        },
+        {
+          "at": 17578.700000001118,
+          "count": 151,
+          "delta": 1
+        },
+        {
+          "at": 17703.599999999627,
+          "count": 152,
+          "delta": 1
+        },
+        {
+          "at": 17777.700000001118,
+          "count": 153,
+          "delta": 1
+        },
+        {
+          "at": 17875.200000001118,
+          "count": 154,
+          "delta": 1
+        },
+        {
+          "at": 17917.800000000745,
+          "count": 155,
+          "delta": 1
+        },
+        {
+          "at": 18079.700000001118,
+          "count": 156,
+          "delta": 1
+        },
+        {
+          "at": 18101.200000001118,
+          "count": 157,
+          "delta": 1
+        },
+        {
+          "at": 18168.700000001118,
+          "count": 158,
+          "delta": 1
+        },
+        {
+          "at": 18200.5,
+          "count": 159,
+          "delta": 1
+        },
+        {
+          "at": 18289.900000000373,
+          "count": 160,
+          "delta": 1
+        },
+        {
+          "at": 18445.5,
+          "count": 161,
+          "delta": 1
+        },
+        {
+          "at": 18489.599999999627,
+          "count": 162,
+          "delta": 1
+        },
+        {
+          "at": 18611.5,
+          "count": 163,
+          "delta": 1
+        },
+        {
+          "at": 18753.400000000373,
+          "count": 164,
+          "delta": 1
+        },
+        {
+          "at": 18841.599999999627,
+          "count": 165,
+          "delta": 1
+        },
+        {
+          "at": 18889.200000001118,
+          "count": 166,
+          "delta": 1
+        },
+        {
+          "at": 19072.200000001118,
+          "count": 167,
+          "delta": 1
+        },
+        {
+          "at": 19168.800000000745,
+          "count": 168,
+          "delta": 1
+        },
+        {
+          "at": 19194.700000001118,
+          "count": 169,
+          "delta": 1
+        },
+        {
+          "at": 19299,
+          "count": 170,
+          "delta": 1
+        },
+        {
+          "at": 19460.200000001118,
+          "count": 171,
+          "delta": 1
+        },
+        {
+          "at": 19617.400000000373,
+          "count": 172,
+          "delta": 1
+        },
+        {
+          "at": 19654.200000001118,
+          "count": 173,
+          "delta": 1
+        },
+        {
+          "at": 19831.900000000373,
+          "count": 174,
+          "delta": 1
+        },
+        {
+          "at": 19910.5,
+          "count": 175,
+          "delta": 1
+        },
+        {
+          "at": 20010.599999999627,
+          "count": 176,
+          "delta": 1
+        },
+        {
+          "at": 20144.599999999627,
+          "count": 177,
+          "delta": 1
+        },
+        {
+          "at": 20249.5,
+          "count": 178,
+          "delta": 1
+        },
+        {
+          "at": 20346.400000000373,
+          "count": 179,
+          "delta": 1
+        },
+        {
+          "at": 20436.700000001118,
+          "count": 180,
+          "delta": 1
+        },
+        {
+          "at": 20541.599999999627,
+          "count": 181,
+          "delta": 1
+        },
+        {
+          "at": 20637.300000000745,
+          "count": 182,
+          "delta": 1
+        },
+        {
+          "at": 20715.5,
+          "count": 183,
+          "delta": 1
+        },
+        {
+          "at": 20809.700000001118,
+          "count": 184,
+          "delta": 1
+        },
+        {
+          "at": 20896.700000001118,
+          "count": 185,
+          "delta": 1
+        },
+        {
+          "at": 20984.800000000745,
+          "count": 186,
+          "delta": 1
+        },
+        {
+          "at": 21069.700000001118,
+          "count": 187,
+          "delta": 1
+        },
+        {
+          "at": 21077.700000001118,
+          "count": 188,
+          "delta": 1
+        },
+        {
+          "at": 21207.099999999627,
+          "count": 189,
+          "delta": 1
+        },
+        {
+          "at": 21308,
+          "count": 190,
+          "delta": 1
+        },
+        {
+          "at": 21326.700000001118,
+          "count": 191,
+          "delta": 1
+        },
+        {
+          "at": 21460.700000001118,
+          "count": 192,
+          "delta": 1
+        },
+        {
+          "at": 21493.599999999627,
+          "count": 193,
+          "delta": 1
+        },
+        {
+          "at": 21567.700000001118,
+          "count": 194,
+          "delta": 1
+        },
+        {
+          "at": 21673.099999999627,
+          "count": 195,
+          "delta": 1
+        },
+        {
+          "at": 21788.200000001118,
+          "count": 196,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        16858.7,
+        16942.1,
+        17025.4,
+        17042.1,
+        17075.4,
+        17092.1,
+        17108.7,
+        17175.5,
+        17292,
+        17475.4,
+        17575.4,
+        17692,
+        17758.8,
+        17858.7,
+        17908.7,
+        18075.4,
+        18092,
+        18158.7,
+        18192.1,
+        18275.3,
+        18442,
+        18475.4,
+        18608.7,
+        18742,
+        18825.4,
+        18875.4,
+        19058.7,
+        19158.6,
+        19192,
+        19292,
+        19442,
+        19608.6,
+        19642,
+        19825.3,
+        19908.6,
+        19992,
+        20141.9,
+        20241.9,
+        20341.9,
+        20425.3,
+        20525.2,
+        20625.3,
+        20708.7,
+        20792,
+        20892,
+        20975.2,
+        21058.5,
+        21075.2,
+        21191.9,
+        21291.9,
+        21325.2,
+        21458.6,
+        21491.9,
+        21558.5,
+        21658.6,
+        21775.2
+      ],
+      "longTasks": [
+        {
+          "start": 20003.5,
+          "duration": 59
+        }
+      ],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.003799999998883,
+    "completedRenderAtCountDelta": 60,
+    "applicationRenderSubmissionsPerSecond": 11.990886925938966,
+    "domObservationEventCount": 60,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 60,
+      "intervalCount": 59,
+      "meanMs": 83.80847457625856,
+      "p95Ms": 169.94000000003717,
+      "p99Ms": 200.55199999984362,
+      "maxMs": 224.09999999962747,
+      "gt16_7ms": 50,
+      "gt33_3ms": 48,
+      "low1PercentInverseMs": 4.462293618927543
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 60,
+      "intervalCount": 59,
+      "meanMs": 83.89491525423728,
+      "p95Ms": 166.70000000000073,
+      "p99Ms": 204.34200000000027,
+      "maxMs": 233.40000000000146,
+      "gt16_7ms": 50,
+      "gt33_3ms": 49,
+      "low1PercentInverseMs": 4.284490145672638
+    },
+    "raw": {
+      "start": 23116.800000000745,
+      "end": 28120.599999999627,
+      "n0": 209,
+      "n1": 269,
+      "events": [
+        {
+          "at": 23165.900000000373,
+          "count": 210,
+          "delta": 1
+        },
+        {
+          "at": 23270.599999999627,
+          "count": 211,
+          "delta": 1
+        },
+        {
+          "at": 23285.200000001118,
+          "count": 212,
+          "delta": 1
+        },
+        {
+          "at": 23356.5,
+          "count": 213,
+          "delta": 1
+        },
+        {
+          "at": 23445,
+          "count": 214,
+          "delta": 1
+        },
+        {
+          "at": 23531.900000000373,
+          "count": 215,
+          "delta": 1
+        },
+        {
+          "at": 23618.900000000373,
+          "count": 216,
+          "delta": 1
+        },
+        {
+          "at": 23735.800000000745,
+          "count": 217,
+          "delta": 1
+        },
+        {
+          "at": 23959.900000000373,
+          "count": 218,
+          "delta": 1
+        },
+        {
+          "at": 24043.300000000745,
+          "count": 219,
+          "delta": 1
+        },
+        {
+          "at": 24059.900000000373,
+          "count": 220,
+          "delta": 1
+        },
+        {
+          "at": 24143.400000000373,
+          "count": 221,
+          "delta": 1
+        },
+        {
+          "at": 24326.900000000373,
+          "count": 222,
+          "delta": 1
+        },
+        {
+          "at": 24383.700000001118,
+          "count": 223,
+          "delta": 1
+        },
+        {
+          "at": 24493.300000000745,
+          "count": 224,
+          "delta": 1
+        },
+        {
+          "at": 24586.5,
+          "count": 225,
+          "delta": 1
+        },
+        {
+          "at": 24664.900000000373,
+          "count": 226,
+          "delta": 1
+        },
+        {
+          "at": 24743.400000000373,
+          "count": 227,
+          "delta": 1
+        },
+        {
+          "at": 24826.900000000373,
+          "count": 228,
+          "delta": 1
+        },
+        {
+          "at": 24909.599999999627,
+          "count": 229,
+          "delta": 1
+        },
+        {
+          "at": 24972.5,
+          "count": 230,
+          "delta": 1
+        },
+        {
+          "at": 24980.400000000373,
+          "count": 231,
+          "delta": 1
+        },
+        {
+          "at": 25137.800000000745,
+          "count": 232,
+          "delta": 1
+        },
+        {
+          "at": 25226.900000000373,
+          "count": 233,
+          "delta": 1
+        },
+        {
+          "at": 25243.400000000373,
+          "count": 234,
+          "delta": 1
+        },
+        {
+          "at": 25331.599999999627,
+          "count": 235,
+          "delta": 1
+        },
+        {
+          "at": 25469.300000000745,
+          "count": 236,
+          "delta": 1
+        },
+        {
+          "at": 25551.099999999627,
+          "count": 237,
+          "delta": 1
+        },
+        {
+          "at": 25589.099999999627,
+          "count": 238,
+          "delta": 1
+        },
+        {
+          "at": 25694.5,
+          "count": 239,
+          "delta": 1
+        },
+        {
+          "at": 25790.700000001118,
+          "count": 240,
+          "delta": 1
+        },
+        {
+          "at": 25863.5,
+          "count": 241,
+          "delta": 1
+        },
+        {
+          "at": 25877.5,
+          "count": 242,
+          "delta": 1
+        },
+        {
+          "at": 25999.099999999627,
+          "count": 243,
+          "delta": 1
+        },
+        {
+          "at": 26083.700000001118,
+          "count": 244,
+          "delta": 1
+        },
+        {
+          "at": 26100.400000000373,
+          "count": 245,
+          "delta": 1
+        },
+        {
+          "at": 26283.300000000745,
+          "count": 246,
+          "delta": 1
+        },
+        {
+          "at": 26361.900000000373,
+          "count": 247,
+          "delta": 1
+        },
+        {
+          "at": 26453,
+          "count": 248,
+          "delta": 1
+        },
+        {
+          "at": 26546.300000000745,
+          "count": 249,
+          "delta": 1
+        },
+        {
+          "at": 26619.400000000373,
+          "count": 250,
+          "delta": 1
+        },
+        {
+          "at": 26695.700000001118,
+          "count": 251,
+          "delta": 1
+        },
+        {
+          "at": 26749.200000001118,
+          "count": 252,
+          "delta": 1
+        },
+        {
+          "at": 26761.200000001118,
+          "count": 253,
+          "delta": 1
+        },
+        {
+          "at": 26873.5,
+          "count": 254,
+          "delta": 1
+        },
+        {
+          "at": 26955.400000000373,
+          "count": 255,
+          "delta": 1
+        },
+        {
+          "at": 26966.599999999627,
+          "count": 256,
+          "delta": 1
+        },
+        {
+          "at": 27060.200000001118,
+          "count": 257,
+          "delta": 1
+        },
+        {
+          "at": 27182.099999999627,
+          "count": 258,
+          "delta": 1
+        },
+        {
+          "at": 27289.900000000373,
+          "count": 259,
+          "delta": 1
+        },
+        {
+          "at": 27309.900000000373,
+          "count": 260,
+          "delta": 1
+        },
+        {
+          "at": 27418.300000000745,
+          "count": 261,
+          "delta": 1
+        },
+        {
+          "at": 27504.099999999627,
+          "count": 262,
+          "delta": 1
+        },
+        {
+          "at": 27519.900000000373,
+          "count": 263,
+          "delta": 1
+        },
+        {
+          "at": 27631,
+          "count": 264,
+          "delta": 1
+        },
+        {
+          "at": 27799.5,
+          "count": 265,
+          "delta": 1
+        },
+        {
+          "at": 27882.400000000373,
+          "count": 266,
+          "delta": 1
+        },
+        {
+          "at": 27902.5,
+          "count": 267,
+          "delta": 1
+        },
+        {
+          "at": 28031.700000001118,
+          "count": 268,
+          "delta": 1
+        },
+        {
+          "at": 28110.599999999627,
+          "count": 269,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        23158.5,
+        23258.5,
+        23275.1,
+        23341.8,
+        23441.9,
+        23525.2,
+        23608.4,
+        23725.1,
+        23958.5,
+        24041.8,
+        24058.4,
+        24141.8,
+        24325.1,
+        24375.2,
+        24475.1,
+        24575.1,
+        24658.5,
+        24741.8,
+        24825.1,
+        24908.4,
+        24958.5,
+        24975.1,
+        25125.1,
+        25225.1,
+        25241.7,
+        25325.1,
+        25458.5,
+        25541.7,
+        25575.1,
+        25691.7,
+        25775,
+        25858.4,
+        25875.1,
+        25991.7,
+        26075,
+        26091.7,
+        26258.4,
+        26358.4,
+        26441.7,
+        26541.7,
+        26608.4,
+        26691.7,
+        26741.7,
+        26758.3,
+        26858.4,
+        26941.7,
+        26958.3,
+        27041.7,
+        27175,
+        27275,
+        27308.4,
+        27408.4,
+        27491.7,
+        27508.3,
+        27625,
+        27791.7,
+        27875,
+        27891.6,
+        28024.9,
+        28108.3
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 40,
+    "applicationRenderSubmissionsPerSecond": 7.99952002879708,
+    "domObservationEventCount": 40,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 40,
+      "intervalCount": 39,
+      "meanMs": 124.43076923074058,
+      "p95Ms": 188.69999999944122,
+      "p99Ms": 519.6299999999615,
+      "maxMs": 719.6999999992549,
+      "gt16_7ms": 38,
+      "gt33_3ms": 36,
+      "low1PercentInverseMs": 1.3894678338210855
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 40,
+      "intervalCount": 39,
+      "meanMs": 124.78205128205119,
+      "p95Ms": 183.3099999999995,
+      "p99Ms": 514.0459999999996,
+      "maxMs": 716.7000000000007,
+      "gt16_7ms": 39,
+      "gt33_3ms": 36,
+      "low1PercentInverseMs": 1.395283940281846
+    },
+    "raw": {
+      "start": 29646.099999999627,
+      "end": 34646.40000000037,
+      "n0": 284,
+      "n1": 324,
+      "events": [
+        {
+          "at": 29723.300000000745,
+          "count": 285,
+          "delta": 1
+        },
+        {
+          "at": 30443,
+          "count": 286,
+          "delta": 1
+        },
+        {
+          "at": 30480.800000000745,
+          "count": 287,
+          "delta": 1
+        },
+        {
+          "at": 30563.599999999627,
+          "count": 288,
+          "delta": 1
+        },
+        {
+          "at": 30575.900000000373,
+          "count": 289,
+          "delta": 1
+        },
+        {
+          "at": 30764.099999999627,
+          "count": 290,
+          "delta": 1
+        },
+        {
+          "at": 30927.5,
+          "count": 291,
+          "delta": 1
+        },
+        {
+          "at": 31001.200000001118,
+          "count": 292,
+          "delta": 1
+        },
+        {
+          "at": 31143.099999999627,
+          "count": 293,
+          "delta": 1
+        },
+        {
+          "at": 31256.300000000745,
+          "count": 294,
+          "delta": 1
+        },
+        {
+          "at": 31398.800000000745,
+          "count": 295,
+          "delta": 1
+        },
+        {
+          "at": 31497.800000000745,
+          "count": 296,
+          "delta": 1
+        },
+        {
+          "at": 31582.599999999627,
+          "count": 297,
+          "delta": 1
+        },
+        {
+          "at": 31680,
+          "count": 298,
+          "delta": 1
+        },
+        {
+          "at": 31697.800000000745,
+          "count": 299,
+          "delta": 1
+        },
+        {
+          "at": 31767.700000001118,
+          "count": 300,
+          "delta": 1
+        },
+        {
+          "at": 31786.099999999627,
+          "count": 301,
+          "delta": 1
+        },
+        {
+          "at": 31902,
+          "count": 302,
+          "delta": 1
+        },
+        {
+          "at": 32055.200000001118,
+          "count": 303,
+          "delta": 1
+        },
+        {
+          "at": 32228.200000001118,
+          "count": 304,
+          "delta": 1
+        },
+        {
+          "at": 32328.400000000373,
+          "count": 305,
+          "delta": 1
+        },
+        {
+          "at": 32428.5,
+          "count": 306,
+          "delta": 1
+        },
+        {
+          "at": 32548,
+          "count": 307,
+          "delta": 1
+        },
+        {
+          "at": 32719.800000000745,
+          "count": 308,
+          "delta": 1
+        },
+        {
+          "at": 32833.59999999963,
+          "count": 309,
+          "delta": 1
+        },
+        {
+          "at": 32937.20000000112,
+          "count": 310,
+          "delta": 1
+        },
+        {
+          "at": 33042.5,
+          "count": 311,
+          "delta": 1
+        },
+        {
+          "at": 33162.09999999963,
+          "count": 312,
+          "delta": 1
+        },
+        {
+          "at": 33355.300000000745,
+          "count": 313,
+          "delta": 1
+        },
+        {
+          "at": 33512.5,
+          "count": 314,
+          "delta": 1
+        },
+        {
+          "at": 33600.59999999963,
+          "count": 315,
+          "delta": 1
+        },
+        {
+          "at": 33707.09999999963,
+          "count": 316,
+          "delta": 1
+        },
+        {
+          "at": 33796.20000000112,
+          "count": 317,
+          "delta": 1
+        },
+        {
+          "at": 33900.20000000112,
+          "count": 318,
+          "delta": 1
+        },
+        {
+          "at": 34015,
+          "count": 319,
+          "delta": 1
+        },
+        {
+          "at": 34122.40000000037,
+          "count": 320,
+          "delta": 1
+        },
+        {
+          "at": 34226.90000000037,
+          "count": 321,
+          "delta": 1
+        },
+        {
+          "at": 34332,
+          "count": 322,
+          "delta": 1
+        },
+        {
+          "at": 34442.90000000037,
+          "count": 323,
+          "delta": 1
+        },
+        {
+          "at": 34576.09999999963,
+          "count": 324,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        29708.2,
+        30424.9,
+        30474.9,
+        30558.2,
+        30574.9,
+        30758.2,
+        30924.8,
+        30991.5,
+        31141.5,
+        31241.5,
+        31391.5,
+        31491.5,
+        31574.8,
+        31674.8,
+        31691.5,
+        31758.1,
+        31774.8,
+        31891.5,
+        32041.5,
+        32208.2,
+        32324.8,
+        32424.8,
+        32541.5,
+        32708.1,
+        32824.7,
+        32924.7,
+        33041.5,
+        33158.1,
+        33341.5,
+        33508.1,
+        33591.4,
+        33691.4,
+        33791.4,
+        33891.4,
+        34008.1,
+        34108,
+        34224.7,
+        34324.8,
+        34441.4,
+        34574.7
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 54,
+    "applicationRenderSubmissionsPerSecond": 10.799352038876057,
+    "domObservationEventCount": 54,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 54,
+      "intervalCount": 53,
+      "meanMs": 91.4679245282808,
+      "p95Ms": 127.65999999940394,
+      "p99Ms": 177.27199999943358,
+      "maxMs": 206.59999999962747,
+      "gt16_7ms": 53,
+      "gt33_3ms": 53,
+      "low1PercentInverseMs": 4.840271055187817
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 54,
+      "intervalCount": 53,
+      "meanMs": 91.50566037735855,
+      "p95Ms": 123.33999999999939,
+      "p99Ms": 182.0159999999984,
+      "maxMs": 216.6999999999971,
+      "gt16_7ms": 53,
+      "gt33_3ms": 53,
+      "low1PercentInverseMs": 4.614674665436149
+    },
+    "raw": {
+      "start": 35691.90000000037,
+      "end": 40692.20000000112,
+      "n0": 336,
+      "n1": 390,
+      "events": [
+        {
+          "at": 35771.70000000112,
+          "count": 337,
+          "delta": 1
+        },
+        {
+          "at": 35907.09999999963,
+          "count": 338,
+          "delta": 1
+        },
+        {
+          "at": 36023.09999999963,
+          "count": 339,
+          "delta": 1
+        },
+        {
+          "at": 36130.70000000112,
+          "count": 340,
+          "delta": 1
+        },
+        {
+          "at": 36253.20000000112,
+          "count": 341,
+          "delta": 1
+        },
+        {
+          "at": 36356.5,
+          "count": 342,
+          "delta": 1
+        },
+        {
+          "at": 36563.09999999963,
+          "count": 343,
+          "delta": 1
+        },
+        {
+          "at": 36677.20000000112,
+          "count": 344,
+          "delta": 1
+        },
+        {
+          "at": 36782.20000000112,
+          "count": 345,
+          "delta": 1
+        },
+        {
+          "at": 36932.40000000037,
+          "count": 346,
+          "delta": 1
+        },
+        {
+          "at": 37019.800000000745,
+          "count": 347,
+          "delta": 1
+        },
+        {
+          "at": 37121.800000000745,
+          "count": 348,
+          "delta": 1
+        },
+        {
+          "at": 37213,
+          "count": 349,
+          "delta": 1
+        },
+        {
+          "at": 37298.300000000745,
+          "count": 350,
+          "delta": 1
+        },
+        {
+          "at": 37366,
+          "count": 351,
+          "delta": 1
+        },
+        {
+          "at": 37451.90000000037,
+          "count": 352,
+          "delta": 1
+        },
+        {
+          "at": 37534.5,
+          "count": 353,
+          "delta": 1
+        },
+        {
+          "at": 37617.5,
+          "count": 354,
+          "delta": 1
+        },
+        {
+          "at": 37708.70000000112,
+          "count": 355,
+          "delta": 1
+        },
+        {
+          "at": 37794.5,
+          "count": 356,
+          "delta": 1
+        },
+        {
+          "at": 37877.20000000112,
+          "count": 357,
+          "delta": 1
+        },
+        {
+          "at": 37947,
+          "count": 358,
+          "delta": 1
+        },
+        {
+          "at": 38014.5,
+          "count": 359,
+          "delta": 1
+        },
+        {
+          "at": 38101.40000000037,
+          "count": 360,
+          "delta": 1
+        },
+        {
+          "at": 38210.20000000112,
+          "count": 361,
+          "delta": 1
+        },
+        {
+          "at": 38292.59999999963,
+          "count": 362,
+          "delta": 1
+        },
+        {
+          "at": 38375.90000000037,
+          "count": 363,
+          "delta": 1
+        },
+        {
+          "at": 38452.800000000745,
+          "count": 364,
+          "delta": 1
+        },
+        {
+          "at": 38557.800000000745,
+          "count": 365,
+          "delta": 1
+        },
+        {
+          "at": 38653.5,
+          "count": 366,
+          "delta": 1
+        },
+        {
+          "at": 38733.20000000112,
+          "count": 367,
+          "delta": 1
+        },
+        {
+          "at": 38810.70000000112,
+          "count": 368,
+          "delta": 1
+        },
+        {
+          "at": 38890.5,
+          "count": 369,
+          "delta": 1
+        },
+        {
+          "at": 38959.20000000112,
+          "count": 370,
+          "delta": 1
+        },
+        {
+          "at": 39060.20000000112,
+          "count": 371,
+          "delta": 1
+        },
+        {
+          "at": 39156.09999999963,
+          "count": 372,
+          "delta": 1
+        },
+        {
+          "at": 39240.40000000037,
+          "count": 373,
+          "delta": 1
+        },
+        {
+          "at": 39318.800000000745,
+          "count": 374,
+          "delta": 1
+        },
+        {
+          "at": 39395,
+          "count": 375,
+          "delta": 1
+        },
+        {
+          "at": 39474.5,
+          "count": 376,
+          "delta": 1
+        },
+        {
+          "at": 39551.300000000745,
+          "count": 377,
+          "delta": 1
+        },
+        {
+          "at": 39651.300000000745,
+          "count": 378,
+          "delta": 1
+        },
+        {
+          "at": 39728,
+          "count": 379,
+          "delta": 1
+        },
+        {
+          "at": 39809.09999999963,
+          "count": 380,
+          "delta": 1
+        },
+        {
+          "at": 39893.300000000745,
+          "count": 381,
+          "delta": 1
+        },
+        {
+          "at": 39975.20000000112,
+          "count": 382,
+          "delta": 1
+        },
+        {
+          "at": 40060.09999999963,
+          "count": 383,
+          "delta": 1
+        },
+        {
+          "at": 40141.20000000112,
+          "count": 384,
+          "delta": 1
+        },
+        {
+          "at": 40232.800000000745,
+          "count": 385,
+          "delta": 1
+        },
+        {
+          "at": 40290.40000000037,
+          "count": 386,
+          "delta": 1
+        },
+        {
+          "at": 40375.800000000745,
+          "count": 387,
+          "delta": 1
+        },
+        {
+          "at": 40451.300000000745,
+          "count": 388,
+          "delta": 1
+        },
+        {
+          "at": 40533.09999999963,
+          "count": 389,
+          "delta": 1
+        },
+        {
+          "at": 40619.5,
+          "count": 390,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        35758,
+        35891.3,
+        36008,
+        36124.7,
+        36241.3,
+        36341.3,
+        36558,
+        36674.6,
+        36774.7,
+        36924.7,
+        37008,
+        37108,
+        37207.9,
+        37291.3,
+        37357.9,
+        37441.3,
+        37524.6,
+        37607.9,
+        37691.2,
+        37791.3,
+        37857.9,
+        37941.3,
+        38007.9,
+        38091.2,
+        38191.2,
+        38291.2,
+        38374.6,
+        38441.2,
+        38541.2,
+        38641.2,
+        38724.6,
+        38807.9,
+        38874.5,
+        38957.9,
+        39057.9,
+        39141.2,
+        39224.5,
+        39307.9,
+        39391.1,
+        39457.8,
+        39541.2,
+        39641.2,
+        39724.5,
+        39807.8,
+        39891.2,
+        39957.8,
+        40057.8,
+        40124.5,
+        40224.5,
+        40274.5,
+        40374.4,
+        40441.1,
+        40524.5,
+        40607.8
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000199999999255,
+    "completedRenderAtCountDelta": 44,
+    "applicationRenderSubmissionsPerSecond": 8.799648014080747,
+    "domObservationEventCount": 44,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 44,
+      "intervalCount": 43,
+      "meanMs": 115.1465116279243,
+      "p95Ms": 204.32000000011175,
+      "p99Ms": 220.21600000027564,
+      "maxMs": 230.80000000074506,
+      "gt16_7ms": 40,
+      "gt33_3ms": 40,
+      "low1PercentInverseMs": 4.332755632568335
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 44,
+      "intervalCount": 43,
+      "meanMs": 115.11162790697664,
+      "p95Ms": 214.84000000000012,
+      "p99Ms": 216.6579999999977,
+      "maxMs": 216.6999999999971,
+      "gt16_7ms": 40,
+      "gt33_3ms": 40,
+      "low1PercentInverseMs": 4.614674665436149
+    },
+    "raw": {
+      "start": 42195.40000000037,
+      "end": 47195.59999999963,
+      "n0": 407,
+      "n1": 451,
+      "events": [
+        {
+          "at": 42209.5,
+          "count": 408,
+          "delta": 1
+        },
+        {
+          "at": 42440.300000000745,
+          "count": 409,
+          "delta": 1
+        },
+        {
+          "at": 42455.59999999963,
+          "count": 410,
+          "delta": 1
+        },
+        {
+          "at": 42562.300000000745,
+          "count": 411,
+          "delta": 1
+        },
+        {
+          "at": 42752.20000000112,
+          "count": 412,
+          "delta": 1
+        },
+        {
+          "at": 42759,
+          "count": 413,
+          "delta": 1
+        },
+        {
+          "at": 42926,
+          "count": 414,
+          "delta": 1
+        },
+        {
+          "at": 42984,
+          "count": 415,
+          "delta": 1
+        },
+        {
+          "at": 43189.59999999963,
+          "count": 416,
+          "delta": 1
+        },
+        {
+          "at": 43392.300000000745,
+          "count": 417,
+          "delta": 1
+        },
+        {
+          "at": 43583.70000000112,
+          "count": 418,
+          "delta": 1
+        },
+        {
+          "at": 43770.5,
+          "count": 419,
+          "delta": 1
+        },
+        {
+          "at": 43882.300000000745,
+          "count": 420,
+          "delta": 1
+        },
+        {
+          "at": 43897.300000000745,
+          "count": 421,
+          "delta": 1
+        },
+        {
+          "at": 43966.5,
+          "count": 422,
+          "delta": 1
+        },
+        {
+          "at": 44025.5,
+          "count": 423,
+          "delta": 1
+        },
+        {
+          "at": 44138.59999999963,
+          "count": 424,
+          "delta": 1
+        },
+        {
+          "at": 44228.59999999963,
+          "count": 425,
+          "delta": 1
+        },
+        {
+          "at": 44349.300000000745,
+          "count": 426,
+          "delta": 1
+        },
+        {
+          "at": 44454.40000000037,
+          "count": 427,
+          "delta": 1
+        },
+        {
+          "at": 44538,
+          "count": 428,
+          "delta": 1
+        },
+        {
+          "at": 44742.5,
+          "count": 429,
+          "delta": 1
+        },
+        {
+          "at": 44861.09999999963,
+          "count": 430,
+          "delta": 1
+        },
+        {
+          "at": 44946.40000000037,
+          "count": 431,
+          "delta": 1
+        },
+        {
+          "at": 45071.09999999963,
+          "count": 432,
+          "delta": 1
+        },
+        {
+          "at": 45175.70000000112,
+          "count": 433,
+          "delta": 1
+        },
+        {
+          "at": 45282,
+          "count": 434,
+          "delta": 1
+        },
+        {
+          "at": 45375.09999999963,
+          "count": 435,
+          "delta": 1
+        },
+        {
+          "at": 45527.09999999963,
+          "count": 436,
+          "delta": 1
+        },
+        {
+          "at": 45628.20000000112,
+          "count": 437,
+          "delta": 1
+        },
+        {
+          "at": 45719.59999999963,
+          "count": 438,
+          "delta": 1
+        },
+        {
+          "at": 45845.20000000112,
+          "count": 439,
+          "delta": 1
+        },
+        {
+          "at": 45941.90000000037,
+          "count": 440,
+          "delta": 1
+        },
+        {
+          "at": 46036.800000000745,
+          "count": 441,
+          "delta": 1
+        },
+        {
+          "at": 46192.40000000037,
+          "count": 442,
+          "delta": 1
+        },
+        {
+          "at": 46341.90000000037,
+          "count": 443,
+          "delta": 1
+        },
+        {
+          "at": 46387.40000000037,
+          "count": 444,
+          "delta": 1
+        },
+        {
+          "at": 46494.70000000112,
+          "count": 445,
+          "delta": 1
+        },
+        {
+          "at": 46608.20000000112,
+          "count": 446,
+          "delta": 1
+        },
+        {
+          "at": 46725,
+          "count": 447,
+          "delta": 1
+        },
+        {
+          "at": 46840.800000000745,
+          "count": 448,
+          "delta": 1
+        },
+        {
+          "at": 46950.300000000745,
+          "count": 449,
+          "delta": 1
+        },
+        {
+          "at": 47056.40000000037,
+          "count": 450,
+          "delta": 1
+        },
+        {
+          "at": 47160.800000000745,
+          "count": 451,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        42207.8,
+        42424.4,
+        42441.1,
+        42557.7,
+        42741,
+        42757.7,
+        42924.4,
+        42974.4,
+        43174.3,
+        43391,
+        43574.3,
+        43757.6,
+        43874.3,
+        43891,
+        43957.7,
+        44024.3,
+        44124.4,
+        44224.3,
+        44341,
+        44441,
+        44524.4,
+        44740.9,
+        44857.6,
+        44940.9,
+        45057.6,
+        45174.3,
+        45274.3,
+        45357.6,
+        45524.3,
+        45624.3,
+        45707.6,
+        45840.9,
+        45941,
+        46024.2,
+        46174.2,
+        46340.9,
+        46374.3,
+        46474.3,
+        46590.9,
+        46707.6,
+        46824.2,
+        46940.9,
+        47040.9,
+        47157.6
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000200000001118,
+    "completedRenderAtCountDelta": 58,
+    "applicationRenderSubmissionsPerSecond": 11.599536018556664,
+    "domObservationEventCount": 58,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 58,
+      "intervalCount": 57,
+      "meanMs": 86.05789473685518,
+      "p95Ms": 146.6400000002235,
+      "p99Ms": 163.96399999991056,
+      "maxMs": 171.30000000074506,
+      "gt16_7ms": 57,
+      "gt33_3ms": 53,
+      "low1PercentInverseMs": 5.8377116170207275
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 58,
+      "intervalCount": 57,
+      "meanMs": 86.25438596491227,
+      "p95Ms": 149.91999999999535,
+      "p99Ms": 157.34799999999868,
+      "maxMs": 166.6999999999971,
+      "gt16_7ms": 56,
+      "gt33_3ms": 55,
+      "low1PercentInverseMs": 5.998800239952114
+    },
+    "raw": {
+      "start": 48309,
+      "end": 53309.20000000112,
+      "n0": 462,
+      "n1": 520,
+      "events": [
+        {
+          "at": 48339,
+          "count": 463,
+          "delta": 1
+        },
+        {
+          "at": 48437.5,
+          "count": 464,
+          "delta": 1
+        },
+        {
+          "at": 48569.90000000037,
+          "count": 465,
+          "delta": 1
+        },
+        {
+          "at": 48701.70000000112,
+          "count": 466,
+          "delta": 1
+        },
+        {
+          "at": 48764.300000000745,
+          "count": 467,
+          "delta": 1
+        },
+        {
+          "at": 48913.90000000037,
+          "count": 468,
+          "delta": 1
+        },
+        {
+          "at": 49013.59999999963,
+          "count": 469,
+          "delta": 1
+        },
+        {
+          "at": 49184.90000000037,
+          "count": 470,
+          "delta": 1
+        },
+        {
+          "at": 49315,
+          "count": 471,
+          "delta": 1
+        },
+        {
+          "at": 49344.09999999963,
+          "count": 472,
+          "delta": 1
+        },
+        {
+          "at": 49395.90000000037,
+          "count": 473,
+          "delta": 1
+        },
+        {
+          "at": 49425.70000000112,
+          "count": 474,
+          "delta": 1
+        },
+        {
+          "at": 49552.20000000112,
+          "count": 475,
+          "delta": 1
+        },
+        {
+          "at": 49618.59999999963,
+          "count": 476,
+          "delta": 1
+        },
+        {
+          "at": 49694.40000000037,
+          "count": 477,
+          "delta": 1
+        },
+        {
+          "at": 49752.800000000745,
+          "count": 478,
+          "delta": 1
+        },
+        {
+          "at": 49827,
+          "count": 479,
+          "delta": 1
+        },
+        {
+          "at": 49958,
+          "count": 480,
+          "delta": 1
+        },
+        {
+          "at": 49975.09999999963,
+          "count": 481,
+          "delta": 1
+        },
+        {
+          "at": 50048.59999999963,
+          "count": 482,
+          "delta": 1
+        },
+        {
+          "at": 50143.20000000112,
+          "count": 483,
+          "delta": 1
+        },
+        {
+          "at": 50235.90000000037,
+          "count": 484,
+          "delta": 1
+        },
+        {
+          "at": 50319.40000000037,
+          "count": 485,
+          "delta": 1
+        },
+        {
+          "at": 50397.300000000745,
+          "count": 486,
+          "delta": 1
+        },
+        {
+          "at": 50555.5,
+          "count": 487,
+          "delta": 1
+        },
+        {
+          "at": 50662.20000000112,
+          "count": 488,
+          "delta": 1
+        },
+        {
+          "at": 50775.70000000112,
+          "count": 489,
+          "delta": 1
+        },
+        {
+          "at": 50867,
+          "count": 490,
+          "delta": 1
+        },
+        {
+          "at": 50948.09999999963,
+          "count": 491,
+          "delta": 1
+        },
+        {
+          "at": 51028.800000000745,
+          "count": 492,
+          "delta": 1
+        },
+        {
+          "at": 51120.5,
+          "count": 493,
+          "delta": 1
+        },
+        {
+          "at": 51197.40000000037,
+          "count": 494,
+          "delta": 1
+        },
+        {
+          "at": 51343.300000000745,
+          "count": 495,
+          "delta": 1
+        },
+        {
+          "at": 51360.20000000112,
+          "count": 496,
+          "delta": 1
+        },
+        {
+          "at": 51426.09999999963,
+          "count": 497,
+          "delta": 1
+        },
+        {
+          "at": 51501.09999999963,
+          "count": 498,
+          "delta": 1
+        },
+        {
+          "at": 51584.09999999963,
+          "count": 499,
+          "delta": 1
+        },
+        {
+          "at": 51664.800000000745,
+          "count": 500,
+          "delta": 1
+        },
+        {
+          "at": 51742.70000000112,
+          "count": 501,
+          "delta": 1
+        },
+        {
+          "at": 51821.70000000112,
+          "count": 502,
+          "delta": 1
+        },
+        {
+          "at": 51903.40000000037,
+          "count": 503,
+          "delta": 1
+        },
+        {
+          "at": 51989,
+          "count": 504,
+          "delta": 1
+        },
+        {
+          "at": 52062.5,
+          "count": 505,
+          "delta": 1
+        },
+        {
+          "at": 52145.09999999963,
+          "count": 506,
+          "delta": 1
+        },
+        {
+          "at": 52228.20000000112,
+          "count": 507,
+          "delta": 1
+        },
+        {
+          "at": 52302.20000000112,
+          "count": 508,
+          "delta": 1
+        },
+        {
+          "at": 52383,
+          "count": 509,
+          "delta": 1
+        },
+        {
+          "at": 52463.20000000112,
+          "count": 510,
+          "delta": 1
+        },
+        {
+          "at": 52521.09999999963,
+          "count": 511,
+          "delta": 1
+        },
+        {
+          "at": 52608.800000000745,
+          "count": 512,
+          "delta": 1
+        },
+        {
+          "at": 52679.90000000037,
+          "count": 513,
+          "delta": 1
+        },
+        {
+          "at": 52762.800000000745,
+          "count": 514,
+          "delta": 1
+        },
+        {
+          "at": 52843,
+          "count": 515,
+          "delta": 1
+        },
+        {
+          "at": 52927,
+          "count": 516,
+          "delta": 1
+        },
+        {
+          "at": 53009.800000000745,
+          "count": 517,
+          "delta": 1
+        },
+        {
+          "at": 53085.300000000745,
+          "count": 518,
+          "delta": 1
+        },
+        {
+          "at": 53162.59999999963,
+          "count": 519,
+          "delta": 1
+        },
+        {
+          "at": 53244.300000000745,
+          "count": 520,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        48324.2,
+        48424.2,
+        48557.5,
+        48690.8,
+        48757.5,
+        48907.5,
+        49007.4,
+        49174.1,
+        49307.5,
+        49340.8,
+        49390.7,
+        49424.1,
+        49540.8,
+        49607.4,
+        49690.8,
+        49740.8,
+        49807.5,
+        49940.8,
+        49974.1,
+        50040.8,
+        50140.8,
+        50224.1,
+        50307.5,
+        50390.8,
+        50540.7,
+        50657.4,
+        50774.1,
+        50857.4,
+        50940.7,
+        51024.1,
+        51107.4,
+        51190.8,
+        51340.8,
+        51357.4,
+        51424.1,
+        51490.7,
+        51574.1,
+        51657.4,
+        51740.7,
+        51807.4,
+        51890.7,
+        51974,
+        52057.3,
+        52140.7,
+        52207.4,
+        52290.7,
+        52374,
+        52457.3,
+        52507.4,
+        52607.4,
+        52674,
+        52757.3,
+        52840.6,
+        52924,
+        53007.3,
+        53074,
+        53157.3,
+        53240.7
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000299999998882,
+    "completedRenderAtCountDelta": 36,
+    "applicationRenderSubmissionsPerSecond": 7.199568025920055,
+    "domObservationEventCount": 36,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 36,
+      "intervalCount": 35,
+      "meanMs": 138.63999999995744,
+      "p95Ms": 261.27000000011174,
+      "p99Ms": 281.83200000111003,
+      "maxMs": 292.1000000014901,
+      "gt16_7ms": 33,
+      "gt33_3ms": 33,
+      "low1PercentInverseMs": 3.4234851078223163
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 36,
+      "intervalCount": 35,
+      "meanMs": 138.56571428571436,
+      "p95Ms": 266.5600000000013,
+      "p99Ms": 288.67800000000136,
+      "maxMs": 300.0,
+      "gt16_7ms": 34,
+      "gt33_3ms": 33,
+      "low1PercentInverseMs": 3.3333333333333335
+    },
+    "raw": {
+      "start": 54675.800000000745,
+      "end": 59676.09999999963,
+      "n0": 544,
+      "n1": 580,
+      "events": [
+        {
+          "at": 54715.70000000112,
+          "count": 545,
+          "delta": 1
+        },
+        {
+          "at": 54774.70000000112,
+          "count": 546,
+          "delta": 1
+        },
+        {
+          "at": 54877.20000000112,
+          "count": 547,
+          "delta": 1
+        },
+        {
+          "at": 54936.20000000112,
+          "count": 548,
+          "delta": 1
+        },
+        {
+          "at": 55034.59999999963,
+          "count": 549,
+          "delta": 1
+        },
+        {
+          "at": 55326.70000000112,
+          "count": 550,
+          "delta": 1
+        },
+        {
+          "at": 55508.5,
+          "count": 551,
+          "delta": 1
+        },
+        {
+          "at": 55648.40000000037,
+          "count": 552,
+          "delta": 1
+        },
+        {
+          "at": 55760.300000000745,
+          "count": 553,
+          "delta": 1
+        },
+        {
+          "at": 55991.70000000112,
+          "count": 554,
+          "delta": 1
+        },
+        {
+          "at": 56141.40000000037,
+          "count": 555,
+          "delta": 1
+        },
+        {
+          "at": 56267.300000000745,
+          "count": 556,
+          "delta": 1
+        },
+        {
+          "at": 56430.20000000112,
+          "count": 557,
+          "delta": 1
+        },
+        {
+          "at": 56684.300000000745,
+          "count": 558,
+          "delta": 1
+        },
+        {
+          "at": 56816.70000000112,
+          "count": 559,
+          "delta": 1
+        },
+        {
+          "at": 57067,
+          "count": 560,
+          "delta": 1
+        },
+        {
+          "at": 57174.800000000745,
+          "count": 561,
+          "delta": 1
+        },
+        {
+          "at": 57246.300000000745,
+          "count": 562,
+          "delta": 1
+        },
+        {
+          "at": 57355.40000000037,
+          "count": 563,
+          "delta": 1
+        },
+        {
+          "at": 57468,
+          "count": 564,
+          "delta": 1
+        },
+        {
+          "at": 57729,
+          "count": 565,
+          "delta": 1
+        },
+        {
+          "at": 57768,
+          "count": 566,
+          "delta": 1
+        },
+        {
+          "at": 58029.90000000037,
+          "count": 567,
+          "delta": 1
+        },
+        {
+          "at": 58041.300000000745,
+          "count": 568,
+          "delta": 1
+        },
+        {
+          "at": 58287.5,
+          "count": 569,
+          "delta": 1
+        },
+        {
+          "at": 58294.09999999963,
+          "count": 570,
+          "delta": 1
+        },
+        {
+          "at": 58419.20000000112,
+          "count": 571,
+          "delta": 1
+        },
+        {
+          "at": 58532.40000000037,
+          "count": 572,
+          "delta": 1
+        },
+        {
+          "at": 58647.70000000112,
+          "count": 573,
+          "delta": 1
+        },
+        {
+          "at": 58883,
+          "count": 574,
+          "delta": 1
+        },
+        {
+          "at": 58958.5,
+          "count": 575,
+          "delta": 1
+        },
+        {
+          "at": 59124.800000000745,
+          "count": 576,
+          "delta": 1
+        },
+        {
+          "at": 59196.20000000112,
+          "count": 577,
+          "delta": 1
+        },
+        {
+          "at": 59366.90000000037,
+          "count": 578,
+          "delta": 1
+        },
+        {
+          "at": 59443.300000000745,
+          "count": 579,
+          "delta": 1
+        },
+        {
+          "at": 59568.09999999963,
+          "count": 580,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        54707.2,
+        54773.9,
+        54873.9,
+        54923.9,
+        55023.9,
+        55323.9,
+        55507.2,
+        55623.9,
+        55757.2,
+        55990.5,
+        56140.5,
+        56257.2,
+        56423.9,
+        56673.9,
+        56807.2,
+        57057.2,
+        57173.8,
+        57240.4,
+        57340.4,
+        57457.1,
+        57723.8,
+        57757.2,
+        58023.7,
+        58040.4,
+        58273.8,
+        58290.4,
+        58407.1,
+        58523.8,
+        58640.4,
+        58873.8,
+        58957.1,
+        59123.7,
+        59190.4,
+        59357.1,
+        59440.4,
+        59557
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 51,
+    "applicationRenderSubmissionsPerSecond": 10.199388036716277,
+    "domObservationEventCount": 51,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 51,
+      "intervalCount": 50,
+      "meanMs": 97.29,
+      "p95Ms": 195.16499999966467,
+      "p99Ms": 229.33400000018997,
+      "maxMs": 235.90000000037253,
+      "gt16_7ms": 49,
+      "gt33_3ms": 46,
+      "low1PercentInverseMs": 4.239084357772025
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 51,
+      "intervalCount": 50,
+      "meanMs": 97.33,
+      "p95Ms": 200.0,
+      "p99Ms": 225.11699999999703,
+      "maxMs": 233.29999999999563,
+      "gt16_7ms": 47,
+      "gt33_3ms": 45,
+      "low1PercentInverseMs": 4.286326618088379
+    },
+    "raw": {
+      "start": 60976.09999999963,
+      "end": 65976.40000000037,
+      "n0": 591,
+      "n1": 642,
+      "events": [
+        {
+          "at": 61101.300000000745,
+          "count": 592,
+          "delta": 1
+        },
+        {
+          "at": 61176.800000000745,
+          "count": 593,
+          "delta": 1
+        },
+        {
+          "at": 61352,
+          "count": 594,
+          "delta": 1
+        },
+        {
+          "at": 61412.5,
+          "count": 595,
+          "delta": 1
+        },
+        {
+          "at": 61524.40000000037,
+          "count": 596,
+          "delta": 1
+        },
+        {
+          "at": 61581,
+          "count": 597,
+          "delta": 1
+        },
+        {
+          "at": 61696.300000000745,
+          "count": 598,
+          "delta": 1
+        },
+        {
+          "at": 61918.800000000745,
+          "count": 599,
+          "delta": 1
+        },
+        {
+          "at": 61997.40000000037,
+          "count": 600,
+          "delta": 1
+        },
+        {
+          "at": 62167.20000000112,
+          "count": 601,
+          "delta": 1
+        },
+        {
+          "at": 62243.300000000745,
+          "count": 602,
+          "delta": 1
+        },
+        {
+          "at": 62479.20000000112,
+          "count": 603,
+          "delta": 1
+        },
+        {
+          "at": 62538.90000000037,
+          "count": 604,
+          "delta": 1
+        },
+        {
+          "at": 62582.800000000745,
+          "count": 605,
+          "delta": 1
+        },
+        {
+          "at": 62744.90000000037,
+          "count": 606,
+          "delta": 1
+        },
+        {
+          "at": 62842.40000000037,
+          "count": 607,
+          "delta": 1
+        },
+        {
+          "at": 62895,
+          "count": 608,
+          "delta": 1
+        },
+        {
+          "at": 62917.90000000037,
+          "count": 609,
+          "delta": 1
+        },
+        {
+          "at": 63096.20000000112,
+          "count": 610,
+          "delta": 1
+        },
+        {
+          "at": 63112,
+          "count": 611,
+          "delta": 1
+        },
+        {
+          "at": 63314.5,
+          "count": 612,
+          "delta": 1
+        },
+        {
+          "at": 63376.20000000112,
+          "count": 613,
+          "delta": 1
+        },
+        {
+          "at": 63473.90000000037,
+          "count": 614,
+          "delta": 1
+        },
+        {
+          "at": 63557.40000000037,
+          "count": 615,
+          "delta": 1
+        },
+        {
+          "at": 63658,
+          "count": 616,
+          "delta": 1
+        },
+        {
+          "at": 63749,
+          "count": 617,
+          "delta": 1
+        },
+        {
+          "at": 63798.5,
+          "count": 618,
+          "delta": 1
+        },
+        {
+          "at": 63976,
+          "count": 619,
+          "delta": 1
+        },
+        {
+          "at": 63997.300000000745,
+          "count": 620,
+          "delta": 1
+        },
+        {
+          "at": 64183.5,
+          "count": 621,
+          "delta": 1
+        },
+        {
+          "at": 64202.70000000112,
+          "count": 622,
+          "delta": 1
+        },
+        {
+          "at": 64277.40000000037,
+          "count": 623,
+          "delta": 1
+        },
+        {
+          "at": 64418.59999999963,
+          "count": 624,
+          "delta": 1
+        },
+        {
+          "at": 64520.20000000112,
+          "count": 625,
+          "delta": 1
+        },
+        {
+          "at": 64646,
+          "count": 626,
+          "delta": 1
+        },
+        {
+          "at": 64742.800000000745,
+          "count": 627,
+          "delta": 1
+        },
+        {
+          "at": 64880.40000000037,
+          "count": 628,
+          "delta": 1
+        },
+        {
+          "at": 64924.5,
+          "count": 629,
+          "delta": 1
+        },
+        {
+          "at": 65054.5,
+          "count": 630,
+          "delta": 1
+        },
+        {
+          "at": 65088,
+          "count": 631,
+          "delta": 1
+        },
+        {
+          "at": 65171.90000000037,
+          "count": 632,
+          "delta": 1
+        },
+        {
+          "at": 65286.90000000037,
+          "count": 633,
+          "delta": 1
+        },
+        {
+          "at": 65338.300000000745,
+          "count": 634,
+          "delta": 1
+        },
+        {
+          "at": 65391.59999999963,
+          "count": 635,
+          "delta": 1
+        },
+        {
+          "at": 65479.59999999963,
+          "count": 636,
+          "delta": 1
+        },
+        {
+          "at": 65518.70000000112,
+          "count": 637,
+          "delta": 1
+        },
+        {
+          "at": 65610.09999999963,
+          "count": 638,
+          "delta": 1
+        },
+        {
+          "at": 65702.90000000037,
+          "count": 639,
+          "delta": 1
+        },
+        {
+          "at": 65784.20000000112,
+          "count": 640,
+          "delta": 1
+        },
+        {
+          "at": 65838.5,
+          "count": 641,
+          "delta": 1
+        },
+        {
+          "at": 65965.80000000075,
+          "count": 642,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        61090.3,
+        61173.7,
+        61340.3,
+        61406.9,
+        61506.9,
+        61573.7,
+        61690.3,
+        61906.9,
+        61990.3,
+        62156.9,
+        62240.3,
+        62473.6,
+        62523.6,
+        62573.6,
+        62740.3,
+        62840.3,
+        62890.3,
+        62907,
+        63090.2,
+        63106.9,
+        63306.9,
+        63373.6,
+        63456.9,
+        63540.2,
+        63656.9,
+        63740.3,
+        63773.5,
+        63973.5,
+        63990.2,
+        64173.6,
+        64190.2,
+        64273.5,
+        64406.9,
+        64506.9,
+        64640.2,
+        64740.1,
+        64873.5,
+        64923.5,
+        65040.1,
+        65073.5,
+        65156.8,
+        65273.5,
+        65323.4,
+        65390.1,
+        65473.4,
+        65506.8,
+        65606.8,
+        65690.1,
+        65773.5,
+        65823.5,
+        65956.8
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 0,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.003299999998882,
+    "completedRenderAtCountDelta": 17,
+    "applicationRenderSubmissionsPerSecond": 3.3977574800639174,
+    "domObservationEventCount": 17,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 17,
+      "intervalCount": 16,
+      "meanMs": 267.54375000006985,
+      "p95Ms": 660.0250000008382,
+      "p99Ms": 662.0050000001677,
+      "maxMs": 662.5,
+      "gt16_7ms": 14,
+      "gt33_3ms": 13,
+      "low1PercentInverseMs": 1.509433962264151
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 17,
+      "intervalCount": 16,
+      "meanMs": 267.6999999999998,
+      "p95Ms": 666.6250000000036,
+      "p99Ms": 666.6849999999984,
+      "maxMs": 666.6999999999971,
+      "gt16_7ms": 14,
+      "gt33_3ms": 13,
+      "low1PercentInverseMs": 1.499925003749819
+    },
+    "raw": {
+      "start": 68510.70000000112,
+      "end": 73514,
+      "n0": 655,
+      "n1": 672,
+      "events": [
+        {
+          "at": 68831,
+          "count": 656,
+          "delta": 1
+        },
+        {
+          "at": 68947.5,
+          "count": 657,
+          "delta": 1
+        },
+        {
+          "at": 68958.30000000075,
+          "count": 658,
+          "delta": 1
+        },
+        {
+          "at": 68975.30000000075,
+          "count": 659,
+          "delta": 1
+        },
+        {
+          "at": 68991.90000000037,
+          "count": 660,
+          "delta": 1
+        },
+        {
+          "at": 69150,
+          "count": 661,
+          "delta": 1
+        },
+        {
+          "at": 69809.20000000112,
+          "count": 662,
+          "delta": 1
+        },
+        {
+          "at": 69859.90000000037,
+          "count": 663,
+          "delta": 1
+        },
+        {
+          "at": 70261.80000000075,
+          "count": 664,
+          "delta": 1
+        },
+        {
+          "at": 70752.30000000075,
+          "count": 665,
+          "delta": 1
+        },
+        {
+          "at": 71414.80000000075,
+          "count": 666,
+          "delta": 1
+        },
+        {
+          "at": 71495.5,
+          "count": 667,
+          "delta": 1
+        },
+        {
+          "at": 71889.20000000112,
+          "count": 668,
+          "delta": 1
+        },
+        {
+          "at": 72267.30000000075,
+          "count": 669,
+          "delta": 1
+        },
+        {
+          "at": 72687.09999999963,
+          "count": 670,
+          "delta": 1
+        },
+        {
+          "at": 73059,
+          "count": 671,
+          "delta": 1
+        },
+        {
+          "at": 73111.70000000112,
+          "count": 672,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        68823.3,
+        68940,
+        68956.7,
+        68973.3,
+        68990.1,
+        69140,
+        69806.7,
+        69856.6,
+        70256.6,
+        70740,
+        71406.6,
+        71489.9,
+        71873.3,
+        72256.6,
+        72673.2,
+        73056.6,
+        73106.5
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 0,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000299999998882,
+    "completedRenderAtCountDelta": 11,
+    "applicationRenderSubmissionsPerSecond": 2.1998680079200166,
+    "domObservationEventCount": 11,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 11,
+      "intervalCount": 10,
+      "meanMs": 491.50999999996276,
+      "p95Ms": 752.7949999991804,
+      "p99Ms": 762.478999998644,
+      "maxMs": 764.8999999985099,
+      "gt16_7ms": 10,
+      "gt33_3ms": 10,
+      "low1PercentInverseMs": 1.3073604392756546
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 11,
+      "intervalCount": 10,
+      "meanMs": 489.98999999999944,
+      "p95Ms": 751.6150000000044,
+      "p99Ms": 763.6030000000055,
+      "maxMs": 766.6000000000058,
+      "gt16_7ms": 10,
+      "gt33_3ms": 10,
+      "low1PercentInverseMs": 1.3044612575006422
+    },
+    "raw": {
+      "start": 75923.30000000075,
+      "end": 80923.59999999963,
+      "n0": 680,
+      "n1": 691,
+      "events": [
+        {
+          "at": 75924.80000000075,
+          "count": 681,
+          "delta": 1
+        },
+        {
+          "at": 76662.80000000075,
+          "count": 682,
+          "delta": 1
+        },
+        {
+          "at": 77105.59999999963,
+          "count": 683,
+          "delta": 1
+        },
+        {
+          "at": 77533.59999999963,
+          "count": 684,
+          "delta": 1
+        },
+        {
+          "at": 77970.20000000112,
+          "count": 685,
+          "delta": 1
+        },
+        {
+          "at": 78408.70000000112,
+          "count": 686,
+          "delta": 1
+        },
+        {
+          "at": 78815.20000000112,
+          "count": 687,
+          "delta": 1
+        },
+        {
+          "at": 79529,
+          "count": 688,
+          "delta": 1
+        },
+        {
+          "at": 79932.20000000112,
+          "count": 689,
+          "delta": 1
+        },
+        {
+          "at": 80697.09999999963,
+          "count": 690,
+          "delta": 1
+        },
+        {
+          "at": 80839.90000000037,
+          "count": 691,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        75923,
+        76656.3,
+        77089.7,
+        77523,
+        77956.3,
+        78406.3,
+        78806.2,
+        79522.9,
+        79922.9,
+        80689.5,
+        80822.9
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "luminous-reef",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000299999998882,
+    "completedRenderAtCountDelta": 26,
+    "applicationRenderSubmissionsPerSecond": 5.19968801872004,
+    "domObservationEventCount": 26,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 26,
+      "intervalCount": 25,
+      "meanMs": 188.0639999999851,
+      "p95Ms": 326.29999999925474,
+      "p99Ms": 691.976000000014,
+      "maxMs": 802.4000000003725,
+      "gt16_7ms": 24,
+      "gt33_3ms": 24,
+      "low1PercentInverseMs": 1.2462612163503686
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 26,
+      "intervalCount": 25,
+      "meanMs": 187.9920000000001,
+      "p95Ms": 319.9600000000033,
+      "p99Ms": 687.9919999999997,
+      "maxMs": 800.0,
+      "gt16_7ms": 24,
+      "gt33_3ms": 24,
+      "low1PercentInverseMs": 1.25
+    },
+    "raw": {
+      "start": 83320.80000000075,
+      "end": 88321.09999999963,
+      "n0": 709,
+      "n1": 735,
+      "events": [
+        {
+          "at": 83496.20000000112,
+          "count": 710,
+          "delta": 1
+        },
+        {
+          "at": 83838.5,
+          "count": 711,
+          "delta": 1
+        },
+        {
+          "at": 84640.90000000037,
+          "count": 712,
+          "delta": 1
+        },
+        {
+          "at": 84749.20000000112,
+          "count": 713,
+          "delta": 1
+        },
+        {
+          "at": 84786.20000000112,
+          "count": 714,
+          "delta": 1
+        },
+        {
+          "at": 84794.20000000112,
+          "count": 715,
+          "delta": 1
+        },
+        {
+          "at": 84969.40000000037,
+          "count": 716,
+          "delta": 1
+        },
+        {
+          "at": 85181,
+          "count": 717,
+          "delta": 1
+        },
+        {
+          "at": 85380.90000000037,
+          "count": 718,
+          "delta": 1
+        },
+        {
+          "at": 85638.59999999963,
+          "count": 719,
+          "delta": 1
+        },
+        {
+          "at": 85900.90000000037,
+          "count": 720,
+          "delta": 1
+        },
+        {
+          "at": 86033.5,
+          "count": 721,
+          "delta": 1
+        },
+        {
+          "at": 86178.5,
+          "count": 722,
+          "delta": 1
+        },
+        {
+          "at": 86327.09999999963,
+          "count": 723,
+          "delta": 1
+        },
+        {
+          "at": 86461.80000000075,
+          "count": 724,
+          "delta": 1
+        },
+        {
+          "at": 86625.40000000037,
+          "count": 725,
+          "delta": 1
+        },
+        {
+          "at": 86753.09999999963,
+          "count": 726,
+          "delta": 1
+        },
+        {
+          "at": 86912.5,
+          "count": 727,
+          "delta": 1
+        },
+        {
+          "at": 87104.5,
+          "count": 728,
+          "delta": 1
+        },
+        {
+          "at": 87269.40000000037,
+          "count": 729,
+          "delta": 1
+        },
+        {
+          "at": 87428.70000000112,
+          "count": 730,
+          "delta": 1
+        },
+        {
+          "at": 87569.70000000112,
+          "count": 731,
+          "delta": 1
+        },
+        {
+          "at": 87731.70000000112,
+          "count": 732,
+          "delta": 1
+        },
+        {
+          "at": 87893.40000000037,
+          "count": 733,
+          "delta": 1
+        },
+        {
+          "at": 88056.09999999963,
+          "count": 734,
+          "delta": 1
+        },
+        {
+          "at": 88197.80000000075,
+          "count": 735,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        83489.4,
+        83822.7,
+        84622.7,
+        84739.4,
+        84772.7,
+        84789.4,
+        84956.1,
+        85172.7,
+        85372.7,
+        85622.7,
+        85889.3,
+        86022.6,
+        86172.7,
+        86306,
+        86456,
+        86606,
+        86739.3,
+        86889.3,
+        87089.3,
+        87255.9,
+        87422.6,
+        87555.9,
+        87722.6,
+        87889.2,
+        88039.3,
+        88189.2
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "luminous-reef",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 43,
+    "applicationRenderSubmissionsPerSecond": 8.59948403095686,
+    "domObservationEventCount": 43,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 116.33095238096125,
+      "p95Ms": 206.99499999927346,
+      "p99Ms": 255.55900000050642,
+      "maxMs": 280.2000000011176,
+      "gt16_7ms": 42,
+      "gt33_3ms": 42,
+      "low1PercentInverseMs": 3.568879371862996
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 116.2666666666666,
+      "p95Ms": 199.16999999999965,
+      "p99Ms": 256.0119999999987,
+      "maxMs": 283.3999999999942,
+      "gt16_7ms": 42,
+      "gt33_3ms": 42,
+      "low1PercentInverseMs": 3.528581510232959
+    },
+    "raw": {
+      "start": 89627,
+      "end": 94627.30000000075,
+      "n0": 747,
+      "n1": 790,
+      "events": [
+        {
+          "at": 89642.09999999963,
+          "count": 748,
+          "delta": 1
+        },
+        {
+          "at": 89776.90000000037,
+          "count": 749,
+          "delta": 1
+        },
+        {
+          "at": 89909.80000000075,
+          "count": 750,
+          "delta": 1
+        },
+        {
+          "at": 90050.30000000075,
+          "count": 751,
+          "delta": 1
+        },
+        {
+          "at": 90234.40000000037,
+          "count": 752,
+          "delta": 1
+        },
+        {
+          "at": 90375.40000000037,
+          "count": 753,
+          "delta": 1
+        },
+        {
+          "at": 90595.5,
+          "count": 754,
+          "delta": 1
+        },
+        {
+          "at": 90875.70000000112,
+          "count": 755,
+          "delta": 1
+        },
+        {
+          "at": 90975.09999999963,
+          "count": 756,
+          "delta": 1
+        },
+        {
+          "at": 91077.70000000112,
+          "count": 757,
+          "delta": 1
+        },
+        {
+          "at": 91285.90000000037,
+          "count": 758,
+          "delta": 1
+        },
+        {
+          "at": 91365.20000000112,
+          "count": 759,
+          "delta": 1
+        },
+        {
+          "at": 91465,
+          "count": 760,
+          "delta": 1
+        },
+        {
+          "at": 91543.20000000112,
+          "count": 761,
+          "delta": 1
+        },
+        {
+          "at": 91645.70000000112,
+          "count": 762,
+          "delta": 1
+        },
+        {
+          "at": 91758.30000000075,
+          "count": 763,
+          "delta": 1
+        },
+        {
+          "at": 91813.09999999963,
+          "count": 764,
+          "delta": 1
+        },
+        {
+          "at": 91912.20000000112,
+          "count": 765,
+          "delta": 1
+        },
+        {
+          "at": 92028.40000000037,
+          "count": 766,
+          "delta": 1
+        },
+        {
+          "at": 92131.40000000037,
+          "count": 767,
+          "delta": 1
+        },
+        {
+          "at": 92252.90000000037,
+          "count": 768,
+          "delta": 1
+        },
+        {
+          "at": 92353.40000000037,
+          "count": 769,
+          "delta": 1
+        },
+        {
+          "at": 92456.59999999963,
+          "count": 770,
+          "delta": 1
+        },
+        {
+          "at": 92604,
+          "count": 771,
+          "delta": 1
+        },
+        {
+          "at": 92715,
+          "count": 772,
+          "delta": 1
+        },
+        {
+          "at": 92846.70000000112,
+          "count": 773,
+          "delta": 1
+        },
+        {
+          "at": 92942,
+          "count": 774,
+          "delta": 1
+        },
+        {
+          "at": 93037.40000000037,
+          "count": 775,
+          "delta": 1
+        },
+        {
+          "at": 93079.80000000075,
+          "count": 776,
+          "delta": 1
+        },
+        {
+          "at": 93198.40000000037,
+          "count": 777,
+          "delta": 1
+        },
+        {
+          "at": 93298.09999999963,
+          "count": 778,
+          "delta": 1
+        },
+        {
+          "at": 93392.59999999963,
+          "count": 779,
+          "delta": 1
+        },
+        {
+          "at": 93492.09999999963,
+          "count": 780,
+          "delta": 1
+        },
+        {
+          "at": 93592.20000000112,
+          "count": 781,
+          "delta": 1
+        },
+        {
+          "at": 93690.90000000037,
+          "count": 782,
+          "delta": 1
+        },
+        {
+          "at": 93785.59999999963,
+          "count": 783,
+          "delta": 1
+        },
+        {
+          "at": 93841.30000000075,
+          "count": 784,
+          "delta": 1
+        },
+        {
+          "at": 93935.59999999963,
+          "count": 785,
+          "delta": 1
+        },
+        {
+          "at": 94118.80000000075,
+          "count": 786,
+          "delta": 1
+        },
+        {
+          "at": 94216.20000000112,
+          "count": 787,
+          "delta": 1
+        },
+        {
+          "at": 94314.40000000037,
+          "count": 788,
+          "delta": 1
+        },
+        {
+          "at": 94424.80000000075,
+          "count": 789,
+          "delta": 1
+        },
+        {
+          "at": 94528,
+          "count": 790,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        89639.2,
+        89772.5,
+        89905.9,
+        90039.1,
+        90222.5,
+        90372.5,
+        90589.1,
+        90872.5,
+        90972.4,
+        91072.4,
+        91272.4,
+        91355.7,
+        91455.8,
+        91539.1,
+        91639.1,
+        91755.8,
+        91805.8,
+        91905.8,
+        92022.4,
+        92122.5,
+        92239.1,
+        92339,
+        92439,
+        92589.1,
+        92705.8,
+        92839.1,
+        92939,
+        93022.4,
+        93072.4,
+        93172.4,
+        93289.1,
+        93389,
+        93489,
+        93589,
+        93672.4,
+        93772.4,
+        93839,
+        93922.4,
+        94105.6,
+        94205.6,
+        94305.7,
+        94405.7,
+        94522.4
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 38,
+    "applicationRenderSubmissionsPerSecond": 7.599544027357226,
+    "domObservationEventCount": 38,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 38,
+      "intervalCount": 37,
+      "meanMs": 125.92702702699683,
+      "p95Ms": 203.89999999888235,
+      "p99Ms": 222.7640000001341,
+      "maxMs": 225.5,
+      "gt16_7ms": 34,
+      "gt33_3ms": 33,
+      "low1PercentInverseMs": 4.434589800443459
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 38,
+      "intervalCount": 37,
+      "meanMs": 126.12162162162163,
+      "p95Ms": 203.33999999999935,
+      "p99Ms": 227.32400000000084,
+      "maxMs": 233.3000000000029,
+      "gt16_7ms": 33,
+      "gt33_3ms": 33,
+      "low1PercentInverseMs": 4.2863266180882444
+    },
+    "raw": {
+      "start": 96411.5,
+      "end": 101411.80000000075,
+      "n0": 804,
+      "n1": 842,
+      "events": [
+        {
+          "at": 96614.80000000075,
+          "count": 805,
+          "delta": 1
+        },
+        {
+          "at": 96771.90000000037,
+          "count": 806,
+          "delta": 1
+        },
+        {
+          "at": 96831.59999999963,
+          "count": 807,
+          "delta": 1
+        },
+        {
+          "at": 96841.09999999963,
+          "count": 808,
+          "delta": 1
+        },
+        {
+          "at": 96857.09999999963,
+          "count": 809,
+          "delta": 1
+        },
+        {
+          "at": 96876.59999999963,
+          "count": 810,
+          "delta": 1
+        },
+        {
+          "at": 97094.5,
+          "count": 811,
+          "delta": 1
+        },
+        {
+          "at": 97255.59999999963,
+          "count": 812,
+          "delta": 1
+        },
+        {
+          "at": 97419.30000000075,
+          "count": 813,
+          "delta": 1
+        },
+        {
+          "at": 97592.40000000037,
+          "count": 814,
+          "delta": 1
+        },
+        {
+          "at": 97709.70000000112,
+          "count": 815,
+          "delta": 1
+        },
+        {
+          "at": 97840.90000000037,
+          "count": 816,
+          "delta": 1
+        },
+        {
+          "at": 97946.80000000075,
+          "count": 817,
+          "delta": 1
+        },
+        {
+          "at": 98094.40000000037,
+          "count": 818,
+          "delta": 1
+        },
+        {
+          "at": 98231.80000000075,
+          "count": 819,
+          "delta": 1
+        },
+        {
+          "at": 98366.59999999963,
+          "count": 820,
+          "delta": 1
+        },
+        {
+          "at": 98527,
+          "count": 821,
+          "delta": 1
+        },
+        {
+          "at": 98667.90000000037,
+          "count": 822,
+          "delta": 1
+        },
+        {
+          "at": 98850.80000000075,
+          "count": 823,
+          "delta": 1
+        },
+        {
+          "at": 98937.09999999963,
+          "count": 824,
+          "delta": 1
+        },
+        {
+          "at": 99040.59999999963,
+          "count": 825,
+          "delta": 1
+        },
+        {
+          "at": 99143.80000000075,
+          "count": 826,
+          "delta": 1
+        },
+        {
+          "at": 99157.20000000112,
+          "count": 827,
+          "delta": 1
+        },
+        {
+          "at": 99341.09999999963,
+          "count": 828,
+          "delta": 1
+        },
+        {
+          "at": 99458.30000000075,
+          "count": 829,
+          "delta": 1
+        },
+        {
+          "at": 99571.30000000075,
+          "count": 830,
+          "delta": 1
+        },
+        {
+          "at": 99685.70000000112,
+          "count": 831,
+          "delta": 1
+        },
+        {
+          "at": 99886.09999999963,
+          "count": 832,
+          "delta": 1
+        },
+        {
+          "at": 99995.09999999963,
+          "count": 833,
+          "delta": 1
+        },
+        {
+          "at": 100113.40000000037,
+          "count": 834,
+          "delta": 1
+        },
+        {
+          "at": 100230.90000000037,
+          "count": 835,
+          "delta": 1
+        },
+        {
+          "at": 100407.30000000075,
+          "count": 836,
+          "delta": 1
+        },
+        {
+          "at": 100518.30000000075,
+          "count": 837,
+          "delta": 1
+        },
+        {
+          "at": 100743.80000000075,
+          "count": 838,
+          "delta": 1
+        },
+        {
+          "at": 100877.59999999963,
+          "count": 839,
+          "delta": 1
+        },
+        {
+          "at": 101040.30000000075,
+          "count": 840,
+          "delta": 1
+        },
+        {
+          "at": 101157.80000000075,
+          "count": 841,
+          "delta": 1
+        },
+        {
+          "at": 101274.09999999963,
+          "count": 842,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        96605.5,
+        96755.6,
+        96822.2,
+        96838.9,
+        96855.5,
+        96872.2,
+        97088.9,
+        97238.9,
+        97405.6,
+        97588.9,
+        97688.9,
+        97838.9,
+        97938.9,
+        98088.9,
+        98222.2,
+        98355.5,
+        98522.1,
+        98655.5,
+        98838.8,
+        98922.1,
+        99038.8,
+        99138.8,
+        99155.4,
+        99338.7,
+        99455.5,
+        99555.5,
+        99672.1,
+        99872.1,
+        99988.7,
+        100105.4,
+        100222.1,
+        100405.5,
+        100505.4,
+        100738.7,
+        100872,
+        101038.8,
+        101155.4,
+        101272
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "afterglow-highway",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000199999999255,
+    "completedRenderAtCountDelta": 43,
+    "applicationRenderSubmissionsPerSecond": 8.59965601376073,
+    "domObservationEventCount": 43,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 117.68095238094351,
+      "p95Ms": 222.8599999999626,
+      "p99Ms": 272.3519999996945,
+      "maxMs": 273.5,
+      "gt16_7ms": 42,
+      "gt33_3ms": 39,
+      "low1PercentInverseMs": 3.656307129798903
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 117.45476190476204,
+      "p95Ms": 215.77500000000504,
+      "p99Ms": 266.59999999999985,
+      "maxMs": 266.6000000000058,
+      "gt16_7ms": 41,
+      "gt33_3ms": 39,
+      "low1PercentInverseMs": 3.7509377344335264
+    },
+    "raw": {
+      "start": 102721.40000000037,
+      "end": 107721.59999999963,
+      "n0": 854,
+      "n1": 897,
+      "events": [
+        {
+          "at": 102727,
+          "count": 855,
+          "delta": 1
+        },
+        {
+          "at": 102843.30000000075,
+          "count": 856,
+          "delta": 1
+        },
+        {
+          "at": 103029.59999999963,
+          "count": 857,
+          "delta": 1
+        },
+        {
+          "at": 103112.30000000075,
+          "count": 858,
+          "delta": 1
+        },
+        {
+          "at": 103262.30000000075,
+          "count": 859,
+          "delta": 1
+        },
+        {
+          "at": 103284.70000000112,
+          "count": 860,
+          "delta": 1
+        },
+        {
+          "at": 103396.5,
+          "count": 861,
+          "delta": 1
+        },
+        {
+          "at": 103523.40000000037,
+          "count": 862,
+          "delta": 1
+        },
+        {
+          "at": 103794.09999999963,
+          "count": 863,
+          "delta": 1
+        },
+        {
+          "at": 103910.59999999963,
+          "count": 864,
+          "delta": 1
+        },
+        {
+          "at": 104046.09999999963,
+          "count": 865,
+          "delta": 1
+        },
+        {
+          "at": 104319.59999999963,
+          "count": 866,
+          "delta": 1
+        },
+        {
+          "at": 104402.30000000075,
+          "count": 867,
+          "delta": 1
+        },
+        {
+          "at": 104520.90000000037,
+          "count": 868,
+          "delta": 1
+        },
+        {
+          "at": 104585.30000000075,
+          "count": 869,
+          "delta": 1
+        },
+        {
+          "at": 104628.5,
+          "count": 870,
+          "delta": 1
+        },
+        {
+          "at": 104726.90000000037,
+          "count": 871,
+          "delta": 1
+        },
+        {
+          "at": 104866.90000000037,
+          "count": 872,
+          "delta": 1
+        },
+        {
+          "at": 105058.59999999963,
+          "count": 873,
+          "delta": 1
+        },
+        {
+          "at": 105129.40000000037,
+          "count": 874,
+          "delta": 1
+        },
+        {
+          "at": 105215.30000000075,
+          "count": 875,
+          "delta": 1
+        },
+        {
+          "at": 105307,
+          "count": 876,
+          "delta": 1
+        },
+        {
+          "at": 105329.80000000075,
+          "count": 877,
+          "delta": 1
+        },
+        {
+          "at": 105414.80000000075,
+          "count": 878,
+          "delta": 1
+        },
+        {
+          "at": 105453.30000000075,
+          "count": 879,
+          "delta": 1
+        },
+        {
+          "at": 105556.80000000075,
+          "count": 880,
+          "delta": 1
+        },
+        {
+          "at": 105658.90000000037,
+          "count": 881,
+          "delta": 1
+        },
+        {
+          "at": 105749,
+          "count": 882,
+          "delta": 1
+        },
+        {
+          "at": 105780,
+          "count": 883,
+          "delta": 1
+        },
+        {
+          "at": 105896.90000000037,
+          "count": 884,
+          "delta": 1
+        },
+        {
+          "at": 105990.20000000112,
+          "count": 885,
+          "delta": 1
+        },
+        {
+          "at": 106166.59999999963,
+          "count": 886,
+          "delta": 1
+        },
+        {
+          "at": 106391.09999999963,
+          "count": 887,
+          "delta": 1
+        },
+        {
+          "at": 106499.90000000037,
+          "count": 888,
+          "delta": 1
+        },
+        {
+          "at": 106603.30000000075,
+          "count": 889,
+          "delta": 1
+        },
+        {
+          "at": 106719.80000000075,
+          "count": 890,
+          "delta": 1
+        },
+        {
+          "at": 106823.5,
+          "count": 891,
+          "delta": 1
+        },
+        {
+          "at": 107014.80000000075,
+          "count": 892,
+          "delta": 1
+        },
+        {
+          "at": 107204,
+          "count": 893,
+          "delta": 1
+        },
+        {
+          "at": 107260.90000000037,
+          "count": 894,
+          "delta": 1
+        },
+        {
+          "at": 107366.20000000112,
+          "count": 895,
+          "delta": 1
+        },
+        {
+          "at": 107528.20000000112,
+          "count": 896,
+          "delta": 1
+        },
+        {
+          "at": 107669.59999999963,
+          "count": 897,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        102722,
+        102838.7,
+        103022,
+        103105.3,
+        103255.3,
+        103272,
+        103388.7,
+        103522,
+        103788.6,
+        103905.3,
+        104038.6,
+        104305.2,
+        104388.5,
+        104505.3,
+        104571.9,
+        104621.9,
+        104721.9,
+        104855.2,
+        105038.5,
+        105121.8,
+        105205.2,
+        105288.6,
+        105321.9,
+        105405.2,
+        105438.5,
+        105538.5,
+        105655.2,
+        105738.6,
+        105771.9,
+        105888.6,
+        105971.8,
+        106155.2,
+        106371.8,
+        106488.5,
+        106588.5,
+        106705.2,
+        106805.1,
+        107005.2,
+        107188.5,
+        107255.2,
+        107355.1,
+        107521.8,
+        107655.1
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000300000000745,
+    "completedRenderAtCountDelta": 34,
+    "applicationRenderSubmissionsPerSecond": 6.799592024477517,
+    "domObservationEventCount": 34,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 34,
+      "intervalCount": 33,
+      "meanMs": 147.93939393939394,
+      "p95Ms": 291.5400000002235,
+      "p99Ms": 378.02799999989566,
+      "maxMs": 413.90000000037253,
+      "gt16_7ms": 31,
+      "gt33_3ms": 29,
+      "low1PercentInverseMs": 2.4160425223462187
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 34,
+      "intervalCount": 33,
+      "meanMs": 147.97272727272744,
+      "p95Ms": 290.0399999999965,
+      "p99Ms": 379.28800000000393,
+      "maxMs": 416.6000000000058,
+      "gt16_7ms": 30,
+      "gt33_3ms": 30,
+      "low1PercentInverseMs": 2.4003840614497984
+    },
+    "raw": {
+      "start": 109603.40000000037,
+      "end": 114603.70000000112,
+      "n0": 911,
+      "n1": 945,
+      "events": [
+        {
+          "at": 109651.40000000037,
+          "count": 912,
+          "delta": 1
+        },
+        {
+          "at": 110065.30000000075,
+          "count": 913,
+          "delta": 1
+        },
+        {
+          "at": 110081.90000000037,
+          "count": 914,
+          "delta": 1
+        },
+        {
+          "at": 110098.59999999963,
+          "count": 915,
+          "delta": 1
+        },
+        {
+          "at": 110152.59999999963,
+          "count": 916,
+          "delta": 1
+        },
+        {
+          "at": 110177.40000000037,
+          "count": 917,
+          "delta": 1
+        },
+        {
+          "at": 110273.09999999963,
+          "count": 918,
+          "delta": 1
+        },
+        {
+          "at": 110539.09999999963,
+          "count": 919,
+          "delta": 1
+        },
+        {
+          "at": 110768,
+          "count": 920,
+          "delta": 1
+        },
+        {
+          "at": 110841.80000000075,
+          "count": 921,
+          "delta": 1
+        },
+        {
+          "at": 111143.59999999963,
+          "count": 922,
+          "delta": 1
+        },
+        {
+          "at": 111267.40000000037,
+          "count": 923,
+          "delta": 1
+        },
+        {
+          "at": 111325,
+          "count": 924,
+          "delta": 1
+        },
+        {
+          "at": 111499.09999999963,
+          "count": 925,
+          "delta": 1
+        },
+        {
+          "at": 111573.09999999963,
+          "count": 926,
+          "delta": 1
+        },
+        {
+          "at": 111728.5,
+          "count": 927,
+          "delta": 1
+        },
+        {
+          "at": 111851,
+          "count": 928,
+          "delta": 1
+        },
+        {
+          "at": 112006.09999999963,
+          "count": 929,
+          "delta": 1
+        },
+        {
+          "at": 112032.90000000037,
+          "count": 930,
+          "delta": 1
+        },
+        {
+          "at": 112178.59999999963,
+          "count": 931,
+          "delta": 1
+        },
+        {
+          "at": 112463.30000000075,
+          "count": 932,
+          "delta": 1
+        },
+        {
+          "at": 112610.40000000037,
+          "count": 933,
+          "delta": 1
+        },
+        {
+          "at": 112763.30000000075,
+          "count": 934,
+          "delta": 1
+        },
+        {
+          "at": 112973.30000000075,
+          "count": 935,
+          "delta": 1
+        },
+        {
+          "at": 113073,
+          "count": 936,
+          "delta": 1
+        },
+        {
+          "at": 113225.40000000037,
+          "count": 937,
+          "delta": 1
+        },
+        {
+          "at": 113292.90000000037,
+          "count": 938,
+          "delta": 1
+        },
+        {
+          "at": 113458.20000000112,
+          "count": 939,
+          "delta": 1
+        },
+        {
+          "at": 113639.30000000075,
+          "count": 940,
+          "delta": 1
+        },
+        {
+          "at": 113883,
+          "count": 941,
+          "delta": 1
+        },
+        {
+          "at": 114047.30000000075,
+          "count": 942,
+          "delta": 1
+        },
+        {
+          "at": 114214.80000000075,
+          "count": 943,
+          "delta": 1
+        },
+        {
+          "at": 114353.20000000112,
+          "count": 944,
+          "delta": 1
+        },
+        {
+          "at": 114533.40000000037,
+          "count": 945,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        109638.4,
+        110055,
+        110071.7,
+        110088.4,
+        110138.4,
+        110171.7,
+        110271.7,
+        110521.7,
+        110755,
+        110838.3,
+        111138.3,
+        111255,
+        111321.6,
+        111488.3,
+        111571.6,
+        111721.7,
+        111838.3,
+        112005,
+        112021.7,
+        112171.6,
+        112455,
+        112605,
+        112754.9,
+        112971.6,
+        113071.5,
+        113221.5,
+        113288.2,
+        113454.9,
+        113621.6,
+        113871.5,
+        114038.2,
+        114204.9,
+        114338.2,
+        114521.5
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "bloom-within",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000200000001118,
+    "completedRenderAtCountDelta": 41,
+    "applicationRenderSubmissionsPerSecond": 8.199672013117642,
+    "domObservationEventCount": 41,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 41,
+      "intervalCount": 40,
+      "meanMs": 120.78500000000932,
+      "p95Ms": 209.31500000068905,
+      "p99Ms": 325.6799999996274,
+      "maxMs": 375.59999999962747,
+      "gt16_7ms": 40,
+      "gt33_3ms": 40,
+      "low1PercentInverseMs": 2.662406815764089
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 41,
+      "intervalCount": 40,
+      "meanMs": 121.24750000000022,
+      "p95Ms": 202.49999999999986,
+      "p99Ms": 331.3129999999928,
+      "maxMs": 383.29999999998836,
+      "gt16_7ms": 40,
+      "gt33_3ms": 40,
+      "low1PercentInverseMs": 2.6089225150013835
+    },
+    "raw": {
+      "start": 115901.59999999963,
+      "end": 120901.80000000075,
+      "n0": 954,
+      "n1": 995,
+      "events": [
+        {
+          "at": 116041,
+          "count": 955,
+          "delta": 1
+        },
+        {
+          "at": 116107.09999999963,
+          "count": 956,
+          "delta": 1
+        },
+        {
+          "at": 116314.40000000037,
+          "count": 957,
+          "delta": 1
+        },
+        {
+          "at": 116449.80000000075,
+          "count": 958,
+          "delta": 1
+        },
+        {
+          "at": 116697.40000000037,
+          "count": 959,
+          "delta": 1
+        },
+        {
+          "at": 116859.90000000037,
+          "count": 960,
+          "delta": 1
+        },
+        {
+          "at": 117012.30000000075,
+          "count": 961,
+          "delta": 1
+        },
+        {
+          "at": 117172.90000000037,
+          "count": 962,
+          "delta": 1
+        },
+        {
+          "at": 117347.5,
+          "count": 963,
+          "delta": 1
+        },
+        {
+          "at": 117723.09999999963,
+          "count": 964,
+          "delta": 1
+        },
+        {
+          "at": 117896.90000000037,
+          "count": 965,
+          "delta": 1
+        },
+        {
+          "at": 117981.20000000112,
+          "count": 966,
+          "delta": 1
+        },
+        {
+          "at": 118142.90000000037,
+          "count": 967,
+          "delta": 1
+        },
+        {
+          "at": 118228.20000000112,
+          "count": 968,
+          "delta": 1
+        },
+        {
+          "at": 118341.80000000075,
+          "count": 969,
+          "delta": 1
+        },
+        {
+          "at": 118450,
+          "count": 970,
+          "delta": 1
+        },
+        {
+          "at": 118558.80000000075,
+          "count": 971,
+          "delta": 1
+        },
+        {
+          "at": 118669.59999999963,
+          "count": 972,
+          "delta": 1
+        },
+        {
+          "at": 118789.30000000075,
+          "count": 973,
+          "delta": 1
+        },
+        {
+          "at": 118895.09999999963,
+          "count": 974,
+          "delta": 1
+        },
+        {
+          "at": 118961.5,
+          "count": 975,
+          "delta": 1
+        },
+        {
+          "at": 119057.59999999963,
+          "count": 976,
+          "delta": 1
+        },
+        {
+          "at": 119175.5,
+          "count": 977,
+          "delta": 1
+        },
+        {
+          "at": 119264.80000000075,
+          "count": 978,
+          "delta": 1
+        },
+        {
+          "at": 119316,
+          "count": 979,
+          "delta": 1
+        },
+        {
+          "at": 119407.90000000037,
+          "count": 980,
+          "delta": 1
+        },
+        {
+          "at": 119468.30000000075,
+          "count": 981,
+          "delta": 1
+        },
+        {
+          "at": 119584,
+          "count": 982,
+          "delta": 1
+        },
+        {
+          "at": 119631.09999999963,
+          "count": 983,
+          "delta": 1
+        },
+        {
+          "at": 119727.90000000037,
+          "count": 984,
+          "delta": 1
+        },
+        {
+          "at": 119835,
+          "count": 985,
+          "delta": 1
+        },
+        {
+          "at": 119942.5,
+          "count": 986,
+          "delta": 1
+        },
+        {
+          "at": 120055.30000000075,
+          "count": 987,
+          "delta": 1
+        },
+        {
+          "at": 120156.09999999963,
+          "count": 988,
+          "delta": 1
+        },
+        {
+          "at": 120304.20000000112,
+          "count": 989,
+          "delta": 1
+        },
+        {
+          "at": 120408.20000000112,
+          "count": 990,
+          "delta": 1
+        },
+        {
+          "at": 120496,
+          "count": 991,
+          "delta": 1
+        },
+        {
+          "at": 120560.90000000037,
+          "count": 992,
+          "delta": 1
+        },
+        {
+          "at": 120648.20000000112,
+          "count": 993,
+          "delta": 1
+        },
+        {
+          "at": 120750.09999999963,
+          "count": 994,
+          "delta": 1
+        },
+        {
+          "at": 120872.40000000037,
+          "count": 995,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        116021.4,
+        116104.8,
+        116304.8,
+        116438.1,
+        116688.1,
+        116854.7,
+        117004.7,
+        117171.5,
+        117338.1,
+        117721.4,
+        117888.1,
+        117971.4,
+        118138,
+        118221.4,
+        118338.1,
+        118438.1,
+        118554.7,
+        118654.7,
+        118788.1,
+        118888,
+        118954.7,
+        119054.7,
+        119154.7,
+        119254.6,
+        119304.6,
+        119404.6,
+        119454.7,
+        119571.3,
+        119621.3,
+        119721.3,
+        119821.3,
+        119921.3,
+        120038,
+        120154.7,
+        120288,
+        120387.9,
+        120488,
+        120554.6,
+        120637.9,
+        120738,
+        120871.3
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000199999999255,
+    "completedRenderAtCountDelta": 32,
+    "applicationRenderSubmissionsPerSecond": 6.399744010240544,
+    "domObservationEventCount": 32,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 32,
+      "intervalCount": 31,
+      "meanMs": 157.66129032258064,
+      "p95Ms": 281.54999999981374,
+      "p99Ms": 517.1399999994783,
+      "maxMs": 608.6999999992549,
+      "gt16_7ms": 30,
+      "gt33_3ms": 29,
+      "low1PercentInverseMs": 1.6428454082490949
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 32,
+      "intervalCount": 31,
+      "meanMs": 157.52258064516118,
+      "p95Ms": 283.3000000000029,
+      "p99Ms": 509.9999999999998,
+      "maxMs": 600.0,
+      "gt16_7ms": 30,
+      "gt33_3ms": 30,
+      "low1PercentInverseMs": 1.6666666666666667
+    },
+    "raw": {
+      "start": 122415.40000000037,
+      "end": 127415.59999999963,
+      "n0": 1010,
+      "n1": 1042,
+      "events": [
+        {
+          "at": 122462.59999999963,
+          "count": 1011,
+          "delta": 1
+        },
+        {
+          "at": 122566.20000000112,
+          "count": 1012,
+          "delta": 1
+        },
+        {
+          "at": 122572.09999999963,
+          "count": 1013,
+          "delta": 1
+        },
+        {
+          "at": 122660.20000000112,
+          "count": 1014,
+          "delta": 1
+        },
+        {
+          "at": 122774.09999999963,
+          "count": 1015,
+          "delta": 1
+        },
+        {
+          "at": 122875.5,
+          "count": 1016,
+          "delta": 1
+        },
+        {
+          "at": 122972.90000000037,
+          "count": 1017,
+          "delta": 1
+        },
+        {
+          "at": 123581.59999999963,
+          "count": 1018,
+          "delta": 1
+        },
+        {
+          "at": 123720.59999999963,
+          "count": 1019,
+          "delta": 1
+        },
+        {
+          "at": 123962.20000000112,
+          "count": 1020,
+          "delta": 1
+        },
+        {
+          "at": 124265.70000000112,
+          "count": 1021,
+          "delta": 1
+        },
+        {
+          "at": 124525.30000000075,
+          "count": 1022,
+          "delta": 1
+        },
+        {
+          "at": 124728.5,
+          "count": 1023,
+          "delta": 1
+        },
+        {
+          "at": 124847.90000000037,
+          "count": 1024,
+          "delta": 1
+        },
+        {
+          "at": 124976.80000000075,
+          "count": 1025,
+          "delta": 1
+        },
+        {
+          "at": 125109.30000000075,
+          "count": 1026,
+          "delta": 1
+        },
+        {
+          "at": 125255.59999999963,
+          "count": 1027,
+          "delta": 1
+        },
+        {
+          "at": 125398.70000000112,
+          "count": 1028,
+          "delta": 1
+        },
+        {
+          "at": 125517.20000000112,
+          "count": 1029,
+          "delta": 1
+        },
+        {
+          "at": 125542.40000000037,
+          "count": 1030,
+          "delta": 1
+        },
+        {
+          "at": 125694.30000000075,
+          "count": 1031,
+          "delta": 1
+        },
+        {
+          "at": 125816.40000000037,
+          "count": 1032,
+          "delta": 1
+        },
+        {
+          "at": 125994.80000000075,
+          "count": 1033,
+          "delta": 1
+        },
+        {
+          "at": 126104.80000000075,
+          "count": 1034,
+          "delta": 1
+        },
+        {
+          "at": 126248.80000000075,
+          "count": 1035,
+          "delta": 1
+        },
+        {
+          "at": 126397.70000000112,
+          "count": 1036,
+          "delta": 1
+        },
+        {
+          "at": 126592.80000000075,
+          "count": 1037,
+          "delta": 1
+        },
+        {
+          "at": 126776.59999999963,
+          "count": 1038,
+          "delta": 1
+        },
+        {
+          "at": 126891.09999999963,
+          "count": 1039,
+          "delta": 1
+        },
+        {
+          "at": 127075.90000000037,
+          "count": 1040,
+          "delta": 1
+        },
+        {
+          "at": 127225.40000000037,
+          "count": 1041,
+          "delta": 1
+        },
+        {
+          "at": 127350.09999999963,
+          "count": 1042,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        122454.5,
+        122554.6,
+        122571.2,
+        122654.5,
+        122771.2,
+        122871.2,
+        122971.2,
+        123571.2,
+        123704.5,
+        123954.5,
+        124254.5,
+        124521.1,
+        124721.1,
+        124837.8,
+        124971.1,
+        125104.4,
+        125237.8,
+        125387.7,
+        125504.4,
+        125537.8,
+        125687.7,
+        125804.4,
+        125987.7,
+        126087.7,
+        126237.7,
+        126387.7,
+        126587.7,
+        126771,
+        126871,
+        127054.3,
+        127221,
+        127337.7
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "two-moons",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.001300000000745,
+    "completedRenderAtCountDelta": 43,
+    "applicationRenderSubmissionsPerSecond": 8.597764581207604,
+    "domObservationEventCount": 43,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 116.7428571428394,
+      "p95Ms": 175.8800000003539,
+      "p99Ms": 249.7019999996941,
+      "maxMs": 298.0,
+      "gt16_7ms": 42,
+      "gt33_3ms": 42,
+      "low1PercentInverseMs": 3.3557046979865772
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 43,
+      "intervalCount": 42,
+      "meanMs": 116.66190476190518,
+      "p95Ms": 166.70000000001164,
+      "p99Ms": 252.1940000000091,
+      "maxMs": 300.0,
+      "gt16_7ms": 42,
+      "gt33_3ms": 42,
+      "low1PercentInverseMs": 3.3333333333333335
+    },
+    "raw": {
+      "start": 128758.09999999963,
+      "end": 133759.40000000037,
+      "n0": 1052,
+      "n1": 1095,
+      "events": [
+        {
+          "at": 128780.20000000112,
+          "count": 1053,
+          "delta": 1
+        },
+        {
+          "at": 128894.09999999963,
+          "count": 1054,
+          "delta": 1
+        },
+        {
+          "at": 129070,
+          "count": 1055,
+          "delta": 1
+        },
+        {
+          "at": 129195.90000000037,
+          "count": 1056,
+          "delta": 1
+        },
+        {
+          "at": 129351,
+          "count": 1057,
+          "delta": 1
+        },
+        {
+          "at": 129459.20000000112,
+          "count": 1058,
+          "delta": 1
+        },
+        {
+          "at": 129578.5,
+          "count": 1059,
+          "delta": 1
+        },
+        {
+          "at": 129876.5,
+          "count": 1060,
+          "delta": 1
+        },
+        {
+          "at": 130052,
+          "count": 1061,
+          "delta": 1
+        },
+        {
+          "at": 130157.70000000112,
+          "count": 1062,
+          "delta": 1
+        },
+        {
+          "at": 130275.30000000075,
+          "count": 1063,
+          "delta": 1
+        },
+        {
+          "at": 130368.20000000112,
+          "count": 1064,
+          "delta": 1
+        },
+        {
+          "at": 130460.30000000075,
+          "count": 1065,
+          "delta": 1
+        },
+        {
+          "at": 130549,
+          "count": 1066,
+          "delta": 1
+        },
+        {
+          "at": 130631.5,
+          "count": 1067,
+          "delta": 1
+        },
+        {
+          "at": 130744.40000000037,
+          "count": 1068,
+          "delta": 1
+        },
+        {
+          "at": 130863.30000000075,
+          "count": 1069,
+          "delta": 1
+        },
+        {
+          "at": 130968.20000000112,
+          "count": 1070,
+          "delta": 1
+        },
+        {
+          "at": 131074.20000000112,
+          "count": 1071,
+          "delta": 1
+        },
+        {
+          "at": 131182,
+          "count": 1072,
+          "delta": 1
+        },
+        {
+          "at": 131288.80000000075,
+          "count": 1073,
+          "delta": 1
+        },
+        {
+          "at": 131387.70000000112,
+          "count": 1074,
+          "delta": 1
+        },
+        {
+          "at": 131488.5,
+          "count": 1075,
+          "delta": 1
+        },
+        {
+          "at": 131582.09999999963,
+          "count": 1076,
+          "delta": 1
+        },
+        {
+          "at": 131679.09999999963,
+          "count": 1077,
+          "delta": 1
+        },
+        {
+          "at": 131774.09999999963,
+          "count": 1078,
+          "delta": 1
+        },
+        {
+          "at": 131880.90000000037,
+          "count": 1079,
+          "delta": 1
+        },
+        {
+          "at": 132041.59999999963,
+          "count": 1080,
+          "delta": 1
+        },
+        {
+          "at": 132151.70000000112,
+          "count": 1081,
+          "delta": 1
+        },
+        {
+          "at": 132275.20000000112,
+          "count": 1082,
+          "delta": 1
+        },
+        {
+          "at": 132455.40000000037,
+          "count": 1083,
+          "delta": 1
+        },
+        {
+          "at": 132567.5,
+          "count": 1084,
+          "delta": 1
+        },
+        {
+          "at": 132658.20000000112,
+          "count": 1085,
+          "delta": 1
+        },
+        {
+          "at": 132774.90000000037,
+          "count": 1086,
+          "delta": 1
+        },
+        {
+          "at": 132872.30000000075,
+          "count": 1087,
+          "delta": 1
+        },
+        {
+          "at": 132981.80000000075,
+          "count": 1088,
+          "delta": 1
+        },
+        {
+          "at": 133069.09999999963,
+          "count": 1089,
+          "delta": 1
+        },
+        {
+          "at": 133181.20000000112,
+          "count": 1090,
+          "delta": 1
+        },
+        {
+          "at": 133297.59999999963,
+          "count": 1091,
+          "delta": 1
+        },
+        {
+          "at": 133389.20000000112,
+          "count": 1092,
+          "delta": 1
+        },
+        {
+          "at": 133505.40000000037,
+          "count": 1093,
+          "delta": 1
+        },
+        {
+          "at": 133590,
+          "count": 1094,
+          "delta": 1
+        },
+        {
+          "at": 133683.40000000037,
+          "count": 1095,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        128770.9,
+        128887.6,
+        129054.2,
+        129187.6,
+        129337.6,
+        129454.2,
+        129570.9,
+        129870.9,
+        130037.6,
+        130137.6,
+        130270.9,
+        130354.3,
+        130454.2,
+        130537.5,
+        130620.9,
+        130737.5,
+        130854.2,
+        130954.2,
+        131070.8,
+        131170.8,
+        131270.9,
+        131370.8,
+        131470.8,
+        131570.8,
+        131670.8,
+        131770.8,
+        131870.8,
+        132037.5,
+        132137.5,
+        132270.8,
+        132454.2,
+        132554.1,
+        132654.1,
+        132770.7,
+        132870.8,
+        132970.8,
+        133054.1,
+        133170.8,
+        133287.5,
+        133387.4,
+        133504.1,
+        133587.4,
+        133670.7
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.002199999999255,
+    "completedRenderAtCountDelta": 27,
+    "applicationRenderSubmissionsPerSecond": 5.397625044981012,
+    "domObservationEventCount": 27,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 27,
+      "intervalCount": 26,
+      "meanMs": 187.92307692307693,
+      "p95Ms": 332.32500000018626,
+      "p99Ms": 353.9250000002794,
+      "maxMs": 358.90000000037253,
+      "gt16_7ms": 25,
+      "gt33_3ms": 25,
+      "low1PercentInverseMs": 2.7862914460823682
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 27,
+      "intervalCount": 26,
+      "meanMs": 187.81153846153757,
+      "p95Ms": 341.59999999999854,
+      "p99Ms": 349.97499999999854,
+      "maxMs": 350.0,
+      "gt16_7ms": 26,
+      "gt33_3ms": 25,
+      "low1PercentInverseMs": 2.857142857142857
+    },
+    "raw": {
+      "start": 135217.90000000037,
+      "end": 140220.09999999963,
+      "n0": 1111,
+      "n1": 1138,
+      "events": [
+        {
+          "at": 135274.90000000037,
+          "count": 1112,
+          "delta": 1
+        },
+        {
+          "at": 135378.59999999963,
+          "count": 1113,
+          "delta": 1
+        },
+        {
+          "at": 135493.20000000112,
+          "count": 1114,
+          "delta": 1
+        },
+        {
+          "at": 135607.5,
+          "count": 1115,
+          "delta": 1
+        },
+        {
+          "at": 135717.30000000075,
+          "count": 1116,
+          "delta": 1
+        },
+        {
+          "at": 135846.80000000075,
+          "count": 1117,
+          "delta": 1
+        },
+        {
+          "at": 135907.09999999963,
+          "count": 1118,
+          "delta": 1
+        },
+        {
+          "at": 135923.30000000075,
+          "count": 1119,
+          "delta": 1
+        },
+        {
+          "at": 136226.5,
+          "count": 1120,
+          "delta": 1
+        },
+        {
+          "at": 136456,
+          "count": 1121,
+          "delta": 1
+        },
+        {
+          "at": 136741.59999999963,
+          "count": 1122,
+          "delta": 1
+        },
+        {
+          "at": 137100.5,
+          "count": 1123,
+          "delta": 1
+        },
+        {
+          "at": 137412.80000000075,
+          "count": 1124,
+          "delta": 1
+        },
+        {
+          "at": 137563.09999999963,
+          "count": 1125,
+          "delta": 1
+        },
+        {
+          "at": 137732,
+          "count": 1126,
+          "delta": 1
+        },
+        {
+          "at": 137872.30000000075,
+          "count": 1127,
+          "delta": 1
+        },
+        {
+          "at": 138027.90000000037,
+          "count": 1128,
+          "delta": 1
+        },
+        {
+          "at": 138215.80000000075,
+          "count": 1129,
+          "delta": 1
+        },
+        {
+          "at": 138388.5,
+          "count": 1130,
+          "delta": 1
+        },
+        {
+          "at": 138632.59999999963,
+          "count": 1131,
+          "delta": 1
+        },
+        {
+          "at": 138971.59999999963,
+          "count": 1132,
+          "delta": 1
+        },
+        {
+          "at": 139167.70000000112,
+          "count": 1133,
+          "delta": 1
+        },
+        {
+          "at": 139359.70000000112,
+          "count": 1134,
+          "delta": 1
+        },
+        {
+          "at": 139521.90000000037,
+          "count": 1135,
+          "delta": 1
+        },
+        {
+          "at": 139701,
+          "count": 1136,
+          "delta": 1
+        },
+        {
+          "at": 139958.20000000112,
+          "count": 1137,
+          "delta": 1
+        },
+        {
+          "at": 140160.90000000037,
+          "count": 1138,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        135270.7,
+        135370.7,
+        135487.4,
+        135604,
+        135704,
+        135837.4,
+        135904,
+        135920.7,
+        136220.6,
+        136437.3,
+        136737.3,
+        137087.3,
+        137404,
+        137554,
+        137720.6,
+        137870.5,
+        138020.6,
+        138203.9,
+        138387.3,
+        138620.6,
+        138970.5,
+        139153.9,
+        139353.8,
+        139520.6,
+        139687.2,
+        139953.9,
+        140153.8
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "starry-reverie",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.003400000000372,
+    "completedRenderAtCountDelta": 35,
+    "applicationRenderSubmissionsPerSecond": 6.995243234599951,
+    "domObservationEventCount": 35,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 35,
+      "intervalCount": 34,
+      "meanMs": 142.44411764704788,
+      "p95Ms": 254.7649999998509,
+      "p99Ms": 314.25500000013045,
+      "maxMs": 326.30000000074506,
+      "gt16_7ms": 31,
+      "gt33_3ms": 31,
+      "low1PercentInverseMs": 3.064664419239095
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 35,
+      "intervalCount": 34,
+      "meanMs": 142.64411764705866,
+      "p95Ms": 250.86500000000223,
+      "p99Ms": 316.8000000000176,
+      "maxMs": 333.30000000001746,
+      "gt16_7ms": 34,
+      "gt33_3ms": 31,
+      "low1PercentInverseMs": 3.000300030002843
+    },
+    "raw": {
+      "start": 141770.59999999963,
+      "end": 146774,
+      "n0": 1146,
+      "n1": 1181,
+      "events": [
+        {
+          "at": 141800.30000000075,
+          "count": 1147,
+          "delta": 1
+        },
+        {
+          "at": 141806.59999999963,
+          "count": 1148,
+          "delta": 1
+        },
+        {
+          "at": 142015.20000000112,
+          "count": 1149,
+          "delta": 1
+        },
+        {
+          "at": 142242.80000000075,
+          "count": 1150,
+          "delta": 1
+        },
+        {
+          "at": 142478.70000000112,
+          "count": 1151,
+          "delta": 1
+        },
+        {
+          "at": 142768.5,
+          "count": 1152,
+          "delta": 1
+        },
+        {
+          "at": 142888.20000000112,
+          "count": 1153,
+          "delta": 1
+        },
+        {
+          "at": 142988.40000000037,
+          "count": 1154,
+          "delta": 1
+        },
+        {
+          "at": 143122.90000000037,
+          "count": 1155,
+          "delta": 1
+        },
+        {
+          "at": 143237.09999999963,
+          "count": 1156,
+          "delta": 1
+        },
+        {
+          "at": 143563.40000000037,
+          "count": 1157,
+          "delta": 1
+        },
+        {
+          "at": 143731.30000000075,
+          "count": 1158,
+          "delta": 1
+        },
+        {
+          "at": 143917.09999999963,
+          "count": 1159,
+          "delta": 1
+        },
+        {
+          "at": 144067,
+          "count": 1160,
+          "delta": 1
+        },
+        {
+          "at": 144191.30000000075,
+          "count": 1161,
+          "delta": 1
+        },
+        {
+          "at": 144294,
+          "count": 1162,
+          "delta": 1
+        },
+        {
+          "at": 144421.80000000075,
+          "count": 1163,
+          "delta": 1
+        },
+        {
+          "at": 144544.40000000037,
+          "count": 1164,
+          "delta": 1
+        },
+        {
+          "at": 144653.20000000112,
+          "count": 1165,
+          "delta": 1
+        },
+        {
+          "at": 144666.30000000075,
+          "count": 1166,
+          "delta": 1
+        },
+        {
+          "at": 144771.80000000075,
+          "count": 1167,
+          "delta": 1
+        },
+        {
+          "at": 144893.40000000037,
+          "count": 1168,
+          "delta": 1
+        },
+        {
+          "at": 145088.59999999963,
+          "count": 1169,
+          "delta": 1
+        },
+        {
+          "at": 145267.5,
+          "count": 1170,
+          "delta": 1
+        },
+        {
+          "at": 145386.30000000075,
+          "count": 1171,
+          "delta": 1
+        },
+        {
+          "at": 145395,
+          "count": 1172,
+          "delta": 1
+        },
+        {
+          "at": 145507.20000000112,
+          "count": 1173,
+          "delta": 1
+        },
+        {
+          "at": 145623.5,
+          "count": 1174,
+          "delta": 1
+        },
+        {
+          "at": 145739,
+          "count": 1175,
+          "delta": 1
+        },
+        {
+          "at": 145855.30000000075,
+          "count": 1176,
+          "delta": 1
+        },
+        {
+          "at": 145988.20000000112,
+          "count": 1177,
+          "delta": 1
+        },
+        {
+          "at": 146164.40000000037,
+          "count": 1178,
+          "delta": 1
+        },
+        {
+          "at": 146288.5,
+          "count": 1179,
+          "delta": 1
+        },
+        {
+          "at": 146462.80000000075,
+          "count": 1180,
+          "delta": 1
+        },
+        {
+          "at": 146643.40000000037,
+          "count": 1181,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        141787,
+        141803.8,
+        142003.7,
+        142237.1,
+        142470.4,
+        142753.7,
+        142870.4,
+        142987.1,
+        143120.4,
+        143220.4,
+        143553.7,
+        143720.3,
+        143903.7,
+        144053.6,
+        144187,
+        144287,
+        144403.6,
+        144537,
+        144637,
+        144653.7,
+        144770.3,
+        144887,
+        145087,
+        145253.7,
+        145370.3,
+        145387,
+        145503.6,
+        145603.6,
+        145737,
+        145836.9,
+        145987,
+        146153.6,
+        146287,
+        146453.6,
+        146636.9
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 3,
+    "quality": "balanced",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000599999999627,
+    "completedRenderAtCountDelta": 19,
+    "applicationRenderSubmissionsPerSecond": 3.7995440547137176,
+    "domObservationEventCount": 19,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 19,
+      "intervalCount": 18,
+      "meanMs": 248.15555555559695,
+      "p95Ms": 577.7099999988448,
+      "p99Ms": 751.3820000003647,
+      "maxMs": 794.8000000007451,
+      "gt16_7ms": 15,
+      "gt33_3ms": 14,
+      "low1PercentInverseMs": 1.2581781580259972
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 19,
+      "intervalCount": 18,
+      "meanMs": 248.133333333333,
+      "p95Ms": 573.2900000000136,
+      "p99Ms": 754.5779999999977,
+      "maxMs": 799.8999999999942,
+      "gt16_7ms": 15,
+      "gt33_3ms": 14,
+      "low1PercentInverseMs": 1.2501562695337007
+    },
+    "raw": {
+      "start": 149003.90000000037,
+      "end": 154004.5,
+      "n0": 1193,
+      "n1": 1212,
+      "events": [
+        {
+          "at": 149072.90000000037,
+          "count": 1194,
+          "delta": 1
+        },
+        {
+          "at": 149187.30000000075,
+          "count": 1195,
+          "delta": 1
+        },
+        {
+          "at": 149193.20000000112,
+          "count": 1196,
+          "delta": 1
+        },
+        {
+          "at": 149539.80000000075,
+          "count": 1197,
+          "delta": 1
+        },
+        {
+          "at": 149585.5,
+          "count": 1198,
+          "delta": 1
+        },
+        {
+          "at": 149632.40000000037,
+          "count": 1199,
+          "delta": 1
+        },
+        {
+          "at": 149815.90000000037,
+          "count": 1200,
+          "delta": 1
+        },
+        {
+          "at": 150610.70000000112,
+          "count": 1201,
+          "delta": 1
+        },
+        {
+          "at": 150634.09999999963,
+          "count": 1202,
+          "delta": 1
+        },
+        {
+          "at": 150641.20000000112,
+          "count": 1203,
+          "delta": 1
+        },
+        {
+          "at": 151180.59999999963,
+          "count": 1204,
+          "delta": 1
+        },
+        {
+          "at": 151630.70000000112,
+          "count": 1205,
+          "delta": 1
+        },
+        {
+          "at": 151638.5,
+          "count": 1206,
+          "delta": 1
+        },
+        {
+          "at": 152121.5,
+          "count": 1207,
+          "delta": 1
+        },
+        {
+          "at": 152161.09999999963,
+          "count": 1208,
+          "delta": 1
+        },
+        {
+          "at": 152559.90000000037,
+          "count": 1209,
+          "delta": 1
+        },
+        {
+          "at": 153020.09999999963,
+          "count": 1210,
+          "delta": 1
+        },
+        {
+          "at": 153420,
+          "count": 1211,
+          "delta": 1
+        },
+        {
+          "at": 153539.70000000112,
+          "count": 1212,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        149070.2,
+        149170.1,
+        149186.8,
+        149536.8,
+        149570.2,
+        149620.1,
+        149803.5,
+        150603.4,
+        150620.1,
+        150636.8,
+        151170.1,
+        151620.1,
+        151636.7,
+        152103.4,
+        152153.4,
+        152553.3,
+        153003.3,
+        153403.3,
+        153536.6
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        907,
+        510
+      ],
+      "mode": "webgl2",
+      "quality": "balanced",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  },
+  {
+    "template": "vinyl-memories",
+    "effectCount": 3,
+    "quality": "low",
+    "browserViewport": [
+      1920,
+      1080
+    ],
+    "renderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "wallSeconds": 5.000400000000372,
+    "completedRenderAtCountDelta": 8,
+    "applicationRenderSubmissionsPerSecond": 1.5998720102390618,
+    "domObservationEventCount": 8,
+    "coalescedUnobservedSubmissions": 0,
+    "domCounterDeliveryIntervals": {
+      "sampleCount": 8,
+      "intervalCount": 7,
+      "meanMs": 579.2714285714818,
+      "p95Ms": 990.3500000003725,
+      "p99Ms": 998.3900000003725,
+      "maxMs": 1000.4000000003725,
+      "gt16_7ms": 7,
+      "gt33_3ms": 7,
+      "low1PercentInverseMs": 0.9996001599356533
+    },
+    "rafCallbackIntervals": {
+      "sampleCount": 8,
+      "intervalCount": 7,
+      "meanMs": 578.5428571428555,
+      "p95Ms": 989.8799999999959,
+      "p99Ms": 997.8959999999945,
+      "maxMs": 999.8999999999942,
+      "gt16_7ms": 7,
+      "gt33_3ms": 7,
+      "low1PercentInverseMs": 1.000100010001006
+    },
+    "raw": {
+      "start": 158170,
+      "end": 163170.40000000037,
+      "n0": 1221,
+      "n1": 1229,
+      "events": [
+        {
+          "at": 158865.59999999963,
+          "count": 1222,
+          "delta": 1
+        },
+        {
+          "at": 159866,
+          "count": 1223,
+          "delta": 1
+        },
+        {
+          "at": 159913.30000000075,
+          "count": 1224,
+          "delta": 1
+        },
+        {
+          "at": 160880.20000000112,
+          "count": 1225,
+          "delta": 1
+        },
+        {
+          "at": 161382.09999999963,
+          "count": 1226,
+          "delta": 1
+        },
+        {
+          "at": 161878.90000000037,
+          "count": 1227,
+          "delta": 1
+        },
+        {
+          "at": 162428.20000000112,
+          "count": 1228,
+          "delta": 1
+        },
+        {
+          "at": 162920.5,
+          "count": 1229,
+          "delta": 1
+        }
+      ],
+      "raf": [
+        158853.1,
+        159853,
+        159903.1,
+        160869.6,
+        161369.7,
+        161869.6,
+        162419.6,
+        162902.9
+      ],
+      "longTasks": [],
+      "longTaskApiObserved": true,
+      "hidden": false,
+      "visibility": "visible",
+      "canvasConnected": true,
+      "ready": "true",
+      "viewport": [
+        640,
+        360
+      ],
+      "mode": "webgl2",
+      "quality": "low",
+      "motion": "normal"
+    },
+    "physicalDisplayFps": "UNVERIFIED",
+    "caveat": "renderFrameCount increments on app renderAt completion; it is not GPU completion, browser compositor presentation or display refresh."
+  }
+]

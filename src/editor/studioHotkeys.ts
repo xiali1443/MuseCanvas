@@ -25,6 +25,6 @@ export function scopeForStudioKey(target:EventTarget|null):StudioKeyScope{
  if(target.closest('.timeline-panel'))return 'timeline'
  if(target.closest('.stage-overlay'))return 'canvas'
  if(target.closest('.layer-select'))return 'layer'
- if(target.closest('.mc-studio'))return 'workspace'
+ if(target.closest('.mc-studio,.lite-studio'))return 'workspace'
  return 'outside'
 }

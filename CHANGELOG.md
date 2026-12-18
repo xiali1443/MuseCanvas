@@ -1,4 +1,10 @@
 # Changelog
+## v0.9.0 — Song-specific creation and two workspaces
+- Real song-profile-based visual recipes, separately configured text and actual static image protocol with dual independent approval, actual editable local image/effects/mappings, explicit local-only option.
+- Quick Studio and professional mode share the same project, timeline, undo/redo, storage/export; no duplicate renderers or fake controls.
+- Corrected actual browser native-fetch receiver, desktop hero clipping, authored weak audio response/terrain movement, and a genuine moving copied solar-edge artifact; actual independent same-source fixes were reverified.
+- C5 463/463 root units, 40/40 actual new functional groups, 1800.075s uninterrupted 120/120 healthy observation windows. Other stability checks and unverified environment constraints explicit; final 1.0 score separate.
+
 ## v0.8.0 — Comfortable editor, real timed lyrics and loops
 - Native guide, scoped shortcuts, focus preservation, fullscreen/safe area, responsive controls, bounded local file drop, contextual errors.
 - Actual audio features, custom loop region, timeline zoom; real LRC asset parsing, timed text, reduced motion and portable/history behavior.

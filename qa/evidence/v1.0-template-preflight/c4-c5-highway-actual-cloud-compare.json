@@ -1,0 +1,456 @@
+{
+  "scope": "C4\u2192C5 local high-cloud detached solar cap real actual UI, independent original screenshots, C5 not final score",
+  "C4_JS": "e145308e120f5f7d6160760c4b8d75abccf78de7f7f06223a760f47ec4177c43",
+  "C5_JS": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+  "sameSourceSHA256": "86eb7b0008fd6d85ba992cf97739bd142b37ff5370350c2a24c1cf0246ecbd6b",
+  "matchedDefaultAuthor": {
+    "templateId": "afterglow-highway",
+    "seed": 25370,
+    "transform": {
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "rotation": 0,
+      "opacity": 1
+    },
+    "params": {
+      "driveSpeed": 5.8,
+      "sunTint": "#FF8950",
+      "sunGlow": 0.47,
+      "wetness": 0.63,
+      "cloudDrift": 0.35,
+      "roadsideDensity": 0.65
+    },
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "background": "#13191f"
+    },
+    "duration": 74.99997732426304,
+    "tracks": [],
+    "mappings": []
+  },
+  "actualNativeDuration": {
+    "source": {
+      "rate": 48000,
+      "frames": 3600000,
+      "duration": 75.0,
+      "channels": 1
+    },
+    "native": {
+      "duration": 74.99997732426304,
+      "rate": 44100,
+      "frames": 3307499,
+      "channels": 1
+    },
+    "persistedSec": 74.99997732426304,
+    "nativeSourceDeltaSec": -2.2675736957467052e-05,
+    "persistedNativeDeltaSec": 0.0
+  },
+  "fixedFrames": {
+    "default-normal": [
+      {
+        "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+        "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 3.16
+      },
+      {
+        "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+        "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 6.16
+      },
+      {
+        "sourceSHA256": "0b02ac120060441d2b7a187370e4079161fcc995d1e02a75b3f3bd88641c512f",
+        "targetSHA256": "0b02ac120060441d2b7a187370e4079161fcc995d1e02a75b3f3bd88641c512f",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 22.5
+      },
+      {
+        "sourceSHA256": "d7192d74f9d5554ff5a9a5e1ed60479d7110ea233ec3b51e5bb0a88f29a31567",
+        "targetSHA256": "d7192d74f9d5554ff5a9a5e1ed60479d7110ea233ec3b51e5bb0a88f29a31567",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 26.4
+      },
+      {
+        "sourceSHA256": "6fbb3f78166c1cec7e8b2e8992c2648f628010965257382d2080496b5c57acc6",
+        "targetSHA256": "8d443221eb81b2ed1192043268e2575ed9fb9f3877476b353682f969e87672c2",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04104813315339631,
+        "changedGt2": 0.0029274369355341014,
+        "maxDelta": 89,
+        "actualTime": 64.29
+      }
+    ],
+    "zero-normal": [
+      {
+        "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+        "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 3.16
+      },
+      {
+        "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+        "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 6.16
+      },
+      {
+        "sourceSHA256": "0b02ac120060441d2b7a187370e4079161fcc995d1e02a75b3f3bd88641c512f",
+        "targetSHA256": "0b02ac120060441d2b7a187370e4079161fcc995d1e02a75b3f3bd88641c512f",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 22.5
+      },
+      {
+        "sourceSHA256": "d7192d74f9d5554ff5a9a5e1ed60479d7110ea233ec3b51e5bb0a88f29a31567",
+        "targetSHA256": "d7192d74f9d5554ff5a9a5e1ed60479d7110ea233ec3b51e5bb0a88f29a31567",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 26.4
+      },
+      {
+        "sourceSHA256": "6fbb3f78166c1cec7e8b2e8992c2648f628010965257382d2080496b5c57acc6",
+        "targetSHA256": "8d443221eb81b2ed1192043268e2575ed9fb9f3877476b353682f969e87672c2",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04104813315339631,
+        "changedGt2": 0.0029274369355341014,
+        "maxDelta": 89,
+        "actualTime": 64.29
+      }
+    ],
+    "high-reduced": [
+      {
+        "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 3.16
+      },
+      {
+        "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 6.16
+      },
+      {
+        "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 22.5
+      },
+      {
+        "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 26.4
+      },
+      {
+        "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": true,
+        "nativePixelsExact": true,
+        "MAEByte": 0.0,
+        "changedGt2": 0.0,
+        "maxDelta": 0,
+        "actualTime": 64.29
+      }
+    ]
+  },
+  "targetedRepairs": {
+    "default-normal-64.29": {
+      "native": {
+        "sourceSHA256": "6fbb3f78166c1cec7e8b2e8992c2648f628010965257382d2080496b5c57acc6",
+        "targetSHA256": "8d443221eb81b2ed1192043268e2575ed9fb9f3877476b353682f969e87672c2",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04104813315339631,
+        "changedGt2": 0.0029274369355341014,
+        "maxDelta": 89
+      },
+      "fixedNormalizedGhostROI": [
+        0.37,
+        0.32,
+        0.455,
+        0.365
+      ],
+      "brightRGBThreshold": [
+        230,
+        160,
+        65
+      ],
+      "ROIOriginalBrightCount": 110,
+      "ROICorrectedBrightCount": 0,
+      "ghostROIPixelCount": 559,
+      "ghostROIMAEByte": 13.041741204531903,
+      "mainSunCoreROI": [
+        0.475,
+        0.385,
+        0.54,
+        0.475
+      ],
+      "mainSunCoreMaxDelta": 0,
+      "roadROI": [
+        0.2,
+        0.5,
+        0.8,
+        0.99
+      ],
+      "roadMaxDelta": 0,
+      "wholeImageChangedGt2": 0.0029274369355341014,
+      "passesOriginalCapRepair": true
+    },
+    "zero-normal-64.29": {
+      "native": {
+        "sourceSHA256": "6fbb3f78166c1cec7e8b2e8992c2648f628010965257382d2080496b5c57acc6",
+        "targetSHA256": "8d443221eb81b2ed1192043268e2575ed9fb9f3877476b353682f969e87672c2",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04104813315339631,
+        "changedGt2": 0.0029274369355341014,
+        "maxDelta": 89
+      },
+      "fixedNormalizedGhostROI": [
+        0.37,
+        0.32,
+        0.455,
+        0.365
+      ],
+      "brightRGBThreshold": [
+        230,
+        160,
+        65
+      ],
+      "ROIOriginalBrightCount": 110,
+      "ROICorrectedBrightCount": 0,
+      "ghostROIPixelCount": 559,
+      "ghostROIMAEByte": 13.041741204531903,
+      "mainSunCoreROI": [
+        0.475,
+        0.385,
+        0.54,
+        0.475
+      ],
+      "mainSunCoreMaxDelta": 0,
+      "roadROI": [
+        0.2,
+        0.5,
+        0.8,
+        0.99
+      ],
+      "roadMaxDelta": 0,
+      "wholeImageChangedGt2": 0.0029274369355341014,
+      "passesOriginalCapRepair": true
+    },
+    "high-author-22.5-silent": {
+      "native": {
+        "sourceSHA256": "1424e13998c236cdafb87947f4fdd2072b5b077780ffe3d9bfbdb770142d064b",
+        "targetSHA256": "380543bad9474f9e4d762663079fa9070b8ac7802e2759d1a0abbd46fc71b33e",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04105332364441676,
+        "changedGt2": 0.0029274369355341014,
+        "maxDelta": 89
+      },
+      "fixedNormalizedGhostROI": [
+        0.37,
+        0.32,
+        0.455,
+        0.365
+      ],
+      "brightRGBThreshold": [
+        230,
+        160,
+        65
+      ],
+      "ROIOriginalBrightCount": 110,
+      "ROICorrectedBrightCount": 0,
+      "ghostROIPixelCount": 559,
+      "ghostROIMAEByte": 13.04293381037567,
+      "mainSunCoreROI": [
+        0.475,
+        0.385,
+        0.54,
+        0.475
+      ],
+      "mainSunCoreMaxDelta": 0,
+      "roadROI": [
+        0.2,
+        0.5,
+        0.8,
+        0.99
+      ],
+      "roadMaxDelta": 0,
+      "wholeImageChangedGt2": 0.0029274369355341014,
+      "passesOriginalCapRepair": true
+    },
+    "high-author-22.5-T2-actual-peak-source": {
+      "native": {
+        "sourceSHA256": "7ddf0fe6dd9007139c23e4be92f589de9d2f91ea0cc787ff1f73f1721fa3dff5",
+        "targetSHA256": "eb115fdfb38d0480fc9c699cf7d1308256df69b2da37cd4ff84a930b2bcf15ce",
+        "dimensions": [
+          507,
+          285
+        ],
+        "PNGBytesExact": false,
+        "nativePixelsExact": false,
+        "MAEByte": 0.04104294266237586,
+        "changedGt2": 0.0029205162808401673,
+        "maxDelta": 89
+      },
+      "fixedNormalizedGhostROI": [
+        0.37,
+        0.32,
+        0.455,
+        0.365
+      ],
+      "brightRGBThreshold": [
+        230,
+        160,
+        65
+      ],
+      "ROIOriginalBrightCount": 110,
+      "ROICorrectedBrightCount": 0,
+      "ghostROIPixelCount": 559,
+      "ghostROIMAEByte": 13.04293381037567,
+      "mainSunCoreROI": [
+        0.475,
+        0.385,
+        0.54,
+        0.475
+      ],
+      "mainSunCoreMaxDelta": 0,
+      "roadROI": [
+        0.2,
+        0.5,
+        0.8,
+        0.99
+      ],
+      "roadMaxDelta": 0,
+      "wholeImageChangedGt2": 0.0029205162808401673,
+      "passesOriginalCapRepair": true
+    }
+  },
+  "failures": []
+}

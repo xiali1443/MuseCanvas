@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest'
 import type {SceneFrame} from '../../src/renderer/sceneTypes'
-import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,starTwinkleBoost} from '../../src/scenes/two-moons/geometry'
+import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,starTwinkleBoost,terrainReflectionState,moonAudioAccents} from '../../src/scenes/two-moons/geometry'
 import {twoMoonsScene} from '../../src/scenes/two-moons'
 const frame=(over:Partial<SceneFrame>={}):SceneFrame=>({timeSec:3.7,aspect:16/9,pixelHeight:720,seed:184,quality:'balanced',motion:'normal',
  params:{},audio:{time:3.7,energy:0,low:0,mid:0,high:0,onset:0,beatPulse:0,spectrum:Array(32).fill(0)},...over})
@@ -79,5 +79,48 @@ describe('new Two Moons scene (no fragmented legacy identity)',()=>{
   for(const n of [0,.38,.75,1])expect(starTwinkleBoost(n,0)).toBe(0)
   let last=0
   for(let i=0;i<=100;i++){const b=starTwinkleBoost(i/100,1);expect(b).toBeGreaterThanOrEqual(last);expect(b).toBeLessThanOrEqual(1);last=b}
+ })
+ it('terrain reflection supplements only upper glow, preserves approved or reduced state, uses bounded slow absolute phase',()=>{
+  for(const n of [0,.16,.32]){
+   expect(terrainReflectionState(n,1,3.16)).toEqual({boost:0,phase:0})
+   expect(terrainReflectionState(n,1,26.4)).toEqual({boost:0,phase:0})
+  }
+  expect(terrainReflectionState(.66,1,3.16).boost).toBeCloseTo(.5,6)
+  const a=terrainReflectionState(1,1,3.16),b=terrainReflectionState(1,1,26.4)
+  expect(a.boost).toBe(1);expect(b.boost).toBe(1);expect(b.phase-a.phase).toBeCloseTo((26.4-3.16)*.115,6)
+  expect(2*Math.PI/.115).toBeGreaterThan(50)
+  expect(terrainReflectionState(1,1,3.16)).toEqual(a)
+  expect(terrainReflectionState(1,0,3.16)).toEqual({boost:0,phase:0})
+  expect(terrainReflectionState(1,0,26.4)).toEqual({boost:0,phase:0})
+  let prior=0;for(let i=0;i<=100;i++){const x=terrainReflectionState(i/100,1,3.16).boost;expect(x).toBeGreaterThanOrEqual(prior);expect(x).toBeLessThanOrEqual(1);prior=x}
+  const quiet=moonMotion(frame({timeSec:26.4,params:{audioResponse:0,terrainGlow:1}})),loudMotion=moonMotion(frame({timeSec:26.4,audio:loud,params:{audioResponse:0,terrainGlow:1}}))
+  expect(quiet.low).toBe(0);expect(loudMotion.low).toBe(0)
+  expect(terrainReflectionState(1,quiet.motion,quiet.time)).toEqual(terrainReflectionState(1,loudMotion.motion,loudMotion.time))
+ })
+ it('upper-authored audio accents distinctly respond to genuine low, dominant high and actual beat analyzer values without altering passed peak',()=>{
+  // Offline production analysis diagnostic of the independent QA's own
+  // generated t3.16 PCM fixtures, not a browser measurement or guessed beat.
+  const actual=(energy:number,low:number,mid:number,high:number,onset=0,beatPulse=0)=>({...frame().audio,energy,low,mid,high,onset,beatPulse})
+  const low=actual(.2670059,.2215574,.1305771,.0699044)
+  const high=actual(.9999686,.0002692,0,.9999679)
+  const beat=actual(.3740653,.1915375,.3233796,0,.9213656,.9754889)
+  const peak=actual(.9999694,.807932,.5046579,.3024083)
+  const l=moonAudioAccents(frame({audio:low,params:{audioResponse:1}}))
+  const h=moonAudioAccents(frame({audio:high,params:{audioResponse:1}}))
+  const b=moonAudioAccents(frame({audio:beat,params:{audioResponse:1}}))
+  expect(l.lunar).toBeGreaterThan(.05);expect(l.galaxy).toBe(0);expect(l.beat).toBe(0)
+  expect(h.lunar).toBeLessThan(.00001);expect(h.galaxy).toBeGreaterThan(.075);expect(h.beat).toBe(0)
+  expect(b.lunar).toBeGreaterThan(.05);expect(b.galaxy).toBe(0);expect(b.beat).toBeGreaterThan(.03)
+  expect(moonAudioAccents(frame({audio:peak,params:{audioResponse:1}}))).toEqual({lunar:0,galaxy:0,beat:0})
+  for(const audio of [low,high,beat,peak]){
+   for(const strength of [0,.1,.25])expect(moonAudioAccents(frame({audio,params:{audioResponse:strength}}))).toEqual({lunar:0,galaxy:0,beat:0})
+   expect(moonAudioAccents(frame({audio,motion:'reduced',params:{audioResponse:1}}))).toEqual({lunar:0,galaxy:0,beat:0})
+  }
+  const noCarrier=actual(0,0,0,0,1,1)
+  expect(moonAudioAccents(frame({audio:noCarrier,params:{audioResponse:1}}))).toEqual({lunar:0,galaxy:0,beat:0})
+  expect(moonAudioAccents(frame({audio:actual(0,0,0,0),params:{audioResponse:1}}))).toEqual({lunar:0,galaxy:0,beat:0})
+  expect(moonAudioAccents(frame({audio:actual(.37,.19,.32,0,0,0),params:{audioResponse:1}})).beat).toBe(0)
+  const mid=moonAudioAccents(frame({audio:low,params:{audioResponse:.625}}))
+  expect(mid.lunar).toBeCloseTo(l.lunar*.5,6)
  })
 })

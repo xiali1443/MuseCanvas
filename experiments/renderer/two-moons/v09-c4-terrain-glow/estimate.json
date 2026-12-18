@@ -1,0 +1,32 @@
+{
+  "scope": "source-texture CPU design estimate ONLY; not GPU or QA acceptance",
+  "sourceSHA256": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+  "viewport": [
+    507,
+    285
+  ],
+  "ROI": [
+    25,
+    242,
+    491,
+    276
+  ],
+  "times": [
+    3.16,
+    26.4
+  ],
+  "approximateAudioLow": [
+    1,
+    0
+  ],
+  "upperTime": {
+    "MAEByte_estimate": 0.4264397179318801,
+    "fraction_anyRGB_gt2_estimate": 0.08665740974501389,
+    "peak_estimate": 6.01101991669465
+  },
+  "DID": {
+    "MAEByte_estimate": 0.42031364752344674,
+    "fraction_anyRGB_gt2_estimate": 0.08394344862408483,
+    "peak_estimate": 5.643390976782982
+  }
+}

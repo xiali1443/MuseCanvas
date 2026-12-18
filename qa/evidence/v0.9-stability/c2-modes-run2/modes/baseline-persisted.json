@@ -1,0 +1,156 @@
+{
+  "head": {
+    "id": "project-22c29c96-bedb-4644-a205-8e06e1664d29",
+    "title": "QA v09 same project mode remounts",
+    "revision": 3,
+    "savedAt": 1797631257017,
+    "createdAt": 1797631257017,
+    "lastManualSavedAt": 1797631257017,
+    "lastManualRevision": 3,
+    "previousRevision": null,
+    "width": 1920,
+    "height": 1080,
+    "duration": 31.99997732426304,
+    "assetCount": 1,
+    "assetBytes": 3072044
+  },
+  "project": {
+    "schemaVersion": 1,
+    "id": "project-22c29c96-bedb-4644-a205-8e06e1664d29",
+    "revision": 3,
+    "title": "QA v09 same project mode remounts",
+    "seed": 25546,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "background": "#13191f"
+    },
+    "duration": 31.99997732426304,
+    "audioAssetId": "audio-33f2ffad-eefe-4325-9b2a-104f09b2d4d0",
+    "assets": [
+      {
+        "id": "audio-33f2ffad-eefe-4325-9b2a-104f09b2d4d0",
+        "kind": "audio",
+        "name": "rhythm-120bpm.wav",
+        "mime": "audio/wav",
+        "byteLength": 3072044,
+        "duration": 31.99997732426304,
+        "source": "local",
+        "sha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11"
+      }
+    ],
+    "layers": [
+      {
+        "id": "scene-deep",
+        "name": "夜海生灵",
+        "visible": true,
+        "locked": false,
+        "transform": {
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 1
+        },
+        "blendMode": "normal",
+        "range": {
+          "start": 0,
+          "end": 31.99997732426304
+        },
+        "params": {},
+        "kind": "scene",
+        "templateId": "luminous-reef",
+        "seed": 25370
+      },
+      {
+        "id": "fx-1d958fb8-2dd3-4861-981b-c822ff2631d4",
+        "name": "细雨",
+        "visible": true,
+        "locked": false,
+        "transform": {
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 1
+        },
+        "blendMode": "normal",
+        "range": {
+          "start": 0,
+          "end": 31.99997732426304
+        },
+        "params": {},
+        "kind": "effect",
+        "effectId": "rain",
+        "seed": 26265
+      },
+      {
+        "id": "fx-2d8970c0-913d-4a9c-80c6-2d4d6aa70815",
+        "name": "萤火微光",
+        "visible": true,
+        "locked": false,
+        "transform": {
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 1
+        },
+        "blendMode": "normal",
+        "range": {
+          "start": 0,
+          "end": 31.99997732426304
+        },
+        "params": {},
+        "kind": "effect",
+        "effectId": "fireflies",
+        "seed": 27121
+      },
+      {
+        "id": "fx-e07651b2-c762-4d24-b09f-5cbb135b7cf7",
+        "name": "流动光影",
+        "visible": true,
+        "locked": false,
+        "transform": {
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 1
+        },
+        "blendMode": "normal",
+        "range": {
+          "start": 0,
+          "end": 31.99997732426304
+        },
+        "params": {},
+        "kind": "effect",
+        "effectId": "dynamic-light",
+        "seed": 27977
+      }
+    ],
+    "tracks": [],
+    "audioMappings": [],
+    "timeline": {
+      "loop": {
+        "enabled": false,
+        "start": 0,
+        "end": 31.99997732426304
+      }
+    }
+  },
+  "sha256": "96335c6c96f43719cbd369fe7c2525a98cc001208aa54f42692ac00e73a2889d",
+  "assets": {
+    "expectedFixtureHashes": {
+      "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+        "name": "rhythm-120bpm.wav",
+        "size": 3072044
+      }
+    },
+    "storedUniqueBlobCount": 1
+  }
+}

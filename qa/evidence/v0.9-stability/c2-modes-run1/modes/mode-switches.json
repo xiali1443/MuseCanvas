@@ -1,0 +1,922 @@
+{
+  "warmup": [
+    {
+      "label": "warm-lite",
+      "warmup": true,
+      "modeFrom": "pro",
+      "modeTo": "lite",
+      "userActivation": "mouse-click",
+      "actualTrustedClick": {
+        "modeFrom": "pro",
+        "trusted": true,
+        "detail": 1,
+        "atPerformanceMs": 4721.200000001118,
+        "uiTime": 2.1,
+        "playing": false,
+        "audioClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        }
+      },
+      "beforeActionUiTimeSec": 2.1,
+      "heldTimeSec": 2.1,
+      "heldAfter400msSec": 2.1,
+      "preActionNativeClock": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "nativeClockAfterHeld": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "clickWallMs": 1657.2373700000753,
+      "readyWallMs": 2064.612598000167,
+      "previousNativeContextId": 2,
+      "currentNativeContextId": 3,
+      "oldContextAtReady": {
+        "contextId": 2,
+        "connected": false,
+        "reachable": true,
+        "contextLost": true,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": false,
+        "passed": true,
+        "reason": "old native context explicitly or actually lost"
+      },
+      "currentCanvas": {
+        "w": 667,
+        "h": 375,
+        "connected": true,
+        "count": 2,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 666.65625,
+          "h": 374.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 6739.200000001118
+      },
+      "frame": {
+        "file": "warm-lite-lite-actual-frame.png",
+        "canvas": {
+          "w": 667,
+          "h": 375,
+          "connected": true,
+          "count": 2,
+          "mode": "webgl2",
+          "art": "approved",
+          "quality": "balanced",
+          "motion": "normal",
+          "hidden": false,
+          "ready": "true",
+          "rect": {
+            "w": 666.65625,
+            "h": 374.984375
+          },
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "performanceTimeMs": 7215.4000000003725
+        },
+        "width": 667,
+        "height": 375,
+        "sha256png": "f5b7fd1886dab8d0df54ab7ac9305c636dc7166cd7bdee2c57314a98648fd2e7",
+        "sha256rgb": "e2cad5de677fcfe5877d75b1acd89a24ad2a2255eaa77bb5397054aa2636e018",
+        "stdRGB": 45.84639358520508,
+        "contrastP95P5": 157.0
+      },
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      }
+    },
+    {
+      "label": "warm-pro",
+      "warmup": true,
+      "modeFrom": "lite",
+      "modeTo": "pro",
+      "userActivation": "mouse-click",
+      "actualTrustedClick": {
+        "modeFrom": "lite",
+        "trusted": true,
+        "detail": 1,
+        "atPerformanceMs": 9033.599999999627,
+        "uiTime": 2.1,
+        "playing": false,
+        "audioClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        }
+      },
+      "beforeActionUiTimeSec": 2.1,
+      "heldTimeSec": 2.1,
+      "heldAfter400msSec": 2.1,
+      "preActionNativeClock": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "nativeClockAfterHeld": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "clickWallMs": 119.21006699958525,
+      "readyWallMs": 410.70139899966307,
+      "previousNativeContextId": 3,
+      "currentNativeContextId": 4,
+      "oldContextAtReady": {
+        "contextId": 3,
+        "connected": null,
+        "reachable": false,
+        "contextLost": null,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": false,
+        "passed": true,
+        "reason": "old context no longer weakly reachable"
+      },
+      "currentCanvas": {
+        "w": 676,
+        "h": 380,
+        "connected": true,
+        "count": 2,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 675.546875,
+          "h": 379.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 9401.5
+      },
+      "frame": {
+        "file": "warm-pro-pro-actual-frame.png",
+        "canvas": {
+          "w": 676,
+          "h": 380,
+          "connected": true,
+          "count": 2,
+          "mode": "webgl2",
+          "art": "approved",
+          "quality": "balanced",
+          "motion": "normal",
+          "hidden": false,
+          "ready": "true",
+          "rect": {
+            "w": 675.546875,
+            "h": 379.984375
+          },
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "performanceTimeMs": 9857
+        },
+        "width": 676,
+        "height": 380,
+        "sha256png": "3b04f491e43c1d4e94b9882a34ee9435226d205a51a0ac228398a6bc4ed661dc",
+        "sha256rgb": "403919aaa748cc0a6fcf2bc7760264bbf9dc46660446f9d542b01a8f3f12ea0d",
+        "stdRGB": 45.855567932128906,
+        "contrastP95P5": 157.0
+      },
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      }
+    }
+  ],
+  "measured": [
+    {
+      "label": "pair-01-lite",
+      "warmup": false,
+      "modeFrom": "pro",
+      "modeTo": "lite",
+      "userActivation": "mouse-click",
+      "actualTrustedClick": {
+        "modeFrom": "pro",
+        "trusted": true,
+        "detail": 1,
+        "atPerformanceMs": 11100.099999999627,
+        "uiTime": 2.1,
+        "playing": false,
+        "audioClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        }
+      },
+      "beforeActionUiTimeSec": 2.1,
+      "heldTimeSec": 2.1,
+      "heldAfter400msSec": 2.1,
+      "preActionNativeClock": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "nativeClockAfterHeld": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "clickWallMs": 69.90149000012025,
+      "readyWallMs": 398.7373790005222,
+      "previousNativeContextId": 4,
+      "currentNativeContextId": 5,
+      "oldContextAtReady": {
+        "contextId": 4,
+        "connected": false,
+        "reachable": true,
+        "contextLost": true,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": false,
+        "passed": true,
+        "reason": "old native context explicitly or actually lost"
+      },
+      "currentCanvas": {
+        "w": 667,
+        "h": 375,
+        "connected": true,
+        "count": 2,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 666.65625,
+          "h": 374.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 11466.800000000745
+      },
+      "frame": {
+        "file": "pair-01-lite-lite-actual-frame.png",
+        "canvas": {
+          "w": 667,
+          "h": 375,
+          "connected": true,
+          "count": 2,
+          "mode": "webgl2",
+          "art": "approved",
+          "quality": "balanced",
+          "motion": "normal",
+          "hidden": false,
+          "ready": "true",
+          "rect": {
+            "w": 666.65625,
+            "h": 374.984375
+          },
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "performanceTimeMs": 11951.599999999627
+        },
+        "width": 667,
+        "height": 375,
+        "sha256png": "f5b7fd1886dab8d0df54ab7ac9305c636dc7166cd7bdee2c57314a98648fd2e7",
+        "sha256rgb": "e2cad5de677fcfe5877d75b1acd89a24ad2a2255eaa77bb5397054aa2636e018",
+        "stdRGB": 45.84639358520508,
+        "contrastP95P5": 157.0
+      },
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      }
+    },
+    {
+      "label": "pair-01-pro",
+      "warmup": false,
+      "modeFrom": "lite",
+      "modeTo": "pro",
+      "userActivation": "keyboard-Enter",
+      "actualTrustedClick": {
+        "modeFrom": "lite",
+        "trusted": true,
+        "detail": 0,
+        "atPerformanceMs": 13041.599999999627,
+        "uiTime": 3.00897959183674,
+        "playing": true,
+        "audioClock": {
+          "available": true,
+          "sourceId": 1,
+          "activeSources": 1,
+          "performanceTimeMs": 13041.700000001118,
+          "contextTime": 11.10204081632653,
+          "logicalMediaTime": 3.0409070294784586,
+          "outputEstimateAvailable": true,
+          "estimatedAudibleMediaTime": 3.0045692131534176,
+          "outputTimestamp": {
+            "contextTime": 11.060103,
+            "performanceTime": 13036.099999999627
+          },
+          "outputLatencySec": 0.032,
+          "baseLatencySec": 0.01,
+          "nativeStart": {
+            "requestedContextTime": 10.861133786848072,
+            "contextTimeBefore": 10.861133786848072,
+            "contextTimeAfter": 10.861133786848072,
+            "effectiveContextTime": 10.861133786848072,
+            "offset": 2.8,
+            "durationArgument": null,
+            "performanceTimeMs": 12799.900000000373,
+            "bufferDuration": 31.99997732426304,
+            "loop": false,
+            "loopStart": 0,
+            "loopEnd": 0,
+            "playbackRate": 1,
+            "detune": 0
+          },
+          "unitRate": true,
+          "rate": 1,
+          "loop": false,
+          "loopStart": 0,
+          "loopEnd": 0,
+          "bufferDuration": 31.99997732426304,
+          "startBracketMs": 0
+        }
+      },
+      "beforeActionUiTimeSec": 3.00897959183674,
+      "heldTimeSec": 3.041,
+      "heldAfter400msSec": 3.041,
+      "preActionNativeClock": {
+        "available": true,
+        "sourceId": 1,
+        "activeSources": 1,
+        "performanceTimeMs": 13018.700000001118,
+        "contextTime": 11.070113378684807,
+        "logicalMediaTime": 3.0089795918367352,
+        "outputEstimateAvailable": true,
+        "estimatedAudibleMediaTime": 2.9817282131526737,
+        "outputTimestamp": {
+          "contextTime": 11.030062000000001,
+          "performanceTime": 13005.900000000373
+        },
+        "outputLatencySec": 0.032,
+        "baseLatencySec": 0.01,
+        "nativeStart": {
+          "requestedContextTime": 10.861133786848072,
+          "contextTimeBefore": 10.861133786848072,
+          "contextTimeAfter": 10.861133786848072,
+          "effectiveContextTime": 10.861133786848072,
+          "offset": 2.8,
+          "durationArgument": null,
+          "performanceTimeMs": 12799.900000000373,
+          "bufferDuration": 31.99997732426304,
+          "loop": false,
+          "loopStart": 0,
+          "loopEnd": 0,
+          "playbackRate": 1,
+          "detune": 0
+        },
+        "unitRate": true,
+        "rate": 1,
+        "loop": false,
+        "loopStart": 0,
+        "loopEnd": 0,
+        "bufferDuration": 31.99997732426304,
+        "startBracketMs": 0
+      },
+      "nativeClockAfterHeld": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "clickWallMs": 1328.8289640004223,
+      "readyWallMs": 1622.425805999228,
+      "previousNativeContextId": 5,
+      "currentNativeContextId": 6,
+      "oldContextAtReady": {
+        "contextId": 5,
+        "connected": null,
+        "reachable": false,
+        "contextLost": null,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": false,
+        "passed": true,
+        "reason": "old context no longer weakly reachable"
+      },
+      "currentCanvas": {
+        "w": 676,
+        "h": 380,
+        "connected": true,
+        "count": 2,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 675.546875,
+          "h": 379.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 14642.5
+      },
+      "frame": {
+        "file": "pair-01-pro-pro-actual-frame.png",
+        "canvas": {
+          "w": 676,
+          "h": 380,
+          "connected": true,
+          "count": 2,
+          "mode": "webgl2",
+          "art": "approved",
+          "quality": "balanced",
+          "motion": "normal",
+          "hidden": false,
+          "ready": "true",
+          "rect": {
+            "w": 675.546875,
+            "h": 379.984375
+          },
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "performanceTimeMs": 15138.900000000373
+        },
+        "width": 676,
+        "height": 380,
+        "sha256png": "5e9c47df27e83b4701b97a6257c8eda266779020409be445e8196f2e76afb8d5",
+        "sha256rgb": "8392678556becc660761c557b9f06bc6f20051ec0540425d7d5de5011c2fc8b5",
+        "stdRGB": 46.09169387817383,
+        "contrastP95P5": 158.0
+      },
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      }
+    },
+    {
+      "label": "pair-02-lite",
+      "warmup": false,
+      "modeFrom": "pro",
+      "modeTo": "lite",
+      "userActivation": "keyboard-Enter",
+      "actualTrustedClick": {
+        "modeFrom": "pro",
+        "trusted": true,
+        "detail": 0,
+        "atPerformanceMs": 16284.800000000745,
+        "uiTime": 3.709,
+        "playing": true,
+        "audioClock": {
+          "available": true,
+          "sourceId": 2,
+          "activeSources": 1,
+          "performanceTimeMs": 16285,
+          "contextTime": 14.341224489795918,
+          "logicalMediaTime": 3.7292970521541946,
+          "outputEstimateAvailable": true,
+          "estimatedAudibleMediaTime": 3.6973345623575327,
+          "outputTimestamp": {
+            "contextTime": 14.300062,
+            "performanceTime": 16275.800000000745
+          },
+          "outputLatencySec": 0.032,
+          "baseLatencySec": 0.01,
+          "nativeStart": {
+            "requestedContextTime": 14.111927437641723,
+            "contextTimeBefore": 14.111927437641723,
+            "contextTimeAfter": 14.111927437641723,
+            "effectiveContextTime": 14.111927437641723,
+            "offset": 3.5,
+            "durationArgument": null,
+            "performanceTimeMs": 16050.700000001118,
+            "bufferDuration": 31.99997732426304,
+            "loop": false,
+            "loopStart": 0,
+            "loopEnd": 0,
+            "playbackRate": 1,
+            "detune": 0
+          },
+          "unitRate": true,
+          "rate": 1,
+          "loop": false,
+          "loopStart": 0,
+          "loopEnd": 0,
+          "bufferDuration": 31.99997732426304,
+          "startBracketMs": 0
+        }
+      },
+      "beforeActionUiTimeSec": 3.651,
+      "heldTimeSec": 3.72929705215419,
+      "heldAfter400msSec": 3.72929705215419,
+      "preActionNativeClock": {
+        "available": true,
+        "sourceId": 2,
+        "activeSources": 1,
+        "performanceTimeMs": 16227.300000000745,
+        "contextTime": 14.291882086167801,
+        "logicalMediaTime": 3.6799546485260777,
+        "outputEstimateAvailable": true,
+        "estimatedAudibleMediaTime": 3.6394625623590215,
+        "outputTimestamp": {
+          "contextTime": 14.25009,
+          "performanceTime": 16226
+        },
+        "outputLatencySec": 0.032,
+        "baseLatencySec": 0.01,
+        "nativeStart": {
+          "requestedContextTime": 14.111927437641723,
+          "contextTimeBefore": 14.111927437641723,
+          "contextTimeAfter": 14.111927437641723,
+          "effectiveContextTime": 14.111927437641723,
+          "offset": 3.5,
+          "durationArgument": null,
+          "performanceTimeMs": 16050.700000001118,
+          "bufferDuration": 31.99997732426304,
+          "loop": false,
+          "loopStart": 0,
+          "loopEnd": 0,
+          "playbackRate": 1,
+          "detune": 0
+        },
+        "unitRate": true,
+        "rate": 1,
+        "loop": false,
+        "loopStart": 0,
+        "loopEnd": 0,
+        "bufferDuration": 31.99997732426304,
+        "startBracketMs": 0
+      },
+      "nativeClockAfterHeld": {
+        "available": false,
+        "reason": "no current active real-time buffer source"
+      },
+      "clickWallMs": 1532.7646650002862,
+      "readyWallMs": 1890.7367379997595,
+      "previousNativeContextId": 6,
+      "currentNativeContextId": 7,
+      "oldContextAtReady": {
+        "contextId": 6,
+        "connected": false,
+        "reachable": true,
+        "contextLost": true,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": false,
+        "passed": true,
+        "reason": "old native context explicitly or actually lost"
+      },
+      "currentCanvas": {
+        "w": 667,
+        "h": 375,
+        "connected": true,
+        "count": 2,
+        "mode": "webgl2",
+        "art": "approved",
+        "quality": "balanced",
+        "motion": "normal",
+        "hidden": false,
+        "ready": "true",
+        "rect": {
+          "w": 666.65625,
+          "h": 374.984375
+        },
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "performanceTimeMs": 18133.200000001118
+      },
+      "frame": {
+        "file": "pair-02-lite-lite-actual-frame.png",
+        "canvas": {
+          "w": 667,
+          "h": 375,
+          "connected": true,
+          "count": 2,
+          "mode": "webgl2",
+          "art": "approved",
+          "quality": "balanced",
+          "motion": "normal",
+          "hidden": false,
+          "ready": "true",
+          "rect": {
+            "w": 666.65625,
+            "h": 374.984375
+          },
+          "viewport": [
+            1440,
+            900
+          ],
+          "dpr": 1,
+          "performanceTimeMs": 18596
+        },
+        "width": 667,
+        "height": 375,
+        "sha256png": "38e3be8a5e65df3e07eacab4b564695c4fba6a0ff851bce2776b636d7d6fa225",
+        "sha256rgb": "6a6442ff908bfafacef6f3f50ed336b5b317effdeb0db98686ee07a8e4d94e6c",
+        "stdRGB": 46.079681396484375,
+        "contrastP95P5": 158.0
+      },
+      "storedProject": {
+        "id": "project-36280a45-0376-46d1-9341-46b9ad6fe2c5",
+        "revision": 3,
+        "projectContentSha256": "59cbf0a783d5cb113fcd44f04dc0bb3fee1e30ebe379def0a3802c908fcbdca3",
+        "storedHeads": 1,
+        "retainedRevisions": 1
+      }
+    }
+  ]
+}

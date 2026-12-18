@@ -9,6 +9,7 @@ import {DEFAULT_SCENE_ID} from '../renderer/sceneDefinitions'
 import {exportProjectMedia} from '../export'
 import {exportProjectWebP} from '../export/webp'
 import {exportProjectCard} from '../export/card'
+import {assertSongVisualSource,songVisualCommands,type SongVisualPlan} from '../song-ai'
 import {validateExtendedSettings,EXTENDED_EXPORT_LIMITS} from '../export/extended-settings'
 import { addEffectCommand, ASPECTS, audioMime, checkByteSize, cleanName, createProject, decodeImageFile, newId, nameOf, sceneLayer, ProjectHistory, resetParamsCommands } from './projectModel'
 import type {Aspect} from './projectModel'
@@ -326,23 +327,32 @@ export function useStudio(validation:ValidationContext){
   selectedIds.value=selectedIds.value.filter(id=>p.layers.some(l=>l.id===id))
   if(selectedId.value&&!selectedIds.value.includes(selectedId.value))selectedId.value=selectedIds.value.at(-1)??''
  }
- async function enterEditor(){
-  if(draftBusy.value||storageBusy.value)return
-  storageBusy.value=true;storageProgress.value='保存当前作品'
+ async function enterEditor(){await enterEditorInternal()}
+ async function createSongVisual(file:File,plan:SongVisualPlan):Promise<boolean>{return enterEditorInternal({file,plan})}
+ async function enterEditorInternal(song?:{file:File;plan:SongVisualPlan}):Promise<boolean>{
+  if(draftBusy.value||storageBusy.value)return false
+  if(song&&(!draftAudio.value?.analysis||phase.value!=='complete')){rootError.value='请先完成所选音乐的真实本地分析。';return false}
+  const nextAudio=draftAudio.value,nextAspect=initAspect.value
+  storageBusy.value=true;storageProgress.value=song?'验证专属图像与动效':'保存当前作品';rootError.value=''
   try{
-   if(!await saveBeforeReplace()||dead||page.value!=='create')return
-   const p=createProject(validation,{image:photo.value?.asset,audio:draftAudio.value?.asset,aspect:initAspect.value,templateId:draftTemplate.value,title:cleanName(draftTitle.value,'未命名作品').slice(0,160)})
-   const nextHistory=new ProjectHistory(p,validation),nextAudio=draftAudio.value
+   if(song){if(!nextAudio?.analysis)throw Error('请先分析当前音乐。');assertSongVisualSource(song.plan,nextAudio.decoded,nextAudio.analysis)}
+   const selectedPhoto=song?await decodeImageFile(song.file):photo.value
+   if(dead||page.value!=='create'||draftAudio.value!==nextAudio||initAspect.value!==nextAspect)return false
+   const nextTitle=song?cleanName(song.plan.title,'专属音乐作品'):cleanName(draftTitle.value,'未命名作品')
+   let p=createProject(validation,{image:selectedPhoto?.asset,audio:nextAudio?.asset,aspect:nextAspect,templateId:draftTemplate.value,title:nextTitle.slice(0,160)})
+   const nextHistory=new ProjectHistory(p,validation)
+   if(song){if(!selectedPhoto||!nextAudio?.analysis)throw Error('没有可用的专属图像或音乐分析。');assertSongVisualSource(song.plan,nextAudio.decoded,nextAudio.analysis);p=nextHistory.commit(songVisualCommands(p,song.plan,validation))}
+   storageProgress.value='保存当前作品'
+   if(!await saveBeforeReplace()||dead||page.value!=='create'||draftAudio.value!==nextAudio||initAspect.value!==nextAspect){if(song&&!rootError.value)rootError.value='当前作品尚未安全保存；请处理后重试。';return false}
    const candidate=nextAudio?new AudioTransport(getCtx(),nextAudio.decoded.buffer):null
    try{candidate?.setMuted(muted.value);candidate?.setVolume(volume.value)}catch(e){candidate?.dispose();throw e}
    transport?.dispose();transport=candidate;playing.value=false;activeAudio.value=nextAudio
    bytes.clear()
-   if(photo.value)bytes.set(photo.value.asset.id,photo.value.blob)
+   if(selectedPhoto)bytes.set(selectedPhoto.asset.id,selectedPhoto.blob)
    if(activeAudio.value)bytes.set(activeAudio.value.asset.id,activeAudio.value.blob)
    history=nextHistory;resetSavedState(null,null);selectedId.value=p.layers.at(-1)?.id??'';selectedIds.value=selectedId.value?[selectedId.value]:[];publish(p);uiTime.value=0;clockOffset=0;clockAnchor=performance.now();scrubbing.value=false;resetPreviewStatus();panel.value='layers';page.value='editor';rootError.value=''
-   clearDraft()
-   scheduleTick()
-  }catch(e){rootError.value=errorMessage(e)}
+   clearDraft();scheduleTick();return true
+  }catch(e){rootError.value=errorMessage(e);return false}
   finally{storageBusy.value=false;storageProgress.value='';scheduleSave()}
  }
  function goHome(){if(storageBusy.value)return;imageGeneration++;addingImage.value=false;cancelLyrics();pause();cancelAudio();cancelPreview();page.value='home';clearDraft();rootError.value='';resetPreviewStatus();void refreshRecent()}
@@ -662,7 +672,7 @@ export function useStudio(validation:ValidationContext){
  return {page,motion,setMotionMode,quality,rootError,recentProjects,storageState,storageError,saveError,openError,recentError,portableError,portableMessage,manualSaveAnnouncement,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportAnimated,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportAudioConsent,exportImageQuality,exportFrameEstimate,exportSettingsError,chooseExportFormat,selectExportDuration,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
- assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
+ assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,createSongVisual,goHome,resumeEditor,
  undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,bindLyrics,clearLyrics,useAudioFilename,lyricsBusy,lyricsError,lyricsNotice,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,setLoopRegion,openExport,closeExport,runExport}
 }

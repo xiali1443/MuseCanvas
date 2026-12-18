@@ -1,0 +1,139 @@
+{
+  "track": {
+    "id": "track-647ef48b-b9d9-4ad9-a49e-c657f8ced51f",
+    "target": {
+      "layerId": "image-3b9f923f-481b-4b0b-8427-360183b01bbd",
+      "area": "transform",
+      "key": "x"
+    },
+    "frames": [
+      {
+        "id": "frame-2bbd1aaa-1c04-409d-a9f3-cbffa4a2c967",
+        "time": 1,
+        "value": 160,
+        "easing": "linear"
+      },
+      {
+        "id": "frame-9fe5dd2e-163c-4bca-92e0-6a39c98bcf8b",
+        "time": 9,
+        "value": 1760,
+        "easing": "linear"
+      }
+    ]
+  },
+  "calibration": [
+    {
+      "requestedTimeSec": 2.0,
+      "actualVisualEstimateSec": 1.9993384785005515,
+      "raw": {
+        "width": 907,
+        "height": 510,
+        "markerPixelCount": 76,
+        "markerMin": 132,
+        "markerMax": 207,
+        "markerCentroid": 170,
+        "readWallMs": 451.5,
+        "beforePerf": 6457.20000000298,
+        "afterPerf": 6908.70000000298,
+        "countBefore": 13,
+        "countAfter": 13,
+        "beforeClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "afterClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "hidden": false,
+        "ready": "true"
+      },
+      "absErrorMs": 0.6615214994485363
+    },
+    {
+      "requestedTimeSec": 4.0,
+      "actualVisualEstimateSec": 3.9997794928335173,
+      "raw": {
+        "width": 907,
+        "height": 510,
+        "markerPixelCount": 76,
+        "markerMin": 321,
+        "markerMax": 396,
+        "markerCentroid": 359,
+        "readWallMs": 52.899999998509884,
+        "beforePerf": 7034.70000000298,
+        "afterPerf": 7087.60000000149,
+        "countBefore": 14,
+        "countAfter": 14,
+        "beforeClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "afterClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "hidden": false,
+        "ready": "true"
+      },
+      "absErrorMs": 0.22050716648269741
+    },
+    {
+      "requestedTimeSec": 6.0,
+      "actualVisualEstimateSec": 6.000220507166484,
+      "raw": {
+        "width": 907,
+        "height": 510,
+        "markerPixelCount": 76,
+        "markerMin": 510,
+        "markerMax": 585,
+        "markerCentroid": 548,
+        "readWallMs": 52,
+        "beforePerf": 7194.70000000298,
+        "afterPerf": 7246.70000000298,
+        "countBefore": 15,
+        "countAfter": 15,
+        "beforeClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "afterClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "hidden": false,
+        "ready": "true"
+      },
+      "absErrorMs": 0.2205071664835856
+    },
+    {
+      "requestedTimeSec": 8.0,
+      "actualVisualEstimateSec": 8.000661521499449,
+      "raw": {
+        "width": 907,
+        "height": 510,
+        "markerPixelCount": 76,
+        "markerMin": 699,
+        "markerMax": 774,
+        "markerCentroid": 737,
+        "readWallMs": 51.100000001490116,
+        "beforePerf": 7350.60000000149,
+        "afterPerf": 7401.70000000298,
+        "countBefore": 16,
+        "countAfter": 16,
+        "beforeClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "afterClock": {
+          "available": false,
+          "reason": "no current active real-time buffer source"
+        },
+        "hidden": false,
+        "ready": "true"
+      },
+      "absErrorMs": 0.6615214994489804
+    }
+  ],
+  "staticCalibrationPlusOnePixelBoundMs": 11.245865490628695
+}

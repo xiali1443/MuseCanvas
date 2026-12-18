@@ -53,3 +53,9 @@ Viewport pan/zoom, selection, focused panel, drag-in-progress and playback statu
 
 ## Version and reproducibility
 Repository initialized locally, no public repository authorization for MuseCanvas confirmed yet. Commit v0.1 only after docs/art and review evidence are integrated; assign each milestone immutable tag. Freeze independent QA artifact hashes before release. Save checkpoint source bundle privately if needed to recover from cloud lifecycle. Explicitly report every public push success/failure with remote ref, never equate commit and push.
+
+## v0.9 application extensions
+
+The song-specific workflow in src/song-ai uses real local decoded PCM and existing DSP to derive a bounded profile. A strict request identity and separate owner confirmations protect configured text-plan and static image-generation requests. Returned visual recipes are validated against the existing effect registry; static raster bytes undergo bounded header/container and native decode checks, then a real image project and a single reversible recipe transaction are committed. The audio asset and analyzed PCM remain local. Local-rule plans and default flagship templates provide a no-network route. See docs/song-ai-core.md and docs/song-ai-ui.md.
+
+LiteStudio and the professional workspace share the same useStudio ProjectHistory, asset resolver, transport and export path; switching changes the UI, not the authored project. A single LiveCanvas renderer mounts at any time; preview readiness and keyboard focus are reestablished while preserving the project timeline position. The lite controls expose only verified safe properties of actual layers and do not overwrite locked layers, keyframe tracks or authored mappings. See docs/lite-studio.md.

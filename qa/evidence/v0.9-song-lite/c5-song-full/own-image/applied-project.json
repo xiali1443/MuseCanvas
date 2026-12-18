@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "project-6b8b6b91-d2ed-4d69-94ad-8fbc6f3030c4",
+  "revision": 1,
+  "title": "本地音乐响应预设",
+  "seed": 25546,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "background": "#191524"
+  },
+  "duration": 29.99997732426304,
+  "audioAssetId": "audio-6a69ae05-15ae-4f8a-b4ce-96f817978b3b",
+  "assets": [
+    {
+      "id": "asset-1ee19092-9633-4f40-ba60-a17d75a126d6",
+      "kind": "image",
+      "name": "QA_PRIVATE_OWN_ART_a21d.png",
+      "mime": "image/png",
+      "byteLength": 4643,
+      "source": "local",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "audio-6a69ae05-15ae-4f8a-b4ce-96f817978b3b",
+      "kind": "audio",
+      "name": "QA_PRIVATE_LOW_FILE_4bdc.wav",
+      "mime": "audio/wav",
+      "byteLength": 2880044,
+      "duration": 29.99997732426304,
+      "source": "local",
+      "sha256": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b"
+    }
+  ],
+  "layers": [
+    {
+      "id": "image-c9cc0934-3b8f-429f-aa33-08c36ecee7f8",
+      "name": "QA_PRIVATE_OWN_ART_a21d.png",
+      "visible": true,
+      "locked": false,
+      "transform": {
+        "x": 960,
+        "y": 540,
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "blendMode": "normal",
+      "range": {
+        "start": 0,
+        "end": 29.99997732426304
+      },
+      "params": {},
+      "kind": "image",
+      "assetId": "asset-1ee19092-9633-4f40-ba60-a17d75a126d6",
+      "fit": "contain"
+    },
+    {
+      "id": "song-fx-1",
+      "name": "流动光影",
+      "visible": true,
+      "locked": false,
+      "transform": {
+        "x": 960,
+        "y": 540,
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "opacity": 0.65
+      },
+      "blendMode": "screen",
+      "range": {
+        "start": 0,
+        "end": 29.99997732426304
+      },
+      "params": {
+        "color": "#C0A4DD",
+        "strength": 0.45,
+        "speed": 0.45,
+        "audioResponse": 0.18
+      },
+      "kind": "effect",
+      "effectId": "dynamic-light",
+      "seed": 27703
+    }
+  ],
+  "tracks": [],
+  "audioMappings": [
+    {
+      "id": "song-map-1",
+      "target": {
+        "layerId": "song-fx-1",
+        "area": "param",
+        "key": "strength"
+      },
+      "feature": "low",
+      "amount": 0.22,
+      "mode": "add",
+      "clampMin": 0,
+      "clampMax": 1
+    }
+  ],
+  "timeline": {
+    "loop": {
+      "enabled": false,
+      "start": 0,
+      "end": 29.99997732426304
+    }
+  }
+}

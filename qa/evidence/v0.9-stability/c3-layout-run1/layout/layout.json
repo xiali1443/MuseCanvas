@@ -1,0 +1,2278 @@
+[
+  {
+    "viewport": [
+      1366,
+      768
+    ],
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "layoutObservations": {
+      "home": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1366,
+        "documentScrollHeight": 1071,
+        "documentClientWidth": 1366,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 956.203125,
+            "h": 538.203125,
+            "x": 409.796875,
+            "y": 48.875,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 956,
+            "clientWidth": 956
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "减少动态",
+            "w": 48,
+            "h": 23
+          }
+        ],
+        "heroGeometry": {
+          "rect": {
+            "left": 0,
+            "top": 74,
+            "right": 1366,
+            "bottom": 562.59375
+          },
+          "children": [
+            {
+              "selector": ".hero-kicker",
+              "rect": {
+                "left": 43.703125,
+                "top": 98,
+                "right": 236.515625,
+                "bottom": 111
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-copy h1",
+              "rect": {
+                "left": 43.703125,
+                "top": 132,
+                "right": 459.671875,
+                "bottom": 278.8125
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-text",
+              "rect": {
+                "left": 43.703125,
+                "top": 297.8125,
+                "right": 329.3125,
+                "bottom": 349.59375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-actions",
+              "rect": {
+                "left": 43.703125,
+                "top": 375.59375,
+                "right": 320.734375,
+                "bottom": 418.59375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".creation-mode-choice",
+              "rect": {
+                "left": 43.703125,
+                "top": 432.59375,
+                "right": 333.828125,
+                "bottom": 494.59375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-note",
+              "rect": {
+                "left": 43.703125,
+                "top": 519.59375,
+                "right": 247.875,
+                "bottom": 537.59375
+              },
+              "inscribedInHero": true
+            }
+          ],
+          "allContentInscribed": true
+        },
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "create": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1366,
+        "documentScrollHeight": 872,
+        "documentClientWidth": 1366,
+        "rows": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "image-upload",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "audio-upload",
+            "w": 1,
+            "h": 1
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "editor": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1366,
+        "documentScrollHeight": 768,
+        "documentClientWidth": 1366,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 506.65625,
+            "h": 284.984375,
+            "x": 393.171875,
+            "y": 152,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 507,
+            "clientWidth": 507
+          },
+          {
+            "selector": "[data-testid=play-pause]",
+            "w": 34,
+            "h": 34,
+            "x": 448.28125,
+            "y": 472.5,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 34,
+            "clientWidth": 34
+          },
+          {
+            "selector": "[data-testid=export-open]",
+            "w": 75.015625,
+            "h": 36,
+            "x": 1275.984375,
+            "y": 11.5,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 73,
+            "clientWidth": 73
+          },
+          {
+            "selector": "[data-testid=switch-scene]",
+            "w": 181,
+            "h": 36,
+            "x": 11,
+            "y": 301.984375,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 179,
+            "clientWidth": 179
+          },
+          {
+            "selector": "[data-testid=timeline-seek]",
+            "w": 1147,
+            "h": 38,
+            "x": 204,
+            "y": 575,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1147,
+            "clientWidth": 1147
+          },
+          {
+            "selector": "[data-testid=canvas-ratio]",
+            "w": 93,
+            "h": 36,
+            "x": 923.34375,
+            "y": 11.5,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 91,
+            "clientWidth": 91
+          },
+          {
+            "selector": ".library-panel",
+            "w": 204,
+            "h": 409,
+            "x": 0,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 203,
+            "clientWidth": 203
+          },
+          {
+            "selector": ".inspector-panel",
+            "w": 277,
+            "h": 409,
+            "x": 1089,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 276,
+            "clientWidth": 276
+          },
+          {
+            "selector": ".stage-panel",
+            "w": 885,
+            "h": 409,
+            "x": 204,
+            "y": 102,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 885,
+            "clientWidth": 885
+          },
+          {
+            "selector": ".timeline-panel",
+            "w": 1366,
+            "h": 215,
+            "x": 0,
+            "y": 511,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1366,
+            "clientWidth": 1366
+          }
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "添加本地图片",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "reduce-motion",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "label": "重置画布视图",
+            "w": 45,
+            "h": 19
+          },
+          {
+            "label": "音量",
+            "w": 65,
+            "h": 16
+          },
+          {
+            "label": "数量 / 密度",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "速度",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "大小",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "颜色",
+            "w": 30,
+            "h": 23
+          },
+          {
+            "label": "方向（°）",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "效果强度",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "音乐响应",
+            "w": 242,
+            "h": 16
+          },
+          {
+            "label": "添加 位置 X 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 位置 Y 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 宽度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 高度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 旋转 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "选择或拖动 细雨",
+            "w": 1145,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 结束时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "选择或拖动 夜海生灵",
+            "w": 1145,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 结束时间",
+            "w": 14,
+            "h": 20
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      }
+    },
+    "noWholePageHorizontalOverflow": true,
+    "ratios": [
+      {
+        "ratio": "0",
+        "expected": [
+          1920,
+          1080
+        ],
+        "actualCanvas": [
+          507,
+          285
+        ]
+      },
+      {
+        "ratio": "2",
+        "expected": [
+          1080,
+          1920
+        ],
+        "actualCanvas": [
+          160,
+          284
+        ]
+      }
+    ],
+    "basicParameterChanged": {
+      "before": 0.5,
+      "after": 0.85,
+      "confirmedByTouch": null
+    },
+    "capturedScreenshots": [
+      "01-home.png",
+      "02-create.png",
+      "03-editor.png",
+      "04-canvas-0.png",
+      "04-canvas-2.png",
+      "05-ui-ratio-0.png",
+      "05-ui-ratio-2.png"
+    ],
+    "visualReview": "PENDING_MANUAL_SCREENSHOT_REVIEW"
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "layoutObservations": {
+      "home": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1440,
+        "documentScrollHeight": 1085,
+        "documentClientWidth": 1440,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 1008,
+            "h": 567.5,
+            "x": 432,
+            "y": 38.28125,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1008,
+            "clientWidth": 1008
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "减少动态",
+            "w": 48,
+            "h": 23
+          }
+        ],
+        "heroGeometry": {
+          "rect": {
+            "left": 0,
+            "top": 74,
+            "right": 1440,
+            "bottom": 570.5625
+          },
+          "children": [
+            {
+              "selector": ".hero-kicker",
+              "rect": {
+                "left": 46.078125,
+                "top": 98,
+                "right": 238.890625,
+                "bottom": 111
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-copy h1",
+              "rect": {
+                "left": 46.078125,
+                "top": 132,
+                "right": 484.625,
+                "bottom": 286.78125
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-text",
+              "rect": {
+                "left": 46.078125,
+                "top": 305.78125,
+                "right": 331.6875,
+                "bottom": 357.5625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-actions",
+              "rect": {
+                "left": 46.078125,
+                "top": 383.5625,
+                "right": 323.109375,
+                "bottom": 426.5625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".creation-mode-choice",
+              "rect": {
+                "left": 46.078125,
+                "top": 440.5625,
+                "right": 336.203125,
+                "bottom": 502.5625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-note",
+              "rect": {
+                "left": 46.078125,
+                "top": 527.5625,
+                "right": 250.25,
+                "bottom": 545.5625
+              },
+              "inscribedInHero": true
+            }
+          ],
+          "allContentInscribed": true
+        },
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "create": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1440,
+        "documentScrollHeight": 900,
+        "documentClientWidth": 1440,
+        "rows": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "image-upload",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "audio-upload",
+            "w": 1,
+            "h": 1
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "editor": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1440,
+        "documentScrollHeight": 900,
+        "documentClientWidth": 1440,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 675.546875,
+            "h": 379.984375,
+            "x": 344.21875,
+            "y": 152,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 676,
+            "clientWidth": 676
+          },
+          {
+            "selector": "[data-testid=play-pause]",
+            "w": 34,
+            "h": 34,
+            "x": 482.296875,
+            "y": 567.5,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 34,
+            "clientWidth": 34
+          },
+          {
+            "selector": "[data-testid=export-open]",
+            "w": 75.015625,
+            "h": 36,
+            "x": 1349.984375,
+            "y": 11.5,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 73,
+            "clientWidth": 73
+          },
+          {
+            "selector": "[data-testid=switch-scene]",
+            "w": 193,
+            "h": 36,
+            "x": 11,
+            "y": 301.984375,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 191,
+            "clientWidth": 191
+          },
+          {
+            "selector": "[data-testid=timeline-seek]",
+            "w": 1209,
+            "h": 38,
+            "x": 216,
+            "y": 670,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1209,
+            "clientWidth": 1209
+          },
+          {
+            "selector": "[data-testid=canvas-ratio]",
+            "w": 93,
+            "h": 36,
+            "x": 997.34375,
+            "y": 11.5,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 91,
+            "clientWidth": 91
+          },
+          {
+            "selector": ".library-panel",
+            "w": 216,
+            "h": 504,
+            "x": 0,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 215,
+            "clientWidth": 215
+          },
+          {
+            "selector": ".inspector-panel",
+            "w": 292,
+            "h": 504,
+            "x": 1148,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 291,
+            "clientWidth": 291
+          },
+          {
+            "selector": ".stage-panel",
+            "w": 932,
+            "h": 504,
+            "x": 216,
+            "y": 102,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 932,
+            "clientWidth": 932
+          },
+          {
+            "selector": ".timeline-panel",
+            "w": 1440,
+            "h": 252,
+            "x": 0,
+            "y": 606,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1440,
+            "clientWidth": 1440
+          }
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "添加本地图片",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "reduce-motion",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "label": "重置画布视图",
+            "w": 45,
+            "h": 19
+          },
+          {
+            "label": "音量",
+            "w": 65,
+            "h": 16
+          },
+          {
+            "label": "数量 / 密度",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "速度",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "大小",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "颜色",
+            "w": 30,
+            "h": 23
+          },
+          {
+            "label": "方向（°）",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "效果强度",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "音乐响应",
+            "w": 257,
+            "h": 16
+          },
+          {
+            "label": "添加 位置 X 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 位置 Y 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 宽度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 高度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "选择或拖动 细雨",
+            "w": 1207,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 结束时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "选择或拖动 夜海生灵",
+            "w": 1207,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 结束时间",
+            "w": 14,
+            "h": 20
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      }
+    },
+    "noWholePageHorizontalOverflow": true,
+    "ratios": [
+      {
+        "ratio": "0",
+        "expected": [
+          1920,
+          1080
+        ],
+        "actualCanvas": [
+          676,
+          380
+        ]
+      },
+      {
+        "ratio": "2",
+        "expected": [
+          1080,
+          1920
+        ],
+        "actualCanvas": [
+          214,
+          380
+        ]
+      }
+    ],
+    "basicParameterChanged": {
+      "before": 0.5,
+      "after": 0.85,
+      "confirmedByTouch": null
+    },
+    "capturedScreenshots": [
+      "01-home.png",
+      "02-create.png",
+      "03-editor.png",
+      "04-canvas-0.png",
+      "04-canvas-2.png",
+      "05-ui-ratio-0.png",
+      "05-ui-ratio-2.png"
+    ],
+    "visualReview": "PENDING_MANUAL_SCREENSHOT_REVIEW"
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "layoutObservations": {
+      "home": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1920,
+        "documentScrollHeight": 1174,
+        "documentClientWidth": 1920,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 1344,
+            "h": 756,
+            "x": 576,
+            "y": -34,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1344,
+            "clientWidth": 1344
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "减少动态",
+            "w": 48,
+            "h": 23
+          }
+        ],
+        "heroGeometry": {
+          "rect": {
+            "left": 0,
+            "top": 74,
+            "right": 1920,
+            "bottom": 615
+          },
+          "children": [
+            {
+              "selector": ".hero-kicker",
+              "rect": {
+                "left": 48,
+                "top": 117.609375,
+                "right": 240.8125,
+                "bottom": 130.609375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-copy h1",
+              "rect": {
+                "left": 48,
+                "top": 151.609375,
+                "right": 501.390625,
+                "bottom": 311.609375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-text",
+              "rect": {
+                "left": 48,
+                "top": 330.609375,
+                "right": 333.609375,
+                "bottom": 382.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-actions",
+              "rect": {
+                "left": 48,
+                "top": 408.390625,
+                "right": 325.03125,
+                "bottom": 451.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".creation-mode-choice",
+              "rect": {
+                "left": 48,
+                "top": 465.390625,
+                "right": 338.125,
+                "bottom": 527.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-note",
+              "rect": {
+                "left": 48,
+                "top": 552.390625,
+                "right": 252.171875,
+                "bottom": 570.390625
+              },
+              "inscribedInHero": true
+            }
+          ],
+          "allContentInscribed": true
+        },
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "create": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1920,
+        "documentScrollHeight": 1080,
+        "documentClientWidth": 1920,
+        "rows": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "image-upload",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "audio-upload",
+            "w": 1,
+            "h": 1
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "editor": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 1920,
+        "documentScrollHeight": 1080,
+        "documentClientWidth": 1920,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 906.65625,
+            "h": 509.984375,
+            "x": 458.171875,
+            "y": 152,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 907,
+            "clientWidth": 907
+          },
+          {
+            "selector": "[data-testid=play-pause]",
+            "w": 34,
+            "h": 34,
+            "x": 710.59375,
+            "y": 697.5,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 34,
+            "clientWidth": 34
+          },
+          {
+            "selector": "[data-testid=export-open]",
+            "w": 75.015625,
+            "h": 36,
+            "x": 1829.984375,
+            "y": 11.5,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 73,
+            "clientWidth": 73
+          },
+          {
+            "selector": "[data-testid=switch-scene]",
+            "w": 265,
+            "h": 36,
+            "x": 11,
+            "y": 301.984375,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 263,
+            "clientWidth": 263
+          },
+          {
+            "selector": "[data-testid=timeline-seek]",
+            "w": 1617,
+            "h": 38,
+            "x": 288,
+            "y": 800,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1617,
+            "clientWidth": 1617
+          },
+          {
+            "selector": "[data-testid=canvas-ratio]",
+            "w": 93,
+            "h": 36,
+            "x": 1477.34375,
+            "y": 11.5,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 91,
+            "clientWidth": 91
+          },
+          {
+            "selector": ".library-panel",
+            "w": 288,
+            "h": 634,
+            "x": 0,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 287,
+            "clientWidth": 287
+          },
+          {
+            "selector": ".inspector-panel",
+            "w": 385,
+            "h": 634,
+            "x": 1535,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 384,
+            "clientWidth": 384
+          },
+          {
+            "selector": ".stage-panel",
+            "w": 1247,
+            "h": 634,
+            "x": 288,
+            "y": 102,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1247,
+            "clientWidth": 1247
+          },
+          {
+            "selector": ".timeline-panel",
+            "w": 1920,
+            "h": 302,
+            "x": 0,
+            "y": 736,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1920,
+            "clientWidth": 1920
+          }
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "添加本地图片",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "reduce-motion",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "label": "重置画布视图",
+            "w": 45,
+            "h": 19
+          },
+          {
+            "label": "音量",
+            "w": 65,
+            "h": 16
+          },
+          {
+            "label": "数量 / 密度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "速度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "大小",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "颜色",
+            "w": 30,
+            "h": 23
+          },
+          {
+            "label": "方向（°）",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "效果强度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "音乐响应",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "添加 位置 X 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 位置 Y 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 宽度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 高度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 旋转 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "图层不透明度",
+            "w": 320,
+            "h": 16
+          },
+          {
+            "label": "添加不透明度关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "选择或拖动 细雨",
+            "w": 1615,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 结束时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "选择或拖动 夜海生灵",
+            "w": 1615,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 结束时间",
+            "w": 14,
+            "h": 20
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      }
+    },
+    "noWholePageHorizontalOverflow": true,
+    "ratios": [
+      {
+        "ratio": "0",
+        "expected": [
+          1920,
+          1080
+        ],
+        "actualCanvas": [
+          907,
+          510
+        ]
+      },
+      {
+        "ratio": "2",
+        "expected": [
+          1080,
+          1920
+        ],
+        "actualCanvas": [
+          287,
+          510
+        ]
+      }
+    ],
+    "basicParameterChanged": {
+      "before": 0.5,
+      "after": 0.85,
+      "confirmedByTouch": null
+    },
+    "capturedScreenshots": [
+      "01-home.png",
+      "02-create.png",
+      "03-editor.png",
+      "04-canvas-0.png",
+      "04-canvas-2.png",
+      "05-ui-ratio-0.png",
+      "05-ui-ratio-2.png"
+    ],
+    "visualReview": "PENDING_MANUAL_SCREENSHOT_REVIEW"
+  },
+  {
+    "viewport": [
+      2560,
+      1440
+    ],
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "layoutObservations": {
+      "home": {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 2560,
+        "documentScrollHeight": 1440,
+        "documentClientWidth": 2560,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 1792,
+            "h": 1008,
+            "x": 768,
+            "y": -160,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1792,
+            "clientWidth": 1792
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "减少动态",
+            "w": 48,
+            "h": 23
+          }
+        ],
+        "heroGeometry": {
+          "rect": {
+            "left": 0,
+            "top": 74,
+            "right": 2560,
+            "bottom": 615
+          },
+          "children": [
+            {
+              "selector": ".hero-kicker",
+              "rect": {
+                "left": 48,
+                "top": 117.609375,
+                "right": 240.8125,
+                "bottom": 130.609375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-copy h1",
+              "rect": {
+                "left": 48,
+                "top": 151.609375,
+                "right": 501.390625,
+                "bottom": 311.609375
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-text",
+              "rect": {
+                "left": 48,
+                "top": 330.609375,
+                "right": 333.609375,
+                "bottom": 382.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-actions",
+              "rect": {
+                "left": 48,
+                "top": 408.390625,
+                "right": 325.03125,
+                "bottom": 451.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".creation-mode-choice",
+              "rect": {
+                "left": 48,
+                "top": 465.390625,
+                "right": 338.125,
+                "bottom": 527.390625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-note",
+              "rect": {
+                "left": 48,
+                "top": 552.390625,
+                "right": 252.171875,
+                "bottom": 570.390625
+              },
+              "inscribedInHero": true
+            }
+          ],
+          "allContentInscribed": true
+        },
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "create": {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 2560,
+        "documentScrollHeight": 1440,
+        "documentClientWidth": 2560,
+        "rows": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "image-upload",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "audio-upload",
+            "w": 1,
+            "h": 1
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "editor": {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 2560,
+        "documentScrollHeight": 1440,
+        "documentClientWidth": 2560,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 1479.109375,
+            "h": 832.328125,
+            "x": 502.9375,
+            "y": 152,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1479,
+            "clientWidth": 1479
+          },
+          {
+            "selector": "[data-testid=play-pause]",
+            "w": 34,
+            "h": 34,
+            "x": 1041.59375,
+            "y": 1019.5,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 34,
+            "clientWidth": 34
+          },
+          {
+            "selector": "[data-testid=export-open]",
+            "w": 75.015625,
+            "h": 36,
+            "x": 2469.984375,
+            "y": 11.5,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 73,
+            "clientWidth": 73
+          },
+          {
+            "selector": "[data-testid=switch-scene]",
+            "w": 287,
+            "h": 36,
+            "x": 11,
+            "y": 301.984375,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 285,
+            "clientWidth": 285
+          },
+          {
+            "selector": "[data-testid=timeline-seek]",
+            "w": 2235,
+            "h": 38,
+            "x": 310,
+            "y": 1122,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 2235,
+            "clientWidth": 2235
+          },
+          {
+            "selector": "[data-testid=canvas-ratio]",
+            "w": 93,
+            "h": 36,
+            "x": 2117.34375,
+            "y": 11.5,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 91,
+            "clientWidth": 91
+          },
+          {
+            "selector": ".library-panel",
+            "w": 310,
+            "h": 956,
+            "x": 0,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 309,
+            "clientWidth": 309
+          },
+          {
+            "selector": ".inspector-panel",
+            "w": 385,
+            "h": 956,
+            "x": 2175,
+            "y": 102,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 384,
+            "clientWidth": 384
+          },
+          {
+            "selector": ".stage-panel",
+            "w": 1865,
+            "h": 956,
+            "x": 310,
+            "y": 102,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 1865,
+            "clientWidth": 1865
+          },
+          {
+            "selector": ".timeline-panel",
+            "w": 2560,
+            "h": 340,
+            "x": 0,
+            "y": 1058,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 2560,
+            "clientWidth": 2560
+          }
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "添加本地图片",
+            "w": 1,
+            "h": 1
+          },
+          {
+            "label": "reduce-motion",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "label": "重置画布视图",
+            "w": 45,
+            "h": 19
+          },
+          {
+            "label": "音量",
+            "w": 65,
+            "h": 16
+          },
+          {
+            "label": "数量 / 密度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "速度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "大小",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "颜色",
+            "w": 30,
+            "h": 23
+          },
+          {
+            "label": "方向（°）",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "效果强度",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "音乐响应",
+            "w": 350,
+            "h": 16
+          },
+          {
+            "label": "添加 位置 X 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 位置 Y 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 宽度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 高度 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "添加 旋转 关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "图层不透明度",
+            "w": 320,
+            "h": 16
+          },
+          {
+            "label": "添加不透明度关键帧",
+            "w": 23,
+            "h": 28
+          },
+          {
+            "label": "选择或拖动 细雨",
+            "w": 2233,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 细雨 结束时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "选择或拖动 夜海生灵",
+            "w": 2233,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 开始时间",
+            "w": 14,
+            "h": 20
+          },
+          {
+            "label": "调整 夜海生灵 结束时间",
+            "w": 14,
+            "h": 20
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      }
+    },
+    "noWholePageHorizontalOverflow": true,
+    "ratios": [
+      {
+        "ratio": "0",
+        "expected": [
+          1920,
+          1080
+        ],
+        "actualCanvas": [
+          1100,
+          619
+        ]
+      },
+      {
+        "ratio": "2",
+        "expected": [
+          1080,
+          1920
+        ],
+        "actualCanvas": [
+          468,
+          832
+        ]
+      }
+    ],
+    "basicParameterChanged": {
+      "before": 0.5,
+      "after": 0.85,
+      "confirmedByTouch": null
+    },
+    "capturedScreenshots": [
+      "01-home.png",
+      "02-create.png",
+      "03-editor.png",
+      "04-canvas-0.png",
+      "04-canvas-2.png",
+      "05-ui-ratio-0.png",
+      "05-ui-ratio-2.png"
+    ],
+    "visualReview": "PENDING_MANUAL_SCREENSHOT_REVIEW"
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "layoutObservations": {
+      "home": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 390,
+        "documentScrollHeight": 1502,
+        "documentClientWidth": 390,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 390,
+            "h": 219.375,
+            "x": 0,
+            "y": 435.71875,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [
+          {
+            "label": "导入本地工程",
+            "w": 1,
+            "h": 1
+          }
+        ],
+        "heroGeometry": {
+          "rect": {
+            "left": 0,
+            "top": 67,
+            "right": 390,
+            "bottom": 668.90625
+          },
+          "children": [
+            {
+              "selector": ".hero-kicker",
+              "rect": {
+                "left": 17,
+                "top": 89,
+                "right": 192.421875,
+                "bottom": 101
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-copy h1",
+              "rect": {
+                "left": 17,
+                "top": 110,
+                "right": 257.859375,
+                "bottom": 194.3125
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-text",
+              "rect": {
+                "left": 17,
+                "top": 203.3125,
+                "right": 261.8125,
+                "bottom": 242.90625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-actions",
+              "rect": {
+                "left": 17,
+                "top": 257.90625,
+                "right": 272.03125,
+                "bottom": 301.90625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".creation-mode-choice",
+              "rect": {
+                "left": 17,
+                "top": 315.90625,
+                "right": 297.125,
+                "bottom": 375.90625
+              },
+              "inscribedInHero": true
+            },
+            {
+              "selector": ".hero-note",
+              "rect": {
+                "left": 17,
+                "top": 392.90625,
+                "right": 190.3125,
+                "bottom": 407.90625
+              },
+              "inscribedInHero": true
+            }
+          ],
+          "allContentInscribed": true
+        },
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "create": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 390,
+        "documentScrollHeight": 1509,
+        "documentClientWidth": 390,
+        "rows": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "smallControls": [],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      },
+      "editor": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "documentScrollWidth": 390,
+        "documentScrollHeight": 2170,
+        "documentClientWidth": 390,
+        "rows": [
+          {
+            "selector": "[data-testid=live-canvas]",
+            "w": 320,
+            "h": 180,
+            "x": 35,
+            "y": 50,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 320,
+            "clientWidth": 320
+          },
+          {
+            "selector": "[data-testid=play-pause]",
+            "w": 44,
+            "h": 44,
+            "x": 65.28125,
+            "y": 275.5,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 44,
+            "clientWidth": 44
+          },
+          {
+            "selector": "[data-testid=export-open]",
+            "w": 67.015625,
+            "h": 44,
+            "x": 310.984375,
+            "y": -459,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": false,
+            "scrollWidth": 65,
+            "clientWidth": 65
+          },
+          {
+            "selector": "[data-testid=switch-scene]",
+            "w": 0,
+            "h": 0,
+            "x": 0,
+            "y": 0,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": false,
+            "scrollWidth": 0,
+            "clientWidth": 0
+          },
+          {
+            "selector": "[data-testid=timeline-seek]",
+            "w": 296,
+            "h": 43,
+            "x": 94,
+            "y": 33,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 296,
+            "clientWidth": 296
+          },
+          {
+            "selector": "[data-testid=canvas-ratio]",
+            "w": 92,
+            "h": 44,
+            "x": 190.984375,
+            "y": -506,
+            "display": "block",
+            "visibility": "visible",
+            "visibleInViewport": false,
+            "scrollWidth": 90,
+            "clientWidth": 90
+          },
+          {
+            "selector": ".library-panel",
+            "w": 0,
+            "h": 0,
+            "x": 0,
+            "y": 0,
+            "display": "none",
+            "visibility": "visible",
+            "visibleInViewport": false,
+            "scrollWidth": 0,
+            "clientWidth": 0
+          },
+          {
+            "selector": ".inspector-panel",
+            "w": 390,
+            "h": 1461.640625,
+            "x": 0,
+            "y": 144,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          },
+          {
+            "selector": ".stage-panel",
+            "w": 390,
+            "h": 320,
+            "x": 0,
+            "y": 0,
+            "display": "grid",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          },
+          {
+            "selector": ".timeline-panel",
+            "w": 390,
+            "h": 116,
+            "x": 0,
+            "y": -36,
+            "display": "flex",
+            "visibility": "visible",
+            "visibleInViewport": true,
+            "scrollWidth": 390,
+            "clientWidth": 390
+          }
+        ],
+        "smallControls": [
+          {
+            "label": "reduce-motion",
+            "w": 14,
+            "h": 14
+          },
+          {
+            "label": "颜色",
+            "w": 30,
+            "h": 23
+          }
+        ],
+        "heroGeometry": null,
+        "controlReviewNote": "Sizes are geometric observations; accessibility exceptions, spacing, clipping and aesthetics require visual review."
+      }
+    },
+    "noWholePageHorizontalOverflow": true,
+    "ratios": [
+      {
+        "ratio": "0",
+        "expected": [
+          1920,
+          1080
+        ],
+        "actualCanvas": [
+          320,
+          180
+        ]
+      },
+      {
+        "ratio": "2",
+        "expected": [
+          1080,
+          1920
+        ],
+        "actualCanvas": [
+          127,
+          226
+        ]
+      }
+    ],
+    "basicParameterChanged": {
+      "before": 0.5,
+      "after": 0.85,
+      "confirmedByTouch": true
+    },
+    "capturedScreenshots": [
+      "01-home.png",
+      "02-create.png",
+      "03-editor.png",
+      "04-canvas-0.png",
+      "04-canvas-2.png",
+      "05-ui-ratio-0.png",
+      "05-ui-ratio-2.png",
+      "06-mobile-tools.png",
+      "07-mobile-parameters.png"
+    ],
+    "visualReview": "PENDING_MANUAL_SCREENSHOT_REVIEW"
+  }
+]

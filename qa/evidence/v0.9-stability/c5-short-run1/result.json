@@ -1,0 +1,1499 @@
+{
+  "schema": "musecanvas.v09-independent-software-QA/1",
+  "candidate": "v0.9-C5",
+  "dist": "dist",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/index-D6st4D5U.js": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "startedUtc": "2026-12-18T23:15:28.564628+00:00",
+  "status": "PARTIAL_CASE_SELECTION",
+  "selectedCases": [
+    "uploads",
+    "recovery",
+    "layout",
+    "benchmark",
+    "clock"
+  ],
+  "requiredCases": [
+    "soak",
+    "stress",
+    "modes",
+    "uploads",
+    "benchmark",
+    "clock",
+    "recovery",
+    "layout"
+  ],
+  "limits": {
+    "soakSeconds": 1800,
+    "switches": 54,
+    "effectAddDeleteCycles": 30,
+    "undoRedoPairs": 12,
+    "benchmarkWindowMs": 5000,
+    "modeRoundTrips": 12,
+    "modeSwitchCount": 24,
+    "modePauseHoldToleranceSec": 0.012,
+    "modeNativePauseAnchorToleranceSec": 0.15,
+    "modeHoldObservationMs": 400,
+    "AVTargetMs": 80,
+    "minClockSamplesPerSegment": 12,
+    "clockCalibrationMaxMs": 20,
+    "maxSampleReadMs": 45,
+    "bpmRelativeError": 0.03,
+    "heapRetainedGrowthFloorBytes": 33554432,
+    "heapRetainedGrowthRatio": 0.5,
+    "domNodesGrowthFloor": 200,
+    "domNodesGrowthRatio": 0.3,
+    "eventListenersGrowthFloor": 100,
+    "eventListenersGrowthRatio": 0.3,
+    "webGLHandleGrowthFloor": 8,
+    "webGLHandleGrowthRatio": 0.25,
+    "sameFrameMaxMaeByte": 0.08,
+    "minResponsiveControlPx": 24
+  },
+  "checks": [
+    {
+      "case": "uploads",
+      "name": "actual imported WAV BPM 60",
+      "passed": true,
+      "detail": {
+        "expectedBpm": 60,
+        "observedIntegerUiBpm": 60,
+        "relativeError": 0.0,
+        "fixtureSha256": "0692b3f3d5d564cb052b31245be9a9f1f55360b7b0b8a3d3a35319d9a7dc7c1b",
+        "actualUi": "节拍估计\n60 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual imported WAV BPM 90",
+      "passed": true,
+      "detail": {
+        "expectedBpm": 90,
+        "observedIntegerUiBpm": 90,
+        "relativeError": 0.0,
+        "fixtureSha256": "2cfa6c03893ea5e7097dd9c66aa10ebe284a58d5763fc712e271afc8baf8a1c4",
+        "actualUi": "节拍估计\n90 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual imported WAV BPM 120",
+      "passed": true,
+      "detail": {
+        "expectedBpm": 120,
+        "observedIntegerUiBpm": 120,
+        "relativeError": 0.0,
+        "fixtureSha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11",
+        "actualUi": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual imported WAV BPM 150",
+      "passed": true,
+      "detail": {
+        "expectedBpm": 150,
+        "observedIntegerUiBpm": 150,
+        "relativeError": 0.0,
+        "fixtureSha256": "6b84527d7cd547527ce962f8d3f69069dcc142c74d3bfefc47ca1dfdd7973d28",
+        "actualUi": "节拍估计\n150 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual silence does not invent BPM/confidence",
+      "passed": true,
+      "detail": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 0 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "case": "uploads",
+      "name": "actual independent low tone dominates declared band",
+      "passed": true,
+      "detail": {
+        "percent": [
+          100,
+          0,
+          0
+        ],
+        "ui": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n100 / 0 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual independent mid tone dominates declared band",
+      "passed": true,
+      "detail": {
+        "percent": [
+          0,
+          100,
+          0
+        ],
+        "ui": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 100 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "actual independent high tone dominates declared band",
+      "passed": true,
+      "detail": {
+        "percent": [
+          0,
+          0,
+          100
+        ],
+        "ui": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 0 / 100%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "energy-step local audio analyzed",
+      "passed": true,
+      "detail": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n100 / 0 / 0%\n相对频段功率\n高能片段\n1\n候选片段（非副歌识别）"
+    },
+    {
+      "case": "uploads",
+      "name": "actual multiple image decoder replacements",
+      "passed": true,
+      "detail": [
+        {
+          "file": "upload-0.png",
+          "sha256": "da42f0297c8e064966b72d3bb25df4f4f48bb8fed2743097e0390124a04d64c1",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "upload-1.jpg",
+          "sha256": "8b2c771d293647d628f2e69a1e5b0846e7d56307c0a28e87dd5990940ba92c7e",
+          "w": 513,
+          "h": 321
+        },
+        {
+          "file": "upload-2.webp",
+          "sha256": "8dc160f90939cec8320d51027c4a4eaa24ff508d5bc9f7ffc66432b19ea26c13",
+          "w": 800,
+          "h": 450
+        }
+      ]
+    },
+    {
+      "case": "uploads",
+      "name": "final repeated replacement inputs are sole committed image and audio",
+      "passed": true,
+      "detail": {
+        "expectedFixtureHashes": {
+          "8dc160f90939cec8320d51027c4a4eaa24ff508d5bc9f7ffc66432b19ea26c13": {
+            "name": "upload-2.webp",
+            "size": 1494
+          },
+          "2cfa6c03893ea5e7097dd9c66aa10ebe284a58d5763fc712e271afc8baf8a1c4": {
+            "name": "rhythm-90bpm.wav",
+            "size": 3072044
+          }
+        },
+        "storedUniqueBlobCount": 2
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "new actual image/audio pair 120 and playback lifecycle",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "case": "uploads",
+      "name": "new actual image/audio pair 150 and playback lifecycle",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "case": "uploads",
+      "name": "three real projects persist exact fixture bytes and prior framebuffer restores",
+      "passed": true,
+      "detail": {
+        "projectCount": 3,
+        "replayMaeByte": 0.0,
+        "expectedFixtureHashes": {
+          "8dc160f90939cec8320d51027c4a4eaa24ff508d5bc9f7ffc66432b19ea26c13": {
+            "name": "upload-2.webp",
+            "size": 1494
+          },
+          "2cfa6c03893ea5e7097dd9c66aa10ebe284a58d5763fc712e271afc8baf8a1c4": {
+            "name": "rhythm-90bpm.wav",
+            "size": 3072044
+          }
+        },
+        "storedUniqueBlobCount": 6
+      }
+    },
+    {
+      "case": "uploads",
+      "name": "uploads runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "recovery",
+      "name": "real hidden-tab gating",
+      "passed": null,
+      "detail": {
+        "observedAfterBringOtherTabToFront": {
+          "hidden": false,
+          "state": "visible"
+        },
+        "reason": "Headless browser did not expose actual visibilityState=hidden; no synthetic override."
+      }
+    },
+    {
+      "case": "recovery",
+      "name": "revealed visible app still reproduces prior fixed frame",
+      "passed": true,
+      "detail": {
+        "maeByte": 0.0
+      }
+    },
+    {
+      "case": "recovery",
+      "name": "real WEBGL_lose_context + user retry restores pixels/unchanged project/export",
+      "passed": true,
+      "detail": {
+        "replayMaeByte": 0.0,
+        "actualExport": {
+          "format": "PNG",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 2650656,
+          "sha256": "dc8a9e22a176aa582f33fba0cdfc4da3d1c02e118cd275f312df9b4a876602ee",
+          "uiSpecs": "1920 × 1080\n时间 00:03.10\n本地编码 · 均衡画质"
+        }
+      }
+    },
+    {
+      "case": "recovery",
+      "name": "real reload, open persisted project, original pixels and local asset bytes",
+      "passed": true,
+      "detail": {
+        "replayMaeByte": 0.0,
+        "expectedFixtureHashes": {
+          "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+            "name": "rhythm-120bpm.wav",
+            "size": 3072044
+          }
+        },
+        "storedUniqueBlobCount": 1
+      }
+    },
+    {
+      "case": "recovery",
+      "name": "recovery runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [
+          {
+            "name": "QA v09 context recovery.png",
+            "phase": "normal",
+            "time": 16568.218602326
+          }
+        ],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1366×768 actual template/editor/basic control and ratio, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "ratios": [
+          {
+            "ratio": "0",
+            "expected": [
+              1920,
+              1080
+            ],
+            "actualCanvas": [
+              507,
+              285
+            ]
+          },
+          {
+            "ratio": "2",
+            "expected": [
+              1080,
+              1920
+            ],
+            "actualCanvas": [
+              160,
+              284
+            ]
+          }
+        ],
+        "touch": null,
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1366×768 homepage hero text/CTA/mode choice/privacy note fit actual section",
+      "passed": true,
+      "detail": {
+        "rect": {
+          "left": 0,
+          "top": 74,
+          "right": 1366,
+          "bottom": 562.59375
+        },
+        "children": [
+          {
+            "selector": ".hero-kicker",
+            "rect": {
+              "left": 43.703125,
+              "top": 98,
+              "right": 236.515625,
+              "bottom": 111
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-copy h1",
+            "rect": {
+              "left": 43.703125,
+              "top": 132,
+              "right": 459.671875,
+              "bottom": 278.8125
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-text",
+            "rect": {
+              "left": 43.703125,
+              "top": 297.8125,
+              "right": 329.3125,
+              "bottom": 349.59375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-actions",
+            "rect": {
+              "left": 43.703125,
+              "top": 375.59375,
+              "right": 320.734375,
+              "bottom": 418.59375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".creation-mode-choice",
+            "rect": {
+              "left": 43.703125,
+              "top": 432.59375,
+              "right": 333.828125,
+              "bottom": 494.59375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-note",
+            "rect": {
+              "left": 43.703125,
+              "top": 519.59375,
+              "right": 247.875,
+              "bottom": 537.59375
+            },
+            "inscribedInHero": true
+          }
+        ],
+        "allContentInscribed": true
+      }
+    },
+    {
+      "case": "layout",
+      "name": "layout-1366x768 runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1440×900 actual template/editor/basic control and ratio, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "ratios": [
+          {
+            "ratio": "0",
+            "expected": [
+              1920,
+              1080
+            ],
+            "actualCanvas": [
+              676,
+              380
+            ]
+          },
+          {
+            "ratio": "2",
+            "expected": [
+              1080,
+              1920
+            ],
+            "actualCanvas": [
+              214,
+              380
+            ]
+          }
+        ],
+        "touch": null,
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1440×900 homepage hero text/CTA/mode choice/privacy note fit actual section",
+      "passed": true,
+      "detail": {
+        "rect": {
+          "left": 0,
+          "top": 74,
+          "right": 1440,
+          "bottom": 570.5625
+        },
+        "children": [
+          {
+            "selector": ".hero-kicker",
+            "rect": {
+              "left": 46.078125,
+              "top": 98,
+              "right": 238.890625,
+              "bottom": 111
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-copy h1",
+            "rect": {
+              "left": 46.078125,
+              "top": 132,
+              "right": 484.625,
+              "bottom": 286.78125
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-text",
+            "rect": {
+              "left": 46.078125,
+              "top": 305.78125,
+              "right": 331.6875,
+              "bottom": 357.5625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-actions",
+            "rect": {
+              "left": 46.078125,
+              "top": 383.5625,
+              "right": 323.109375,
+              "bottom": 426.5625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".creation-mode-choice",
+            "rect": {
+              "left": 46.078125,
+              "top": 440.5625,
+              "right": 336.203125,
+              "bottom": 502.5625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-note",
+            "rect": {
+              "left": 46.078125,
+              "top": 527.5625,
+              "right": 250.25,
+              "bottom": 545.5625
+            },
+            "inscribedInHero": true
+          }
+        ],
+        "allContentInscribed": true
+      }
+    },
+    {
+      "case": "layout",
+      "name": "layout-1440x900 runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1920×1080 actual template/editor/basic control and ratio, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "ratios": [
+          {
+            "ratio": "0",
+            "expected": [
+              1920,
+              1080
+            ],
+            "actualCanvas": [
+              907,
+              510
+            ]
+          },
+          {
+            "ratio": "2",
+            "expected": [
+              1080,
+              1920
+            ],
+            "actualCanvas": [
+              287,
+              510
+            ]
+          }
+        ],
+        "touch": null,
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "layout",
+      "name": "1920×1080 homepage hero text/CTA/mode choice/privacy note fit actual section",
+      "passed": true,
+      "detail": {
+        "rect": {
+          "left": 0,
+          "top": 74,
+          "right": 1920,
+          "bottom": 615
+        },
+        "children": [
+          {
+            "selector": ".hero-kicker",
+            "rect": {
+              "left": 48,
+              "top": 117.609375,
+              "right": 240.8125,
+              "bottom": 130.609375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-copy h1",
+            "rect": {
+              "left": 48,
+              "top": 151.609375,
+              "right": 501.390625,
+              "bottom": 311.609375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-text",
+            "rect": {
+              "left": 48,
+              "top": 330.609375,
+              "right": 333.609375,
+              "bottom": 382.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-actions",
+            "rect": {
+              "left": 48,
+              "top": 408.390625,
+              "right": 325.03125,
+              "bottom": 451.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".creation-mode-choice",
+            "rect": {
+              "left": 48,
+              "top": 465.390625,
+              "right": 338.125,
+              "bottom": 527.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-note",
+            "rect": {
+              "left": 48,
+              "top": 552.390625,
+              "right": 252.171875,
+              "bottom": 570.390625
+            },
+            "inscribedInHero": true
+          }
+        ],
+        "allContentInscribed": true
+      }
+    },
+    {
+      "case": "layout",
+      "name": "layout-1920x1080 runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "2560×1440 actual template/editor/basic control and ratio, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          2560,
+          1440
+        ],
+        "ratios": [
+          {
+            "ratio": "0",
+            "expected": [
+              1920,
+              1080
+            ],
+            "actualCanvas": [
+              1100,
+              619
+            ]
+          },
+          {
+            "ratio": "2",
+            "expected": [
+              1080,
+              1920
+            ],
+            "actualCanvas": [
+              468,
+              832
+            ]
+          }
+        ],
+        "touch": null,
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "layout",
+      "name": "2560×1440 homepage hero text/CTA/mode choice/privacy note fit actual section",
+      "passed": true,
+      "detail": {
+        "rect": {
+          "left": 0,
+          "top": 74,
+          "right": 2560,
+          "bottom": 615
+        },
+        "children": [
+          {
+            "selector": ".hero-kicker",
+            "rect": {
+              "left": 48,
+              "top": 117.609375,
+              "right": 240.8125,
+              "bottom": 130.609375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-copy h1",
+            "rect": {
+              "left": 48,
+              "top": 151.609375,
+              "right": 501.390625,
+              "bottom": 311.609375
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-text",
+            "rect": {
+              "left": 48,
+              "top": 330.609375,
+              "right": 333.609375,
+              "bottom": 382.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-actions",
+            "rect": {
+              "left": 48,
+              "top": 408.390625,
+              "right": 325.03125,
+              "bottom": 451.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".creation-mode-choice",
+            "rect": {
+              "left": 48,
+              "top": 465.390625,
+              "right": 338.125,
+              "bottom": 527.390625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-note",
+            "rect": {
+              "left": 48,
+              "top": 552.390625,
+              "right": 252.171875,
+              "bottom": 570.390625
+            },
+            "inscribedInHero": true
+          }
+        ],
+        "allContentInscribed": true
+      }
+    },
+    {
+      "case": "layout",
+      "name": "layout-2560x1440 runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "390×844 actual template/editor/basic control and ratio, no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          390,
+          844
+        ],
+        "ratios": [
+          {
+            "ratio": "0",
+            "expected": [
+              1920,
+              1080
+            ],
+            "actualCanvas": [
+              320,
+              180
+            ]
+          },
+          {
+            "ratio": "2",
+            "expected": [
+              1080,
+              1920
+            ],
+            "actualCanvas": [
+              127,
+              226
+            ]
+          }
+        ],
+        "touch": true,
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "layout",
+      "name": "390×844 homepage hero text/CTA/mode choice/privacy note fit actual section",
+      "passed": true,
+      "detail": {
+        "rect": {
+          "left": 0,
+          "top": 67,
+          "right": 390,
+          "bottom": 668.90625
+        },
+        "children": [
+          {
+            "selector": ".hero-kicker",
+            "rect": {
+              "left": 17,
+              "top": 89,
+              "right": 192.421875,
+              "bottom": 101
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-copy h1",
+            "rect": {
+              "left": 17,
+              "top": 110,
+              "right": 257.859375,
+              "bottom": 194.3125
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-text",
+            "rect": {
+              "left": 17,
+              "top": 203.3125,
+              "right": 261.8125,
+              "bottom": 242.90625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-actions",
+            "rect": {
+              "left": 17,
+              "top": 257.90625,
+              "right": 272.03125,
+              "bottom": 301.90625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".creation-mode-choice",
+            "rect": {
+              "left": 17,
+              "top": 315.90625,
+              "right": 297.125,
+              "bottom": 375.90625
+            },
+            "inscribedInHero": true
+          },
+          {
+            "selector": ".hero-note",
+            "rect": {
+              "left": 17,
+              "top": 392.90625,
+              "right": 190.3125,
+              "bottom": 407.90625
+            },
+            "inscribedInHero": true
+          }
+        ],
+        "allContentInscribed": true
+      }
+    },
+    {
+      "case": "layout",
+      "name": "layout-390x844 runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "layout",
+      "name": "manual visual checks of screenshot layout / text truncation / brand quality",
+      "passed": null,
+      "detail": {
+        "reason": "Screenshots captured; an independent reviewer must actually inspect them and record visible clipping, overlaps, text/icon legibility and aesthetics. Objective geometry alone is not visual certification.",
+        "evidence": "layout/layout.json and viewport folders"
+      }
+    },
+    {
+      "case": "benchmark",
+      "name": "6 scenes × 2 quality modes × 2 real layer workloads; browser submission windows",
+      "passed": true,
+      "detail": {
+        "windows": 24,
+        "windowSeconds": 5.0,
+        "columnMeaning": "renderAt submissions/s and DOM/RAF observations: no physical FPS score",
+        "renderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        },
+        "rawWindowsFile": "windows.json"
+      }
+    },
+    {
+      "case": "benchmark",
+      "name": "quality mode actually lowers backing pixels in at least one matched viewport",
+      "passed": true,
+      "detail": [
+        {
+          "template": "luminous-reef",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "afterglow-highway",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "bloom-within",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "two-moons",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "starry-reverie",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "vinyl-memories",
+          "effectCount": 0,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "luminous-reef",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "afterglow-highway",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "bloom-within",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "two-moons",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "starry-reverie",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        },
+        {
+          "template": "vinyl-memories",
+          "effectCount": 3,
+          "balancedPixels": 462570,
+          "lowPixels": 230400,
+          "lowFewerPixels": true
+        }
+      ]
+    },
+    {
+      "case": "benchmark",
+      "name": "real rain particle density control changes frozen rendered output",
+      "passed": true,
+      "detail": {
+        "zeroVsMaxRGBMaeByte": 0.2368239761909909,
+        "authoredDefault": "0.5"
+      }
+    },
+    {
+      "case": "benchmark",
+      "name": "real reduced-motion mode with three basic effects freezes intrinsic animation",
+      "passed": true,
+      "detail": {
+        "normalT3ToT6RGBMaeByte": 9.052876321421623,
+        "reducedT3ToT6RGBMaeByte": 0.0
+      }
+    },
+    {
+      "case": "benchmark",
+      "name": "physical normal desktop 60FPS / low-device 30FPS",
+      "passed": null,
+      "detail": {
+        "reason": "Browser renderer submission + RAF are not physical monitor presentation. Headless/software cannot certify either hardware target.",
+        "softwareGlRequested": true,
+        "actualRenderer": {
+          "backend": "webgl2",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "vendor": "Google Inc. (Google)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "maxTextureSize": 8192,
+          "maxFramebufferSize": 8192,
+          "attrs": {
+            "alpha": false,
+            "antialias": false,
+            "depth": false,
+            "desynchronized": false,
+            "failIfMajorPerformanceCaveat": false,
+            "powerPreference": "high-performance",
+            "premultipliedAlpha": true,
+            "preserveDrawingBuffer": true,
+            "stencil": false,
+            "xrCompatible": false
+          }
+        }
+      }
+    },
+    {
+      "case": "benchmark",
+      "name": "benchmark runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "clock",
+      "name": "real authored linear marker calibrated by frozen renderer native framebuffer",
+      "passed": true,
+      "detail": {
+        "maxStaticErrorMs": 0.6615214994489804,
+        "onePixelInclusiveBoundMs": 11.245865490628695
+      }
+    },
+    {
+      "case": "clock",
+      "name": "native audio timestamp vs actual rendered marker: normal play",
+      "passed": null,
+      "detail": {
+        "segment": "normal play",
+        "passed": null,
+        "decision": "insufficient valid timestamp/readback observations",
+        "usable": 0,
+        "total": 4,
+        "coverageFraction": 0.0,
+        "rawMaxAbsEstimateErrorMs": null,
+        "rawP95AbsEstimateErrorMs": null,
+        "maxEstimateErrorWithUncertaintyMs": null,
+        "definiteEstimateBreaches": 0,
+        "logicalClockDiagnosticMaxAbsErrorMs": 408.2494181060885,
+        "physicalSpeakerDisplaySync": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "clock",
+      "name": "actual pause freezes marker and playhead, native source no longer active",
+      "passed": true,
+      "detail": {
+        "timeA": 4.849,
+        "timeB": 4.849,
+        "maeByte": 0.0
+      }
+    },
+    {
+      "case": "clock",
+      "name": "native audio timestamp vs actual rendered marker: seek then resume",
+      "passed": null,
+      "detail": {
+        "segment": "seek then resume",
+        "passed": null,
+        "decision": "insufficient valid timestamp/readback observations",
+        "usable": 0,
+        "total": 3,
+        "coverageFraction": 0.0,
+        "rawMaxAbsEstimateErrorMs": null,
+        "rawP95AbsEstimateErrorMs": null,
+        "maxEstimateErrorWithUncertaintyMs": null,
+        "definiteEstimateBreaches": 0,
+        "logicalClockDiagnosticMaxAbsErrorMs": 536.177125756586,
+        "physicalSpeakerDisplaySync": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "clock",
+      "name": "native audio timestamp vs actual rendered marker: live seek while playing",
+      "passed": null,
+      "detail": {
+        "segment": "live seek while playing",
+        "passed": null,
+        "decision": "insufficient valid timestamp/readback observations",
+        "usable": 0,
+        "total": 2,
+        "coverageFraction": 0.0,
+        "rawMaxAbsEstimateErrorMs": null,
+        "rawP95AbsEstimateErrorMs": null,
+        "maxEstimateErrorWithUncertaintyMs": null,
+        "definiteEstimateBreaches": 0,
+        "logicalClockDiagnosticMaxAbsErrorMs": 1068.2106168450493,
+        "physicalSpeakerDisplaySync": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "clock",
+      "name": "physical speaker-to-visible display 80ms target",
+      "passed": null,
+      "detail": "Native audio output timestamp is an estimate; reading rendered pixels does not measure monitor presentation or acoustic onset. Any valid software error is reported above; physical common-clock microphone/display capture required."
+    },
+    {
+      "case": "clock",
+      "name": "clock runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "global",
+      "name": "frozen dist remained byte-identical",
+      "passed": true,
+      "detail": {
+        "fileCount": 59
+      }
+    }
+  ],
+  "cases": {
+    "soak": {
+      "state": "NOT_SELECTED"
+    },
+    "stress": {
+      "state": "NOT_SELECTED"
+    },
+    "modes": {
+      "state": "NOT_SELECTED"
+    },
+    "uploads": {
+      "state": "PASS",
+      "startedUtc": "2026-12-18T23:15:29.285400+00:00",
+      "endedUtc": "2026-12-18T23:15:47.206098+00:00"
+    },
+    "benchmark": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T23:16:42.752109+00:00",
+      "endedUtc": "2026-12-18T23:19:33.619713+00:00"
+    },
+    "clock": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T23:19:33.621226+00:00",
+      "endedUtc": "2026-12-18T23:19:54.178158+00:00"
+    },
+    "recovery": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T23:15:47.206666+00:00",
+      "endedUtc": "2026-12-18T23:16:03.477388+00:00"
+    },
+    "layout": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T23:16:03.478028+00:00",
+      "endedUtc": "2026-12-18T23:16:42.751075+00:00"
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "logicalCpuCount": 9,
+    "headless": true,
+    "softwareGLRequested": true,
+    "chromiumExecutable": "/tmp/chromium"
+  },
+  "physicalHardware": {
+    "displayFps": "UNVERIFIED (no display presentation measurement)",
+    "gpuVram": "UNVERIFIED (no physical GPU allocation measurement)",
+    "speakerToDisplaySync": "UNVERIFIED (no synchronized mic/photodiode or external capture)"
+  },
+  "notes": [
+    "All media are QA-created, local-only. No product imports/state setters.",
+    "Named checks are predeclared engineering gates. Physical hardware targets are not inferred from CDP or software frames.",
+    "Runtime logs and screenshot observations may require independent visual grading."
+  ],
+  "fixtureManifestSha256": "12ec266d948f94cd7ab3eba7893873730b0a9a45f0aa0af3f691551bc4948c10",
+  "endedUtc": "2026-12-18T23:19:54.287866+00:00",
+  "summary": {
+    "cases": {
+      "soak": {
+        "state": "NOT_SELECTED"
+      },
+      "stress": {
+        "state": "NOT_SELECTED"
+      },
+      "modes": {
+        "state": "NOT_SELECTED"
+      },
+      "uploads": {
+        "state": "PASS",
+        "startedUtc": "2026-12-18T23:15:29.285400+00:00",
+        "endedUtc": "2026-12-18T23:15:47.206098+00:00"
+      },
+      "benchmark": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T23:16:42.752109+00:00",
+        "endedUtc": "2026-12-18T23:19:33.619713+00:00"
+      },
+      "clock": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T23:19:33.621226+00:00",
+        "endedUtc": "2026-12-18T23:19:54.178158+00:00"
+      },
+      "recovery": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T23:15:47.206666+00:00",
+        "endedUtc": "2026-12-18T23:16:03.477388+00:00"
+      },
+      "layout": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T23:16:03.478028+00:00",
+        "endedUtc": "2026-12-18T23:16:42.751075+00:00"
+      }
+    },
+    "checksPassed": 43,
+    "checksFailed": 0,
+    "checksUnverified": 7,
+    "scope": "Software evidence only, never an unconditional 1.0 release score."
+  }
+}

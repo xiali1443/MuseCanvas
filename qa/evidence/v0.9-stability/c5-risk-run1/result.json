@@ -1,0 +1,3347 @@
+{
+  "schema": "musecanvas.v09-independent-software-QA/1",
+  "candidate": "v0.9-C5",
+  "dist": "dist",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/index-D6st4D5U.js": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "startedUtc": "2026-12-18T22:41:04.682025+00:00",
+  "status": "PARTIAL_CASE_SELECTION",
+  "selectedCases": [
+    "stress",
+    "modes"
+  ],
+  "requiredCases": [
+    "soak",
+    "stress",
+    "modes",
+    "uploads",
+    "benchmark",
+    "clock",
+    "recovery",
+    "layout"
+  ],
+  "limits": {
+    "soakSeconds": 1800,
+    "switches": 54,
+    "effectAddDeleteCycles": 30,
+    "undoRedoPairs": 12,
+    "benchmarkWindowMs": 5000,
+    "modeRoundTrips": 12,
+    "modeSwitchCount": 24,
+    "modePauseHoldToleranceSec": 0.012,
+    "modeNativePauseAnchorToleranceSec": 0.15,
+    "modeHoldObservationMs": 400,
+    "AVTargetMs": 80,
+    "minClockSamplesPerSegment": 12,
+    "clockCalibrationMaxMs": 20,
+    "maxSampleReadMs": 45,
+    "bpmRelativeError": 0.03,
+    "heapRetainedGrowthFloorBytes": 33554432,
+    "heapRetainedGrowthRatio": 0.5,
+    "domNodesGrowthFloor": 200,
+    "domNodesGrowthRatio": 0.3,
+    "eventListenersGrowthFloor": 100,
+    "eventListenersGrowthRatio": 0.3,
+    "webGLHandleGrowthFloor": 8,
+    "webGLHandleGrowthRatio": 0.25,
+    "sameFrameMaxMaeByte": 0.08,
+    "minResponsiveControlPx": 24
+  },
+  "checks": [
+    {
+      "case": "stress",
+      "name": "54 real successful template switches over six scenes",
+      "passed": true,
+      "detail": {
+        "count": 54,
+        "templates": [
+          "afterglow-highway",
+          "bloom-within",
+          "luminous-reef",
+          "starry-reverie",
+          "two-moons",
+          "vinyl-memories"
+        ],
+        "uiReadyElapsedP50Ms": 437.7028255003097,
+        "uiReadyElapsedP95Ms": 2023.5575875502939
+      }
+    },
+    {
+      "case": "stress",
+      "name": "30 actual add/delete cycles covering all 15 effects",
+      "passed": true,
+      "detail": {
+        "cycles": [
+          {
+            "cycle": 1,
+            "effect": "rain",
+            "layerId": "layer-fx-fd41fc7b-b55a-46c9-a7f8-c9aae0b450ad"
+          },
+          {
+            "cycle": 1,
+            "effect": "snow",
+            "layerId": "layer-fx-29d8a829-5307-490c-9c7e-9238421cef23"
+          },
+          {
+            "cycle": 1,
+            "effect": "fireflies",
+            "layerId": "layer-fx-49c74c32-9c95-4b76-b323-71415403d23f"
+          },
+          {
+            "cycle": 1,
+            "effect": "petals",
+            "layerId": "layer-fx-2dae8d73-c48f-4aa4-8752-55397f2929d1"
+          },
+          {
+            "cycle": 1,
+            "effect": "bokeh",
+            "layerId": "layer-fx-6542afc3-5bca-4b27-9e86-a07633896f98"
+          },
+          {
+            "cycle": 1,
+            "effect": "grain",
+            "layerId": "layer-fx-cc795a64-7a93-41b6-8356-48e3e58dd4fa"
+          },
+          {
+            "cycle": 1,
+            "effect": "ripple",
+            "layerId": "layer-fx-be07dfd5-c693-4ee4-9d79-15090c671090"
+          },
+          {
+            "cycle": 1,
+            "effect": "stars",
+            "layerId": "layer-fx-ecd69bb2-b988-436f-9df1-d21602a26e95"
+          },
+          {
+            "cycle": 1,
+            "effect": "spectrum",
+            "layerId": "layer-fx-a98721c7-5ccc-41bd-b2a1-144241625d86"
+          },
+          {
+            "cycle": 1,
+            "effect": "edge-glow",
+            "layerId": "layer-fx-b8790893-052d-48bf-a43f-33589ce3da52"
+          },
+          {
+            "cycle": 1,
+            "effect": "dynamic-light",
+            "layerId": "layer-fx-f80524ca-dac6-470a-b715-6a96a076d7bc"
+          },
+          {
+            "cycle": 1,
+            "effect": "meteors",
+            "layerId": "layer-fx-4fd26837-ed3a-417e-bebd-33ab8d587ca0"
+          },
+          {
+            "cycle": 1,
+            "effect": "fog",
+            "layerId": "layer-fx-e2c9e599-16b9-45db-bf82-c38cbb0a68e4"
+          },
+          {
+            "cycle": 1,
+            "effect": "aurora",
+            "layerId": "layer-fx-f983b2f2-6151-4c57-942f-50c7e586ffd6"
+          },
+          {
+            "cycle": 1,
+            "effect": "dust",
+            "layerId": "layer-fx-caff3413-d4f5-4c0f-ad3f-ac57075d14c9"
+          },
+          {
+            "cycle": 2,
+            "effect": "rain",
+            "layerId": "layer-fx-ba73531a-e386-4e02-b827-cc1a0a991094"
+          },
+          {
+            "cycle": 2,
+            "effect": "snow",
+            "layerId": "layer-fx-4b70b253-60e0-4728-9ac7-1c0463ce25a8"
+          },
+          {
+            "cycle": 2,
+            "effect": "fireflies",
+            "layerId": "layer-fx-94bb2905-4d9e-4b26-9a05-f562b212d9b5"
+          },
+          {
+            "cycle": 2,
+            "effect": "petals",
+            "layerId": "layer-fx-ee096145-4e78-4c86-a5e1-571031533c72"
+          },
+          {
+            "cycle": 2,
+            "effect": "bokeh",
+            "layerId": "layer-fx-535c018d-7d60-4412-a3f8-f6dff60b271f"
+          },
+          {
+            "cycle": 2,
+            "effect": "grain",
+            "layerId": "layer-fx-6755142a-0b90-40b8-9a1f-ea73d5a17ac5"
+          },
+          {
+            "cycle": 2,
+            "effect": "ripple",
+            "layerId": "layer-fx-7f2686a9-4326-401d-9221-4a578e94f576"
+          },
+          {
+            "cycle": 2,
+            "effect": "stars",
+            "layerId": "layer-fx-f916a86d-3d95-4357-b058-dae5fb80c182"
+          },
+          {
+            "cycle": 2,
+            "effect": "spectrum",
+            "layerId": "layer-fx-d9cbfcf6-69b8-4b0a-956b-72f4a0447ebf"
+          },
+          {
+            "cycle": 2,
+            "effect": "edge-glow",
+            "layerId": "layer-fx-bab17396-57c4-484c-b500-9725fe14ff0c"
+          },
+          {
+            "cycle": 2,
+            "effect": "dynamic-light",
+            "layerId": "layer-fx-f46d30ca-3aa6-4fd7-a91c-c2413e6b3603"
+          },
+          {
+            "cycle": 2,
+            "effect": "meteors",
+            "layerId": "layer-fx-fbe19506-cf66-42ee-9875-dd2bae16ca51"
+          },
+          {
+            "cycle": 2,
+            "effect": "fog",
+            "layerId": "layer-fx-4dc96de6-1c2e-43d3-8c87-3f678b09187e"
+          },
+          {
+            "cycle": 2,
+            "effect": "aurora",
+            "layerId": "layer-fx-879473ff-4797-4032-bb16-e3967d3a1c68"
+          },
+          {
+            "cycle": 2,
+            "effect": "dust",
+            "layerId": "layer-fx-ea16d8b7-950c-429a-93e5-27952707da4d"
+          }
+        ]
+      }
+    },
+    {
+      "case": "stress",
+      "name": "12 actual undo/redo pairs and matched framebuffer recovery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "case": "stress",
+      "name": "completed actual dynamic GIF #1",
+      "passed": true,
+      "detail": {
+        "format": "GIF",
+        "dimensions": [
+          480,
+          270
+        ],
+        "bytes": 531699,
+        "sha256": "c3539cdb7449f54873c6b2c0fb49b5324ff777a3455bd852b959b76cce8952e6",
+        "uiSpecs": "480 × 270\n1.00 秒 · 约 10 帧\n本地编码 · 均衡画质",
+        "frames": 10,
+        "loop": 0,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "durationMs": 1000,
+        "distinctFrames": 10
+      }
+    },
+    {
+      "case": "stress",
+      "name": "completed actual animated WebP #1",
+      "passed": true,
+      "detail": {
+        "format": "WEBP",
+        "dimensions": [
+          480,
+          270
+        ],
+        "bytes": 316172,
+        "sha256": "292c5e0babf0ed4a1f51110f33c1f6a436d5928226598eb2d532607b7b2f0edd",
+        "uiSpecs": "480 × 270\n1.00 秒 · 约 10 帧\n本地编码 · 均衡画质",
+        "frames": 10,
+        "loop": 0,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "durationMs": 1000,
+        "distinctFrames": 10
+      }
+    },
+    {
+      "case": "stress",
+      "name": "real active dynamic export cancelled",
+      "passed": true,
+      "detail": {
+        "kind": "gif",
+        "configuredSeconds": 12,
+        "progressBeforeCancel": "准备画面\n0%",
+        "wallElapsedMs": 1804.5181540001067,
+        "noDownloadObservedWindowMs": 1500,
+        "caveat": "Next completed real export is additionally required to demonstrate recovery. A finite window cannot prove absence of all future latent events."
+      }
+    },
+    {
+      "case": "stress",
+      "name": "completed actual dynamic GIF after cancellation",
+      "passed": true,
+      "detail": {
+        "format": "GIF",
+        "dimensions": [
+          480,
+          270
+        ],
+        "bytes": 531699,
+        "sha256": "c3539cdb7449f54873c6b2c0fb49b5324ff777a3455bd852b959b76cce8952e6",
+        "uiSpecs": "480 × 270\n1.00 秒 · 约 10 帧\n本地编码 · 均衡画质",
+        "frames": 10,
+        "loop": 0,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "durationMs": 1000,
+        "distinctFrames": 10
+      }
+    },
+    {
+      "case": "stress",
+      "name": "completed second actual animated WebP",
+      "passed": true,
+      "detail": {
+        "format": "WEBP",
+        "dimensions": [
+          480,
+          270
+        ],
+        "bytes": 316172,
+        "sha256": "292c5e0babf0ed4a1f51110f33c1f6a436d5928226598eb2d532607b7b2f0edd",
+        "uiSpecs": "480 × 270\n1.00 秒 · 约 10 帧\n本地编码 · 均衡画质",
+        "frames": 10,
+        "loop": 0,
+        "durationsMs": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "durationMs": 1000,
+        "distinctFrames": 10
+      }
+    },
+    {
+      "case": "stress",
+      "name": "exactly four completed downloads across two GIFs/two WebPs and one cancellation",
+      "passed": true,
+      "detail": {
+        "downloadEvents": [
+          {
+            "name": "QA v09 stress.gif",
+            "phase": "normal",
+            "time": 14605.448983574
+          },
+          {
+            "name": "QA v09 stress.webp",
+            "phase": "normal",
+            "time": 14609.054231544
+          },
+          {
+            "name": "QA v09 stress.gif",
+            "phase": "normal",
+            "time": 14616.370037152
+          },
+          {
+            "name": "QA v09 stress.webp",
+            "phase": "normal",
+            "time": 14620.37754794
+          }
+        ]
+      }
+    },
+    {
+      "case": "stress",
+      "name": "matched scene post-GC heap/DOM/native resource trend (switches)",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "metrics": [
+          {
+            "name": "post-GC JS heap used",
+            "passed": true,
+            "values": [
+              10078972,
+              10416320,
+              10766408,
+              10973296,
+              11207128,
+              11213456
+            ],
+            "retainedDelta": 1134484,
+            "growthGuard": 33554432,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC DOM nodes",
+            "passed": true,
+            "values": [
+              2690,
+              2690,
+              2690,
+              2690,
+              2690,
+              2690
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 807.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC event listeners",
+            "passed": true,
+            "values": [
+              325,
+              325,
+              325,
+              325,
+              325,
+              325
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 100,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "native core allocation/deletion hook coverage",
+            "passed": true
+          },
+          {
+            "name": "active product GL matched context count",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "name": "active product explicit GL buffer",
+            "passed": true,
+            "values": [
+              72,
+              72,
+              72,
+              72,
+              72,
+              72
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 18.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL texture",
+            "passed": true,
+            "values": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL program",
+            "passed": true,
+            "values": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL shader",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL framebuffer",
+            "passed": true,
+            "values": [
+              6,
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL renderbuffer",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL vertexArray",
+            "passed": true,
+            "values": [
+              23,
+              23,
+              23,
+              23,
+              23,
+              23
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL query",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sampler",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sync",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL transformFeedback",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "reachable detached unlost contexts",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 2,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          }
+        ],
+        "physicalGpuMemory": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "stress",
+      "name": "matched scene post-GC heap/DOM/native resource trend (edit/export)",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "metrics": [
+          {
+            "name": "post-GC JS heap used",
+            "passed": true,
+            "values": [
+              11213456,
+              11290800,
+              11419320,
+              11468324,
+              11408692,
+              11547452,
+              11562860,
+              11603116,
+              11677884
+            ],
+            "retainedDelta": 464428,
+            "growthGuard": 33554432,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC DOM nodes",
+            "passed": true,
+            "values": [
+              2690,
+              2690,
+              2690,
+              2700,
+              2827,
+              2865,
+              2823,
+              2830,
+              2865
+            ],
+            "retainedDelta": 175,
+            "growthGuard": 807.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC event listeners",
+            "passed": true,
+            "values": [
+              325,
+              325,
+              325,
+              325,
+              339,
+              344,
+              339,
+              339,
+              344
+            ],
+            "retainedDelta": 19,
+            "growthGuard": 100,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "native core allocation/deletion hook coverage",
+            "passed": true
+          },
+          {
+            "name": "active product GL matched context count",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "name": "active product explicit GL buffer",
+            "passed": true,
+            "values": [
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 18.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL texture",
+            "passed": true,
+            "values": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL program",
+            "passed": true,
+            "values": [
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17,
+              17
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL shader",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL framebuffer",
+            "passed": true,
+            "values": [
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL renderbuffer",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL vertexArray",
+            "passed": true,
+            "values": [
+              23,
+              23,
+              23,
+              23,
+              23,
+              23,
+              23,
+              23,
+              23
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL query",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sampler",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sync",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL transformFeedback",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "reachable detached unlost contexts",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 2,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          }
+        ],
+        "physicalGpuMemory": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "stress",
+      "name": "actual saved asset byte integrity",
+      "passed": true,
+      "detail": {
+        "expectedFixtureHashes": {
+          "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+            "name": "rhythm-120bpm.wav",
+            "size": 3072044
+          }
+        },
+        "storedUniqueBlobCount": 1
+      }
+    },
+    {
+      "case": "stress",
+      "name": "physical VRAM release",
+      "passed": null,
+      "detail": "WebGL API counts, actual context loss and reachability, and OS PSS are not driver VRAM byte observations."
+    },
+    {
+      "case": "stress",
+      "name": "stress runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [
+          {
+            "name": "QA v09 stress.gif",
+            "phase": "normal",
+            "time": 14605.448983574
+          },
+          {
+            "name": "QA v09 stress.webp",
+            "phase": "normal",
+            "time": 14609.054231544
+          },
+          {
+            "name": "QA v09 stress.gif",
+            "phase": "normal",
+            "time": 14616.370037152
+          },
+          {
+            "name": "QA v09 stress.webp",
+            "phase": "normal",
+            "time": 14620.37754794
+          }
+        ],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "modes",
+      "name": "24 actual measured mode switches / 12 Lite→Pro round-trips (warm-up excluded), ending Pro",
+      "passed": true,
+      "detail": {
+        "count": 24,
+        "activeAudioAtUserActivation": 12,
+        "pausedAtActivation": 12,
+        "actualKeyboardEnterActivations": 12,
+        "finalProject": {
+          "id": "project-9b7f127c-5568-4e20-bf37-0031bf841ce3",
+          "revision": 3,
+          "projectContentSha256": "f82acab1e91518d78da1274895e0079f36b2ba727b514aa0f7239febcbd183a3",
+          "storedHeads": 1,
+          "retainedRevisions": 1
+        },
+        "assets": {
+          "expectedFixtureHashes": {
+            "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+              "name": "rhythm-120bpm.wav",
+              "size": 3072044
+            }
+          },
+          "storedUniqueBlobCount": 1
+        },
+        "readyTimeP95Ms": 2274.8280207008975
+      }
+    },
+    {
+      "case": "modes",
+      "name": "shared persisted project ID/revision/content, native playing pause/position and real framebuffer at every switch",
+      "passed": true,
+      "detail": {
+        "sameModeReferenceCheckpoints": 10,
+        "holdToleranceSeconds": 0.012,
+        "nativeLogicalAnchorToleranceSec": 0.15,
+        "scope": "Mode switches intentionally pause; audio clock here verifies transport, not 80ms output A/V."
+      }
+    },
+    {
+      "case": "modes",
+      "name": "one actual connected WebGL context and observable retirement of prior mode renderers at matched GC checkpoints",
+      "passed": true,
+      "detail": {
+        "retiredContextCount": 26,
+        "lastObservationsPerContext": [
+          {
+            "contextId": 2,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 3,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 4,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 5,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 6,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 7,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 8,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 9,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 10,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 11,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 12,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 13,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 14,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 15,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 16,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 17,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 18,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 19,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 20,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 21,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 22,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 23,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 24,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 25,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 26,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          },
+          {
+            "contextId": 27,
+            "connected": null,
+            "reachable": false,
+            "contextLost": null,
+            "lostEvents": 1,
+            "created": {
+              "buffer": 63,
+              "texture": 10,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 6,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "deleted": {
+              "buffer": 63,
+              "texture": 6,
+              "program": 11,
+              "shader": 22,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 17,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "liveEstimate": {
+              "buffer": 0,
+              "texture": 0,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 0,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "invalidatedOnLoss": {
+              "buffer": 0,
+              "texture": 4,
+              "program": 0,
+              "shader": 0,
+              "framebuffer": 3,
+              "renderbuffer": 0,
+              "vertexArray": 0,
+              "query": 0,
+              "sampler": 0,
+              "sync": 0,
+              "transformFeedback": 0
+            },
+            "afterGc": true,
+            "passed": true,
+            "reason": "old context no longer weakly reachable"
+          }
+        ],
+        "nativeProbeObservedAllTransitions": true,
+        "scope": "Weakly unreachable or context lost != physical VRAM bytes"
+      }
+    },
+    {
+      "case": "modes",
+      "name": "pro matched-load JS heap/DOM/WebGL handle retention trend",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "metrics": [
+          {
+            "name": "post-GC JS heap used",
+            "passed": true,
+            "values": [
+              8959492,
+              10061876,
+              10424212,
+              10661564,
+              10752964
+            ],
+            "retainedDelta": 1793472,
+            "growthGuard": 33554432,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC DOM nodes",
+            "passed": true,
+            "values": [
+              2700,
+              2700,
+              2700,
+              2700,
+              2700
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 810.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC event listeners",
+            "passed": true,
+            "values": [
+              390,
+              390,
+              390,
+              390,
+              390
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 117.0,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "native core allocation/deletion hook coverage",
+            "passed": true
+          },
+          {
+            "name": "active product GL matched context count",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "name": "active product explicit GL buffer",
+            "passed": true,
+            "values": [
+              63,
+              63,
+              63,
+              63,
+              63
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 15.75,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL texture",
+            "passed": true,
+            "values": [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL program",
+            "passed": true,
+            "values": [
+              11,
+              11,
+              11,
+              11,
+              11
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL shader",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL framebuffer",
+            "passed": true,
+            "values": [
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL renderbuffer",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL vertexArray",
+            "passed": true,
+            "values": [
+              17,
+              17,
+              17,
+              17,
+              17
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL query",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sampler",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sync",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL transformFeedback",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "reachable detached unlost contexts",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 2,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          }
+        ],
+        "physicalGpuMemory": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "modes",
+      "name": "lite matched-load JS heap/DOM/WebGL handle retention trend",
+      "passed": true,
+      "detail": {
+        "passed": true,
+        "metrics": [
+          {
+            "name": "post-GC JS heap used",
+            "passed": true,
+            "values": [
+              8646996,
+              9861408,
+              10255168,
+              10502576,
+              10657032
+            ],
+            "retainedDelta": 2010036,
+            "growthGuard": 33554432,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC DOM nodes",
+            "passed": true,
+            "values": [
+              3215,
+              3165,
+              3165,
+              3198,
+              3198
+            ],
+            "retainedDelta": -17,
+            "growthGuard": 964.5,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "post-GC event listeners",
+            "passed": true,
+            "values": [
+              435,
+              430,
+              430,
+              435,
+              435
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 130.5,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "native core allocation/deletion hook coverage",
+            "passed": true
+          },
+          {
+            "name": "active product GL matched context count",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "name": "active product explicit GL buffer",
+            "passed": true,
+            "values": [
+              63,
+              63,
+              63,
+              63,
+              63
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 15.75,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL texture",
+            "passed": true,
+            "values": [
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL program",
+            "passed": true,
+            "values": [
+              11,
+              11,
+              11,
+              11,
+              11
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL shader",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL framebuffer",
+            "passed": true,
+            "values": [
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL renderbuffer",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL vertexArray",
+            "passed": true,
+            "values": [
+              17,
+              17,
+              17,
+              17,
+              17
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL query",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sampler",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL sync",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "active product explicit GL transformFeedback",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 8,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          },
+          {
+            "name": "reachable detached unlost contexts",
+            "passed": true,
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "retainedDelta": 0,
+            "growthGuard": 2,
+            "sustainedLastThree": false,
+            "note": "Persistent growth without continued upward trend remains inconclusive (cache/allocator vs leak); sustained growth breaches the investigation gate. No physical memory/VRAM conclusion."
+          }
+        ],
+        "physicalGpuMemory": "UNVERIFIED"
+      }
+    },
+    {
+      "case": "modes",
+      "name": "physical GPU resource release across mode switches",
+      "passed": null,
+      "detail": "Native API lifecycle and matched GC/DOM/process evidence not physical driver deallocation."
+    },
+    {
+      "case": "modes",
+      "name": "modes runtime/egress",
+      "passed": true,
+      "detail": {
+        "externalAttempted": [],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "crashes": [],
+        "downloads": [],
+        "phase": "normal",
+        "unexpectedConsoleErrors": []
+      }
+    },
+    {
+      "case": "global",
+      "name": "frozen dist remained byte-identical",
+      "passed": true,
+      "detail": {
+        "fileCount": 59
+      }
+    }
+  ],
+  "cases": {
+    "soak": {
+      "state": "NOT_SELECTED"
+    },
+    "stress": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T22:41:05.457403+00:00",
+      "endedUtc": "2026-12-18T22:43:35.251989+00:00"
+    },
+    "modes": {
+      "state": "OBSERVED_WITH_UNVERIFIED",
+      "startedUtc": "2026-12-18T22:43:35.253193+00:00",
+      "endedUtc": "2026-12-18T22:44:57.542760+00:00"
+    },
+    "uploads": {
+      "state": "NOT_SELECTED"
+    },
+    "benchmark": {
+      "state": "NOT_SELECTED"
+    },
+    "clock": {
+      "state": "NOT_SELECTED"
+    },
+    "recovery": {
+      "state": "NOT_SELECTED"
+    },
+    "layout": {
+      "state": "NOT_SELECTED"
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "logicalCpuCount": 9,
+    "headless": true,
+    "softwareGLRequested": true,
+    "chromiumExecutable": "/tmp/chromium"
+  },
+  "physicalHardware": {
+    "displayFps": "UNVERIFIED (no display presentation measurement)",
+    "gpuVram": "UNVERIFIED (no physical GPU allocation measurement)",
+    "speakerToDisplaySync": "UNVERIFIED (no synchronized mic/photodiode or external capture)"
+  },
+  "notes": [
+    "All media are QA-created, local-only. No product imports/state setters.",
+    "Named checks are predeclared engineering gates. Physical hardware targets are not inferred from CDP or software frames.",
+    "Runtime logs and screenshot observations may require independent visual grading."
+  ],
+  "fixtureManifestSha256": "12ec266d948f94cd7ab3eba7893873730b0a9a45f0aa0af3f691551bc4948c10",
+  "endedUtc": "2026-12-18T22:44:57.954877+00:00",
+  "summary": {
+    "cases": {
+      "soak": {
+        "state": "NOT_SELECTED"
+      },
+      "stress": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T22:41:05.457403+00:00",
+        "endedUtc": "2026-12-18T22:43:35.251989+00:00"
+      },
+      "modes": {
+        "state": "OBSERVED_WITH_UNVERIFIED",
+        "startedUtc": "2026-12-18T22:43:35.253193+00:00",
+        "endedUtc": "2026-12-18T22:44:57.542760+00:00"
+      },
+      "uploads": {
+        "state": "NOT_SELECTED"
+      },
+      "benchmark": {
+        "state": "NOT_SELECTED"
+      },
+      "clock": {
+        "state": "NOT_SELECTED"
+      },
+      "recovery": {
+        "state": "NOT_SELECTED"
+      },
+      "layout": {
+        "state": "NOT_SELECTED"
+      }
+    },
+    "checksPassed": 20,
+    "checksFailed": 0,
+    "checksUnverified": 2,
+    "scope": "Software evidence only, never an unconditional 1.0 release score."
+  }
+}

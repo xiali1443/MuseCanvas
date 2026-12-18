@@ -1,0 +1,1853 @@
+{
+  "scope": "v0.5 independent frozen browser QA; six production scenes and 15 effects",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-B4qXuqXC.js": "f7e30a3d7bb65fcb3d5df248b68b1a01e8606bfa7e8563137ab594ded70eca4c",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "839b1d632b2f71deeed3b5f833edc773721e7aedd853a13a82a8bed668cc8d2f",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "final T2 luminous-reef ray independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "mantaWingFlex",
+        "target": [
+          0.29,
+          0.025,
+          0.87,
+          0.32
+        ],
+        "unrelatedReference": [
+          0.09,
+          0.29,
+          0.43,
+          0.8
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 1.4091491055053809,
+              "changedGt2": 0.03926087407868784,
+              "changed": 0.0433786636215786,
+              "exact": false
+            },
+            "target": {
+              "mae": 8.063762012741604,
+              "changedGt2": 0.22133138969873664,
+              "changed": 0.24392614188532555,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.06605167999577692,
+              "changedGt2": 0.003998733074669411,
+              "changed": 0.0048697442394488874,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.396636561818748,
+              "changedGt2": 0.03892176199868508,
+              "changed": 0.043150282016678775,
+              "exact": false
+            },
+            "target": {
+              "mae": 8.0055879494655,
+              "changedGt2": 0.22031908001295755,
+              "changed": 0.2428733398121153,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.057790271069232194,
+              "changedGt2": 0.003602818908860559,
+              "changed": 0.005028109905772429,
+              "exact": false
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 2.189893537261958,
+            "changedGt2": 0.049046679815910585,
+            "changed": 0.05318523132288314,
+            "exact": false
+          },
+          "target": {
+            "mae": 12.509502213583847,
+            "changedGt2": 0.27506478781988986,
+            "changed": 0.2962423064463881,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.1044949454958165,
+            "changedGt2": 0.005542798321323937,
+            "changed": 0.007324412067463774,
+            "exact": false
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 8.69326735642525,
+            "changedGt2": 0.2589432160282363,
+            "changed": 0.3406207827260459,
+            "exact": false
+          },
+          "target": {
+            "mae": 15.995964258719361,
+            "changedGt2": 0.5160349854227405,
+            "changed": 0.7025024295432458,
+            "exact": false
+          },
+          "reference": {
+            "mae": 24.060680444479637,
+            "changedGt2": 0.5842901259007047,
+            "changed": 0.5940692057961834,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 luminous-reef jelly independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "jellyPulse",
+        "target": [
+          0.09,
+          0.29,
+          0.43,
+          0.8
+        ],
+        "unrelatedReference": [
+          0.29,
+          0.025,
+          0.87,
+          0.32
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 2.973664602004683,
+              "changedGt2": 0.12245406415446901,
+              "changed": 0.1305027855635143,
+              "exact": false
+            },
+            "target": {
+              "mae": 14.332013619447304,
+              "changedGt2": 0.5535671866339378,
+              "changed": 0.5792224245783514,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.19605064247921392,
+              "changedGt2": 0.00660025915127956,
+              "changed": 0.006843213475866537,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.0934103832889257,
+              "changedGt2": 0.0851724973182463,
+              "changed": 0.11545728225890169,
+              "exact": false
+            },
+            "target": {
+              "mae": 3.6678808034418138,
+              "changedGt2": 0.334032781692929,
+              "changed": 0.4881621664423153,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.05251862649821833,
+              "changedGt2": 0.006357304826692582,
+              "changed": 0.00923226433430515,
+              "exact": false
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 3.551947587575118,
+            "changedGt2": 0.1357486418215163,
+            "changed": 0.14357590228035572,
+            "exact": false
+          },
+          "target": {
+            "mae": 15.851268245044475,
+            "changedGt2": 0.5927626890490142,
+            "changed": 0.6230105313168105,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.22921390778533635,
+            "changedGt2": 0.009110787172011662,
+            "changed": 0.009394233884029803,
+            "exact": false
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 8.92051397395527,
+            "changedGt2": 0.26108861898335584,
+            "changed": 0.3421087234852417,
+            "exact": false
+          },
+          "target": {
+            "mae": 26.19632063768575,
+            "changedGt2": 0.600403832449125,
+            "changed": 0.608361707181883,
+            "exact": false
+          },
+          "reference": {
+            "mae": 14.353714501673686,
+            "changedGt2": 0.5048590864917396,
+            "changed": 0.6901927437641724,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 luminous-reef isolated-plankton independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "planktonDensity",
+        "target": [
+          0.44,
+          0.4,
+          0.98,
+          0.98
+        ],
+        "unrelatedReference": null,
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 0.017592304231980344,
+              "changedGt2": 0.0011488286791930516,
+              "changed": 0.0014602581404200836,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.02214082214082214,
+              "changedGt2": 0.001554001554001554,
+              "changed": 0.0019092019092019092,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.019403208876893088,
+              "changedGt2": 0.0011557493338869857,
+              "changed": 0.0013841309387868093,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.024057424057424056,
+              "changedGt2": 0.0014208014208014208,
+              "changed": 0.001554001554001554,
+              "exact": false
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.03699551310887343,
+            "changedGt2": 0.0023045780130800373,
+            "changed": 0.002844389079206893,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.046198246198246196,
+            "changedGt2": 0.002974802974802975,
+            "changed": 0.003463203463203463,
+            "exact": false
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 6.227682618775736,
+            "changedGt2": 0.24245821654728536,
+            "changed": 0.3303159278867781,
+            "exact": false
+          },
+          "target": {
+            "mae": 4.042683242683243,
+            "changedGt2": 0.12325452325452325,
+            "changed": 0.14376734376734376,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 22.5
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final-motion-luminous-reef real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34783/6086014d-d17a-46ac-a9c6-f6add198bb6d",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/19a6ecb3-5407-422f-804b-e3eb5df9d1da",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "final T2 afterglow-highway road-references independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "driveSpeed",
+        "target": [
+          0.11,
+          0.49,
+          0.43,
+          0.76
+        ],
+        "unrelatedReference": [
+          0.07,
+          0.04,
+          0.93,
+          0.29
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 1.3030208657739022,
+              "changedGt2": 0.1400740510052251,
+              "changed": 0.2539534239939098,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.3830770456537328,
+              "changedGt2": 0.017209784080949725,
+              "changed": 0.113218070273285,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.4747430706944877,
+              "changedGt2": 0.14813661372365824,
+              "changed": 0.26198830409356727,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.5030940429713436,
+              "changedGt2": 0.027009800015934986,
+              "changed": 0.12994980479643056,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 1.0999665501689793,
+            "changedGt2": 0.14425412644036126,
+            "changed": 0.25922004221599365,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.47324250391735057,
+            "changedGt2": 0.026691100310732213,
+            "changed": 0.12070751334555016,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 1.32844273734962,
+            "changedGt2": 0.18773659988234886,
+            "changed": 0.3985812657877435,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.47324250391735057,
+            "changedGt2": 0.026691100310732213,
+            "changed": 0.12070751334555016,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.7323189903949692,
+            "changedGt2": 0.14055433518542448,
+            "changed": 0.3964659516733428,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 18,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 18,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 afterglow-highway moving-cloud independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "cloudDrift",
+        "target": [
+          0.07,
+          0.04,
+          0.93,
+          0.29
+        ],
+        "unrelatedReference": [
+          0.24,
+          0.71,
+          0.76,
+          0.97
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 0.3818355883133211,
+              "changedGt2": 0.06463891484134399,
+              "changed": 0.1538807571196235,
+              "exact": false
+            },
+            "target": {
+              "mae": 1.1896132144549252,
+              "changedGt2": 0.18368006202351725,
+              "changed": 0.42644398501098335,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.8733681672952928,
+              "changedGt2": 0.09797570850202429,
+              "changed": 0.16955604000138413,
+              "exact": false
+            },
+            "target": {
+              "mae": 2.335131584614722,
+              "changedGt2": 0.249386225610544,
+              "changed": 0.4710556919498643,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.8306677278337198,
+            "changedGt2": 0.09620402090037718,
+            "changed": 0.17064258278833178,
+            "exact": false
+          },
+          "target": {
+            "mae": 2.217039238489038,
+            "changedGt2": 0.2478033337640522,
+            "changed": 0.47619201447215403,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 2.2139843362515426,
+            "changedGt2": 0.25682549569189245,
+            "changed": 0.4767915844838922,
+            "exact": false
+          },
+          "target": {
+            "mae": 2.2202373260972563,
+            "changedGt2": 0.2476741181031141,
+            "changed": 0.47922858250419953,
+            "exact": false
+          },
+          "reference": {
+            "mae": 5.762523887523887,
+            "changedGt2": 0.6363636363636364,
+            "changed": 0.9588452088452089,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 22.5
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 afterglow-highway independent-road-reflection independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "wetness",
+        "target": [
+          0.38,
+          0.74,
+          0.67,
+          0.96
+        ],
+        "unrelatedReference": [
+          0.07,
+          0.04,
+          0.93,
+          0.29
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 4.760459992848657,
+              "changedGt2": 0.2872210111076508,
+              "changed": 0.2906121319076785,
+              "exact": false
+            },
+            "target": {
+              "mae": 27.719828672209626,
+              "changedGt2": 1.0,
+              "changed": 1.0,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 4.372702631002226,
+              "changedGt2": 0.28518633862763415,
+              "changed": 0.29062597321706635,
+              "exact": false
+            },
+            "target": {
+              "mae": 25.803189000467913,
+              "changedGt2": 1.0,
+              "changed": 1.0,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 1.0343541299006886,
+            "changedGt2": 0.1623724004290806,
+            "changed": 0.27609951901449875,
+            "exact": false
+          },
+          "target": {
+            "mae": 5.291509196271101,
+            "changedGt2": 0.7941906921498758,
+            "changed": 0.9844509232264335,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 2.0177768550238184,
+            "changedGt2": 0.24820928059794456,
+            "changed": 0.46873594242015293,
+            "exact": false
+          },
+          "target": {
+            "mae": 9.167188568549113,
+            "changedGt2": 0.811899362919771,
+            "changed": 0.9852067811251485,
+            "exact": false
+          },
+          "reference": {
+            "mae": 1.2382198389111427,
+            "changedGt2": 0.19140069776456906,
+            "changed": 0.44149760951027267,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.16
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 12.8
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final-motion-afterglow-highway real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34783/6a72ed33-6589-4911-be28-d9ab2656a81e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/46be2270-bb0c-4270-9bd8-31b9171a41fc",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "final T2 bloom-within petal-breathing independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "breathingSpeed",
+        "target": [
+          0.12,
+          0.24,
+          0.45,
+          0.83
+        ],
+        "unrelatedReference": [
+          0.015,
+          0.03,
+          0.09,
+          0.18
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 1.7257828990622512,
+              "changedGt2": 0.16915464202913597,
+              "changed": 0.5418595799162601,
+              "exact": false
+            },
+            "target": {
+              "mae": 4.026006235827665,
+              "changedGt2": 0.38885345804988664,
+              "changed": 0.7687074829931972,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 2.5464548946330323,
+              "changedGt2": 0.2367555970794837,
+              "changed": 0.5959306550399668,
+              "exact": false
+            },
+            "target": {
+              "mae": 5.717946900982615,
+              "changedGt2": 0.48706774376417233,
+              "changed": 0.8073979591836735,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 1.7423094224713658,
+            "changedGt2": 0.1707671545728226,
+            "changed": 0.5675836534136129,
+            "exact": false
+          },
+          "target": {
+            "mae": 4.181831065759638,
+            "changedGt2": 0.3836805555555556,
+            "changed": 0.7907100340136054,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 1.5860248912880492,
+            "changedGt2": 0.1808505484618845,
+            "changed": 0.5411121492093152,
+            "exact": false
+          },
+          "target": {
+            "mae": 3.2895644368858656,
+            "changedGt2": 0.3546981292517007,
+            "changed": 0.7515589569160998,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 bloom-within independent-pollen independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "pollenDrift",
+        "target": [
+          0.025,
+          0.05,
+          0.4,
+          0.94
+        ],
+        "unrelatedReference": null,
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 0.009222925822116106,
+              "changedGt2": 0.0005744143395965258,
+              "changed": 0.0010796221322537112,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.027258858608973025,
+              "changedGt2": 0.0016226336592469316,
+              "changed": 0.002766798418972332,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.005158194631878842,
+              "changedGt2": 0.0002906674971452299,
+              "changed": 0.0006782241600055365,
+              "exact": false
+            },
+            "target": {
+              "mae": 0.01432632965813744,
+              "changedGt2": 0.0007905138339920949,
+              "changed": 0.0017058456417724153,
+              "exact": false
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.013841309387868093,
+            "changedGt2": 0.0008166372538842174,
+            "changed": 0.001660957126544171,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.039962554607863535,
+            "changedGt2": 0.00226752652381943,
+            "changed": 0.004202205117536925,
+            "exact": false
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 1.2644405227401179,
+            "changedGt2": 0.14012941624277656,
+            "changed": 0.5073324336482231,
+            "exact": false
+          },
+          "target": {
+            "mae": 1.931350114416476,
+            "changedGt2": 0.19977116704805492,
+            "changed": 0.4517370501352195,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 22.5
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 bloom-within independent-underlighting independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "backlight",
+        "target": [
+          0.67,
+          0.15,
+          0.96,
+          0.8
+        ],
+        "unrelatedReference": [
+          0.015,
+          0.03,
+          0.09,
+          0.18
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 4.199702411848161,
+              "changedGt2": 0.621412505623032,
+              "changed": 0.7186131007993356,
+              "exact": false
+            },
+            "target": {
+              "mae": 4.269121985711847,
+              "changedGt2": 0.8576914636822471,
+              "changed": 0.9846755906663741,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 4.206533098031073,
+              "changedGt2": 0.6220146025814042,
+              "changed": 0.7191529118654625,
+              "exact": false
+            },
+            "target": {
+              "mae": 4.275010362567966,
+              "changedGt2": 0.8588618242996123,
+              "changed": 0.985114475897886,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.2566986170225037,
+            "changedGt2": 0.014415723727464618,
+            "changed": 0.4057303020865774,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.28545826932923707,
+            "changedGt2": 0.0020115573110964817,
+            "changed": 0.5684295223465731,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 1.009439773002526,
+            "changedGt2": 0.12012180352261324,
+            "changed": 0.44951036368040415,
+            "exact": false
+          },
+          "target": {
+            "mae": 0.8946187794114061,
+            "changedGt2": 0.12036427474215493,
+            "changed": 0.5998463901689708,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.16
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 12.8
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final-motion-bloom-within real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34783/212b445c-11cc-4672-805f-e372a1aa76f9",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/a6beffd1-d1ae-45a8-a7b3-ffb18aef1a6b",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "final T2 starry-reverie moving-brush-strokes independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "skyFlow",
+        "target": [
+          0.22,
+          0.09,
+          0.76,
+          0.54
+        ],
+        "unrelatedReference": [
+          0.035,
+          0.85,
+          0.2,
+          0.96
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 2.6715849452691556,
+              "changedGt2": 0.39727326205059,
+              "changed": 0.5289456382573792,
+              "exact": false
+            },
+            "target": {
+              "mae": 4.661515358880779,
+              "changedGt2": 0.7073734032846716,
+              "changed": 0.9296589872262774,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 2.7463395503881336,
+              "changedGt2": 0.40735665593965187,
+              "changed": 0.5287933838541126,
+              "exact": false
+            },
+            "target": {
+              "mae": 5.310941301703163,
+              "changedGt2": 0.7676779197080292,
+              "changed": 0.9361884124087592,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 3.3727925995132475,
+            "changedGt2": 0.4657808228658431,
+            "changed": 0.5328834907782276,
+            "exact": false
+          },
+          "target": {
+            "mae": 6.235040298053528,
+            "changedGt2": 0.8552121350364964,
+            "changed": 0.9413777372262774,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 4.419407822646689,
+            "changedGt2": 0.5613550641890723,
+            "changed": 0.640610401744005,
+            "exact": false
+          },
+          "target": {
+            "mae": 6.244268932481752,
+            "changedGt2": 0.8560960310218978,
+            "changed": 0.9413492244525548,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 starry-reverie star-halo independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "starBreath",
+        "target": [
+          0.77,
+          0.02,
+          0.98,
+          0.3
+        ],
+        "unrelatedReference": [
+          0.035,
+          0.85,
+          0.2,
+          0.96
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 0.163482012065008,
+              "changedGt2": 0.021128758780580643,
+              "changed": 0.11761652652340912,
+              "exact": false
+            },
+            "target": {
+              "mae": 1.37999213836478,
+              "changedGt2": 0.1876179245283019,
+              "changed": 0.8080188679245283,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.20421698559350382,
+              "changedGt2": 0.03323298384027129,
+              "changed": 0.10139451192082771,
+              "exact": false
+            },
+            "target": {
+              "mae": 2.1948506289308174,
+              "changedGt2": 0.4231132075471698,
+              "changed": 0.5811320754716981,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.19693414997058722,
+            "changedGt2": 0.02979341845738607,
+            "changed": 0.1415204678362573,
+            "exact": false
+          },
+          "target": {
+            "mae": 1.7906446540880503,
+            "changedGt2": 0.35589622641509433,
+            "changed": 0.83125,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 3.096969906686506,
+            "changedGt2": 0.4721201425654867,
+            "changed": 0.632008027959445,
+            "exact": false
+          },
+          "target": {
+            "mae": 4.87814465408805,
+            "changedGt2": 0.8536556603773585,
+            "changed": 0.9976415094339622,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 starry-reverie independent-water independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "waterFlow",
+        "target": [
+          0.6,
+          0.72,
+          0.96,
+          0.94
+        ],
+        "unrelatedReference": [
+          0.035,
+          0.85,
+          0.2,
+          0.96
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 1.2156868173062505,
+              "changedGt2": 0.09732516696079449,
+              "changed": 0.10852278625557978,
+              "exact": false
+            },
+            "target": {
+              "mae": 11.464699279215408,
+              "changedGt2": 0.8933888691953208,
+              "changed": 0.9586139666784828,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.204604542256364,
+              "changedGt2": 0.09603100453302882,
+              "changed": 0.10833592857884355,
+              "exact": false
+            },
+            "target": {
+              "mae": 11.291297412265154,
+              "changedGt2": 0.8889578163771712,
+              "changed": 0.9613612194257356,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 1.7353910746623298,
+            "changedGt2": 0.10176130661960621,
+            "changed": 0.10963701166130316,
+            "exact": false
+          },
+          "target": {
+            "mae": 16.36872267517429,
+            "changedGt2": 0.9290145338532435,
+            "changed": 0.9633995037220844,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 3.751209384407765,
+            "changedGt2": 0.47488148378836637,
+            "changed": 0.632942316343126,
+            "exact": false
+          },
+          "target": {
+            "mae": 16.36872267517429,
+            "changedGt2": 0.9290145338532435,
+            "changed": 0.9633995037220844,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.1
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final-motion-starry-reverie real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34783/39e91fd0-c5ec-4552-8faf-076e16a6d8c8",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/00e98a5d-8e08-4471-90d7-5cee9d9ce5c5",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "final T2 vinyl-memories actual-record-rotation independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "rpm",
+        "target": [
+          0.29,
+          0.36,
+          0.47,
+          0.55
+        ],
+        "unrelatedReference": [
+          0.015,
+          0.03,
+          0.1,
+          0.2
+        ],
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 0.2658315743335986,
+              "changedGt2": 0.02254057233814319,
+              "changed": 0.13057199211045364,
+              "exact": false
+            },
+            "target": {
+              "mae": 2.7617690951024283,
+              "changedGt2": 0.2576312576312576,
+              "changed": 0.7464387464387464,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.31256906236663323,
+              "changedGt2": 0.03642340565417489,
+              "changed": 0.1392020485137894,
+              "exact": false
+            },
+            "target": {
+              "mae": 2.6577126577126577,
+              "changedGt2": 0.2743182743182743,
+              "changed": 0.7462352462352463,
+              "exact": false
+            },
+            "reference": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 0.47980437616065147,
+            "changedGt2": 0.052776912695941036,
+            "changed": 0.16190179590989306,
+            "exact": false
+          },
+          "target": {
+            "mae": 4.928367928367928,
+            "changedGt2": 0.4379324379324379,
+            "changed": 0.8274318274318274,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 0.9695491193466902,
+            "changedGt2": 0.08553237136233087,
+            "changed": 0.4117443510156061,
+            "exact": false
+          },
+          "target": {
+            "mae": 2.9905711572378237,
+            "changedGt2": 0.3614163614163614,
+            "changed": 0.796092796092796,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.4361651637399146,
+            "changedGt2": 0.07071665875652587,
+            "changed": 0.5885144755576649,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": "33⅓",
+            "hi": "45",
+            "actualTime": 3.1
+          },
+          {
+            "lo": "33⅓",
+            "hi": "45",
+            "actualTime": 6.2
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final T2 vinyl-memories independent-needle-progress independent actual duration/time needle",
+      "passed": true,
+      "detail": {
+        "sameTimeDurationComparison": {
+          "full": {
+            "mae": 0.8948775620840398,
+            "changedGt2": 0.038361188968476415,
+            "changed": 0.050444652064085264,
+            "exact": false
+          },
+          "target": {
+            "mae": 6.452590047091765,
+            "changedGt2": 0.2885643375334097,
+            "changed": 0.3842115311187476,
+            "exact": false
+          },
+          "reference": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "timeDifference": {
+          "full": {
+            "mae": 1.5819786151769957,
+            "changedGt2": 0.13226755251046748,
+            "changed": 0.49536662168241113,
+            "exact": false
+          },
+          "target": {
+            "mae": 7.1135293368970345,
+            "changedGt2": 0.3225467735777014,
+            "changed": 0.5562237495227186,
+            "exact": false
+          },
+          "reference": {
+            "mae": 2.1347171347171345,
+            "changedGt2": 0.37016687016687017,
+            "changed": 0.7991452991452992,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "actualSourceSHA256": [
+          "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+          "331ac2f1a6d27624df849ae82cb74b9c3b7fd3deac35b3d3fe15824d9bb29833"
+        ],
+        "authorParamsEqual": {
+          "templateId": "vinyl-memories",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "rpm": "33⅓",
+            "lightStrength": 0.65,
+            "warmth": 0.72,
+            "labelColor": "#B85E39",
+            "patina": 0.62,
+            "dustDensity": 0.26,
+            "sleeveVisible": true
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "tracks": [],
+          "mappings": []
+        }
+      }
+    },
+    {
+      "name": "final T2 vinyl-memories daylight-effect-on-fixed-wood independent actual author and temporal contribution",
+      "passed": true,
+      "detail": {
+        "actualParameter": "lightStrength",
+        "target": [
+          0.015,
+          0.03,
+          0.1,
+          0.2
+        ],
+        "unrelatedReference": null,
+        "authorComparison": [
+          {
+            "full": {
+              "mae": 19.530285938383106,
+              "changedGt2": 0.8479808989930447,
+              "changed": 0.9272569985120592,
+              "exact": false
+            },
+            "target": {
+              "mae": 44.6578073089701,
+              "changedGt2": 1.0,
+              "changed": 1.0,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 19.74986908428204,
+              "changedGt2": 0.8446797467040382,
+              "changed": 0.9287864631994187,
+              "exact": false
+            },
+            "target": {
+              "mae": 45.32289194747666,
+              "changedGt2": 1.0,
+              "changed": 1.0,
+              "exact": false
+            }
+          }
+        ],
+        "controlledTimeSignature": {
+          "full": {
+            "mae": 1.2490720555497883,
+            "changedGt2": 0.1879649814872487,
+            "changed": 0.7573203225025087,
+            "exact": false
+          },
+          "target": {
+            "mae": 1.4333175130517324,
+            "changedGt2": 0.2197437114380636,
+            "changed": 0.992406264831514,
+            "exact": false
+          }
+        },
+        "upperActualTimeChange": {
+          "full": {
+            "mae": 2.243549373104029,
+            "changedGt2": 0.2159797916882937,
+            "changed": 0.747534516765286,
+            "exact": false
+          },
+          "target": {
+            "mae": 2.188577756684069,
+            "changedGt2": 0.5875652586616041,
+            "changed": 0.9976269577598481,
+            "exact": false
+          }
+        },
+        "replay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "persistedTimeAndValue": [
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 3.16
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "actualTime": 26.4
+          }
+        ],
+        "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff"
+      }
+    },
+    {
+      "name": "final-motion-vinyl-memories real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34783/435072da-288d-42d0-a0d2-ee328ce09b24",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/922f8e89-4d58-469b-bc47-6f94d434d338",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/98627426-0d3d-4cbc-855e-280c56210e74",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34783/10de8845-a3a2-401b-a1e7-6a23e8e120e7",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    }
+  ],
+  "failures": [],
+  "selectedCases": [
+    "final-motion-luminous-reef",
+    "final-motion-afterglow-highway",
+    "final-motion-bloom-within",
+    "final-motion-starry-reverie",
+    "final-motion-vinyl-memories"
+  ],
+  "browser": "158.0.8127.0"
+}

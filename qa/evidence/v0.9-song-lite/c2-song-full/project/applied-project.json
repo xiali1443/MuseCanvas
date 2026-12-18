@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "project-91ddfd84-8f15-488d-b2e9-436f27effd8c",
+  "revision": 1,
+  "title": "QA 原创港湾方案",
+  "seed": 25546,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "background": "#172446"
+  },
+  "duration": 29.99997732426304,
+  "audioAssetId": "audio-dc7f939c-6ba7-4a5f-87b7-fdbf5fda972f",
+  "assets": [
+    {
+      "id": "asset-7383801c-f737-4557-839d-ba713ea866df",
+      "kind": "image",
+      "name": "song-visual.png",
+      "mime": "image/png",
+      "byteLength": 10122,
+      "source": "local",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "audio-dc7f939c-6ba7-4a5f-87b7-fdbf5fda972f",
+      "kind": "audio",
+      "name": "QA_PRIVATE_LOW_FILE_4bdc.wav",
+      "mime": "audio/wav",
+      "byteLength": 2880044,
+      "duration": 29.99997732426304,
+      "source": "local",
+      "sha256": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b"
+    }
+  ],
+  "layers": [
+    {
+      "id": "image-791d94d7-e244-487a-8acf-8fb74487d6c3",
+      "name": "song-visual.png",
+      "visible": true,
+      "locked": false,
+      "transform": {
+        "x": 960,
+        "y": 540,
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "blendMode": "normal",
+      "range": {
+        "start": 0,
+        "end": 29.99997732426304
+      },
+      "params": {},
+      "kind": "image",
+      "assetId": "asset-7383801c-f737-4557-839d-ba713ea866df",
+      "fit": "contain"
+    },
+    {
+      "id": "song-fx-1",
+      "name": "细雨",
+      "visible": true,
+      "locked": false,
+      "transform": {
+        "x": 960,
+        "y": 540,
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "opacity": 0.88
+      },
+      "blendMode": "normal",
+      "range": {
+        "start": 0,
+        "end": 29.99997732426304
+      },
+      "params": {
+        "strength": 0.35,
+        "density": 0.72,
+        "speed": 1,
+        "audioResponse": 0,
+        "color": "#C0E9FF"
+      },
+      "kind": "effect",
+      "effectId": "rain",
+      "seed": 27703
+    },
+    {
+      "id": "song-fx-2",
+      "name": "流动光影",
+      "visible": true,
+      "locked": false,
+      "transform": {
+        "x": 960,
+        "y": 540,
+        "width": 1920,
+        "height": 1080,
+        "rotation": 0,
+        "opacity": 0.7
+      },
+      "blendMode": "screen",
+      "range": {
+        "start": 0,
+        "end": 29.99997732426304
+      },
+      "params": {
+        "strength": 0.35,
+        "speed": 0.8,
+        "audioResponse": 0,
+        "color": "#E3BD81"
+      },
+      "kind": "effect",
+      "effectId": "dynamic-light",
+      "seed": 29141
+    }
+  ],
+  "tracks": [],
+  "audioMappings": [
+    {
+      "id": "song-map-1",
+      "target": {
+        "layerId": "song-fx-1",
+        "area": "param",
+        "key": "strength"
+      },
+      "feature": "low",
+      "amount": 0.4,
+      "mode": "add",
+      "clampMin": 0,
+      "clampMax": 1
+    },
+    {
+      "id": "song-map-2",
+      "target": {
+        "layerId": "song-fx-2",
+        "area": "param",
+        "key": "strength"
+      },
+      "feature": "energy",
+      "amount": 0.3,
+      "mode": "add",
+      "clampMin": 0,
+      "clampMax": 1
+    }
+  ],
+  "timeline": {
+    "loop": {
+      "enabled": false,
+      "start": 0,
+      "end": 29.99997732426304
+    }
+  }
+}

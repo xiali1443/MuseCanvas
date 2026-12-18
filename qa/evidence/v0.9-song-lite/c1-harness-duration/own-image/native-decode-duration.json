@@ -1,0 +1,13 @@
+{
+  "original": {
+    "rate": 48000,
+    "frames": 1440000,
+    "duration": 30.0
+  },
+  "nativeIndependentDecode": {
+    "duration": 29.99997732426304,
+    "frames": 1322999,
+    "rate": 44100
+  },
+  "differenceSec": -2.2675736961019766e-05
+}

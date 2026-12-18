@@ -1,0 +1,1509 @@
+{
+  "status": "PASS_FULL_LOCAL_AND_MOCK",
+  "scope": "actual frozen browser UI, real HTTP loopback protocol mock only",
+  "frozenDistSHA256": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-BCgZ5-RR.js": "f7e30a3d7bb65fcb3d5df248b68b1a01e8606bfa7e8563137ab594ded70eca4c",
+    "assets/index-CLtfjeDW.css": "72c7404af598de5fd4515e4dd2f5311a2c7767897961c94e692d2647cc2f6b63",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "2b8c7197c1e1c66ba177588ca23a0360a837e210547bdee52f302390b461ab3d",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "testFixtureOracle": {
+    "low": {
+      "sha256": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b",
+      "sampleRate": 48000,
+      "durationSec": 30.0,
+      "channels": 1,
+      "rms": 0.23940863782343152,
+      "peak": 0.699981689453125,
+      "dominantHz": 95.0,
+      "samples": 1440000,
+      "segmentMeanSquares": [
+        0.00019998264938799872,
+        0.00019998486916948525,
+        0.21234566768151708,
+        0.24498639667857852,
+        0.00019998264938799872,
+        0.00019998486916948525,
+        0.00019998264938799872,
+        0.00019998486916948525
+      ]
+    },
+    "high": {
+      "sha256": "d03236b4dc779dfd5138f3af39bd33b61d558b4a8a46c46f3b4f3b698826a49c",
+      "sampleRate": 48000,
+      "durationSec": 30.0,
+      "channels": 1,
+      "rms": 0.15009499146309654,
+      "peak": 0.42999267578125,
+      "dominantHz": 6500.0,
+      "samples": 1440000,
+      "segmentMeanSquares": [
+        0.0012498653959482908,
+        0.0012498653959482908,
+        0.0012498653959482908,
+        0.0012498653959482908,
+        0.0012498653959482908,
+        0.08636442966138323,
+        0.08636442966138323,
+        0.0012498653959482908
+      ]
+    }
+  },
+  "expectedChecks": 26,
+  "subset": null,
+  "groups": [
+    {
+      "group": "defaults",
+      "cases": [
+        {
+          "id": "D01",
+          "passed": true,
+          "detail": {
+            "allSixVisibleAndSelectable": true,
+            "realPresetNotAIGenerated": "starry-reverie",
+            "actualSelectedMusic": {
+              "expectedFixtureHashes": {
+                "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b": {
+                  "name": "QA_PRIVATE_LOW_FILE_4bdc.wav",
+                  "size": 2880044
+                }
+              },
+              "storedUniqueBlobCount": 1
+            },
+            "nativeFrameSHA": "2f3fb6b6f5fbe46a6b1faea9f5bb0792102efdbeb85e0074c4fa222d94c73aa4",
+            "zeroModelOrImageCalls": true
+          }
+        },
+        {
+          "id": "D02",
+          "passed": true,
+          "detail": {
+            "actualDisabledWithoutMusic": true,
+            "networkCountsUnchanged": true
+          }
+        },
+        {
+          "id": "D03",
+          "passed": true,
+          "detail": {
+            "actualWorkerSkip": true,
+            "songPlanUnavailable": true,
+            "noLateOverwrite": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [],
+      "passed": true
+    },
+    {
+      "group": "profiles",
+      "cases": [
+        {
+          "id": "P01",
+          "passed": true,
+          "detail": {
+            "durationSec": 29.999977,
+            "rms": 0.239403,
+            "peak": 0.699996,
+            "dominantBand": "low",
+            "relativePower": {
+              "low": 0.999994,
+              "mid": 6e-06,
+              "high": 0
+            },
+            "tempo": null,
+            "candidates": [
+              {
+                "startSec": 7.88,
+                "endSec": 15.14,
+                "score": 0.999999
+              }
+            ],
+            "independentDominantHz": 95.0
+          }
+        },
+        {
+          "id": "P02",
+          "passed": true,
+          "detail": {
+            "durationSec": 29.999977,
+            "rms": 0.150082,
+            "peak": 0.431773,
+            "dominantBand": "high",
+            "relativePower": {
+              "low": 0,
+              "mid": 5e-06,
+              "high": 0.999995
+            },
+            "tempo": null,
+            "candidates": [
+              {
+                "startSec": 18.88,
+                "endSec": 26.14,
+                "score": 1
+              }
+            ],
+            "independentDominantHz": 6500.0
+          }
+        },
+        {
+          "id": "P03",
+          "passed": true,
+          "detail": {
+            "differentRealProfiles": true,
+            "explicitAuthoredBriefPreviewed": true,
+            "zeroActualHTTPRequestsAndPreflights": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [],
+      "passed": true
+    },
+    {
+      "group": "model",
+      "cases": [
+        {
+          "id": "M01",
+          "passed": true,
+          "detail": {
+            "blankConfigs": true,
+            "blockedInsecureCredentialQueryEndpoints": true
+          }
+        },
+        {
+          "id": "M02",
+          "passed": true,
+          "detail": {
+            "briefAndModelChangesInvalidatePreviousApproval": true,
+            "cancelNoRequests": true
+          }
+        },
+        {
+          "id": "M03",
+          "passed": true,
+          "detail": {
+            "requestSHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+            "profile": {
+              "durationSec": 29.999977,
+              "rms": 0.239403,
+              "peak": 0.699996,
+              "dominantBand": "low",
+              "relativePower": {
+                "low": 0.999994,
+                "mid": 6e-06,
+                "high": 0
+              },
+              "tempo": null,
+              "candidates": [
+                {
+                  "startSec": 7.88,
+                  "endSec": 15.14,
+                  "score": 0.999999
+                }
+              ],
+              "independentDominantHz": 95.0
+            },
+            "exactApprovedJSON": true,
+            "noAutomaticImageCall": true
+          }
+        },
+        {
+          "id": "M04",
+          "passed": true,
+          "detail": {
+            "rejectedVariants": [
+              {
+                "mode": "bad-json",
+                "visibleError": "服务未返回有效JSON",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "unsupported-effect",
+                "visibleError": "特效ID 不受支持",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "arbitrary-url",
+                "visibleError": "未实现的特效参数：rain.url",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "invalid-range",
+                "visibleError": "rain.strength 超出范围",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "no-mappings",
+                "visibleError": "方案至少需一项真实音乐参数映射",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "duplicate-effect",
+                "visibleError": "重复的特效图层：rain",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "truncated",
+                "visibleError": "文本模型没有返回完整的JSON方案",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "tool-call",
+                "visibleError": "文本模型没有返回完整的JSON方案",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              },
+              {
+                "mode": "duplicate-json-key",
+                "visibleError": "服务JSON存在重复或禁止字段",
+                "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "M05",
+          "passed": true,
+          "detail": {
+            "visibleError": "服务拒绝授权，请检查服务配置与密钥",
+            "noAutoRetry": true
+          }
+        },
+        {
+          "id": "M06",
+          "passed": true,
+          "detail": {
+            "lateResponseDiscarded": true,
+            "newDialogNoKey": true,
+            "noProjectCreated": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 401,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "group": "image",
+      "cases": [
+        {
+          "id": "I01",
+          "passed": true,
+          "detail": {
+            "responseImageSHA": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+            "decodedDimensions": [
+              1536,
+              1024
+            ],
+            "imageRequestSHA": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb",
+            "independentApproval": true,
+            "noProjectCreated": true,
+            "newPromptOrSourceRequiresMatchingPicture": true,
+            "staleImageDoesNotApply": true
+          }
+        },
+        {
+          "id": "I02",
+          "passed": true,
+          "detail": {
+            "responseImageSHA": "e7f0975f5816d741c29d64f71bfc50db4ef64d62c7afc3904adf45c39d7959c5",
+            "decodedDimensions": [
+              1024,
+              1024
+            ],
+            "imageRequestSHA": "d34ca4d0ac3dca892facf9b81541f58ef11d527817291f6dcc898cae137fe318",
+            "independentApproval": true,
+            "noProjectCreated": true
+          }
+        },
+        {
+          "id": "I03",
+          "passed": true,
+          "detail": {
+            "responseImageSHA": "61d6db67f661d2fc4343a2a5e04dac2688a1c38f743498bc8bace83c45ef5509",
+            "decodedDimensions": [
+              1024,
+              1536
+            ],
+            "imageRequestSHA": "96b2bd6c0d397f3e51c018dee0f2296fc9a6d4432e7f25aab04f4bde7c6bd8b0",
+            "independentApproval": true,
+            "noProjectCreated": true
+          }
+        },
+        {
+          "id": "I04",
+          "passed": true,
+          "detail": {
+            "rejectedRealResponses": [
+              {
+                "mode": "url-only",
+                "error": "图像服务须直接返回单张 base64 图片，不接受远程图片链接",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "mixed-url",
+                "error": "图像服务须直接返回单张 base64 图片，不接受远程图片链接",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "bad-base64",
+                "error": "服务未返回支持大小内的规范 base64 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "data-uri",
+                "error": "服务未返回支持大小内的规范 base64 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "svg",
+                "error": "生图服务必须返回真实、完整且不含动画的 PNG、JPEG 或 WebP 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "truncated",
+                "error": "生图服务必须返回真实、完整且不含动画的 PNG、JPEG 或 WebP 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "wrong-size",
+                "error": "返回图片尺寸与本次明确确认的尺寸不一致",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "wrong-mime",
+                "error": "图像媒体类型与实际文件头不一致",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "animated",
+                "error": "生图服务必须返回真实、完整且不含动画的 PNG、JPEG 或 WebP 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "animated-webp",
+                "error": "生图服务必须返回真实、完整且不含动画的 PNG、JPEG 或 WebP 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              },
+              {
+                "mode": "oversize",
+                "error": "服务未返回支持大小内的规范 base64 图片",
+                "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46"
+              }
+            ],
+            "zeroImplicitImageURLFetch": true
+          }
+        },
+        {
+          "id": "I05",
+          "passed": true,
+          "detail": {
+            "visibleError": "服务拒绝授权，请检查服务配置与密钥",
+            "noAutoRetry": true
+          }
+        },
+        {
+          "id": "I06",
+          "passed": true,
+          "detail": {
+            "lateImageDiscarded": true,
+            "noProjectCreated": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 401,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "group": "project",
+      "cases": [
+        {
+          "id": "C01",
+          "passed": true,
+          "detail": {
+            "imageAssetBytes": 10122,
+            "imageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+            "effectIds": [
+              "rain",
+              "dynamic-light"
+            ],
+            "mappingCount": 2,
+            "revision": 1,
+            "exactUnderlyingReturnedBytes": true,
+            "originalAudioSHA": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b",
+            "requestSHA": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb"
+          }
+        },
+        {
+          "id": "C02",
+          "passed": true,
+          "detail": {
+            "temporalNativeChange": {
+              "exact": false,
+              "mae": 0.9168003218104432,
+              "changedGt2": 3220,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "oneUndoImageOnly": {
+              "exact": false,
+              "mae": 10.810596387418249,
+              "changedGt2": 203726,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "baseStillNoEffects": {
+              "exact": true,
+              "mae": 0.0,
+              "changedGt2": 0,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "redoExactFrame": {
+              "exact": true,
+              "mae": 0.0,
+              "changedGt2": 0,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "actualRemovedMappingPixelChange": {
+              "exact": false,
+              "mae": 0.13021644347555278,
+              "changedGt2": 1628,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "mappingUndo": {
+              "exact": true,
+              "mae": 0.0,
+              "changedGt2": 0,
+              "size": [
+                676,
+                380
+              ]
+            }
+          }
+        },
+        {
+          "id": "C03",
+          "passed": true,
+          "detail": {
+            "actualPNGExportSHA256": "a5461d07d528a235025828f0f007260f899fbf0ae1c1795509ddba1c12999b90",
+            "previewCoarseMae": 0.27748844027519226,
+            "portableSHA256": "dae4304dcfe31354690d6fa94b36ec937ff0fdaf42fe757cc48a0b54fd45d5b9",
+            "actualBundleAssetHashes": [
+              "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+              "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b"
+            ],
+            "assetChecks": {
+              "expectedFixtureHashes": {
+                "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86": {
+                  "name": "response-png.png",
+                  "size": 10122
+                },
+                "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b": {
+                  "name": "QA_PRIVATE_LOW_FILE_4bdc.wav",
+                  "size": 2880044
+                }
+              },
+              "storedUniqueBlobCount": 2
+            },
+            "nativeReplay": {
+              "exact": true,
+              "mae": 0.0,
+              "changedGt2": 0,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "noProviderConfigInLocalStorageSessionStorageIDBOrBundle": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "group": "own-image",
+      "cases": [
+        {
+          "id": "U01",
+          "passed": true,
+          "detail": {
+            "nativeOwnImageDimensions": [
+              960,
+              540
+            ],
+            "sourceLabel": "用户选择的本地图片",
+            "zeroExternalRequests": true
+          }
+        },
+        {
+          "id": "U02",
+          "passed": true,
+          "detail": {
+            "imageAssetBytes": 4643,
+            "imageSHA256": "1f6331f1b86a52244d1bd416c52c4235715dcad1f70913c3228772b64d04a838",
+            "effectIds": [
+              "dynamic-light"
+            ],
+            "mappingCount": 1,
+            "revision": 1,
+            "actualTemporalNativeChange": {
+              "exact": false,
+              "mae": 0.5874688570538773,
+              "changedGt2": 17212,
+              "size": [
+                676,
+                380
+              ]
+            },
+            "zeroExternalRequests": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [],
+      "passed": true
+    },
+    {
+      "group": "mobile",
+      "cases": [
+        {
+          "id": "B01",
+          "passed": true,
+          "detail": {
+            "dialogNoHorizontalOverflow": {
+              "scroll": 372,
+              "client": 372,
+              "doc": 390,
+              "inner": 390
+            },
+            "previewNoHorizontalOverflow": {
+              "scroll": 372,
+              "client": 372,
+              "doc": 390,
+              "inner": 390
+            },
+            "actualTouchViewport": true,
+            "bothApprovalsOperable": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        },
+        {
+          "path": "/v1/images/generations",
+          "status": 200,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "group": "timeout",
+      "cases": [
+        {
+          "id": "T01",
+          "passed": true,
+          "detail": {
+            "realTimeoutSecondsObserved": 15.346657961999881,
+            "visibleError": "本次请求超时，未应用任何作品变更",
+            "lateResponseIgnored": true
+          }
+        },
+        {
+          "id": "T02",
+          "passed": true,
+          "detail": {
+            "realTimeoutSecondsObserved": 90.3603500879999,
+            "visibleError": "本次请求超时，未应用任何作品变更",
+            "lateResponseIgnored": true
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "blockedNetworkAttempts": [],
+      "httpResponses": [
+        {
+          "path": "/v1/chat/completions",
+          "status": 200,
+          "method": "POST"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "unverified": [
+    "Real external text/image model availability, actual vendor inference or image quality, billing and third-party retention policies",
+    "Physical display/GPU/mobile hardware performance and audio synchronization"
+  ],
+  "distUnchangedDuringRun": true,
+  "mockProtocolEvidence": {
+    "realThirdPartyCalls": 0,
+    "posts": [
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "bad-json",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "unsupported-effect",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "arbitrary-url",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "invalid-range",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "no-mappings",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "duplicate-effect",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "truncated",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "tool-call",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "duplicate-json-key",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "401",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "slow-cancel",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "png",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb",
+        "bodyBytes": 170,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "jpeg",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d34ca4d0ac3dca892facf9b81541f58ef11d527817291f6dcc898cae137fe318",
+        "bodyBytes": 170,
+        "responseImageSHA256": "e7f0975f5816d741c29d64f71bfc50db4ef64d62c7afc3904adf45c39d7959c5",
+        "responseImageBytes": 40613
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "webp",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "96b2bd6c0d397f3e51c018dee0f2296fc9a6d4432e7f25aab04f4bde7c6bd8b0",
+        "bodyBytes": 141,
+        "responseImageSHA256": "61d6db67f661d2fc4343a2a5e04dac2688a1c38f743498bc8bace83c45ef5509",
+        "responseImageBytes": 14774
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "url-only",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "mixed-url",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "bad-base64",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "data-uri",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "svg",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "512de982b8280369a241cd1062fb65edae05359b35f025b841c6df0bff64b3f7",
+        "responseImageBytes": 103
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "truncated",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "cf10c6c69001ff91a3e63f5aa9c09759ea577e199722494f501814304bbe662b",
+        "responseImageBytes": 32
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "wrong-size",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "ac9f3286e6bed2ec7d9b90c985b25db54813a0a67dc22daea84941ec7647edb2",
+        "responseImageBytes": 1633
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "wrong-mime",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "animated",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "2f63712ba997fa9b1dacf04a881844b6b7ba48b68301f77a353af24bd9a42672",
+        "responseImageBytes": 14050
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "animated-webp",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "1c4dadeac0aeaeb86cb94407270fffd19e0a6e83395bbbcde58205ec7a2006f9",
+        "responseImageBytes": 8898
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "oversize",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "425a5f469dd4cc5da0ce93ce0fb22953ced97df2980c43e4f57d4b3cfc815eb0",
+        "responseImageBytes": 17832809
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "401",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "slow-cancel",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "png",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb",
+        "bodyBytes": 170,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "png",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "69d0e81ac64250b18b31019862ba1850feb30794488911a64ea6db5b64282951",
+        "bodyBytes": 170,
+        "responseImageSHA256": "fd95734b6b28965b705f44742dde78ba45568f7451e3bf7bd7151334c2750f72",
+        "responseImageBytes": 10560
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "timeout",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/chat/completions",
+        "mode": "ok",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+        "bodyBytes": 17194
+      },
+      {
+        "path": "/v1/images/generations",
+        "mode": "timeout",
+        "origin": "http://127.0.0.1:38541",
+        "authorizationMatchesDummy": true,
+        "cookiePresent": false,
+        "refererPresent": false,
+        "bodySHA256": "d0141b3d06784c8a573d8a8ca2d96185d744d41589613d6bda1942dabf6fce46",
+        "bodyBytes": 171,
+        "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "responseImageBytes": 10122
+      }
+    ],
+    "preflights": []
+  },
+  "counts": {
+    "passed": 26,
+    "failed": 0,
+    "blocked": 0
+  }
+}

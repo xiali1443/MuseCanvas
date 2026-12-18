@@ -1,0 +1,2232 @@
+{
+  "scope": "v0.5 independent frozen browser QA; six production scenes and 15 effects",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/index-D6st4D5U.js": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "final T3 afterglow-highway actual independent silence audio condition",
+      "passed": true,
+      "detail": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {},
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualSourceSHA256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+        "gates": {
+          "silenceZeroOne": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ]
+        },
+        "activeDifference": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sun": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "road": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "references": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sun": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "road": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "references": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "wholeAndROILinearYDelta": [
+          {
+            "full": 0.0,
+            "sky": 0.0,
+            "sun": 0.0,
+            "road": 0.0,
+            "references": 0.0
+          },
+          {
+            "full": 0.0,
+            "sky": 0.0,
+            "sun": 0.0,
+            "road": 0.0,
+            "references": 0.0
+          }
+        ],
+        "analysis": {
+          "statistics": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 0 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）",
+          "realCandidateLabels": [],
+          "claimsActualChorus": false,
+          "duration": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "final T3 afterglow-highway actual independent low-energy audio condition",
+      "passed": true,
+      "detail": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {},
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualSourceSHA256": "234ba55d370de54e7ec3247507c6a4c82e51e6708ab77f4bd0a7d13ad56ffe1f",
+        "gates": {
+          "zero": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "reduced": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "againstActualSilence": [
+            {
+              "full": {
+                "mae": 0.2444167618256687,
+                "changedGt2": 0.05562822242984186,
+                "changed": 0.26436900930828056,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.0038441659129086446,
+                "changedGt2": 0.0,
+                "changed": 0.011338674247318775,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.04574299312533051,
+                "changedGt2": 0.0,
+                "changed": 0.1291644632469593,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.1037912912912913,
+                "changedGt2": 0.3221232596232596,
+                "changed": 0.9573607698607699,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.0781876610097469,
+                "changedGt2": 0.0014341486734124771,
+                "changed": 0.14564576527766712,
+                "exact": false
+              }
+            },
+            {
+              "full": {
+                "mae": 0.24174538911381016,
+                "changedGt2": 0.05390497941105229,
+                "changed": 0.26353161009031456,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.0038980057716328552,
+                "changedGt2": 0.0,
+                "changed": 0.011467889908256881,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.04512603560726247,
+                "changedGt2": 0.0,
+                "changed": 0.127181385510312,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.1030064155064154,
+                "changedGt2": 0.3156224406224406,
+                "changed": 0.9561322686322686,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.07736435343797307,
+                "changedGt2": 0.0007967492630069317,
+                "changed": 0.14397259182535257,
+                "exact": false
+              }
+            }
+          ]
+        },
+        "activeDifference": [
+          {
+            "full": {
+              "mae": 0.2444167618256687,
+              "changedGt2": 0.05562822242984186,
+              "changed": 0.26436900930828056,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.0038441659129086446,
+              "changedGt2": 0.0,
+              "changed": 0.011338674247318775,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.04574299312533051,
+              "changedGt2": 0.0,
+              "changed": 0.1291644632469593,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.1037912912912913,
+              "changedGt2": 0.3221232596232596,
+              "changed": 0.9573607698607699,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.0781876610097469,
+              "changedGt2": 0.0014341486734124771,
+              "changed": 0.14564576527766712,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.24174538911381016,
+              "changedGt2": 0.05390497941105229,
+              "changed": 0.26353161009031456,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.0038980057716328552,
+              "changedGt2": 0.0,
+              "changed": 0.011467889908256881,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.04512603560726247,
+              "changedGt2": 0.0,
+              "changed": 0.127181385510312,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.1030064155064154,
+              "changedGt2": 0.3156224406224406,
+              "changed": 0.9561322686322686,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.07736435343797307,
+              "changedGt2": 0.0007967492630069317,
+              "changed": 0.14397259182535257,
+              "exact": false
+            }
+          }
+        ],
+        "wholeAndROILinearYDelta": [
+          {
+            "full": 0.0004308931334738031,
+            "sky": 1.37796126009615e-05,
+            "sun": 0.000176959111512498,
+            "road": 0.0019859963039560585,
+            "references": 0.00012259178027312911
+          },
+          {
+            "full": 0.00042594737013650075,
+            "sky": 1.3619276494319932e-05,
+            "sun": 0.0001710019406948593,
+            "road": 0.0019830668553414005,
+            "references": 0.00011947317034665533
+          }
+        ],
+        "analysis": {
+          "statistics": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n65 / 25 / 9%\n相对频段功率\n高能片段\n2\n候选片段（非副歌识别）",
+          "realCandidateLabels": [
+            "0:10 – 0:14.1\n相对得分 100",
+            "0:23 – 0:27.1\n相对得分 100"
+          ],
+          "claimsActualChorus": false,
+          "duration": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "final T3 afterglow-highway actual independent high-frequency audio condition",
+      "passed": true,
+      "detail": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {},
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualSourceSHA256": "1b9fb959ef81b5fcd2a5b6aa49fcbaeee5f88284211e07ac308b447615e306fc",
+        "gates": {
+          "zero": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "reduced": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "againstActualSilence": [
+            {
+              "full": {
+                "mae": 0.45265926156614417,
+                "changedGt2": 0.15961105920620092,
+                "changed": 0.3271255060728745,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.015225912047206788,
+                "changedGt2": 0.0,
+                "changed": 0.04099366843261403,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.17019213819848406,
+                "changedGt2": 0.0,
+                "changed": 0.4251718667371761,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.9768120393120394,
+                "changedGt2": 0.8083026208026208,
+                "changed": 0.9927825552825553,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.15584415584415584,
+                "changedGt2": 0.02963907258385786,
+                "changed": 0.22205401960003188,
+                "exact": false
+              }
+            },
+            {
+              "full": {
+                "mae": 0.44886443590897035,
+                "changedGt2": 0.15781860964047198,
+                "changed": 0.32630194816429636,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.014773657233923418,
+                "changedGt2": 0.0,
+                "changed": 0.03963690399276392,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.16948704389212058,
+                "changedGt2": 0.0,
+                "changed": 0.42477525118984666,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.9732289107289107,
+                "changedGt2": 0.8097358722358723,
+                "changed": 0.9912469287469288,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.1542240990093751,
+                "changedGt2": 0.028523623615648155,
+                "changed": 0.21982312166361245,
+                "exact": false
+              }
+            }
+          ]
+        },
+        "activeDifference": [
+          {
+            "full": {
+              "mae": 0.45265926156614417,
+              "changedGt2": 0.15961105920620092,
+              "changed": 0.3271255060728745,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.015225912047206788,
+              "changedGt2": 0.0,
+              "changed": 0.04099366843261403,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.17019213819848406,
+              "changedGt2": 0.0,
+              "changed": 0.4251718667371761,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.9768120393120394,
+              "changedGt2": 0.8083026208026208,
+              "changed": 0.9927825552825553,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.15584415584415584,
+              "changedGt2": 0.02963907258385786,
+              "changed": 0.22205401960003188,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.44886443590897035,
+              "changedGt2": 0.15781860964047198,
+              "changed": 0.32630194816429636,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.014773657233923418,
+              "changedGt2": 0.0,
+              "changed": 0.03963690399276392,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.16948704389212058,
+              "changedGt2": 0.0,
+              "changed": 0.42477525118984666,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.9732289107289107,
+              "changedGt2": 0.8097358722358723,
+              "changed": 0.9912469287469288,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.1542240990093751,
+              "changedGt2": 0.028523623615648155,
+              "changed": 0.21982312166361245,
+              "exact": false
+            }
+          }
+        ],
+        "wholeAndROILinearYDelta": [
+          {
+            "full": 0.0008175347453099613,
+            "sky": 5.294318219775662e-05,
+            "sun": 0.0006565259327496187,
+            "road": 0.0035852451764365537,
+            "references": 0.0002456118118157463
+          },
+          {
+            "full": 0.0008097433134371806,
+            "sky": 5.116617444730909e-05,
+            "sun": 0.0006522940612294637,
+            "road": 0.0035788406268287207,
+            "references": 0.0002404776957409538
+          }
+        ],
+        "analysis": {
+          "statistics": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n1 / 0 / 99%\n相对频段功率\n高能片段\n2\n候选片段（非副歌识别）",
+          "realCandidateLabels": [
+            "0:01.9 – 0:04.3\n相对得分 100",
+            "0:05.2 – 0:07.4\n相对得分 100"
+          ],
+          "claimsActualChorus": false,
+          "duration": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "final T3 afterglow-highway actual independent strong-beat audio condition",
+      "passed": true,
+      "detail": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {},
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualSourceSHA256": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+        "gates": {
+          "zero": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "reduced": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "againstActualSilence": [
+            {
+              "full": {
+                "mae": 0.27083059390751696,
+                "changedGt2": 0.07757361846430673,
+                "changed": 0.27577424824388386,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.005599345307317914,
+                "changedGt2": 0.0,
+                "changed": 0.01608734978679416,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.06367882954345144,
+                "changedGt2": 0.0,
+                "changed": 0.17662612374405076,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.2142540267540267,
+                "changedGt2": 0.4466625716625717,
+                "changed": 0.965550778050778,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.0897405253233474,
+                "changedGt2": 0.003744721536132579,
+                "changed": 0.16046530156959604,
+                "exact": false
+              }
+            },
+            {
+              "full": {
+                "mae": 0.2887366344856223,
+                "changedGt2": 0.0919824215370774,
+                "changed": 0.2805356586733105,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.005847008657449283,
+                "changedGt2": 0.0,
+                "changed": 0.016830339837188266,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.06857042129384805,
+                "changedGt2": 0.0,
+                "changed": 0.18945002644103648,
+                "exact": false
+              },
+              "road": {
+                "mae": 1.3045318045318046,
+                "changedGt2": 0.5263104013104013,
+                "changed": 0.9695945945945946,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.09534432847316283,
+                "changedGt2": 0.005497569914747829,
+                "changed": 0.16675962074735082,
+                "exact": false
+              }
+            }
+          ]
+        },
+        "activeDifference": [
+          {
+            "full": {
+              "mae": 0.27083059390751696,
+              "changedGt2": 0.07757361846430673,
+              "changed": 0.27577424824388386,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.005599345307317914,
+              "changedGt2": 0.0,
+              "changed": 0.01608734978679416,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.06367882954345144,
+              "changedGt2": 0.0,
+              "changed": 0.17662612374405076,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.2142540267540267,
+              "changedGt2": 0.4466625716625717,
+              "changed": 0.965550778050778,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.0897405253233474,
+              "changedGt2": 0.003744721536132579,
+              "changed": 0.16046530156959604,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.2887366344856223,
+              "changedGt2": 0.0919824215370774,
+              "changed": 0.2805356586733105,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.005847008657449283,
+              "changedGt2": 0.0,
+              "changed": 0.016830339837188266,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.06857042129384805,
+              "changedGt2": 0.0,
+              "changed": 0.18945002644103648,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.3045318045318046,
+              "changedGt2": 0.5263104013104013,
+              "changed": 0.9695945945945946,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.09534432847316283,
+              "changedGt2": 0.005497569914747829,
+              "changed": 0.16675962074735082,
+              "exact": false
+            }
+          }
+        ],
+        "wholeAndROILinearYDelta": [
+          {
+            "full": 0.00048000213989228546,
+            "sky": 1.958783751304649e-05,
+            "sun": 0.00024325454866530594,
+            "road": 0.0021866005717126463,
+            "references": 0.0001404351708981441
+          },
+          {
+            "full": 0.0005121355042133069,
+            "sky": 2.0201836474387225e-05,
+            "sun": 0.00026110077948532373,
+            "road": 0.0023510272837505147,
+            "references": 0.0001473275875426422
+          }
+        ],
+        "analysis": {
+          "statistics": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）",
+          "realCandidateLabels": [],
+          "claimsActualChorus": false,
+          "duration": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "final T3 afterglow-highway actual independent peak audio condition",
+      "passed": true,
+      "detail": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {},
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualSourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+        "gates": {
+          "zero": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "reduced": [
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            },
+            {
+              "full": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sky": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "sun": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "road": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              },
+              "references": {
+                "mae": 0.0,
+                "changedGt2": 0.0,
+                "changed": 0.0,
+                "exact": true
+              }
+            }
+          ],
+          "againstActualSilence": [
+            {
+              "full": {
+                "mae": 0.6287945372965615,
+                "changedGt2": 0.1859925948994775,
+                "changed": 0.33181770995536175,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.015225912047206788,
+                "changedGt2": 0.0,
+                "changed": 0.04099366843261403,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.17019213819848406,
+                "changedGt2": 0.0,
+                "changed": 0.4251718667371761,
+                "exact": false
+              },
+              "road": {
+                "mae": 2.798321048321048,
+                "changedGt2": 0.865530303030303,
+                "changed": 0.9976453726453727,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.20572065970838976,
+                "changedGt2": 0.04366185961277986,
+                "changed": 0.23041988686160464,
+                "exact": false
+              }
+            },
+            {
+              "full": {
+                "mae": 0.622775874597737,
+                "changedGt2": 0.18543894252396276,
+                "changed": 0.33121561299698954,
+                "exact": false
+              },
+              "sky": {
+                "mae": 0.014773657233923418,
+                "changedGt2": 0.0,
+                "changed": 0.03963690399276392,
+                "exact": false
+              },
+              "sun": {
+                "mae": 0.16948704389212058,
+                "changedGt2": 0.0,
+                "changed": 0.42477525118984666,
+                "exact": false
+              },
+              "road": {
+                "mae": 2.7909500409500407,
+                "changedGt2": 0.8685503685503686,
+                "changed": 0.997031122031122,
+                "exact": false
+              },
+              "references": {
+                "mae": 0.20447241919634557,
+                "changedGt2": 0.044538283802087485,
+                "changed": 0.2299418373038005,
+                "exact": false
+              }
+            }
+          ]
+        },
+        "activeDifference": [
+          {
+            "full": {
+              "mae": 0.6287945372965615,
+              "changedGt2": 0.1859925948994775,
+              "changed": 0.33181770995536175,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.015225912047206788,
+              "changedGt2": 0.0,
+              "changed": 0.04099366843261403,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.17019213819848406,
+              "changedGt2": 0.0,
+              "changed": 0.4251718667371761,
+              "exact": false
+            },
+            "road": {
+              "mae": 2.798321048321048,
+              "changedGt2": 0.865530303030303,
+              "changed": 0.9976453726453727,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.20572065970838976,
+              "changedGt2": 0.04366185961277986,
+              "changed": 0.23041988686160464,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.622775874597737,
+              "changedGt2": 0.18543894252396276,
+              "changed": 0.33121561299698954,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.014773657233923418,
+              "changedGt2": 0.0,
+              "changed": 0.03963690399276392,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.16948704389212058,
+              "changedGt2": 0.0,
+              "changed": 0.42477525118984666,
+              "exact": false
+            },
+            "road": {
+              "mae": 2.7909500409500407,
+              "changedGt2": 0.8685503685503686,
+              "changed": 0.997031122031122,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.20447241919634557,
+              "changedGt2": 0.044538283802087485,
+              "changed": 0.2299418373038005,
+              "exact": false
+            }
+          }
+        ],
+        "wholeAndROILinearYDelta": [
+          {
+            "full": 0.0011369458440062263,
+            "sky": 5.294318219775662e-05,
+            "sun": 0.0006565259327496187,
+            "road": 0.0051336955772179685,
+            "references": 0.00032388932512707885
+          },
+          {
+            "full": 0.0011241034834954117,
+            "sky": 5.116617444730909e-05,
+            "sun": 0.0006522940612294637,
+            "road": 0.0051162893821018116,
+            "references": 0.00031836730695265075
+          }
+        ],
+        "analysis": {
+          "statistics": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n66 / 25 / 9%\n相对频段功率\n高能片段\n2\n候选片段（非副歌识别）",
+          "realCandidateLabels": [
+            "0:01.9 – 0:04.3\n相对得分 100",
+            "0:05.2 – 0:07.4\n相对得分 100"
+          ],
+          "claimsActualChorus": false,
+          "duration": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "final T3 afterglow-highway distinct real high-band and peak vs low-energy author-matched frames",
+      "passed": true,
+      "detail": {
+        "high-frequency": [
+          {
+            "full": {
+              "mae": 0.20824249974047546,
+              "changedGt2": 0.010394823350288938,
+              "changed": 0.2881206962178622,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.011381746134298144,
+              "changedGt2": 0.0,
+              "changed": 0.03139940560795969,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.12444914507315354,
+              "changedGt2": 0.0,
+              "changed": 0.3254891591750397,
+              "exact": false
+            },
+            "road": {
+              "mae": 0.873020748020748,
+              "changedGt2": 0.0582002457002457,
+              "changed": 0.9562858312858313,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.07765649483440895,
+              "changedGt2": 0.0,
+              "changed": 0.16444904788463072,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.20711904679516016,
+              "changedGt2": 0.010221806982940587,
+              "changed": 0.28788539395826845,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.010875651462290564,
+              "changedGt2": 0.0,
+              "changed": 0.029881121591936944,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.1243610082848581,
+              "changedGt2": 0.0,
+              "changed": 0.3260179799048123,
+              "exact": false
+            },
+            "road": {
+              "mae": 0.8702224952224952,
+              "changedGt2": 0.05594799344799345,
+              "changed": 0.9572583947583948,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.07685974557140202,
+              "changedGt2": 0.0,
+              "changed": 0.16213847502191062,
+              "exact": false
+            }
+          }
+        ],
+        "peak": [
+          {
+            "full": {
+              "mae": 0.38437777547089286,
+              "changedGt2": 0.14006713035053117,
+              "changed": 0.3101491401086543,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.011381746134298144,
+              "changedGt2": 0.0,
+              "changed": 0.03139940560795969,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.12444914507315354,
+              "changedGt2": 0.0,
+              "changed": 0.3254891591750397,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.694529757029757,
+              "changedGt2": 0.7425778050778051,
+              "changed": 0.985053235053235,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.12753299869864287,
+              "changedGt2": 0.02031710620667676,
+              "changed": 0.19711576766791492,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.38103048548392676,
+              "changedGt2": 0.13787328281255407,
+              "changed": 0.30938786809232155,
+              "exact": false
+            },
+            "sky": {
+              "mae": 0.010875651462290564,
+              "changedGt2": 0.0,
+              "changed": 0.029881121591936944,
+              "exact": false
+            },
+            "sun": {
+              "mae": 0.1243610082848581,
+              "changedGt2": 0.0,
+              "changed": 0.3260179799048123,
+              "exact": false
+            },
+            "road": {
+              "mae": 1.6879436254436255,
+              "changedGt2": 0.7403255528255528,
+              "changed": 0.9865888615888616,
+              "exact": false
+            },
+            "references": {
+              "mae": 0.1271080657583725,
+              "changedGt2": 0.018962632459564976,
+              "changed": 0.19663771811011074,
+              "exact": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "final-audio-conditions real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37673/301ae270-9deb-4bd3-ab68-c479cbd49a88",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/8734e354-df78-4589-91a2-3d898088287e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/4a1d90d4-ff1a-477a-b2b3-b2c390f599bb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/b88c25ab-2888-4166-8fc5-9fd95c2372f1",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/acf29558-0279-4928-81f6-9b40eca575ca",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/daec5e5d-2032-4ee7-b161-1ebcc6188abe",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/3b275dbe-87cb-49a2-ae7d-9f4344e7f9c6",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/065950d3-8b6a-4330-b4a9-5ae73415fd75",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/2bef0240-fabb-4ad1-96b5-e84926c2aa56",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/4b89a0cb-3bf6-4899-b6b7-90974fd17dbb",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "afterglow-highway actual author-default/zero/reduced native witnesses for exact cross-build comparison",
+      "passed": true,
+      "detail": {
+        "silence": {
+          "sourceSHA256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+          "native": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          },
+          "author": {
+            "templateId": "afterglow-highway",
+            "seed": 25370,
+            "transform": {
+              "x": 960,
+              "y": 540,
+              "width": 1920,
+              "height": 1080,
+              "rotation": 0,
+              "opacity": 1
+            },
+            "params": {
+              "driveSpeed": 5.8,
+              "sunTint": "#FF8950",
+              "sunGlow": 0.47,
+              "wetness": 0.63,
+              "cloudDrift": 0.35,
+              "roadsideDensity": 0.65
+            },
+            "canvas": {
+              "width": 1920,
+              "height": 1080,
+              "background": "#13191f"
+            },
+            "duration": 31.99997732426304,
+            "tracks": [],
+            "mappings": []
+          },
+          "actualDefaultParams": {
+            "driveSpeed": 5.8,
+            "sunTint": "#FF8950",
+            "sunGlow": 0.47,
+            "wetness": 0.63,
+            "cloudDrift": 0.35,
+            "roadsideDensity": 0.65,
+            "audioResponse": 0.32
+          },
+          "frames": {
+            "author-default-normal": {
+              "declaredResponse": 0.32,
+              "reduced": false,
+              "files": [
+                {
+                  "filename": "silence-author-default-normal-0.png",
+                  "sha256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "silence-author-default-normal-1.png",
+                  "sha256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "response-zero-normal": {
+              "declaredResponse": 0,
+              "reduced": false,
+              "files": [
+                {
+                  "filename": "silence-response-zero-normal-0.png",
+                  "sha256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "silence-response-zero-normal-1.png",
+                  "sha256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "author-high-reduced": {
+              "declaredResponse": 1,
+              "reduced": true,
+              "files": [
+                {
+                  "filename": "silence-author-high-reduced-0.png",
+                  "sha256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "silence-author-high-reduced-1.png",
+                  "sha256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            }
+          }
+        },
+        "peak": {
+          "sourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+          "native": {
+            "source": {
+              "rate": 48000,
+              "frames": 1536000,
+              "duration": 32.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 31.99997732426304,
+              "rate": 44100,
+              "frames": 1411199,
+              "channels": 1
+            },
+            "persistedSec": 31.99997732426304,
+            "nativeSourceDeltaSec": -2.2675736961019766e-05,
+            "persistedNativeDeltaSec": 0.0
+          },
+          "author": {
+            "templateId": "afterglow-highway",
+            "seed": 25370,
+            "transform": {
+              "x": 960,
+              "y": 540,
+              "width": 1920,
+              "height": 1080,
+              "rotation": 0,
+              "opacity": 1
+            },
+            "params": {
+              "driveSpeed": 5.8,
+              "sunTint": "#FF8950",
+              "sunGlow": 0.47,
+              "wetness": 0.63,
+              "cloudDrift": 0.35,
+              "roadsideDensity": 0.65
+            },
+            "canvas": {
+              "width": 1920,
+              "height": 1080,
+              "background": "#13191f"
+            },
+            "duration": 31.99997732426304,
+            "tracks": [],
+            "mappings": []
+          },
+          "actualDefaultParams": {
+            "driveSpeed": 5.8,
+            "sunTint": "#FF8950",
+            "sunGlow": 0.47,
+            "wetness": 0.63,
+            "cloudDrift": 0.35,
+            "roadsideDensity": 0.65,
+            "audioResponse": 0.32
+          },
+          "frames": {
+            "author-default-normal": {
+              "declaredResponse": 0.32,
+              "reduced": false,
+              "files": [
+                {
+                  "filename": "peak-author-default-normal-0.png",
+                  "sha256": "1dfe131fc91a1254a30e0a7b1be23c496ea4be108bd248b5884929ff189cd389",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "peak-author-default-normal-1.png",
+                  "sha256": "671530a25ef6710d57a5522bee5a3837de69390d01c9c8e24f0c7fa77cc9b6f4",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "response-zero-normal": {
+              "declaredResponse": 0,
+              "reduced": false,
+              "files": [
+                {
+                  "filename": "peak-response-zero-normal-0.png",
+                  "sha256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "peak-response-zero-normal-1.png",
+                  "sha256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "author-high-reduced": {
+              "declaredResponse": 1,
+              "reduced": true,
+              "files": [
+                {
+                  "filename": "peak-author-high-reduced-0.png",
+                  "sha256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "filename": "peak-author-high-reduced-1.png",
+                  "sha256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+                  "dimensions": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "default-witness-afterglow-highway real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37673/b78b9460-996c-47a2-9803-f6784c920e75",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/dbc82129-d682-4c7d-90ec-407171ecbf6a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/d3d50c5b-a2fc-4510-b3a1-2f4dd381b53e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/045b4362-a8df-4765-a219-8b762fef90fa",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "afterglow-highway actual continuous strong beat full/canvas/local linear Y comfort",
+      "passed": true,
+      "detail": {
+        "frames": 40,
+        "durationMs": 3924.44970703125,
+        "layoutDriftCssPx": 0.0,
+        "statistics": {
+          "full": {
+            "maxAdjacentMeanYDelta": 0.0025256313383579254,
+            "p95AdjacentMeanYDelta": 8.284486830234529e-05,
+            "meanAdjacentMeanYDelta": 8.885877636762765e-05,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.006020467301122499,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          },
+          "canvas": {
+            "maxAdjacentMeanYDelta": 0.0007013753056526184,
+            "p95AdjacentMeanYDelta": 0.00041244551539421103,
+            "meanAdjacentMeanYDelta": 0.00017420813823357606,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.00451819829870311,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          },
+          "sky": {
+            "maxAdjacentMeanYDelta": 2.492964267730713e-05,
+            "p95AdjacentMeanYDelta": 2.109557390213013e-05,
+            "meanAdjacentMeanYDelta": 1.0150747421460274e-05,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.0,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          },
+          "sun": {
+            "maxAdjacentMeanYDelta": 0.00024136900901794434,
+            "p95AdjacentMeanYDelta": 0.00020287036895751955,
+            "meanAdjacentMeanYDelta": 6.204690688695663e-05,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.0,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          },
+          "road": {
+            "maxAdjacentMeanYDelta": 0.0026331767439842224,
+            "p95AdjacentMeanYDelta": 0.0024278789758682253,
+            "meanAdjacentMeanYDelta": 0.0008721030675447904,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.02398572403296069,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          },
+          "references": {
+            "maxAdjacentMeanYDelta": 0.00046161189675331116,
+            "p95AdjacentMeanYDelta": 0.00019745789468288437,
+            "meanAdjacentMeanYDelta": 7.211665312449138e-05,
+            "largeMeanJumpCount": 0,
+            "largeJumpDirectionReversalCount": 0,
+            "largestPixelAreaChange": 0.0008281573498964803,
+            "gapsOver120ms": 8,
+            "maxGapMs": 599.97705078125,
+            "p95GapMs": 285.78171386718753
+          }
+        },
+        "sourceSHA256": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+        "authorResponse": 1
+      }
+    },
+    {
+      "name": "comfort-final-beat-afterglow-highway real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37673/12f0973d-9023-41cc-86c2-a926798914e2",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37673/5b100e1c-39e4-40f7-8d01-3c968ad20d07",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    }
+  ],
+  "failures": [],
+  "selectedCases": [
+    "final-audio-conditions",
+    "default-witness-afterglow-highway",
+    "comfort-final-beat-afterglow-highway"
+  ],
+  "browser": "158.0.8127.0",
+  "finalT3SceneScope": {
+    "selected": [
+      "afterglow-highway"
+    ],
+    "expected": [
+      "luminous-reef",
+      "afterglow-highway",
+      "bloom-within",
+      "two-moons",
+      "starry-reverie",
+      "vinyl-memories"
+    ],
+    "diagnosticOnly": true
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "scope": "Actual C4 vs C5 same short production author and response frames; C5 T3 explicitly Highway subset; no claim full F T3",
+  "JS4": "e145308e120f5f7d6160760c4b8d75abccf78de7f7f06223a760f47ec4177c43",
+  "JS5": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+  "CSS": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+  "T3": {
+    "silence": {
+      "zero": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "active": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    },
+    "low-energy": {
+      "zero": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "active": [
+        {
+          "sourceSHA256": "e1f5d33b173fb216019f6091a3f241e10e2fbcddea7511ade5a745ec60c9a4d0",
+          "targetSHA256": "e1f5d33b173fb216019f6091a3f241e10e2fbcddea7511ade5a745ec60c9a4d0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "f5313e905a6ce9c5269fd097ef4fcd17a26ce4b3e640693ff09082211881f68f",
+          "targetSHA256": "f5313e905a6ce9c5269fd097ef4fcd17a26ce4b3e640693ff09082211881f68f",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    },
+    "high-frequency": {
+      "zero": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "active": [
+        {
+          "sourceSHA256": "692b014eca66b375f49ec3965adf0dcf198e83819c856e7c7c62395eea2a20f7",
+          "targetSHA256": "692b014eca66b375f49ec3965adf0dcf198e83819c856e7c7c62395eea2a20f7",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "42a6d7907645401a57aa63c31fc3246272a1ae33bf2711acc286b3a5166ea670",
+          "targetSHA256": "42a6d7907645401a57aa63c31fc3246272a1ae33bf2711acc286b3a5166ea670",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    },
+    "strong-beat": {
+      "zero": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "active": [
+        {
+          "sourceSHA256": "b28f12bcf35380cab828f259aeb68bab9c901b3288d4a9ccbeb96aa8b8ae0ba6",
+          "targetSHA256": "b28f12bcf35380cab828f259aeb68bab9c901b3288d4a9ccbeb96aa8b8ae0ba6",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "7bed3c8924f5501eea35613f06ea45c1c17d7cdf13720103964b2b4979110f54",
+          "targetSHA256": "7bed3c8924f5501eea35613f06ea45c1c17d7cdf13720103964b2b4979110f54",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    },
+    "peak": {
+      "zero": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "active": [
+        {
+          "sourceSHA256": "7d8a318797dd10b34048db9f98600615c5632289d09c58e6f2b3994aa6aa31fd",
+          "targetSHA256": "7d8a318797dd10b34048db9f98600615c5632289d09c58e6f2b3994aa6aa31fd",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "11eabc1ccf958743c90ca169286bea2a5c355d937053074472e53d75dc4293ef",
+          "targetSHA256": "11eabc1ccf958743c90ca169286bea2a5c355d937053074472e53d75dc4293ef",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    }
+  },
+  "default": {
+    "silence": {
+      "author-default-normal": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "response-zero-normal": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "author-high-reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    },
+    "peak": {
+      "author-default-normal": [
+        {
+          "sourceSHA256": "1dfe131fc91a1254a30e0a7b1be23c496ea4be108bd248b5884929ff189cd389",
+          "targetSHA256": "1dfe131fc91a1254a30e0a7b1be23c496ea4be108bd248b5884929ff189cd389",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "671530a25ef6710d57a5522bee5a3837de69390d01c9c8e24f0c7fa77cc9b6f4",
+          "targetSHA256": "671530a25ef6710d57a5522bee5a3837de69390d01c9c8e24f0c7fa77cc9b6f4",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "response-zero-normal": [
+        {
+          "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ],
+      "author-high-reduced": [
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        },
+        {
+          "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+          "dimensions": [
+            507,
+            285
+          ],
+          "PNGBytesExact": true,
+          "nativePixelsExact": true,
+          "MAEByte": 0.0,
+          "changedGt2": 0.0,
+          "maxDelta": 0
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "comfort": {
+    "C4": {
+      "frames": 46,
+      "durationMs": 4276.55908203125,
+      "layoutDriftCssPx": 0.0,
+      "statistics": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.002533216029405594,
+          "p95AdjacentMeanYDelta": 9.027197957038877e-05,
+          "meanAdjacentMeanYDelta": 8.067505227194892e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.00614247803806735,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.0008955597877502441,
+          "p95AdjacentMeanYDelta": 0.0005845084786415099,
+          "meanAdjacentMeanYDelta": 0.0001723190148671468,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.004824989541207642,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        },
+        "sky": {
+          "maxAdjacentMeanYDelta": 4.3764710426330566e-05,
+          "p95AdjacentMeanYDelta": 3.7020444869995105e-05,
+          "meanAdjacentMeanYDelta": 1.1670258310106066e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        },
+        "sun": {
+          "maxAdjacentMeanYDelta": 0.00023099780082702637,
+          "p95AdjacentMeanYDelta": 0.00013135671615600584,
+          "meanAdjacentMeanYDelta": 5.564490954081218e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        },
+        "road": {
+          "maxAdjacentMeanYDelta": 0.004213806241750717,
+          "p95AdjacentMeanYDelta": 0.002917787432670593,
+          "meanAdjacentMeanYDelta": 0.0009014260437753465,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.02477300162704036,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        },
+        "references": {
+          "maxAdjacentMeanYDelta": 0.00034512951970100403,
+          "p95AdjacentMeanYDelta": 0.00016033276915550224,
+          "meanAdjacentMeanYDelta": 5.7274020380444e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0008281573498964803,
+          "gapsOver120ms": 10,
+          "maxGapMs": 293.385986328125,
+          "p95GapMs": 246.65620117187495
+        }
+      },
+      "sourceSHA256": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+      "authorResponse": 1
+    },
+    "C5": {
+      "frames": 40,
+      "durationMs": 3924.44970703125,
+      "layoutDriftCssPx": 0.0,
+      "statistics": {
+        "full": {
+          "maxAdjacentMeanYDelta": 0.0025256313383579254,
+          "p95AdjacentMeanYDelta": 8.284486830234529e-05,
+          "meanAdjacentMeanYDelta": 8.885877636762765e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.006020467301122499,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        },
+        "canvas": {
+          "maxAdjacentMeanYDelta": 0.0007013753056526184,
+          "p95AdjacentMeanYDelta": 0.00041244551539421103,
+          "meanAdjacentMeanYDelta": 0.00017420813823357606,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.00451819829870311,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        },
+        "sky": {
+          "maxAdjacentMeanYDelta": 2.492964267730713e-05,
+          "p95AdjacentMeanYDelta": 2.109557390213013e-05,
+          "meanAdjacentMeanYDelta": 1.0150747421460274e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        },
+        "sun": {
+          "maxAdjacentMeanYDelta": 0.00024136900901794434,
+          "p95AdjacentMeanYDelta": 0.00020287036895751955,
+          "meanAdjacentMeanYDelta": 6.204690688695663e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        },
+        "road": {
+          "maxAdjacentMeanYDelta": 0.0026331767439842224,
+          "p95AdjacentMeanYDelta": 0.0024278789758682253,
+          "meanAdjacentMeanYDelta": 0.0008721030675447904,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.02398572403296069,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        },
+        "references": {
+          "maxAdjacentMeanYDelta": 0.00046161189675331116,
+          "p95AdjacentMeanYDelta": 0.00019745789468288437,
+          "meanAdjacentMeanYDelta": 7.211665312449138e-05,
+          "largeMeanJumpCount": 0,
+          "largeJumpDirectionReversalCount": 0,
+          "largestPixelAreaChange": 0.0008281573498964803,
+          "gapsOver120ms": 8,
+          "maxGapMs": 599.97705078125,
+          "p95GapMs": 285.78171386718753
+        }
+      },
+      "sourceSHA256": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+      "authorResponse": 1
+    }
+  }
+}

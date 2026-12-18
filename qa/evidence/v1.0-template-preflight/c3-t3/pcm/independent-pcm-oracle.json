@@ -1,0 +1,184 @@
+{
+  "silence": {
+    "sha256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+    "rate": 48000,
+    "frames": 1536000,
+    "duration": 32,
+    "samplesAtFixedTimes": {
+      "3.16": {
+        "rms": 0.0,
+        "peak": 0.0,
+        "dominantHz": 0,
+        "highPowerFraction": 0
+      },
+      "6.16": {
+        "rms": 0.0,
+        "peak": 0.0,
+        "dominantHz": 0,
+        "highPowerFraction": 0
+      }
+    },
+    "referenceRMS12to13": 0.0
+  },
+  "low-energy": {
+    "sha256": "234ba55d370de54e7ec3247507c6a4c82e51e6708ab77f4bd0a7d13ad56ffe1f",
+    "rate": 48000,
+    "frames": 1536000,
+    "duration": 32,
+    "samplesAtFixedTimes": {
+      "3.16": {
+        "rms": 0.09367180774664831,
+        "peak": 0.203704833984375,
+        "dominantHz": 120.0,
+        "highPowerFraction": 0.06980038580773103
+      },
+      "6.16": {
+        "rms": 0.09367180774664831,
+        "peak": 0.203704833984375,
+        "dominantHz": 120.0,
+        "highPowerFraction": 0.06980038580773103
+      }
+    },
+    "referenceRMS12to13": 0.34998917025389936
+  },
+  "high-frequency": {
+    "sha256": "1b9fb959ef81b5fcd2a5b6aa49fcbaeee5f88284211e07ac308b447615e306fc",
+    "rate": 48000,
+    "frames": 1536000,
+    "duration": 32,
+    "samplesAtFixedTimes": {
+      "3.16": {
+        "rms": 0.5090952023592049,
+        "peak": 0.719970703125,
+        "dominantHz": 6000.0,
+        "highPowerFraction": 1.0
+      },
+      "6.16": {
+        "rms": 0.5090952023592049,
+        "peak": 0.719970703125,
+        "dominantHz": 6000.0,
+        "highPowerFraction": 1.0
+      }
+    },
+    "referenceRMS12to13": 0.012727594352416115
+  },
+  "strong-beat": {
+    "sha256": "cb01a44462d0da411d72722e97d9a6580ab677ab562b9060b291b628a4b627ef",
+    "rate": 48000,
+    "frames": 1536000,
+    "duration": 32,
+    "samplesAtFixedTimes": {
+      "3.16": {
+        "rms": 0.10527344015585319,
+        "peak": 0.558502197265625,
+        "dominantHz": 233.33333333333334,
+        "highPowerFraction": 2.0791351298643796e-08
+      },
+      "6.16": {
+        "rms": 0.12690508410082135,
+        "peak": 0.673248291015625,
+        "dominantHz": 233.33333333333334,
+        "highPowerFraction": 1.6959034682966584e-08
+      }
+    },
+    "referenceRMS12to13": 0.06386007857756426,
+    "knownBPM": 120,
+    "actualAuthoredOnsetsSec": [
+      0.1,
+      0.6,
+      1.1,
+      1.6,
+      2.1,
+      2.6,
+      3.1,
+      3.6,
+      4.1,
+      4.6,
+      5.1,
+      5.6,
+      6.1,
+      6.6,
+      7.1,
+      7.6,
+      8.1,
+      8.6,
+      9.1,
+      9.6,
+      10.1,
+      10.6,
+      11.1,
+      11.6,
+      12.1,
+      12.6,
+      13.1,
+      13.6,
+      14.1,
+      14.6,
+      15.1,
+      15.6,
+      16.1,
+      16.6,
+      17.1,
+      17.6,
+      18.1,
+      18.6,
+      19.1,
+      19.6,
+      20.1,
+      20.6,
+      21.1,
+      21.6,
+      22.1,
+      22.6,
+      23.1,
+      23.6,
+      24.1,
+      24.6,
+      25.1,
+      25.6,
+      26.1,
+      26.6,
+      27.1,
+      27.6,
+      28.1,
+      28.6,
+      29.1,
+      29.6,
+      30.1,
+      30.6,
+      31.1,
+      31.6
+    ]
+  },
+  "peak": {
+    "sha256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+    "rate": 48000,
+    "frames": 1536000,
+    "duration": 32,
+    "samplesAtFixedTimes": {
+      "3.16": {
+        "rms": 0.34998917025389936,
+        "peak": 0.776031494140625,
+        "dominantHz": 120.0,
+        "highPowerFraction": 0.0918355324360051
+      },
+      "6.16": {
+        "rms": 0.34998917025389936,
+        "peak": 0.776031494140625,
+        "dominantHz": 120.0,
+        "highPowerFraction": 0.0918355324360051
+      }
+    },
+    "referenceRMS12to13": 0.01767700990820225,
+    "knownHighEnergyIntervalsSec": [
+      [
+        2.1,
+        4.0
+      ],
+      [
+        5.4,
+        7.15
+      ]
+    ]
+  }
+}

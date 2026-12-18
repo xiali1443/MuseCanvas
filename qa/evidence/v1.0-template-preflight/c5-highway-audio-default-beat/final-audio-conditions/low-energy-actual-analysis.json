@@ -1,0 +1,25 @@
+{
+  "statistics": "\u8282\u62cd\u4f30\u8ba1\n\u4e0d\u786e\u5b9a\n\u53ef\u4fe1\u5ea6 0%\n\u4f4e\u9891 / \u4e2d\u9891 / \u9ad8\u9891\n65 / 25 / 9%\n\u76f8\u5bf9\u9891\u6bb5\u529f\u7387\n\u9ad8\u80fd\u7247\u6bb5\n2\n\u5019\u9009\u7247\u6bb5\uff08\u975e\u526f\u6b4c\u8bc6\u522b\uff09",
+  "realCandidateLabels": [
+    "0:10 \u2013 0:14.1\n\u76f8\u5bf9\u5f97\u5206 100",
+    "0:23 \u2013 0:27.1\n\u76f8\u5bf9\u5f97\u5206 100"
+  ],
+  "claimsActualChorus": false,
+  "duration": {
+    "source": {
+      "rate": 48000,
+      "frames": 1536000,
+      "duration": 32.0,
+      "channels": 1
+    },
+    "native": {
+      "duration": 31.99997732426304,
+      "rate": 44100,
+      "frames": 1411199,
+      "channels": 1
+    },
+    "persistedSec": 31.99997732426304,
+    "nativeSourceDeltaSec": -2.2675736961019766e-05,
+    "persistedNativeDeltaSec": 0.0
+  }
+}

@@ -1,0 +1,2093 @@
+{
+  "scope": "Actual production native frames, independent captured PNGs; not source-only equivalence or physical FPS",
+  "C3_JS_SHA256": "f7e30a3d7bb65fcb3d5df248b68b1a01e8606bfa7e8563137ab594ded70eca4c",
+  "C4_JS_SHA256": "e145308e120f5f7d6160760c4b8d75abccf78de7f7f06223a760f47ec4177c43",
+  "CSS_SHA256": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+  "defaultWitnesses": {
+    "afterglow-highway": {
+      "silence": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "driveSpeed": 5.8,
+            "sunTint": "#FF8950",
+            "sunGlow": 0.47,
+            "wetness": 0.63,
+            "cloudDrift": 0.35,
+            "roadsideDensity": 0.65
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "driveSpeed": 5.8,
+          "sunTint": "#FF8950",
+          "sunGlow": 0.47,
+          "wetness": 0.63,
+          "cloudDrift": 0.35,
+          "roadsideDensity": 0.65,
+          "audioResponse": 0.32
+        },
+        "inputSourceSHA256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      },
+      "peak": {
+        "author": {
+          "templateId": "afterglow-highway",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "driveSpeed": 5.8,
+            "sunTint": "#FF8950",
+            "sunGlow": 0.47,
+            "wetness": 0.63,
+            "cloudDrift": 0.35,
+            "roadsideDensity": 0.65
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "driveSpeed": 5.8,
+          "sunTint": "#FF8950",
+          "sunGlow": 0.47,
+          "wetness": 0.63,
+          "cloudDrift": 0.35,
+          "roadsideDensity": 0.65,
+          "audioResponse": 0.32
+        },
+        "inputSourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "1dfe131fc91a1254a30e0a7b1be23c496ea4be108bd248b5884929ff189cd389",
+              "targetSHA256": "1dfe131fc91a1254a30e0a7b1be23c496ea4be108bd248b5884929ff189cd389",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "671530a25ef6710d57a5522bee5a3837de69390d01c9c8e24f0c7fa77cc9b6f4",
+              "targetSHA256": "671530a25ef6710d57a5522bee5a3837de69390d01c9c8e24f0c7fa77cc9b6f4",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      }
+    },
+    "two-moons": {
+      "silence": {
+        "author": {
+          "templateId": "two-moons",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "skyColor": "#626B9B",
+            "galaxyGlow": 0.4,
+            "galaxyDrift": 0.4,
+            "starDensity": 0.36,
+            "starTwinkle": 0.38,
+            "moonScale": 0.5,
+            "lunarPhase": 0.58,
+            "moonOrbitSpeed": 0.48,
+            "moonLibration": 0.5,
+            "moonLight": 0.54,
+            "terrainGlow": 0.32
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "skyColor": "#626B9B",
+          "galaxyGlow": 0.4,
+          "galaxyDrift": 0.4,
+          "starDensity": 0.36,
+          "starTwinkle": 0.38,
+          "moonScale": 0.5,
+          "lunarPhase": 0.58,
+          "moonOrbitSpeed": 0.48,
+          "moonLibration": 0.5,
+          "moonLight": 0.54,
+          "terrainGlow": 0.32,
+          "audioResponse": 0.25
+        },
+        "inputSourceSHA256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      },
+      "peak": {
+        "author": {
+          "templateId": "two-moons",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "skyColor": "#626B9B",
+            "galaxyGlow": 0.4,
+            "galaxyDrift": 0.4,
+            "starDensity": 0.36,
+            "starTwinkle": 0.38,
+            "moonScale": 0.5,
+            "lunarPhase": 0.58,
+            "moonOrbitSpeed": 0.48,
+            "moonLibration": 0.5,
+            "moonLight": 0.54,
+            "terrainGlow": 0.32
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "skyColor": "#626B9B",
+          "galaxyGlow": 0.4,
+          "galaxyDrift": 0.4,
+          "starDensity": 0.36,
+          "starTwinkle": 0.38,
+          "moonScale": 0.5,
+          "lunarPhase": 0.58,
+          "moonOrbitSpeed": 0.48,
+          "moonLibration": 0.5,
+          "moonLight": 0.54,
+          "terrainGlow": 0.32,
+          "audioResponse": 0.25
+        },
+        "inputSourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "c3376e1f71f4d20ee073ea493649235bf1514dfcb225acd92a08d1d12b209c60",
+              "targetSHA256": "c3376e1f71f4d20ee073ea493649235bf1514dfcb225acd92a08d1d12b209c60",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "06860e223ae1be8cbd0608ec240c11ed50c4a1321c12d9164c9e665ce1c80efc",
+              "targetSHA256": "06860e223ae1be8cbd0608ec240c11ed50c4a1321c12d9164c9e665ce1c80efc",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      }
+    },
+    "vinyl-memories": {
+      "silence": {
+        "author": {
+          "templateId": "vinyl-memories",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "rpm": "33\u2153",
+            "lightStrength": 0.65,
+            "warmth": 0.72,
+            "labelColor": "#B85E39",
+            "patina": 0.62,
+            "dustDensity": 0.26,
+            "sleeveVisible": true
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "rpm": "33\u2153",
+          "lightStrength": 0.65,
+          "warmth": 0.72,
+          "labelColor": "#B85E39",
+          "patina": 0.62,
+          "dustDensity": 0.26,
+          "audioResponse": 0.3,
+          "sleeveVisible": true
+        },
+        "inputSourceSHA256": "3d9ae2f8045d48c0fb265e11bcdb69a318b17dffb61c270058ba127ca92a0a9d",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      },
+      "peak": {
+        "author": {
+          "templateId": "vinyl-memories",
+          "seed": 25370,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "params": {
+            "rpm": "33\u2153",
+            "lightStrength": 0.65,
+            "warmth": 0.72,
+            "labelColor": "#B85E39",
+            "patina": 0.62,
+            "dustDensity": 0.26,
+            "sleeveVisible": true
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "duration": 31.99997732426304,
+          "tracks": [],
+          "mappings": []
+        },
+        "actualDefaultParams": {
+          "rpm": "33\u2153",
+          "lightStrength": 0.65,
+          "warmth": 0.72,
+          "labelColor": "#B85E39",
+          "patina": 0.62,
+          "dustDensity": 0.26,
+          "audioResponse": 0.3,
+          "sleeveVisible": true
+        },
+        "inputSourceSHA256": "5ac97f4d04c71362d57760b2f3be670d8e739329e536451b1eac909786a9d1ff",
+        "states": {
+          "author-default-normal": [
+            {
+              "sourceSHA256": "3c2288d05cf24bed42ef42a4d769d3f6008a5513addf801cde16b3b8f88c1ce0",
+              "targetSHA256": "3c2288d05cf24bed42ef42a4d769d3f6008a5513addf801cde16b3b8f88c1ce0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "af889be0ff8350fd878120fb24098125b49aba707af8b2c59cdfdfc304e8464c",
+              "targetSHA256": "af889be0ff8350fd878120fb24098125b49aba707af8b2c59cdfdfc304e8464c",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "response-zero-normal": [
+            {
+              "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ],
+          "author-high-reduced": [
+            {
+              "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            },
+            {
+              "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+              "dimensions": [
+                507,
+                285
+              ],
+              "PNGBytesExact": true,
+              "nativePixelsExact": true,
+              "MAEByte": 0.0,
+              "changedGt2": 0.0,
+              "maxDelta": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "t3FixedFrames": {
+    "afterglow-highway": {
+      "silence": {
+        "zero": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ]
+      },
+      "low-energy": {
+        "zero": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "9392472f5d5bb29c471e47adfbf402b0a7118b07d9096666c35fe36a792d5d5b",
+            "targetSHA256": "e1f5d33b173fb216019f6091a3f241e10e2fbcddea7511ade5a745ec60c9a4d0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.09919028340080972,
+            "changedGt2": 0.0007405100522509429,
+            "maxDelta": 4
+          },
+          {
+            "sourceSHA256": "b10fe436d9b88002db7f664bb58bfbf77aa57445d19327da69c5e93a00bedb5b",
+            "targetSHA256": "f5313e905a6ce9c5269fd097ef4fcd17a26ce4b3e640693ff09082211881f68f",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.09765735838610333,
+            "changedGt2": 0.0005259697567389875,
+            "maxDelta": 3
+          }
+        ]
+      },
+      "high-frequency": {
+        "zero": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "9605b81cebd68e5922826712af734af4444878df430c9ed2a7fee9bfda95873a",
+            "targetSHA256": "692b014eca66b375f49ec3965adf0dcf198e83819c856e7c7c62395eea2a20f7",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.2984601543305997,
+            "changedGt2": 0.14952074466244505,
+            "maxDelta": 10
+          },
+          {
+            "sourceSHA256": "ea16ce751b0cdec52b65265496dd3b9d132d86f7ecb37c7a9b1681cad75cd758",
+            "targetSHA256": "42a6d7907645401a57aa63c31fc3246272a1ae33bf2711acc286b3a5166ea670",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.295906432748538,
+            "changedGt2": 0.14776981902487976,
+            "maxDelta": 9
+          }
+        ]
+      },
+      "strong-beat": {
+        "zero": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "b28f12bcf35380cab828f259aeb68bab9c901b3288d4a9ccbeb96aa8b8ae0ba6",
+            "targetSHA256": "b28f12bcf35380cab828f259aeb68bab9c901b3288d4a9ccbeb96aa8b8ae0ba6",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "7bed3c8924f5501eea35613f06ea45c1c17d7cdf13720103964b2b4979110f54",
+            "targetSHA256": "7bed3c8924f5501eea35613f06ea45c1c17d7cdf13720103964b2b4979110f54",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ]
+      },
+      "peak": {
+        "zero": [
+          {
+            "sourceSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "targetSHA256": "be7ada6c7134a9bc5cc9429f3c6c6e816a0c83ff126ecaeedcb01d37b061f338",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "targetSHA256": "13ba0dd68e93fecfa0134e8aa2d6d32e13fffbad7a81bf9c50cd316833551b52",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "targetSHA256": "61677373b074ed6810a0df1c3b3c0fed0785d1e844084aac58029e9a758fb2e0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "f8bf0219869dfb14bebc1988871c3c2404e84498aa92af5687dbd2a61c4f189f",
+            "targetSHA256": "7d8a318797dd10b34048db9f98600615c5632289d09c58e6f2b3994aa6aa31fd",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.1668310322156476,
+            "changedGt2": 0.04067960829094432,
+            "maxDelta": 6
+          },
+          {
+            "sourceSHA256": "5d5add176ca88ca25ef89d21b7ce086f7114d11f0b1ec95ba109908a00b26e1d",
+            "targetSHA256": "11eabc1ccf958743c90ca169286bea2a5c355d937053074472e53d75dc4293ef",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.16528426589155334,
+            "changedGt2": 0.03987681234644797,
+            "maxDelta": 5
+          }
+        ]
+      }
+    },
+    "two-moons": {
+      "silence": {
+        "zero": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ]
+      },
+      "low-energy": {
+        "zero": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "dafb48bca4231d7185b077883b9ed3a798b90845ef90f3bbd1ddc5014377485d",
+            "targetSHA256": "e00d15b66148bc6397eafd0ff5b250526180c4d318a951c759164e2fc6884c92",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.07906674971452299,
+            "changedGt2": 0.025336516834492544,
+            "maxDelta": 6
+          },
+          {
+            "sourceSHA256": "d79379403802354a9838661013d894aa36ea3cfa0f03c353a45ec278515349d5",
+            "targetSHA256": "98a86f00615b8256bd9a46025cb1681053e954edfabede86fec6cc9366512172",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.07886951105574587,
+            "changedGt2": 0.025371120107962213,
+            "maxDelta": 6
+          }
+        ]
+      },
+      "high-frequency": {
+        "zero": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "a18a74a149d93566b0117414b7484ef84be8c43f4e29e75669ab722617de2840",
+            "targetSHA256": "ef4cb8140f798ddefadf8633019fc4e4b7e805ec5e7ef4e7ad39afeb5d583b35",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.13936814422644384,
+            "changedGt2": 0.011377556316827572,
+            "maxDelta": 10
+          },
+          {
+            "sourceSHA256": "a1feb82b62be336ef10f42b1eeddf1fb23ea36fab330384df10698aeaeb480c9",
+            "targetSHA256": "3295c16738145df471d5a232dc2cdd02efe751c12bf5579c30f06829c65e8e72",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.13912246098480915,
+            "changedGt2": 0.011536731374788054,
+            "maxDelta": 10
+          }
+        ]
+      },
+      "strong-beat": {
+        "zero": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "9da60680df0119fa286068ce73855649b11d7049aab1dee1d6c113787a011f7d",
+            "targetSHA256": "93d947b43e57f6ce6a8615746a66385de6362d1ac04758de31e039662826e04e",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.09286999550157445,
+            "changedGt2": 0.02478286445897782,
+            "maxDelta": 8
+          },
+          {
+            "sourceSHA256": "d8a9ccc2b489bf43ec2d056036d5ce580793e2ba671cee21dafcafae84037471",
+            "targetSHA256": "e8065354e22a6f4e77fd4b606142f58550688eeac0f42180c107143feb1c7461",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.0977542475518184,
+            "changedGt2": 0.026769092356136892,
+            "maxDelta": 9
+          }
+        ]
+      },
+      "peak": {
+        "zero": [
+          {
+            "sourceSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "targetSHA256": "827611e392134e219d3ae5bca443c7e193712f2e9338e78247d7313313437df2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "targetSHA256": "83a324b0f616ad7844a8a98e8f857267dda2892c2800c65f16da77ed6c7c57c3",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "targetSHA256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "47638d5c68b3177b019575ca26be1f6b8af0bc7970cb3449c377207a0962fb20",
+            "targetSHA256": "47638d5c68b3177b019575ca26be1f6b8af0bc7970cb3449c377207a0962fb20",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "72d613b4adb2528f9725346893c92217c6ee4c1c756fab10d6c1f49666788c48",
+            "targetSHA256": "72d613b4adb2528f9725346893c92217c6ee4c1c756fab10d6c1f49666788c48",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ]
+      }
+    },
+    "vinyl-memories": {
+      "silence": {
+        "zero": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ]
+      },
+      "low-energy": {
+        "zero": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "1efa3df5f3423c0ce53af2b0a26bf42e03704d740fc551505b47e794701f174d",
+            "targetSHA256": "4d41c34b3d1007041ac9924dcf35d1fb56036a3334f559e5d041138126291e1e",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.21429461227032076,
+            "changedGt2": 0.056950067476383266,
+            "maxDelta": 9
+          },
+          {
+            "sourceSHA256": "db96c81a1a9d7887f12e1de6b7174927a0625ca448d530c274c80f30115b1e0b",
+            "targetSHA256": "6f5ae0a5d677637fc26a521c20cab3cbaf22aa1ece167df709d1d306d2ee98a9",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.2124865912315305,
+            "changedGt2": 0.05656251081352296,
+            "maxDelta": 9
+          }
+        ]
+      },
+      "high-frequency": {
+        "zero": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "2251373e7e4b629e65e79cab539418b69683bfa757d2510edb9aa0ad4f5e236b",
+            "targetSHA256": "5a0d9396ad8160fd2eff6a7000b8f2eeec0647016a1f6bd5747fbae11a6a1ea8",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.4069933215682204,
+            "changedGt2": 0.07042458216547286,
+            "maxDelta": 16
+          },
+          {
+            "sourceSHA256": "fa94daf97b07507b8314d438437054143e174784b1e724ee71b17af710fb6233",
+            "targetSHA256": "163e8b5206a118704b38fe89fb655e5d104b5db3aa7df2df9225c6fc975259b0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.4043202186926883,
+            "changedGt2": 0.06995397764628535,
+            "maxDelta": 16
+          }
+        ]
+      },
+      "strong-beat": {
+        "zero": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "d2a4921581c936a73ac42e9d32d796c15e4d8f2c1b40e129f18d3c9bfedc1425",
+            "targetSHA256": "1dc371ed7d05a6e4a31e7139778c0b561cd26ffa0c1c7691148fd3cbe648cffb",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.27423440257448356,
+            "changedGt2": 0.06193985951070971,
+            "maxDelta": 13
+          },
+          {
+            "sourceSHA256": "3aa46db20cd85eacac4385c906bc831ac3004ec05e3c8eed3b40aa616fd7042e",
+            "targetSHA256": "229a01ddac0d0fa0ed92c359205b306bb72e073b1bc8bde5398c60a76fe44c97",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.28889061905256236,
+            "changedGt2": 0.06253503581438805,
+            "maxDelta": 14
+          }
+        ]
+      },
+      "peak": {
+        "zero": [
+          {
+            "sourceSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "targetSHA256": "d4caf1b51e189728bb91bac28a36a88dbe20abe1ec48aa8c987e6757dc8f4ea0",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "targetSHA256": "11589e369698f6715887e935828d9c94899e86a6182fec2564c6f42a6e2b0215",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "reduced": [
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          },
+          {
+            "sourceSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "targetSHA256": "e885fbe7f80d932ef6cab5f525427907a62d02692652f51345c9cfb8ca3b7118",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": true,
+            "nativePixelsExact": true,
+            "MAEByte": 0.0,
+            "changedGt2": 0.0,
+            "maxDelta": 0
+          }
+        ],
+        "active": [
+          {
+            "sourceSHA256": "43798af6944dc4c3b77dba33d4a13fedcb7fc88c7e031c90bd3b7ce02fa15b50",
+            "targetSHA256": "3b9de3466f3b78ed716ad2de3c230dd4fb185faf5a2e7c3d59c7ad1db497ccbc",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.40885324751721513,
+            "changedGt2": 0.0694556905083221,
+            "maxDelta": 17
+          },
+          {
+            "sourceSHA256": "36d518b31ef5d7eb93b71bf63125b5862db278f1335161931e1087a6981a102f",
+            "targetSHA256": "7cf944e38234f204470d838c6dbb0b11cab1f5a603785f7ca7f1bc2b351f2e83",
+            "dimensions": [
+              507,
+              285
+            ],
+            "PNGBytesExact": false,
+            "nativePixelsExact": false,
+            "MAEByte": 0.4063410498633171,
+            "changedGt2": 0.06901968926260424,
+            "maxDelta": 17
+          }
+        ]
+      }
+    }
+  },
+  "failures": []
+}

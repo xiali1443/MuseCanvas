@@ -27,7 +27,19 @@ export function vinylMotion(frame:SceneFrame){
  // Slow non-flashing daylight evolution; direct audio only small additional lift.
  const daylight=quiet?0:Math.sin(time*.10)*.055+Math.sin(time*.041)*.045
  const musicLift=quiet?0:(.76*amplitude+.24*energy)*response*.085
- return {time,quiet,platter,rpm:quiet?0:rpm,stylus:stylusAt(time,frame.durationSec),daylight,musicLift}
+ // Above the approved default only, bring out the existing anisotropic
+ // groove reflection, never the whole room. The analysis bands/energy are
+ // already attack/release smoothed. A real beat only adds a very small
+ // envelope-gated outer groove highlight, never a synthetic pulse.
+ const extra=clamp((response-params.audioResponse.default)/(1-params.audioResponse.default),0,1)
+ const mid=clamp(Number.isFinite(frame.audio.mid)?frame.audio.mid:0,0,1)
+ const high=clamp(Number.isFinite(frame.audio.high)?frame.audio.high:0,0,1)
+ const presence=.55*energy+.20*amplitude+.15*mid+.10*high
+ const grooveLift=quiet||extra===0||presence===0?0:extra*.24*(1-Math.exp(-3*presence))
+ const beat=clamp(Number.isFinite(frame.audio.beatPulse)?frame.audio.beatPulse:0,0,1)
+ const trebleLift=quiet||extra===0||high===0?0:extra*.22*high*(.45+.55*energy)
+ const beatLift=quiet||extra===0||energy===0||beat===0?0:extra*.06*energy*beat
+ return {time,quiet,platter,rpm:quiet?0:rpm,stylus:stylusAt(time,frame.durationSec),daylight,musicLift,grooveLift,trebleLift,beatLift}
 }
 /** Seeded continuous airborne dust inside the left-window beam. Phase wraps
  * along a closed orbit, never teleports between frames. */

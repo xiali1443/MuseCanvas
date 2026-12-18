@@ -1,0 +1,62 @@
+{
+  "animated-square.png": {
+    "bytes": 14574,
+    "sha256": "7fa00e1dd9a928c3e7450885f3e0257d8688b6629a9b43d2c76e8eb8c236514f",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "frames": 2
+  },
+  "animated-square.webp": {
+    "bytes": 25344,
+    "sha256": "84354f4e140411d77bf64841d50dc4e48b361952d86da6fc024cef7bf6389fc9",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "WEBP",
+    "frames": 2
+  },
+  "static-landscape.jpg": {
+    "bytes": 49752,
+    "sha256": "f347d0a4a4ebec1450db7bb6082fae7678e204730747723aa8c41f947301a707",
+    "size": [
+      1536,
+      1024
+    ],
+    "format": "JPEG",
+    "frames": 1
+  },
+  "static-portrait.webp": {
+    "bytes": 18598,
+    "sha256": "dae9ad3930dcc9b68a92477d99615e77454b84a7e4fefd1c14a7715f650ad117",
+    "size": [
+      1024,
+      1536
+    ],
+    "format": "WEBP",
+    "frames": 1
+  },
+  "static-square.png": {
+    "bytes": 10109,
+    "sha256": "efa45dbe1c540ace6f0ebe3d3a3c90461f37ef46dac71e2768959e04b8bfbc44",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "frames": 1
+  },
+  "progressive-landscape.jpg": {
+    "bytes": 34198,
+    "sha256": "991635bfccd28c87778696702df18ddbbaa75f6c505da7b72664ef10888ad0f4",
+    "size": [
+      1536,
+      1024
+    ],
+    "format": "JPEG",
+    "frames": 1
+  }
+}

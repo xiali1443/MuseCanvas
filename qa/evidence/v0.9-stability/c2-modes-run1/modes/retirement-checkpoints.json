@@ -1,0 +1,206 @@
+[
+  {
+    "label": "warm",
+    "mode": "lite",
+    "activeNativeContextId": 3,
+    "retiredContexts": [
+      {
+        "contextId": 2,
+        "connected": false,
+        "reachable": true,
+        "contextLost": true,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": true,
+        "passed": true,
+        "reason": "old native context explicitly or actually lost"
+      }
+    ],
+    "sameModeReferenceMaeBytes": 0.0,
+    "actualFrameSHA256": "abc5919ced62464c66887e836ca7c7a7658414890de42ccd933d4395f3ecdadd"
+  },
+  {
+    "label": "warm",
+    "mode": "pro",
+    "activeNativeContextId": 4,
+    "retiredContexts": [
+      {
+        "contextId": 2,
+        "connected": null,
+        "reachable": false,
+        "contextLost": null,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": true,
+        "passed": true,
+        "reason": "old context no longer weakly reachable"
+      },
+      {
+        "contextId": 3,
+        "connected": null,
+        "reachable": false,
+        "contextLost": null,
+        "lostEvents": 1,
+        "created": {
+          "buffer": 63,
+          "texture": 10,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 6,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "deleted": {
+          "buffer": 63,
+          "texture": 6,
+          "program": 11,
+          "shader": 22,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 17,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "liveEstimate": {
+          "buffer": 0,
+          "texture": 0,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 0,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "invalidatedOnLoss": {
+          "buffer": 0,
+          "texture": 4,
+          "program": 0,
+          "shader": 0,
+          "framebuffer": 3,
+          "renderbuffer": 0,
+          "vertexArray": 0,
+          "query": 0,
+          "sampler": 0,
+          "sync": 0,
+          "transformFeedback": 0
+        },
+        "afterGc": true,
+        "passed": true,
+        "reason": "old context no longer weakly reachable"
+      }
+    ],
+    "sameModeReferenceMaeBytes": 0.0,
+    "actualFrameSHA256": "579021c26f2eae7fa0e574a0a7d54cd657bf6aff35c0c624d23655eb6cb7e7ce"
+  }
+]
