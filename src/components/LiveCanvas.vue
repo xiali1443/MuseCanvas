@@ -16,7 +16,7 @@ const ratio=computed(()=>props.project.canvas.width/props.project.canvas.height)
 const aspectStyle=computed(()=>({aspectRatio: String(ratio.value),'--canvas-ratio':String(ratio.value),...(props.viewTransform?{transform:`translate(${props.viewTransform.x}px,${props.viewTransform.y}px) scale(${props.viewTransform.zoom})`,overflow:'visible'}:{})}))
 let renderer:Renderer|undefined, epoch=0, prepareCtrl:AbortController|null=null, lifeCtrl:AbortController|null=null, raf=0, resizeObs:ResizeObserver|undefined, intersectObs:IntersectionObserver|undefined, dead=false, lastRender=''
 const features=createFeatureFrame()
-const key=computed(()=>props.project.id+'|'+props.project.assets.map(a=>a.id+':'+a.byteLength).join(',')+'|'+props.project.layers.filter(l=>l.kind==='scene').map(l=>l.templateId+':'+l.coverAssetId).join(','))
+const key=computed(()=>props.project.id+'|'+props.project.assets.map(a=>a.id+':'+a.byteLength).join(',')+'|'+props.project.layers.filter(l=>l.kind==='scene').map(l=>l.templateId+':'+l.coverAssetId).join(',')+'|'+props.project.layers.filter(l=>l.kind==='text').map(l=>l.id+':'+(l.lyricsAssetId??'')).sort().join(','))
 function sizeFor():Viewport{
  const el=host.value;if(!el)return backing.value
  const box=el.getBoundingClientRect(),maxCssWidth=Math.min(box.width,box.height*ratio.value)

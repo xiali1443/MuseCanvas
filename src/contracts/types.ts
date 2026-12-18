@@ -103,6 +103,7 @@ export type Command=Readonly<
   | {op:'setCanvas';canvas:CanvasSize;reflow:'preserve-relative'|'preserve-pixels'}
   | {op:'setTemplate';layerId:Id;templateId:TemplateId;params:VisualParameters;seed:number}
   | {op:'setSceneCover';layerId:Id;assetId:Id|null}
+  | {op:'setLyrics';layerId:Id;assetId:Id|null}
   | {op:'putAsset';asset:Asset}
   | {op:'removeAsset';assetId:Id}
   | {op:'setAudio';assetId:Id|null;duration:number}

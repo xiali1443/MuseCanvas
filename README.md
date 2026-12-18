@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.7 adds actually animated WebP and self-contained offline music cards to the editable creative assistant, six approved dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.8 improves editing comfort, genuine timed lyric rendering, loops and timeline zoom, alongside actually animated WebP and self-contained offline music cards to the editable creative assistant, six approved dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -82,3 +82,9 @@ Open the loopback URL shown by the development or preview server. Production sta
 - Real animated WebP, including 15/30-second presets and format-specific bounds.
 - Self-contained offline HTML music card, explicit opt-in for the complete local audio source, and real playback, seeking and restart.
 - Actual native PNG/JPG/GIF, progress/cancel/retry, save and reopen regression. [Release notes](docs/RELEASE-v0.7.md) · [Independent QA](docs/qa/v0.7-technical-report.md).
+
+## v0.8 editing comfort and real lyrics
+
+- Native guide, scoped keyboard shortcuts, accessible focus restoration, true fullscreen and safe guides, responsive editor layout and local picture drop.
+- Actual audio-energy story and editable loop region, exact timeline/ruler zoom, real LRC lyric asset parsing/rendering, history and portable restoration.
+- Independent C3: 9 actual UX groups pass, 1 native desktop zoom capability unverified, zero product failures; complete real LRC/resize and audio zoom/loop supplements passed. [Release notes](docs/RELEASE-v0.8.md) · [Independent QA](docs/qa/v0.8-technical-report.md).

@@ -105,7 +105,7 @@ function translatePlan(raw:string,p:Project,aliases:Maps):unknown{
  const operations:Command[]=v.operations.map((value:unknown)=>{
    assertCommand(value);const op=value
    switch(op.op){
-     case'putAsset':case'removeAsset':case'setAudio':case'setSceneCover':case'setTitle':throw new AssistantError('模型请求了禁用操作')
+     case'putAsset':case'removeAsset':case'setAudio':case'setSceneCover':case'setLyrics':case'setTitle':throw new AssistantError('模型请求了禁用操作')
      case'addLayer':{
        if(!op.layer||typeof op.layer!=='object'||!['scene','effect','text'].includes(op.layer.kind))throw new AssistantError('模型不能自行添加素材图层')
        if(aliases.layer.has(op.layer.id))throw new AssistantError('模型重复使用图层标识')

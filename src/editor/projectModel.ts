@@ -76,15 +76,16 @@ export class ProjectHistory {
   get project(){return this.stateValue}
   get canUndo(){return this.before.length>0}
   get canRedo(){return this.after.length>0}
-  commit(ops:readonly Command[]){
+  commit(ops:readonly Command[],prepare?:(next:Project,previous:Project)=>void){
     const result=applyTransaction(this.project,this.project.revision,ops,this.context)
     if(!result.changed)return this.project
+    prepare?.(result.project,this.project)
     this.before.push(this.project)
     if(this.before.length>ProjectHistory.MAX)this.before.shift()
     this.after=[];this.stateValue=result.project;return this.stateValue
   }
-  undo(){const prev=this.before.pop();if(!prev)return this.project;this.after.push(this.project);this.stateValue=restoreContent(this.project,prev,this.context);return this.project}
-  redo(){const next=this.after.pop();if(!next)return this.project;this.before.push(this.project);this.stateValue=restoreContent(this.project,next,this.context);return this.project}
+  undo(prepare?:(next:Project,previous:Project)=>void){const prev=this.before.at(-1);if(!prev)return this.project;const next=restoreContent(this.project,prev,this.context);prepare?.(next,this.project);this.before.pop();this.after.push(this.project);this.stateValue=next;return this.project}
+  redo(prepare?:(next:Project,previous:Project)=>void){const old=this.after.at(-1);if(!old)return this.project;const next=restoreContent(this.project,old,this.context);prepare?.(next,this.project);this.after.pop();this.before.push(this.project);this.stateValue=next;return this.project}
 }
 export const cleanName=(name:string,fallback:string)=> name.replace(/[\/\\\u0000-\u001f\u007f]/g,'_').trim().slice(0,255)||fallback
 /** Bounded header preflight adapted from the project bundle experiment.

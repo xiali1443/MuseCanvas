@@ -83,6 +83,12 @@ function reduce(p:Mutable<Project>,cmd:Command):void {
       if(cmd.assetId===null)delete l.coverAssetId;else l.coverAssetId=cmd.assetId
       return
     }
+    case 'setLyrics':{
+      const l=targetLayer(p,cmd.layerId,true)
+      if(l.kind!=='text')return fail('command.layerId','lyrics binding only supported by text layer')
+      if(cmd.assetId===null)delete l.lyricsAssetId;else l.lyricsAssetId=cmd.assetId
+      return
+    }
     case 'putAsset':{
       if(!cmd.asset||typeof cmd.asset.id!=='string')fail('command.asset','invalid asset')
       const old=p.assets.find(a=>a.id===cmd.asset.id)
@@ -188,7 +194,7 @@ export function previewAIPlan(project:Project,input:unknown,c:ValidationContext)
   const validString=(v:unknown)=>typeof v==='string'&&v.length<=1024
   if(!validString(safe.summary)||!Array.isArray(safe.warnings)||!Array.isArray(safe.unsupported)||safe.warnings.length>30||safe.unsupported.length>30||!safe.warnings.every(validString)||!safe.unsupported.every(validString))fail('ai','invalid explanation')
   if(!Array.isArray(safe.operations)||typeof safe.baseRevision!=='number')fail('ai','invalid operations/revision')
-  const forbiddenOps=new Set(['putAsset','removeAsset','setAudio','setSceneCover','setTitle'])
+  const forbiddenOps=new Set(['putAsset','removeAsset','setAudio','setSceneCover','setLyrics','setTitle'])
   for(const op of safe.operations as unknown[]){assertCommand(op);if(forbiddenOps.has(op.op))fail('ai.operations','operation not supported for AI content changes')}
   const plan=safe as unknown as AICommand
   return {plan,preview:applyTransaction(project,plan.baseRevision,plan.operations,c)}

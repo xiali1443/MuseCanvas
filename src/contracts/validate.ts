@@ -76,7 +76,7 @@ function assetCheck(x:unknown,p:string,c:ValidationContext):Asset{
   const d=object(x,p,['id','kind','name','mime','byteLength','source'],['builtinKey','sha256','width','height','duration'])
   id(d.id,p+'.id'); const kind=one(d.kind,p+'.kind',['image','audio','lyrics'] as const)
   const name=text(d.name,p+'.name',255,1);if(/[\\/]/.test(name)||name==='.'||name==='..')die(p+'.name','file name only')
-  one(d.mime,p+'.mime',allowedMimes[kind]);num(d.byteLength,p+'.byteLength',1,LIMITS.assetBytes,true)
+  one(d.mime,p+'.mime',allowedMimes[kind]);num(d.byteLength,p+'.byteLength',1,kind==='lyrics'?1024*1024:LIMITS.assetBytes,true)
   const src=one(d.source,p+'.source',['local','builtin'] as const)
   if(src==='builtin'){const key=id(d.builtinKey,p+'.builtinKey');if(!c.builtinKeys?.has(key))die(p+'.builtinKey','unknown bundled asset')}
   else if(own(d,'builtinKey'))die(p+'.builtinKey','local asset cannot reference builtin or URL')
@@ -224,7 +224,7 @@ export function assertCommand(x:unknown):asserts x is Command{
   // Dispatch through an own-property table to prevent constructor/prototype ops.
   const shape:Record<string,{required:string[];optional?:string[]}>={
     setTitle:{required:['title']},setCanvas:{required:['canvas','reflow']},setTemplate:{required:['layerId','templateId','params','seed']},
-    setSceneCover:{required:['layerId','assetId']},putAsset:{required:['asset']},removeAsset:{required:['assetId']},setAudio:{required:['assetId','duration']},
+    setSceneCover:{required:['layerId','assetId']},setLyrics:{required:['layerId','assetId']},putAsset:{required:['asset']},removeAsset:{required:['assetId']},setAudio:{required:['assetId','duration']},
     addLayer:{required:['layer'],optional:['index']},removeLayer:{required:['layerId']},updateLayer:{required:['layerId','patch']},
     updateImage:{required:['layerId','patch']},updateText:{required:['layerId','patch']},reorderLayer:{required:['layerId','index']},
     setParam:{required:['layerId','key','value']},upsertKeyframe:{required:['trackId','target','frame']},
@@ -282,6 +282,12 @@ export function assertCommandValues(cmd:Command,project:Project,c:ValidationCont
       const l=lookup(cmd.layerId)
       if(l.kind!=='scene'||l.templateId!=='vinyl-memories')die(p+'.layerId','expected vinyl scene')
       if(cmd.assetId!==null&&assets.get(id(cmd.assetId,p+'.assetId'))?.kind!=='image')die(p+'.assetId','expected image')
+      break
+    }
+    case 'setLyrics':{
+      const l=lookup(cmd.layerId)
+      if(l.kind!=='text')die(p+'.layerId','expected text layer')
+      if(cmd.assetId!==null&&assets.get(id(cmd.assetId,p+'.assetId'))?.kind!=='lyrics')die(p+'.assetId','expected lyrics')
       break
     }
     case 'putAsset':assetCheck(cmd.asset,p+'.asset',c);break

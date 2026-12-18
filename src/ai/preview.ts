@@ -51,7 +51,7 @@ function enforcePolicy(before:Project,after:Project,operations:readonly Command[
   const touch=(id:string)=>{if(removed.has(id))throw new AssistantError('不能修改同时要求删除的图层');if(original.get(id)?.locked)throw new AssistantError('图层已锁定');edited.add(id)}
   for(const op of operations){
     switch(op.op){
-      case'putAsset':case'removeAsset':case'setAudio':case'setSceneCover':case'setTitle':throw new AssistantError('AI 不允许修改素材、音频或工程标题')
+      case'putAsset':case'removeAsset':case'setAudio':case'setSceneCover':case'setLyrics':case'setTitle':throw new AssistantError('AI 不允许修改素材、音频或工程标题')
       case'addLayer':{
         if(added.has(op.layer.id)||removed.has(op.layer.id)||original.has(op.layer.id))throw new AssistantError('图层 ID 冲突')
         if(op.layer.locked||op.layer.kind==='image'||(op.layer.kind==='scene'&&op.layer.coverAssetId!==undefined)||(op.layer.kind==='text'&&op.layer.lyricsAssetId!==undefined))throw new AssistantError('AI 不能创建锁定图层或关联素材')

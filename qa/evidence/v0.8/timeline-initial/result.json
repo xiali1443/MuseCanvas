@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "desktopZoom": true,
+      "before": {
+        "w": 1351,
+        "sw": 1351,
+        "left": 0,
+        "track": 1147,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 1147
+      },
+      "zoomed": {
+        "w": 1351,
+        "sw": 3645,
+        "left": 612,
+        "track": 3441,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 3441
+      },
+      "scrolled": {
+        "w": 1351,
+        "sw": 3645,
+        "left": 1412,
+        "track": 3441,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 3441
+      },
+      "reset": {
+        "w": 1351,
+        "sw": 1351,
+        "left": 0,
+        "track": 1147,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 1147
+      },
+      "actualSeek": 13.182,
+      "expectedSeek": 13.182214472537053
+    },
+    {
+      "mobile": 390,
+      "noPageOverflow": true
+    },
+    {
+      "mobile": 320,
+      "noPageOverflow": true
+    }
+  ],
+  "errors": [],
+  "jsSHA": "57fb7c5b5a8441bd7017015283ce7c82e51e5c704d3ffa09e120d39d31e2a198"
+}

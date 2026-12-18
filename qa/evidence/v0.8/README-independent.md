@@ -1,0 +1,7 @@
+# v0.8 Independent real-UI evidence
+
+All images, audio, lyrics and project data used here are original synthetic QA fixtures. No user data, connected browser profiles, tokens, cookies, external music or licensed private material. This directory preserves the C1 initial failures and scoped diagnostic runs separately from C2. The JSON summaries retain actual numerical results, original download and build SHA-256, and failure descriptions; internal executor paths in public traces are sanitized. The complete raw runs remain outside the public evidence directory.
+
+C1 is rejected for the confirmed save-focus, pending-field Ctrl+S and URI-hover feedback defects. C2 contains a scoped 3-case regression and full 10-case run, plus actual LRC and timeline specialist runs; C2 is rejected for the first audio playhead sample briefly being outside the authored loop. C3 contains fresh scoped/full UX runs and actual LRC and timeline specialists for the final candidate. Refer to docs/qa/v0.8-technical-report.md for the exact gate and explicitly unverified browser/physical-device scope.
+
+PNG files are native fixed-frame exports/readbacks or UI screenshots as named, not mockups. The LRC GIF, LRC portable project and portable retry file are actual synthetic-byte downloads. The dist manifests record the exact candidate bytes before/after. This whitelist deliberately omits browser profiles, extension directories and raw internal execution logs. Verify with sha256sum -c evidence-whitelist.sha256 from this directory. No QA staging/push performed.

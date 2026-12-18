@@ -1,4 +1,10 @@
 # Changelog
+## v0.8.0 — Comfortable editor, real timed lyrics and loops
+- Native guide, scoped shortcuts, focus preservation, fullscreen/safe area, responsive controls, bounded local file drop, contextual errors.
+- Actual audio features, custom loop region, timeline zoom; real LRC asset parsing, timed text, reduced motion and portable/history behavior.
+- Corrected real focus/draft, external drag feedback and initial playing UI sync limitations discovered independently.
+- C3 386/386 units; 9 real UX groups PASS/0 FAIL/1 native desktop zoom UNVERIFIED (strict script INCOMPLETE); accurate equivalent viewport pressure and real LRC/resize/timeline supplements passed.
+
 ## v0.7.0 — Extended local media export
 - Actual animated WebP up to 30s, self-contained offline HTML card with optional explicitly embedded local audio, correct frame timing and export budgets.
 - Real cancel/retry, actual legacy PNG/JPG/GIF, project download/reopen retained.

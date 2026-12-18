@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import {computed,onBeforeUnmount,ref,watch} from 'vue'
+import {computed,nextTick,onBeforeUnmount,onMounted,ref,watch} from 'vue'
+import {timelineZoomGeometry,TIMELINE_ZOOMS,timelineDelta} from './timelineZoom'
 import type {AudioAnalysis,Easing,Keyframe,KeyframeTrack,Layer,ParamValue,Project,PropertyRef,TimeRange,ValidationContext} from '../contracts'
 import {TRANSFORM_KEYS} from '../contracts'
 import {clamp,easingLabels,quantizeTime,targetLabel,transformLabels} from '../editor/editorCommands'
@@ -10,7 +11,7 @@ const p=defineProps<{project:Project;committed:Project;selectedId:string;selecte
 const emit=defineEmits<{
  select:[id:string,additive:boolean];seek:[time:number];beginSeek:[];finishSeek:[cancel:boolean];pause:[];cancel:[];addKey:[target:PropertyRef];moveKey:[track:KeyframeTrack,frame:Keyframe,time:number,temporary:boolean];editKey:[track:KeyframeTrack,frame:Keyframe,patch:Partial<Pick<Keyframe,'easing'|'value'>>];removeKey:[track:KeyframeTrack,frame:Keyframe];range:[layer:Layer,range:TimeRange,temporary:boolean]
 }>()
-const mobileExpanded=ref(false),body=ref<HTMLElement|null>(null),selectedKey=ref<{trackId:string,frameId:string}|null>(null),property=ref('transform:opacity')
+const mobileExpanded=ref(false),body=ref<HTMLElement|null>(null),labels=ref<HTMLElement|null>(null),zoomIndex=ref(0),trackWidth=ref(0),selectedKey=ref<{trackId:string,frameId:string}|null>(null),property=ref('transform:opacity')
 const selectedLayer=computed(()=>p.project.layers.find(l=>l.id===p.selectedId))
 const tracksFor=(id:string)=>p.project.tracks.filter(t=>t.target.layerId===id)
 const targets=computed(()=>{
@@ -25,11 +26,27 @@ const currentTarget=computed(()=>targets.value.find(t=>t.id===property.value)?.t
 const currentTrack=computed(()=>p.project.tracks.find(t=>t.id===selectedKey.value?.trackId))
 const currentFrame=computed(()=>currentTrack.value?.frames.find(f=>f.id===selectedKey.value?.frameId))
 const selectedLocked=computed(()=>!currentTrack.value||!!p.project.layers.find(l=>l.id===currentTrack.value?.target.layerId)?.locked)
-const rulerTicks=computed(()=>{const duration=p.project.duration,count=duration>=10?7:duration>=1?5:3;return Array.from({length:count},(_,i)=>{const time=duration*i/(count-1);const label=duration>=10?formatTime(time).slice(0,5):duration<1?formatTime(time):Math.abs(time-Math.round(time))<.001?formatTime(time).slice(0,5):formatTime(time).slice(0,7);return{time,label}})})
+const rulerTicks=computed(()=>{const duration=p.project.duration,base=duration>=10?7:duration>=1?5:3,count=Math.min(61,Math.round((base-1)*TIMELINE_ZOOMS[zoomIndex.value]!)+1);return Array.from({length:count},(_,i)=>{const time=duration*i/(count-1);const label=duration>=10?formatTime(time).slice(0,5):duration<1?formatTime(time):Math.abs(time-Math.round(time))<.001?formatTime(time).slice(0,5):formatTime(time).slice(0,7);return{time,label}})})
 const pct=(t:number)=>100*t/p.project.duration+'%'
+const zoomStyle=computed(()=>trackWidth.value>0?{'grid-template-columns':'var(--timeline-zoom-label) '+trackWidth.value+'px','--timeline-grid-step':100/Math.max(1,rulerTicks.value.length-1)+'%'}:{})
+let observer:ResizeObserver|undefined
+function updateTimelineGeometry(index=zoomIndex.value){
+ const el=body.value,l=labels.value
+ if(!el||!l)return
+ const viewport=Math.max(1,el.clientWidth-l.getBoundingClientRect().width)
+ const next=timelineZoomGeometry({viewport,oldWidth:trackWidth.value||viewport,oldScroll:el.scrollLeft,newZoom:TIMELINE_ZOOMS[index]!,timeFraction:p.project.duration>0?p.time/p.project.duration:0})
+ if(index===zoomIndex.value&&next.width===trackWidth.value)return
+ if(gesture)cancel()
+ zoomIndex.value=index
+ trackWidth.value=next.width
+ void nextTick(()=>{if(body.value)body.value.scrollLeft=next.scroll})
+}
+function setTimelineZoom(index:number){cancel();updateTimelineGeometry(Math.max(0,Math.min(TIMELINE_ZOOMS.length-1,index)))}
+onMounted(()=>{if(body.value&&labels.value){observer=new ResizeObserver(()=>updateTimelineGeometry());observer.observe(body.value);observer.observe(labels.value);updateTimelineGeometry()}})
+
 const kindIcon=(l:Layer)=>l.kind==='scene'||l.kind==='image'?'image':l.kind==='text'?'type':'spark'
 watch(()=>p.selectedId,()=>{if(!targets.value.some(t=>t.id===property.value))property.value=targets.value[0]?.id??'';if(currentTrack.value?.target.layerId!==p.selectedId)selectedKey.value=null})
-watch(()=>p.committed.id,()=>{selectedKey.value=null;mobileExpanded.value=false;cancel()})
+watch(()=>p.committed.id,()=>{selectedKey.value=null;mobileExpanded.value=false;cancel();zoomIndex.value=0;if(body.value)body.value.scrollLeft=0;void nextTick(()=>updateTimelineGeometry(0))})
 watch(()=>p.committed.revision,()=>{if(gesture)cancel()})
 const rowWidth=(e:PointerEvent)=> (e.currentTarget as HTMLElement).closest('.timeline-track')?.getBoundingClientRect().width??1
 type Gesture={id:number;el:HTMLElement;start:number;width:number;kind:'clip'|'start'|'end'|'key';layer?:Layer;track?:KeyframeTrack;frame?:Keyframe;changed:boolean;lastTime?:number;lastRange?:TimeRange}
@@ -60,7 +77,7 @@ function move(e:PointerEvent){
  const g=gesture;if(!g||g.id!==e.pointerId)return
  const dx=e.clientX-g.start
  if(!g.changed&&Math.abs(dx)<3)return;g.changed=true
- const d=dx*p.project.duration/Math.max(1,g.width)
+ const d=timelineDelta(dx,g.width,p.project.duration)
  if(g.kind==='key'&&g.track&&g.frame){
   const time=quantizeTime(g.frame.time+d,p.project.duration);g.lastTime=time
   emit('moveKey',g.track,g.frame,time,true);emit('seek',time)
@@ -84,16 +101,27 @@ function cancel(){const g=gesture;if(g){cleanup(g);emit('cancel')}}
 function escape(e:KeyboardEvent){if(e.key==='Escape'&&gesture){e.stopImmediatePropagation();e.preventDefault();cancel()}}
 function moveSelectedTime(e:Event){const input=e.target as HTMLInputElement,frame=currentFrame.value,track=currentTrack.value,value=Number(input.value);if(!frame||!track)return;if(!input.value||!input.validity.valid||!Number.isFinite(value)){input.value=String(frame.time);return}emit('pause');emit('moveKey',track,frame,value,false);emit('seek',quantizeTime(value,p.project.duration))}
 function editSelectedEasing(value:Easing){if(currentTrack.value&&currentFrame.value)emit('editKey',currentTrack.value,currentFrame.value,{easing:value})}
-function deleteSelected(){if(currentTrack.value&&currentFrame.value){emit('removeKey',currentTrack.value,currentFrame.value);selectedKey.value=null}}
+function deleteFrame(t:KeyframeTrack,f:Keyframe){
+ emit('removeKey',t,f);selectedKey.value=null
+ // After the deleted marker or toolbar button unmounts, focus the nearest
+ // real remaining marker without changing the current playhead.
+ void nextTick(()=>{
+  const live=p.project.tracks.find(a=>a.id===t.id),nearest=live?.frames.reduce<Keyframe|undefined>((best,a)=>!best||Math.abs(a.time-f.time)<Math.abs(best.time-f.time)?a:best,undefined)
+  const marker=nearest?body.value?.querySelector<HTMLButtonElement>('[data-testid="keyframe-'+nearest.id+'"]'):null
+  if(marker)marker.focus({preventScroll:true})
+  else body.value?.closest('.timeline-panel')?.querySelector<HTMLButtonElement>('[data-testid="add-keyframe"]')?.focus({preventScroll:true})
+ })
+}
+function deleteSelected(){if(currentTrack.value&&currentFrame.value&&!selectedLocked.value)deleteFrame(currentTrack.value,currentFrame.value)}
 function keyKeyboard(e:KeyboardEvent,t:KeyframeTrack,f:Keyframe){
- if(p.project.layers.find(l=>l.id===t.target.layerId)?.locked)return
- if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();e.stopPropagation();emit('removeKey',t,f);selectedKey.value=null}
+ if(e.defaultPrevented||e.isComposing||e.keyCode===229||e.ctrlKey||e.metaKey||e.altKey||p.project.layers.find(l=>l.id===t.target.layerId)?.locked)return
+ if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();e.stopPropagation();if(!e.repeat)deleteFrame(t,f)}
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();const time=quantizeTime(f.time+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?1:.05),p.project.duration);emit('moveKey',t,f,time,false);emit('seek',time)}
 }
 function addCurrent(){if(currentTarget.value){mobileExpanded.value=true;emit('addKey',currentTarget.value)}}
 function seekRuler(e:PointerEvent){if(e.button!==0)return;const b=(e.currentTarget as HTMLElement).getBoundingClientRect();emit('pause');emit('seek',clamp((e.clientX-b.left)/b.width,0,1)*p.project.duration)}
 function onKeyValue(e:Event){const f=currentFrame.value,t=currentTrack.value;if(!f||!t)return;const el=e.target as HTMLInputElement;if(typeof f.value==='number'&&(!el.value||!el.validity.valid||!Number.isFinite(Number(el.value)))){el.value=String(f.value);return}const value=typeof f.value==='number'?Number(el.value):typeof f.value==='boolean'?el.checked:el.value;emit('editKey',t,f,{value})}
-onBeforeUnmount(cancel)
+onBeforeUnmount(()=>{cancel();observer?.disconnect()})
 </script>
 <template>
  <section class="timeline-panel pro-timeline" :class="{expanded:mobileExpanded}" aria-label="音乐时间轴">
@@ -101,10 +129,10 @@ onBeforeUnmount(cancel)
   <div class="timeline-head"><h2>时间轴 <span class="mc-overline">TIME / {{formatTime(project.duration)}}</span></h2><div class="timeline-key-tools">
     <select class="mc-select key-target" aria-label="动画属性" v-model="property" :disabled="!selectedLayer||selectedLayer.locked" data-testid="key-property"><option v-for="t in targets" :key="t.id" :value="t.id">{{t.label}}</option></select>
     <button class="mc-button mc-button--compact" :disabled="!currentTarget||selectedLayer?.locked" @click="addCurrent" data-testid="add-keyframe" title="给选中属性在当前播放位置添加关键帧"><Icon name="key" size="14"/> <span>关键帧</span></button>
-   </div><span class="timeline-note">拖动片段、边缘或关键帧</span><button class="mc-button mc-button--compact mobile-expand-tracks" :aria-expanded="mobileExpanded" @click="mobileExpanded=!mobileExpanded">{{mobileExpanded?'收起轨道':'展开轨道'}}</button>
+   </div><div class="timeline-zoom-controls" role="group" aria-label="时间轴缩放"><button class="mc-button mc-button--compact" aria-label="缩小时间轴" :disabled="zoomIndex===0" @click="setTimelineZoom(zoomIndex-1)" data-testid="timeline-zoom-out">−</button><button class="mc-button mc-button--compact" aria-label="重置时间轴缩放" @click="setTimelineZoom(0)" data-testid="timeline-zoom-reset">{{TIMELINE_ZOOMS[zoomIndex]}}×</button><button class="mc-button mc-button--compact" aria-label="放大时间轴" :disabled="zoomIndex===TIMELINE_ZOOMS.length-1" @click="setTimelineZoom(zoomIndex+1)" data-testid="timeline-zoom-in">＋</button></div><span class="timeline-note">拖动片段、边缘或关键帧</span><button class="mc-button mc-button--compact mobile-expand-tracks" :aria-expanded="mobileExpanded" @click="mobileExpanded=!mobileExpanded">{{mobileExpanded?'收起轨道':'展开轨道'}}</button>
   </div>
-  <div class="timeline-body" ref="body" data-testid="timeline-body">
-   <div class="timeline-label-column">
+  <div class="timeline-body" ref="body" :style="zoomStyle" data-testid="timeline-body">
+   <div class="timeline-label-column" ref="labels">
     <div class="timeline-ruler-label">轨道</div>
     <div class="timeline-audio-label"><Icon name="music" size="15"/><span :title="trackName">{{trackName}}</span></div>
     <template v-for="l in [...project.layers].reverse()" :key="l.id">
@@ -113,7 +141,7 @@ onBeforeUnmount(cancel)
     </template>
    </div>
    <div class="timeline-tracks">
-    <div class="timeline-ruler" @pointerdown="seekRuler"><span v-for="tick in rulerTicks" :key="tick.time">{{tick.label}}</span></div>
+    <div class="timeline-ruler" @pointerdown="seekRuler"><span v-for="(tick,i) in rulerTicks" :key="tick.time" :class="{first:i===0,last:i===rulerTicks.length-1}" :style="{left:pct(tick.time)}">{{tick.label}}</span></div>
     <div class="timeline-audio"><AudioWave :analysis="analysis" :time="time" :duration="project.duration" compact/><input type="range" class="timeline-seek" min="0" :max="project.duration" step=".001" :value="time" aria-label="时间轴播放位置" data-testid="timeline-seek" @pointerdown="emit('beginSeek')" @input="emit('seek',Number(($event.target as HTMLInputElement).value))" @pointerup="emit('finishSeek',false)" @pointercancel="emit('finishSeek',true)" @change="scrubbing&&emit('finishSeek',false)" @blur="scrubbing&&emit('finishSeek',true)"/></div>
     <template v-for="l in [...project.layers].reverse()" :key="l.id">
      <div class="timeline-track" :class="{active:selectedIds.includes(l.id)}">
@@ -127,6 +155,7 @@ onBeforeUnmount(cancel)
       <button v-for="f in t.frames" :key="f.id" class="timeline-key" :class="{chosen:selectedKey?.frameId===f.id}" :style="{left:pct(f.time)}" :aria-label="targetLabel(project,t.target,context)+' '+formatTime(f.time)" :aria-pressed="selectedKey?.frameId===f.id" :data-testid="'keyframe-'+f.id" :title="String(f.value)+' · '+formatTime(f.time)" @click="$event.detail===0&&selectKey(t,f)" @pointerdown="startKey($event,t,f)" @pointermove="move" @pointerup="finish" @pointercancel="cancel" @lostpointercapture="cancel" @keydown="keyKeyboard($event,t,f)"><i/></button>
      </div>
     </template>
+    <div v-if="project.timeline.loop.enabled" class="timeline-loop-region" :style="{left:pct(project.timeline.loop.start),width:pct(project.timeline.loop.end-project.timeline.loop.start)}" aria-hidden="true"/>
     <div class="timeline-indicator" :style="{left:pct(time)}" aria-hidden="true"/>
    </div>
   </div>
@@ -140,3 +169,18 @@ onBeforeUnmount(cancel)
   </div>
  </section>
 </template>
+
+<style scoped>
+.timeline-zoom-controls{display:flex;gap:3px;align-items:center;flex-shrink:0}
+.timeline-zoom-controls .mc-button{min-width:27px;padding:1px 5px}
+.timeline-body{--timeline-zoom-label:max(130px,var(--mc-left-width));grid-template-columns:var(--timeline-zoom-label) minmax(0,1fr)}
+.timeline-label-column{position:sticky;left:0;z-index:3;background:var(--mc-panel,#1c1a21)}
+.timeline-tracks{min-width:0}
+.timeline-track{background-image:repeating-linear-gradient(90deg,transparent 0,transparent calc(var(--timeline-grid-step,16.6667%) - 1px),var(--mc-line) calc(var(--timeline-grid-step,16.6667%) - 1px),var(--mc-line) var(--timeline-grid-step,16.6667%))}
+.timeline-ruler{position:relative;padding:0;display:block}
+.timeline-ruler span{position:absolute;top:50%;transform:translate(-50%,-50%);white-space:nowrap}
+.timeline-ruler span.first{transform:translate(1px,-50%)}
+.timeline-ruler span.last{transform:translate(-100%,-50%)}
+.timeline-loop-region{position:absolute;top:0;bottom:0;border-top:3px solid #bda3db;border-inline:1px dashed #bda3db9e;background:#bda3db0c;pointer-events:none;z-index:1}
+@media(max-width:760px){.timeline-body{--timeline-zoom-label:94px}.timeline-zoom-controls{gap:2px}.timeline-zoom-controls .mc-button{min-width:30px;padding:1px 4px}.pro-timeline:not(.expanded) .timeline-zoom-controls{display:none}}
+</style>

@@ -77,7 +77,7 @@ class GPU implements DiagnosticRenderer{
   const current=()=>{checkAbort(signal);this.assertActive();if(generation!==this.generation)throw new DOMException('已切换项目','AbortError')}
   await this.assets.prepare(project,signal);current()
   await this.scenePool.prepare(id,signal);current()
-  this.texts.prune(new Set(project.layers.filter(l=>l.kind==='text').map(l=>l.id)))
+  this.texts.prune(new Set(project.layers.filter(l=>l.kind==='text').map(l=>l.id)),new Set(project.layers.flatMap(l=>l.kind==='text'&&l.lyricsAssetId?[l.lyricsAssetId]:[])))
   this.prepared=true;this.stats.prepared=true;this.stats.artStatus=id?(SCENE_MODULES.get(id)?.artStatus??'none'):'none';publishStats(this.canvas,this.stats)
  }
  renderAt(input:RenderInput){
@@ -107,7 +107,7 @@ class GPU implements DiagnosticRenderer{
     const img=this.assets.image(l.assetId);this.compositor.drawImage(img.texture,img.width,img.height,aspect,l.fit)
    }else if(l.kind==='text'){
     const scale=Math.min(v.width/project.canvas.width,v.height/project.canvas.height)
-    const raster=this.texts.render(l,item.text,t,scale,frame.timeSec,l.lyricsAssetId?this.assets.lyrics(l.lyricsAssetId):undefined)
+    const raster=this.texts.render(l,item.text,t,scale,frame.timeSec,l.lyricsAssetId?this.assets.lyrics(l.lyricsAssetId):undefined,input.motion)
     this.compositor.drawImage(raster.texture,raster.width,raster.height,aspect,'stretch')
    }
    this.compositor.merge(t,l.blendMode,project.canvas)
@@ -147,6 +147,7 @@ class CPU implements DiagnosticRenderer{
   if(project.layers.some(l=>l.kind==='effect'&&l.visible&&!['rain','fireflies','dynamic-light'].includes(l.effectId)))throw Error('此设备缺少 WebGL2：高级动态特效需要 WebGL2，简化模式仅支持细雨、萤火与动态光。')
   await this.assets.prepare(project,signal);checkAbort(signal)
   if(this.disposed||generation!==this.generation)throw new DOMException('已切换素材','AbortError')
+  this.texts.prune(new Set(project.layers.filter(l=>l.kind==='text').map(l=>l.id)),new Set(project.layers.flatMap(l=>l.kind==='text'&&l.lyricsAssetId?[l.lyricsAssetId]:[])))
   this.prepared=true;this.stats.prepared=true;publishStats(this.canvas,this.stats)
  }
  renderAt(input:RenderInput){
@@ -167,7 +168,7 @@ class CPU implements DiagnosticRenderer{
      const a=this.assets.image(l.assetId),f=l.fit==='cover'?Math.max(t.width/a.width,t.height/a.height):Math.min(t.width/a.width,t.height/a.height)
      const w=l.fit==='stretch'?t.width:a.width*f,h=l.fit==='stretch'?t.height:a.height*f;ctx.drawImage(a.image,-w/2,-h/2,w,h)
     }else if(l.kind==='text'){
-     const scale=Math.min(v.width/project.canvas.width,v.height/project.canvas.height),r=this.texts.render(l,item.text,t,scale,frame.timeSec,l.lyricsAssetId?this.assets.lyrics(l.lyricsAssetId):undefined)
+     const scale=Math.min(v.width/project.canvas.width,v.height/project.canvas.height),r=this.texts.render(l,item.text,t,scale,frame.timeSec,l.lyricsAssetId?this.assets.lyrics(l.lyricsAssetId):undefined,input.motion)
      ctx.drawImage(r.canvas,-t.width/2,-t.height/2,t.width,t.height)
     }else {
      if(!['rain','fireflies','dynamic-light'].includes(l.effectId))throw Error('2D模式不支持此高级动态特效，请使用支持WebGL2的设备。')

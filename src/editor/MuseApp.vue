@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {computed,nextTick,onBeforeUnmount,ref,watch} from 'vue'
+import {computed,nextTick,onBeforeUnmount,onMounted,ref,watch} from 'vue'
 import '../theme/index.css'
 import './studio.css'
 import Brand from '../theme/Brand.vue'
@@ -10,7 +10,14 @@ import SpectrumBars from '../components/SpectrumBars.vue'
 import StageOverlay from '../components/StageOverlay.vue'
 import TimelineEditor from '../components/TimelineEditor.vue'
 import LayerInspector from '../components/LayerInspector.vue'
+import LyricsInspector from '../components/LyricsInspector.vue'
 import StudioAssistant from '../components/StudioAssistant.vue'
+import StudioGuide from '../components/StudioGuide.vue'
+import AudioStory from '../components/AudioStory.vue'
+import LoopRangeDialog from '../components/LoopRangeDialog.vue'
+import StudioNotice from '../components/StudioNotice.vue'
+import type {NoticeAction} from '../components/StudioNotice.vue'
+import {resolveStudioLayout} from '../components/studioLayout'
 import type {AssistantValidation} from '../ai'
 import {evaluateProjectAt,type ValidationContext} from '../contracts'
 import {sampleAt} from '../analysis'
@@ -23,16 +30,22 @@ import {ASPECTS,nameOf} from './projectModel'
 import {formatTime,useStudio} from './useStudio'
 const editorContext:AssistantValidation={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
 const {
- page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
+ page,motion,setMotionMode,quality,rootError,recentProjects,storageState,storageError,saveError,openError,recentError,portableError,portableMessage,manualSaveAnnouncement,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportAnimated,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportAudioConsent,exportImageQuality,exportFrameEstimate,exportSettingsError,chooseExportFormat,selectExportDuration,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
- studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
+ undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,bindLyrics,clearLyrics,useAudioFilename,lyricsBusy,lyricsError,lyricsNotice,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,setLoopRegion,openExport,closeExport,runExport
 }=useStudio(editorContext)
 const projectFileInput=ref<HTMLInputElement|null>(null)
 const homeReady=ref(false),homeError=ref(''),exportDialog=ref<HTMLDialogElement|null>(null),exportTrigger=ref<HTMLButtonElement|null>(null)
-const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|null>(null)
+const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|null>(null),homeHeading=ref<HTMLElement|null>(null),editorHeading=ref<HTMLElement|null>(null)
+// The input has an authored draft separate from the committed project title.
+const editorTitleDraft=ref('')
+watch([()=>project.value?.id,()=>project.value?.title],([,title])=>{editorTitleDraft.value=title??''},{immediate:true})
+function commitEditorTitle(){setTitle(editorTitleDraft.value);editorTitleDraft.value=project.value?.title??editorTitleDraft.value}
+function editorTitleKey(e:KeyboardEvent){if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();commitEditorTitle();(e.currentTarget as HTMLInputElement).blur()}}
+const homeGuideDialog=ref<InstanceType<typeof StudioGuide>|null>(null)
 const assistantOpen=ref(false),assistantTrigger=ref<HTMLButtonElement|null>(null)
 function showAssistant(){pause();cancelPreview();assistantOpen.value=true}
 function hideAssistant(){assistantOpen.value=false;void nextTick(()=>assistantTrigger.value?.focus({preventScroll:true}))}
@@ -98,33 +111,111 @@ function onParamInput(e:Event,layer:Layer,key:string,d:ParamDescriptor,preview:b
 }
 function currentParam(key:string,d:ParamDescriptor):ParamValue{return selectedLayer.value?valueAt({layerId:selectedLayer.value.id,area:'param',key})??d.default:d.default}
 function paramText(k:string,d:ParamDescriptor){const v=currentParam(k,d);if(typeof v==='number'){return Number(v.toFixed(2)).toString()}return String(v)}
-function clickNav(section:'home'|'gallery'|'guide'){if(section==='home'){window.scrollTo({top:0,behavior:'auto'});return}const el=section==='gallery'?pageGallery.value:homeGuide.value;el?.scrollIntoView({behavior:'auto'})}
+function clickNav(section:'home'|'gallery'|'guide',event?:MouseEvent){if(section==='home'){window.scrollTo({top:0,behavior:'auto'});homeHeading.value?.focus({preventScroll:true});return}if(section==='guide'){void homeGuideDialog.value?.open('workflow',event?.currentTarget instanceof HTMLElement?event.currentTarget:undefined);return}pageGallery.value?.scrollIntoView({behavior:'auto'})}
 function imageUrl(id:string){return CONCEPT_THUMBNAILS[id as keyof typeof CONCEPT_THUMBNAILS]?.url??''}
 function chooseAspect(e:Event){setAspect(Number((e.target as HTMLSelectElement).value))}
 function updateQuality(e:Event){quality.value=(e.target as HTMLSelectElement).value as RenderQuality}
+async function documentFocus(where:'stage'|'timeline'|'layers'|'inspector'){
+  if(where==='layers'){leftCollapsed.value=false;mobilePane.value='tools'}
+  else if(where==='inspector'){rightCollapsed.value=false;mobilePane.value='inspector'}
+  await nextTick()
+  const selector=where==='stage'?'.stage-overlay':where==='timeline'?'[data-testid="timeline-seek"]':where==='layers'?'#library-panel .panel-title h2':'#inspector-panel .panel-title h2'
+  const el=document.querySelector<HTMLElement|SVGSVGElement>(selector)??(where==='stage'?document.querySelector<HTMLElement>('.stage-tools button'):null)
+  el?.focus({preventScroll:true});if(el&&!el.closest('.stage-panel'))el.scrollIntoView({block:'nearest',behavior:'auto'})
+}
 function openEffects(){panel.value='effects';mobilePane.value='tools'}
 function addEffectAndInspect(which:EffectId){addEffect(which);mobilePane.value='inspector'}
 const leftCollapsed=ref(false),rightCollapsed=ref(false),leftSize=ref<number|null>(null),rightSize=ref<number|null>(null),timelineSize=ref<number|null>(null)
-const artPreview=ref(false)
-const workspaceStyle=computed(()=>({...leftSize.value&&{'--mc-left-width':leftSize.value+'px'},...rightSize.value&&{'--mc-inspector-width':rightSize.value+'px'},...timelineSize.value&&{'--mc-timeline-height':timelineSize.value+'px'}}))
+const artPreview=ref(false),safeArea=ref(false),fullscreenStage=ref<HTMLElement|null>(null),fullscreenButton=ref<HTMLButtonElement|null>(null),isFullscreen=ref(false)
+let fullscreenPending=false
+function fullscreenChanged(){const was=isFullscreen.value;isFullscreen.value=!!fullscreenStage.value&&document.fullscreenElement===fullscreenStage.value;if(was&&!isFullscreen.value&&fullscreenButton.value?.isConnected)fullscreenButton.value.focus({preventScroll:true})}
+async function toggleFullscreen(){
+ if(fullscreenPending)return
+ const stage=fullscreenStage.value
+ if(!stage)return
+ try{
+  fullscreenPending=true
+  if(document.fullscreenElement===stage){await document.exitFullscreen();return}
+  if(document.fullscreenElement||!document.fullscreenEnabled||typeof stage.requestFullscreen!=='function'){rootError.value='当前浏览器不支持进入全屏预览，请使用纯净画面预览。';return}
+  cancelPreview();await stage.requestFullscreen()
+ }catch{rootError.value='未能切换全屏预览；可使用纯净画面预览，或按 Esc 退出系统全屏。'}
+ finally{fullscreenPending=false;fullscreenChanged()}
+}
+function fullscreenEscape(e:KeyboardEvent){if(e.key==='Escape'&&!e.isComposing&&fullscreenStage.value&&document.fullscreenElement===fullscreenStage.value){e.preventDefault();void toggleFullscreen()}}
+onMounted(()=>{document.addEventListener('fullscreenchange',fullscreenChanged);document.addEventListener('keydown',fullscreenEscape)})
+onBeforeUnmount(()=>{document.removeEventListener('fullscreenchange',fullscreenChanged);document.removeEventListener('keydown',fullscreenEscape);if(fullscreenStage.value&&document.fullscreenElement===fullscreenStage.value)void document.exitFullscreen().catch(()=>{})})
+
+const viewport=ref({width:window.innerWidth,height:window.innerHeight,visibleHeight:window.visualViewport?.height??window.innerHeight}),resizePriority=ref<'left'|'right'|undefined>(undefined)
+function viewportChanged(){viewport.value={width:window.innerWidth,height:window.innerHeight,visibleHeight:window.visualViewport?.height??window.innerHeight}}
+onMounted(()=>{window.addEventListener('resize',viewportChanged);window.visualViewport?.addEventListener('resize',viewportChanged)})
+onBeforeUnmount(()=>{window.removeEventListener('resize',viewportChanged);window.visualViewport?.removeEventListener('resize',viewportChanged)})
+const workspaceLayout=computed(()=>resolveStudioLayout({width:viewport.value.width,height:Math.max(600,viewport.value.height),desiredLeft:leftSize.value,desiredRight:rightSize.value,desiredTimeline:timelineSize.value,leftCollapsed:leftCollapsed.value,rightCollapsed:rightCollapsed.value,resizing:resizePriority.value,topChrome:144}))
+const workspaceStyle=computed(()=>workspaceLayout.value.mobile?{}:{'--mc-left-width':(workspaceLayout.value.left||leftSize.value||190)+'px','--mc-inspector-width':(workspaceLayout.value.right||rightSize.value||270)+'px','--mc-timeline-height':workspaceLayout.value.timeline+'px'})
+const shortMobile=computed(()=>viewport.value.width<=760&&(viewport.value.visibleHeight<620||viewport.value.height-viewport.value.visibleHeight>160))
 let splitDrag:{kind:'left'|'right'|'timeline';start:number;size:number;id:number;el:HTMLElement}|null=null
-function splitValue(kind:'left'|'right'|'timeline',value:number){if(kind==='left')leftSize.value=Math.max(160,Math.min(310,value));else if(kind==='right')rightSize.value=Math.max(230,Math.min(385,value));else timelineSize.value=Math.max(156,Math.min(Math.min(340,window.innerHeight*.48),value))}
+function splitValue(kind:'left'|'right'|'timeline',value:number){resizePriority.value=kind==='timeline'?undefined:kind;if(kind==='left')leftSize.value=Math.max(160,Math.min(310,value));else if(kind==='right')rightSize.value=Math.max(230,Math.min(385,value));else timelineSize.value=Math.max(156,Math.min(Math.min(340,window.innerHeight*.48),value))}
 function splitCurrent(kind:'left'|'right'|'timeline'){const selector=kind==='left'?'.library-panel':kind==='right'?'.inspector-panel':'.timeline-panel',box=document.querySelector(selector)?.getBoundingClientRect();return kind==='timeline'?(box?.height??220):(box?.width??260)}
 function splitStart(e:PointerEvent,kind:'left'|'right'|'timeline'){if(e.button!==0)return;const el=e.currentTarget as HTMLElement;el.setPointerCapture(e.pointerId);splitDrag={kind,start:kind==='timeline'?e.clientY:e.clientX,size:splitCurrent(kind),id:e.pointerId,el};e.preventDefault()}
 function splitMove(e:PointerEvent){const g=splitDrag;if(!g||g.id!==e.pointerId)return;const d=(g.kind==='timeline'?e.clientY:e.clientX)-g.start;splitValue(g.kind,g.size+(g.kind==='left'?d:-d))}
-function splitFinish(cancel=false){const g=splitDrag;if(!g)return;splitDrag=null;if(cancel)splitValue(g.kind,g.size);if(g.el.hasPointerCapture(g.id))g.el.releasePointerCapture(g.id)}
-function splitKey(e:KeyboardEvent,kind:'left'|'right'|'timeline'){const d=(e.key==='ArrowLeft'||e.key==='ArrowUp')?-12:(e.key==='ArrowRight'||e.key==='ArrowDown')?12:0;if(d){e.preventDefault();splitValue(kind,splitCurrent(kind)+(kind==='left'?d:-d))}}
+function splitFinish(cancel=false){const g=splitDrag;if(!g)return;splitDrag=null;if(cancel)splitValue(g.kind,g.size);if(g.kind==='left'||g.kind==='right'){const sizes=workspaceLayout.value;if(!leftCollapsed.value)leftSize.value=sizes.left;if(!rightCollapsed.value)rightSize.value=sizes.right;}if(g.kind==='timeline')timelineSize.value=workspaceLayout.value.timeline;resizePriority.value=undefined;if(g.el.hasPointerCapture(g.id))g.el.releasePointerCapture(g.id)}
+function splitKey(e:KeyboardEvent,kind:'left'|'right'|'timeline'){const d=(e.key==='ArrowLeft'||e.key==='ArrowUp')?-12:(e.key==='ArrowRight'||e.key==='ArrowDown')?12:0;if(d){e.preventDefault();splitValue(kind,splitCurrent(kind)+(kind==='left'?d:-d));if(kind==='left'||kind==='right'){const sizes=workspaceLayout.value;if(!leftCollapsed.value)leftSize.value=sizes.left;if(!rightCollapsed.value)rightSize.value=sizes.right;}else timelineSize.value=workspaceLayout.value.timeline;resizePriority.value=undefined}}
 onBeforeUnmount(()=>splitFinish())
 const stageMode=ref<'select'|'pan'>('select'),stageSnap=ref(true),stageZoom=ref(1),stagePan=ref<Point>({x:0,y:0})
-const stageView=computed(()=>({x:stagePan.value.x,y:stagePan.value.y,zoom:stageZoom.value}))
+const stageView=computed(()=>isFullscreen.value?{x:0,y:0,zoom:1}:{x:stagePan.value.x,y:stagePan.value.y,zoom:stageZoom.value})
 const evaluatedFrame=computed(()=>projectVersion.value?evaluateProjectAt(projectVersion.value,uiTime.value,sampleAt(activeAnalysis.value,uiTime.value),PARAMETER_REGISTRY,motion.value):null)
 const selectedTransform=computed(()=>projectVersion.value&&selectedLayer.value?authoredTransform(projectVersion.value,selectedLayer.value,uiTime.value,editorContext):null)
 const canAlign=computed(()=>!!project.value?.layers.some(l=>selectedIds.value.includes(l.id)&&!l.locked&&l.visible&&uiTime.value>=l.range.start&&(uiTime.value<l.range.end||(uiTime.value===project.value?.duration&&l.range.end===project.value.duration))))
-const imageInput=ref<HTMLInputElement|null>(null),dragLayer=ref(''),dropLayer=ref('')
+const imageInput=ref<HTMLInputElement|null>(null),dragLayer=ref(''),dropLayer=ref(''),stageFileDrop=ref(false)
+function stageDragOver(e:DragEvent){
+ e.preventDefault()
+ const data=e.dataTransfer,files=!!data&&Array.from(data.types).includes('Files')
+ if(data)data.dropEffect=files&&!addingImage.value&&!dragLayer.value?'copy':'none'
+ stageFileDrop.value=files&&!addingImage.value&&!dragLayer.value
+ // A browser can suppress drop entirely when the effect is none. Report
+ // unsupported text/URI drags at hover so the user gets an explicit reason.
+ if(!files&&!dragLayer.value&&data&&Array.from(data.types).some(t=>t==='text/uri-list'||t==='text/plain'))rootError.value='只能拖入本地 PNG、JPEG 或 WebP 图片；不会读取外部网址。'
+}
+function stageDragLeave(e:DragEvent){
+ const related=e.relatedTarget,host=e.currentTarget
+ if(!(host instanceof Element)||!(related instanceof Node)||!host.contains(related))stageFileDrop.value=false
+}
+function stageDrop(e:DragEvent){
+ e.preventDefault();e.stopPropagation();stageFileDrop.value=false
+ if(dragLayer.value)return
+ const files=e.dataTransfer?.files
+ if(!files?.length){rootError.value='只能拖入本地 PNG、JPEG 或 WebP 图片；不会读取外部网址。';return}
+ if(files.length!==1){rootError.value='请一次拖入一张图片，避免误导入多个文件。';return}
+ if(addingImage.value){rootError.value='上一张图片仍在解码，请稍候再拖入。';return}
+ // Use the same bounded signature/header/decoder validation as file input.
+ void addImage(files[0]!)
+}
 function setZoom(value:number){stageZoom.value=Math.max(.5,Math.min(3,value));if(stageZoom.value===1)stagePan.value={x:0,y:0}}
 function resetView(){stageZoom.value=1;stagePan.value={x:0,y:0};stageMode.value='select';artPreview.value=false}
 function panView(point:Point){stagePan.value={x:Math.max(-1200,Math.min(1200,point.x)),y:Math.max(-900,Math.min(900,point.y))}}
 function openProjectFile(e:Event){const input=e.target as HTMLInputElement,f=input.files?.[0];if(f)void importPortable(f);input.value=''}
+type EditorNotice={source:'save'|'edit'|'portable'|'open'|'recent'|'download';tone:'error'|'success';title:string;actions:NoticeAction[]}
+const noticeItems=computed<EditorNotice[]>(()=>{
+ const all:EditorNotice[]=[]
+ if(saveError.value)all.push({source:'save',tone:'error',title:saveError.value,actions:storageConflict.value?[{id:'copy',label:'保存副本',primary:true,testId:'save-as-copy'}]:[{id:'save',label:'重试保存',disabled:storageState.value==='saving'}]})
+ if(rootError.value)all.push({source:'edit',tone:'error',title:rootError.value,actions:[]})
+ if(portableError.value)all.push({source:'portable',tone:'error',title:portableError.value,actions:[{id:'download',label:'重新下载',disabled:portableBusy.value}]})
+ if(openError.value)all.push({source:'open',tone:'error',title:openError.value,actions:[]})
+ if(recentError.value)all.push({source:'recent',tone:'error',title:recentError.value,actions:[{id:'recent',label:'刷新作品'}]})
+ if(portableMessage.value)all.push({source:'download',tone:'success',title:portableMessage.value,actions:[]})
+ return all
+})
+const primaryNotice=computed(()=>noticeItems.value[0])
+const noticeDetail=computed(()=>noticeItems.value.map(n=>n.title).join('\n\n'))
+function dismissNotice(){switch(primaryNotice.value?.source){case'save':saveError.value='';break;case'edit':rootError.value='';break;case'portable':portableError.value='';break;case'open':openError.value='';break;case'recent':recentError.value='';break;case'download':portableMessage.value='';break}}
+async function saveFromToolbar(e:MouseEvent){
+ const button=e.currentTarget instanceof HTMLButtonElement?e.currentTarget:null
+ const restore=button!==null&&document.activeElement===button
+ await saveCurrent('manual');await nextTick()
+ // Disabling a focused button while the asynchronous save runs can move
+ // Chromium focus to body. Restore only that lost focus, never steal another.
+ if(restore&&button?.isConnected&&!button.disabled&&(document.activeElement===document.body||document.activeElement===null))button.focus({preventScroll:true})
+}
+function onNoticeAction(id:string){if(id==='copy')saveAsCopy();else if(id==='save')void saveCurrent('manual');else if(id==='download')void downloadProject();else if(id==='recent')void refreshRecent()}
 const localSaveLabel=computed(()=>storageState.value==='saving'?'正在本地保存':storageState.value==='error'?'保存异常':dirty.value?'未保存修改':savedRevision.value!==null?'已保存 · r'+savedRevision.value:'本地工程')
 function savedDate(ms:number){return new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(ms)}
 function newImageFile(e:Event){const input=e.target as HTMLInputElement,f=input.files?.[0];if(f)void addImage(f);input.value=''}
@@ -141,21 +232,22 @@ watch(page,async value=>{
  if(value!=='editor')assistantOpen.value=false
  if(value!=='editor')window.scrollTo({top:0,behavior:'auto'})
  if(value==='create')createHeading.value?.focus({preventScroll:true})
- if(value==='editor')mobilePane.value='tools'
+ if(value==='editor'){mobilePane.value='tools';editorHeading.value?.focus({preventScroll:true})}
+ if(value==='home')homeHeading.value?.focus({preventScroll:true})
 })
 watch(exportOpen,async open=>{
  await nextTick();const d=exportDialog.value
- if(open&&!d?.open)d?.showModal()
- else if(!open&&d?.open){d.close();exportTrigger.value?.focus()}
+ if(open&&!d?.open){d?.showModal();d?.querySelector<HTMLElement>('#export-title')?.focus({preventScroll:true})}
+ else if(!open&&d?.open){d.close();const back=exportTrigger.value;if(back?.isConnected&&!back.disabled)back.focus({preventScroll:true});else editorHeading.value?.focus({preventScroll:true})}
 })
 function ensureCancel(e:Event){e.preventDefault();closeExport()}
 </script>
 <template>
- <input ref="projectFileInput" type="file" accept=".muse,.musecanvas,application/octet-stream" class="hidden-file" data-testid="project-file-input" aria-label="导入本地工程" @change="openProjectFile"/>
+ <input ref="projectFileInput" type="file" accept=".muse,.musecanvas,application/octet-stream" class="hidden-file" tabindex="-1" data-testid="project-file-input" aria-label="导入本地工程" @change="openProjectFile"/>
  <div v-if="page==='home'" class="mc-home" data-testid="home">
   <header class="home-header">
    <a class="brand-link" href="#" @click.prevent="clickNav('home')" aria-label="MuseCanvas 首页"><Brand/></a>
-   <nav class="home-nav" aria-label="首页导航"><button class="home-nav-active" @click="clickNav('home')">工作室</button><button @click="clickNav('gallery')">模板</button><button @click="clickNav('guide')">创作指南</button></nav>
+   <nav class="home-nav" aria-label="首页导航"><button class="home-nav-active" @click="clickNav('home')">工作室</button><button @click="clickNav('gallery')">模板</button><button @click="clickNav('guide',$event)">创作指南</button></nav>
    <div class="home-top-right"><button class="mc-button" :disabled="storageBusy" @click="projectFileInput?.click()" data-testid="open-project-file"><Icon name="folder" size="16"/> 打开工程</button><span class="home-local-pill"><Icon name="lock" size="13"/> 本地创作</span><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="new-project"><Icon name="plus"/> 新建作品</button></div>
   </header>
   <main>
@@ -165,15 +257,15 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     </div>
     <div class="hero-copy">
      <p class="hero-kicker"><i/> A NEW MEDIUM FOR SOUND</p>
-     <h1 class="mc-display">让声音，<br/>有自己的形状。</h1>
+     <h1 class="mc-display" ref="homeHeading" tabindex="-1">让声音，<br/>有自己的形状。</h1>
      <p class="hero-text">让图像与旋律共同流动。<br/>给一首歌，做一件属于自己的动态视觉作品。</p>
-     <div class="hero-actions"><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="start-creation"><Icon name="plus" size="20"/> 开始创作</button><button class="mc-button" @click="startCreate(true)" :disabled="storageBusy" data-testid="start-example"><Icon name="play" size="17"/> 体验示例</button></div>
+     <div class="hero-actions"><button class="mc-button mc-button--primary" @click="startCreate(false)" :disabled="storageBusy" data-testid="start-creation"><Icon name="plus" size="20"/> 开始创作</button><button class="mc-button" @click="startCreate(true)" :disabled="storageBusy" data-testid="start-example"><Icon name="play" size="17"/> 体验示例</button><StudioGuide ref="homeGuideDialog" compact/></div>
      <div class="hero-note"><Icon name="lock" size="14"/> 音乐与图像仅在此设备处理</div>
     </div>
     <div class="featured-credit">
      <span class="mc-overline">01 / FEATURED ARTWORK</span><h2>夜海生灵</h2><p class="mc-mono">Luminous Reef</p>
      <div class="live-tag"><i :class="{live:homeReady}"/>{{homeReady?(motion==='reduced'?'实时渲染 · 减少动态':'实时渲染 · 原创动态场景'):homeError?'图形预览暂不可用':'实时图形准备中'}}</div>
-     <button type="button" class="hero-motion" :aria-pressed="motion==='reduced'" @click="motion=motion==='reduced'?'normal':'reduced'">{{motion==='reduced'?'恢复环境动画':'减少动态'}}</button>
+     <button type="button" class="hero-motion" :aria-pressed="motion==='reduced'" @click="setMotionMode(motion==='reduced'?'normal':'reduced')">{{motion==='reduced'?'恢复环境动画':'减少动态'}}</button>
     </div>
    </section>
    <section ref="pageGallery" class="home-gallery">
@@ -189,8 +281,8 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    <section class="recent-works home-gallery" data-testid="recent-projects">
     <div class="home-section-heading"><div><h2>最近作品</h2><p class="mc-soft">/ 仅保存在当前浏览器 · 不上传服务器</p></div><button class="mc-button mc-button--quiet" :disabled="storageBusy" @click="refreshRecent"><Icon name="refresh" size="15"/> 刷新</button></div>
     <div v-if="storageBusy" class="local-load-status" role="status" data-testid="open-progress"><span>{{storageProgress||'读取工程'}}</span><button class="mc-button" @click="cancelOpen">取消</button></div>
-    <p v-if="storageError||rootError" class="mc-error-text" role="alert">{{storageError||rootError}}</p>
-    <label v-if="dirty&&storageError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改并打开其他作品（建议先导出工程）</label>
+    <p v-if="rootError" class="mc-error-text" role="alert">{{rootError}}</p><p v-if="saveError" class="mc-error-text" role="alert">{{saveError}}</p><p v-if="openError" class="mc-error-text" role="alert">{{openError}}</p><p v-if="recentError" class="mc-error-text" role="alert">{{recentError}}</p><p v-if="portableError" class="mc-error-text" role="alert">{{portableError}}</p>
+    <label v-if="dirty&&saveError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改并打开其他作品（建议先导出工程）</label>
     <div v-if="recentProjects.length" class="recent-grid">
      <article v-for="r in recentProjects" :key="r.id" class="recent-card" :data-testid="'recent-'+r.id">
       <div class="recent-symbol"><Icon name="file" size="23"/></div><div class="recent-meta"><h3>{{r.title}}</h3><p>{{r.width}}×{{r.height}} · {{formatTime(r.duration)}} · r{{r.revision}}</p><small>{{savedDate(r.savedAt)}} · {{r.assetCount}} 个素材</small></div><div class="recent-actions"><button class="mc-button mc-button--primary mc-button--compact" :disabled="storageBusy" @click="openStored(r.id)" :data-testid="'open-'+r.id">打开</button><button v-if="r.previousRevision!==null" class="mc-button mc-button--quiet mc-button--compact" :disabled="storageBusy" @click="openStored(r.id,true)" :data-testid="'recover-'+r.id">恢复副本</button></div>
@@ -207,7 +299,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
  <div v-else-if="page==='create'" class="mc-create" data-testid="creation">
   <header class="home-header"><button class="brand-link plain-button" @click="goHome" aria-label="返回首页"><Brand/></button><div class="create-header-label mc-overline">01 / NEW ARTWORK</div><button class="mc-button mc-button--quiet" @click="project?resumeEditor():goHome"><Icon name="left"/> {{project?'返回当前作品':'返回首页'}}</button></header>
   <main class="create-main">
-   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><p>让照片、音乐或原创动态场景成为画面的第一层。素材无需联网，分析完全在本地进行。</p></div>
+   <div class="create-intro"><p class="mc-overline">LOCAL CREATION / 01</p><div class="create-intro-title"><h1 ref="createHeading" tabindex="-1">从一首歌开始。</h1><StudioGuide compact/></div><p>让照片、音乐或原创动态场景成为画面的第一层。素材无需联网，分析完全在本地进行。</p></div>
    <form class="create-grid" @submit.prevent="enterEditor">
     <section class="create-materials">
      <div class="section-line"><h2>选择你的素材</h2><span class="mc-overline">MATERIALS</span></div>
@@ -235,7 +327,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
       <template v-if="draftAudio.analysis">
        <AudioWave :analysis="draftAudio.analysis" :duration="draftAudio.decoded.duration"/>
        <div class="analysis-stats"><div><small>节拍估计</small><strong>{{draftAudio.analysis.bpm===null?'不确定':Math.round(draftAudio.analysis.bpm)+' BPM'}}</strong><span>可信度 {{Math.round(draftAudio.analysis.bpmConfidence*100)}}%</span></div><div><small>低频 / 中频 / 高频</small><strong>{{Math.round(draftAudio.analysis.bandBalance.low*100)}} / {{Math.round(draftAudio.analysis.bandBalance.mid*100)}} / {{Math.round(draftAudio.analysis.bandBalance.high*100)}}%</strong><span>相对频段功率</span></div><div><small>高能片段</small><strong>{{draftAudio.analysis.highEnergySegments.length}}</strong><span>候选片段（非副歌识别）</span></div></div>
-       <p v-if="analysisRecommendations.length" class="recommendation"><Icon name="spark" size="17"/><span><b>风格建议 · {{nameOf[analysisRecommendations[0]!.templateId]}}</b><br/>{{analysisRecommendations[0]!.reason}}<span v-if="!availableTemplates.includes(analysisRecommendations[0]!.templateId)" class="mc-soft">（此模板尚在开发；现在可选已开放的动态场景或图片创作。）</span></span></p>
+       <AudioStory :analysis="draftAudio.analysis" :recommendations="analysisRecommendations" :available-templates="availableTemplates"/>
       </template>
       <template v-else><p class="mc-muted">音乐可正常播放，但不会伪造音乐特征。此时图像使用自然的环境动画。</p><button class="mc-button" type="button" @click="retryAnalysis">重新分析</button></template>
      </div>
@@ -247,19 +339,20 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
      <label class="form-field">作品名称<input v-model="draftTitle" class="mc-input" maxlength="160" data-testid="project-title" required/></label>
      <label class="form-field">画布比例<select v-model="initAspect" class="mc-select" data-testid="create-aspect"><option v-for="item in ASPECTS" :key="item.label" :value="item">{{item.label}} · {{item.width}}×{{item.height}}</option></select></label>
      <div class="summary-note"><Icon name="lock"/><span>作品与素材仅保存在当前浏览器。自动保存不能替代工程备份，清理浏览器数据会移除本地作品。</span></div>
-     <p v-if="rootError||storageError" class="mc-error-text" role="alert">{{rootError||storageError}}</p>
-     <label v-if="dirty&&storageError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改（建议返回导出工程）</label>
+     <p v-if="rootError" class="mc-error-text" role="alert">{{rootError}}</p><p v-if="saveError" class="mc-error-text" role="alert">{{saveError}}</p><p v-if="openError" class="mc-error-text" role="alert">{{openError}}</p>
+     <label v-if="dirty&&saveError" class="unsaved-check"><input type="checkbox" v-model="allowUnsavedReplace"/> 放弃当前未保存修改（建议返回导出工程）</label>
      <button class="mc-button mc-button--primary enter-editor" type="submit" :disabled="draftBusy||storageBusy" data-testid="enter-editor">{{storageBusy?storageProgress:draftBusy?'等待素材处理':'进入编辑器'}} <Icon name="arrow"/></button>
     </aside>
    </form>
   </main>
  </div>
- <div v-else-if="page==='editor'&&project&&projectVersion" class="mc-studio" :class="{'collapse-left':leftCollapsed,'collapse-right':rightCollapsed}" :style="workspaceStyle" :data-mobile-pane="mobilePane" data-testid="editor">
+ <div v-else-if="page==='editor'&&project&&projectVersion" class="mc-studio" :class="{'collapse-left':leftCollapsed,'collapse-right':rightCollapsed,'short-mobile':shortMobile}" :style="workspaceStyle" :data-mobile-pane="mobilePane" data-testid="editor">
   <header class="studio-topbar">
-   <div class="studio-title"><button class="plain-button brand-link" @click="goHome" aria-label="返回首页"><Brand compact/></button><i class="divider"/><input ref="titleInput" :value="project.title" aria-label="作品名称" class="project-title-input" @change="setTitle(($event.target as HTMLInputElement).value)" maxlength="160"/><span class="session-label local-save-label" :class="{saving:storageState==='saving',bad:storageState==='error'}" role="status" data-testid="save-status"><Icon :name="storageState==='saved'&&!dirty?'check':storageState==='error'?'alert':'lock'" size="13"/> {{localSaveLabel}}</span></div>
+   <h1 ref="editorHeading" tabindex="-1" class="mc-sr-only">MuseCanvas 创作编辑器：{{project.title}}</h1>
+   <div class="studio-title"><button class="plain-button brand-link" @click="goHome" aria-label="返回首页"><Brand compact/></button><i class="divider"/><input ref="titleInput" v-model="editorTitleDraft" aria-label="作品名称" class="project-title-input" @change="commitEditorTitle" @keydown="editorTitleKey" maxlength="160"/><span class="session-label local-save-label" :class="{saving:storageState==='saving',bad:storageState==='error'}" data-testid="save-status"><Icon :name="storageState==='saved'&&!dirty?'check':storageState==='error'?'alert':'lock'" size="13"/> <span class="save-label-text">{{localSaveLabel}}</span></span><StudioGuide compact :disabled="storageBusy||exportBusy" @opened="pause();cancelPreview()"/></div>
    <div class="studio-top-actions">
-    <div class="toolbar-group local-project-tools"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="storageState==='saving'||storageBusy" @click="saveCurrent('manual')" aria-label="保存工程" title="保存到本地浏览器" data-testid="save-project"><Icon name="file" size="17"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="portableBusy||storageBusy" @click="downloadProject" aria-label="下载工程文件" title="下载可再次编辑的工程文件" data-testid="download-project"><Icon :name="portableBusy?'clock':'download'" size="17"/></button></div>
-    <div class="toolbar-group"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasUndo" @click="undo" aria-label="撤销" title="撤销 Ctrl+Z" data-testid="undo"><Icon name="undo"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasRedo" @click="redo" aria-label="重做" title="重做 Ctrl+Shift+Z" data-testid="redo"><Icon name="redo"/></button></div>
+    <div class="toolbar-group local-project-tools"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="storageState==='saving'||storageBusy" @click="saveFromToolbar" aria-label="保存工程" aria-keyshortcuts="Control+S Meta+S" title="保存到本地浏览器（Ctrl/⌘+S）" data-testid="save-project"><Icon name="file" size="17"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="portableBusy||storageBusy" @click="downloadProject" aria-label="下载工程文件" title="下载可再次编辑的工程文件" data-testid="download-project"><Icon :name="portableBusy?'clock':'download'" size="17"/></button></div>
+    <div class="toolbar-group"><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasUndo" @click="undo" aria-label="撤销" aria-keyshortcuts="Control+Z Meta+Z" title="撤销 Ctrl+Z" data-testid="undo"><Icon name="undo"/></button><button class="mc-button mc-button--quiet mc-button--icon" :disabled="!hasRedo" @click="redo" aria-label="重做" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z" title="重做 Ctrl+Shift+Z" data-testid="redo"><Icon name="redo"/></button></div>
     <select :value="aspectIndex" aria-label="画布比例" class="mc-select ratio-select" @change="chooseAspect" data-testid="canvas-ratio"><option v-for="(a,i) in ASPECTS" :value="i" :key="a.label">{{a.label}}</option></select>
     <span class="toolbar-dim mc-mono">{{project.canvas.width}} × {{project.canvas.height}}</span>
     <button class="mc-button assistant-trigger" ref="assistantTrigger" :disabled="!previewReady||storageBusy||exportBusy" @click="showAssistant" title="AI 创作助手" aria-label="AI 创作助手" data-testid="assistant-open"><Icon name="spark" size="17"/><span>创作助手</span></button>
@@ -268,11 +361,12 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
   </header>
   <div class="studio-modebar"><div class="modebar-left"><span class="mc-overline">STUDIO / 01</span><button class="plain-icon" :aria-pressed="!leftCollapsed" aria-label="切换图层面板" title="折叠或显示图层面板" @click="leftCollapsed=!leftCollapsed" data-testid="toggle-library"><Icon name="layers" size="17"/></button><button class="plain-icon" :aria-pressed="!rightCollapsed" aria-label="切换属性面板" title="折叠或显示属性面板" @click="rightCollapsed=!rightCollapsed" data-testid="toggle-inspector"><Icon name="sliders" size="17"/></button></div><span class="studio-current-mode"><Icon name="layout" size="16"/> 创作画面</span><span class="studio-meta"><span class="local-project-note">{{portableBusy?'正在打包工程…':dirty?'自动保存待完成':lastSavedAt?'保存于 '+savedDate(lastSavedAt):'浏览器本地存储'}}</span><i/> {{sourceName}} <b>/</b> {{currentScene?currentCredit:'实时图形工作室'}}</span></div>
   <main class="studio-workspace">
+   <nav class="studio-skip-links" aria-label="跳转到编辑区域"><button type="button" @click="documentFocus('stage')">跳到画布</button><button type="button" @click="documentFocus('timeline')">跳到时间轴</button><button type="button" @click="documentFocus('layers')">跳到图层</button><button type="button" @click="documentFocus('inspector')">跳到属性</button></nav>
    <nav class="mobile-editor-tabs" aria-label="移动编辑面板"><button :aria-pressed="mobilePane==='tools'" @click="mobilePane='tools'"><Icon name="layers" size="17"/> 图层与特效</button><button :aria-pressed="mobilePane==='inspector'" @click="mobilePane='inspector'"><Icon name="sliders" size="17"/> 参数调整</button></nav>
    <aside class="library-panel" id="library-panel">
-    <div class="panel-title"><h2>画廊</h2><span class="mc-overline">LIBRARY</span></div>
+    <div class="panel-title"><h2 tabindex="-1">画廊</h2><span class="mc-overline">LIBRARY</span></div>
     <div class="pane-tabs" role="group" aria-label="素材面板选择"><button :class="{active:panel==='layers'}" :aria-pressed="panel==='layers'" @click="panel='layers'"><Icon name="layers" size="15"/> 图层</button><button :class="{active:panel==='effects'}" :aria-pressed="panel==='effects'" @click="panel='effects'"><Icon name="spark" size="15"/> 特效</button><button :class="{active:panel==='assets'}" :aria-pressed="panel==='assets'" @click="panel='assets'"><Icon name="folder" size="15"/> 素材</button></div>
-    <input ref="imageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden-file" aria-label="添加本地图片" data-testid="add-image-file" @change="newImageFile"/>
+    <input ref="imageInput" type="file" accept="image/png,image/jpeg,image/webp" class="hidden-file" tabindex="-1" aria-label="添加本地图片" data-testid="add-image-file" @change="newImageFile"/>
     <div class="library-scroll mc-scroll">
      <template v-if="panel==='layers'">
       <div v-if="currentConcept" class="scene-tile pro-scene-tile"><img :src="currentConcept.url" :alt="currentConcept.alt"/><span>静态概念参考</span></div>
@@ -300,31 +394,33 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     </div>
     <div class="library-footer"><span class="mc-overline">LOCAL PROJECT</span><button class="mc-button mc-button--quiet" @click="goHome"><Icon name="home" size="15"/> 首页画廊</button></div>
    </aside>
-   <section class="stage-panel" :class="{portrait:project.canvas.height>project.canvas.width}" aria-label="编辑器实时画布">
-    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?currentCredit:'实时画面'):'准备图形'}}</span></div><div class="stage-edit-tools" role="group" aria-label="画布工具"><button class="plain-icon" :aria-pressed="stageMode==='select'" title="选择和变换" aria-label="选择和变换" @click="stageMode='select'" data-testid="tool-select"><Icon name="move" size="17"/></button><button class="plain-icon" :aria-pressed="stageMode==='pan'" title="平移画布" aria-label="平移画布" @click="stageMode='pan'" data-testid="tool-pan"><Icon name="hand" size="17"/></button><button class="plain-icon" :aria-pressed="stageSnap" title="吸附对齐" aria-label="吸附对齐" @click="stageSnap=!stageSnap" data-testid="snap-toggle"><Icon name="target" size="17"/></button><button class="plain-icon" :aria-pressed="artPreview" title="纯净预览（隐藏画布编辑框）" aria-label="纯净画面预览" @click="artPreview=!artPreview" data-testid="art-preview"><Icon name="expand" size="16"/></button></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="motion=($event.target as HTMLInputElement).checked?'reduced':'normal'" data-testid="reduce-motion"/> 减少动态</label></div></div>
-    <div class="stage-preview-wrapper">
+   <section ref="fullscreenStage" class="stage-panel" :class="{portrait:project.canvas.height>project.canvas.width,'fullscreen-view':isFullscreen}" aria-label="编辑器实时画布">
+    <div class="stage-tools"><div class="stage-status"><Icon name="image" size="16"/><span :class="{ready:previewReady}"><i/> {{previewReady?(currentScene?currentCredit:'实时画面'):'准备图形'}}</span></div><div class="stage-edit-tools" role="group" aria-label="画布工具"><button class="plain-icon" :aria-pressed="stageMode==='select'" title="选择和变换" aria-label="选择和变换" @click="stageMode='select'" data-testid="tool-select"><Icon name="move" size="17"/></button><button class="plain-icon" :aria-pressed="stageMode==='pan'" title="平移画布" aria-label="平移画布" @click="stageMode='pan'" data-testid="tool-pan"><Icon name="hand" size="17"/></button><button class="plain-icon" :aria-pressed="stageSnap" title="吸附对齐" aria-label="吸附对齐" @click="stageSnap=!stageSnap" data-testid="snap-toggle"><Icon name="target" size="17"/></button><button class="plain-icon" :aria-pressed="artPreview" title="纯净预览（隐藏画布编辑框）" aria-label="纯净画面预览" @click="artPreview=!artPreview" data-testid="art-preview"><Icon name="eye" size="16"/></button></div><div class="stage-tools-right"><label class="quality-label">画质 <select :value="quality" aria-label="预览画质" class="mc-select tiny-select" @change="updateQuality"><option value="low">节能</option><option value="balanced">均衡</option><option value="high">高清</option></select></label><label class="motion-control"><input type="checkbox" :checked="motion==='reduced'" @change="setMotionMode(($event.target as HTMLInputElement).checked?'reduced':'normal')" data-testid="reduce-motion"/> 减少动态</label></div></div>
+    <div class="stage-preview-wrapper" :class="{'file-drop-active':stageFileDrop}" @dragover="stageDragOver" @dragleave="stageDragLeave" @drop="stageDrop" data-testid="stage-drop-surface">
       <LiveCanvas :project="projectVersion" :view-transform="stageView" :asset-resolver="assetResolver" :analysis="activeAnalysis" :clock="studioClock" :quality="quality" :motion="motion" label="作品实时画布" @ready="reportPreviewReady" @error="reportPreviewError">
-       <StageOverlay v-if="evaluatedFrame&&(!artPreview||stageMode==='pan')" :project="projectVersion" :committed-revision="project.revision" :frame="evaluatedFrame" :selected-ids="selectedIds" :mode="stageMode" :snap="stageSnap" :playing="playing" :ready="previewReady" :pan="stagePan" :zoom="stageZoom" @select="selectLayer" @pause="pause" @transform="setTransforms" @cancel="cancelPreview" @pan="panView" @nudge="nudgeSelected"/>
+       <svg v-if="safeArea&&!artPreview&&!isFullscreen" class="stage-safe-area" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-testid="safe-area-overlay"><rect x="5" y="5" width="90" height="90" vector-effect="non-scaling-stroke" class="safe-area-shadow"/><rect x="5" y="5" width="90" height="90" vector-effect="non-scaling-stroke" class="safe-area-line"/></svg>
+       <StageOverlay v-if="evaluatedFrame&&!isFullscreen&&(!artPreview||stageMode==='pan')" :project="projectVersion" :committed-revision="project.revision" :frame="evaluatedFrame" :selected-ids="selectedIds" :mode="stageMode" :snap="stageSnap" :playing="playing" :ready="previewReady" :pan="stagePan" :zoom="stageZoom" @select="selectLayer" @pause="pause" @transform="setTransforms" @cancel="cancelPreview" @pan="panView" @nudge="nudgeSelected"/>
       </LiveCanvas>
+      <div v-if="stageFileDrop" class="stage-drop-hint" aria-hidden="true"><Icon name="image" size="24"/> 放入本地图片 · 新建图层</div>
     </div>
-    <div class="stage-caption"><span><Icon name="grid" size="14"/> {{project.canvas.width}} × {{project.canvas.height}}</span><div class="stage-zoom-controls"><button class="plain-icon" aria-label="缩小画布" :disabled="stageZoom<=.5" @click="setZoom(stageZoom-.25)" data-testid="zoom-out"><Icon name="minus" size="14"/></button><button class="view-percent" @click="resetView" title="适配窗口并重置平移" aria-label="重置画布视图" data-testid="zoom-reset">{{Math.round(stageZoom*100)}}%</button><button class="plain-icon" aria-label="放大画布" :disabled="stageZoom>=3" @click="setZoom(stageZoom+.25)" data-testid="zoom-in"><Icon name="plus" size="14"/></button></div><span class="stage-analysis-label">{{activeAnalysis?'音乐响应已启用':activeAudio?'未分析 · 环境动画':'环境动画'}}</span></div>
+    <div class="stage-caption"><span class="stage-dimensions"><Icon name="grid" size="14"/> {{project.canvas.width}} × {{project.canvas.height}}</span><div class="stage-zoom-controls"><button class="plain-icon" aria-label="缩小画布" :disabled="stageZoom<=.5" @click="setZoom(stageZoom-.25)" data-testid="zoom-out"><Icon name="minus" size="14"/></button><button class="view-percent" @click="resetView" title="适配窗口并重置平移" aria-label="重置画布视图" data-testid="zoom-reset">{{Math.round(stageZoom*100)}}%</button><button class="plain-icon" aria-label="放大画布" :disabled="stageZoom>=3" @click="setZoom(stageZoom+.25)" data-testid="zoom-in"><Icon name="plus" size="14"/></button></div><div class="stage-view-controls"><button type="button" class="plain-icon" :aria-pressed="safeArea" :title="artPreview||isFullscreen?'退出纯净或全屏预览后显示安全区':'5% 安全区参考线，不进入导出'" :disabled="artPreview||isFullscreen" aria-label="安全区参考线" data-testid="safe-area-toggle" @click="safeArea=!safeArea"><Icon name="grid" size="16"/></button><button ref="fullscreenButton" type="button" class="plain-icon" :aria-pressed="isFullscreen" :title="isFullscreen?'退出全屏预览':'全屏预览'" :aria-label="isFullscreen?'退出全屏预览':'全屏预览'" data-testid="fullscreen-toggle" @click="toggleFullscreen"><Icon :name="isFullscreen?'close':'expand'" size="17"/></button></div><span class="stage-analysis-label">{{activeAnalysis?'音乐响应已启用':activeAudio?'未分析 · 环境动画':'环境动画'}}</span></div>
     <div class="transport">
       <button class="mc-button mc-button--quiet mc-button--icon" aria-label="返回起点" @click="seek(0)" title="返回起点"><Icon name="skip" class="reverse-icon" size="18"/></button>
       <button class="transport-play" :aria-label="playing?'暂停':'播放'" @click="togglePlay" data-testid="play-pause"><Icon :name="playing?'pause':'play'" size="20"/></button>
-      <button class="mc-button mc-button--quiet mc-button--icon" :class="{looping:project.timeline.loop.enabled}" :aria-pressed="project.timeline.loop.enabled" aria-label="整首循环播放" @click="toggleLoop" data-testid="loop"><Icon name="loop" size="19"/></button>
+      <button class="mc-button mc-button--quiet mc-button--icon" :class="{looping:project.timeline.loop.enabled}" :aria-pressed="project.timeline.loop.enabled" aria-label="循环播放" title="启用或关闭当前循环区间" @click="toggleLoop" data-testid="loop"><Icon name="loop" size="19"/></button>
+      <LoopRangeDialog :loop="project.timeline.loop" :duration="project.duration" :has-audio="!!activeAudio" :apply="setLoopRegion"/>
       <span class="transport-time mc-mono" data-testid="playhead-time">{{formatTime(uiTime)}} <small>/ {{formatTime(project.duration)}}</small></span>
       <div class="volume-control"><button class="plain-icon" :disabled="!activeAudio" :aria-label="muted?'取消静音':'静音'" @click="toggleMuted"><Icon :name="muted?'mute':'volume'" size="18"/></button><input :disabled="!activeAudio" type="range" min="0" max="1" step=".01" :value="volume" class="mc-range volume-range" aria-label="音量" @input="setVolume(Number(($event.target as HTMLInputElement).value))"/></div>
     </div>
-    <p v-if="stageError" class="stage-error" role="alert">{{stageError}} <button class="plain-button" @click="dismissStageError">关闭</button></p>
-    <div v-else-if="storageError" class="stage-error storage-error" role="alert" data-testid="storage-error"><span>{{storageError}}</span><button v-if="storageConflict" class="mc-button mc-button--compact" @click="saveAsCopy" data-testid="save-as-copy">保存副本</button><button v-else class="plain-button" :disabled="storageState==='saving'" @click="saveCurrent('manual')">重试保存</button><button class="plain-button" @click="storageError=''">关闭</button></div>
+
    </section>
    <aside class="inspector-panel" id="inspector-panel">
-    <div class="panel-title"><h2>场景 · Inspector</h2><Icon name="sliders" size="16"/></div>
+    <div class="panel-title"><h2 tabindex="-1">场景 · Inspector</h2><Icon name="sliders" size="16"/></div>
     <div class="ins-selected" v-if="selectedLayer"><div class="ins-thumb"><img v-if="selectedLayer.kind==='scene'" :src="imageUrl(selectedLayer.templateId)" alt="静态概念缩略图"/><Icon v-else :name="kindIcon(selectedLayer)" size="22"/></div><div><strong>{{selectedLayer.name}}</strong><small>{{selectedTypeName}}</small></div><button class="plain-icon" @click="setVisible(selectedLayer)" :aria-label="selectedLayer.visible?'隐藏所选层':'显示所选层'"><Icon :name="selectedLayer.visible?'eye':'eyeoff'" size="17"/></button></div>
     <div class="inspector-scroll mc-scroll" v-if="selectedLayer">
       <div v-if="selectedLayer.kind==='scene'&&selectedLayer.templateId==='vinyl-memories'" class="inspector-section">
        <h3>唱片封面</h3><p class="ins-note">同一张本地图像用于盘芯和唱片封套，原始文件不会上传。</p>
-       <input ref="coverInput" type="file" class="hidden-file" accept="image/png,image/jpeg,image/webp" data-testid="scene-cover-input" @change="pickCover"/>
+       <input ref="coverInput" type="file" class="hidden-file" tabindex="-1" aria-label="导入唱片封面图像" accept="image/png,image/jpeg,image/webp" data-testid="scene-cover-input" @change="pickCover"/>
        <div class="layer-add-row"><button class="mc-button mc-button--compact" :disabled="selectedLayer.locked||addingImage" @click="coverInput?.click()">{{selectedLayer.coverAssetId?'更换封面':'导入封面'}}</button><button v-if="selectedLayer.coverAssetId" class="mc-button mc-button--compact" :disabled="selectedLayer.locked" @click="clearSceneCover(selectedLayer.id)" data-testid="clear-scene-cover">恢复默认</button></div>
       </div>
       <div v-if="selectedLayer.kind==='image'" class="inspector-section">
@@ -341,6 +437,7 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
        </template>
       </div>
       <div class="inspector-section"><label class="form-field">图层混合方式<select class="mc-select" :value="selectedLayer.blendMode" aria-label="图层混合方式" :disabled="selectedLayer.locked" @change="setLayerBlend(selectedLayer!,($event.target as HTMLSelectElement).value as BlendMode)" data-testid="layer-blend"><option value="normal">正常</option><option value="screen">滤色</option><option value="multiply">正片叠底</option><option value="add">线性加亮</option></select></label></div>
+      <LyricsInspector v-if="selectedLayer.kind==='text'" :key="'lyrics-'+selectedLayer.id" :layer="selectedLayer" :project="projectVersion" :audio-name="activeAudio?.asset.name" :busy="lyricsBusy" :error="lyricsError?.layerId===selectedLayer.id?lyricsError.message:''" :notice="lyricsNotice?.layerId===selectedLayer.id&&lyricsNotice.assetId===selectedLayer.lyricsAssetId?lyricsNotice.message:''" @import="bindLyrics(selectedLayer!.id,$event)" @clear="clearLyrics(selectedLayer!.id)" @animation="selectedLayer?.kind==='text'&&setText(selectedLayer,{lyricAnimation:$event})" @use-filename="useAudioFilename(selectedLayer!.id)"/>
       <LayerInspector v-if="selectedTransform" :key="selectedLayer.id" :layer="selectedLayer" :project="projectVersion" :transform="selectedTransform" :multiple="selectedIds.length>1" :can-align="canAlign" :value-at="valueAt" @rename="renameLayer(selectedLayer!, $event)" @transform="(key,value,temporary)=>setTransformValue(selectedLayer!,key,value,temporary)" @range="setRange(selectedLayer!,$event)" @align="alignSelected" @text="selectedLayer?.kind==='text'&&setText(selectedLayer,$event)" @property="setProperty" @add-key="addKeyframe" @cancel="cancelPreview"/>
       <div class="inspector-section">
        <h3>音画联动</h3><p v-if="activeAnalysis" class="ins-note">真实音乐特征已连接到实时图形。{{activeAnalysis.bpm===null?'节拍估计不确定':Math.round(activeAnalysis.bpm)+' BPM · 可信度 '+Math.round(activeAnalysis.bpmConfidence*100)+'%'}}。</p><p v-else class="ins-note">无分析数据，当前场景使用自然环境运动。</p>
@@ -364,9 +461,14 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    <div v-if="!rightCollapsed" class="workspace-splitter right" role="separator" tabindex="0" aria-orientation="vertical" aria-label="调整属性面板宽度" data-testid="resize-inspector" @pointerdown="splitStart($event,'right')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'right')"/>
   </main>
   <TimelineEditor :project="projectVersion" :committed="project" :selected-id="selectedId" :selected-ids="selectedIds" :analysis="activeAnalysis" :time="uiTime" :track-name="trackName" :context="editorContext" :scrubbing="scrubbing" @select="selectLayer" @pause="pause" @seek="seek" @begin-seek="beginSeek" @finish-seek="finishSeek" @cancel="cancelPreview" @add-key="addKeyframe" @move-key="moveKeyframe" @edit-key="editKeyframe" @remove-key="deleteKeyframe" @range="setRange"><template #resize><div class="timeline-splitter" role="separator" tabindex="0" aria-orientation="horizontal" aria-label="调整时间轴高度" data-testid="resize-timeline" @pointerdown="splitStart($event,'timeline')" @pointermove="splitMove" @pointerup="splitFinish()" @pointercancel="splitFinish(true)" @lostpointercapture="splitFinish()" @keydown="splitKey($event,'timeline')"/></template></TimelineEditor>
+  <div class="studio-feedback" aria-label="工程状态">
+   <span class="mc-sr-only" role="status">{{manualSaveAnnouncement}}</span>
+   <StudioNotice v-if="primaryNotice" :key="primaryNotice.source" compact :tone="primaryNotice.tone" :title="primaryNotice.title" :detail="noticeDetail" :actions="primaryNotice.actions" dismissible :class="{'stage-error':primaryNotice.source==='edit','storage-error':primaryNotice.source==='save'}" :data-testid="primaryNotice.source==='save'?'storage-error':primaryNotice.source+'-notice'" @dismiss="dismissNotice" @action="onNoticeAction"/>
+   <div v-else class="feedback-idle"><span><Icon :name="storageState==='error'?'alert':storageState==='saving'||portableBusy?'clock':'lock'" size="14"/> {{portableBusy?'正在生成本地工程备份…':storageState==='saving'?'正在本地保存作品…':storageState==='error'?'当前工程保存异常，请手动保存或下载备份':previewReady?'本地创作 · 作品与素材仅存于此浏览器':'图形准备中；编辑数据仍保留'}}</span><small>{{motion==='reduced'?'减少动态 · 同一设置用于导出':'Ctrl / ⌘ + S 保存 · 指南可查看快捷操作'}}</small></div>
+  </div>
   <StudioAssistant v-if="assistantOpen" :project="project" :validation="editorContext" :selected-layer-id="selectedId" :analysis="activeAnalysis" :time="uiTime" :quality="quality" :motion="motion" :asset-resolver="assetResolver" @apply="applyAssistantCommands" @close="hideAssistant"/>
-  <dialog ref="exportDialog" class="studio-dialog" aria-labelledby="export-title" @cancel="ensureCancel" data-testid="export-dialog">
-   <div class="dialog-title"><div><span class="mc-overline">OUTPUT / EXPORT</span><h2 id="export-title">让作品离开画布。</h2></div><button class="mc-button mc-button--quiet mc-button--icon" aria-label="关闭导出" @click="closeExport"><Icon name="close"/></button></div>
+  <dialog ref="exportDialog" class="studio-dialog" aria-labelledby="export-title" aria-describedby="export-description" @keydown.stop @cancel="ensureCancel" data-testid="export-dialog">
+   <div class="dialog-title"><div><span class="mc-overline">OUTPUT / EXPORT</span><h2 id="export-title" tabindex="-1">让作品离开画布。</h2></div><button class="mc-button mc-button--quiet mc-button--icon" aria-label="关闭导出" @click="closeExport"><Icon name="close"/></button></div>
    <div class="export-format-list" role="group" aria-label="导出格式">
     <button v-for="f in ['png','jpg','gif','webp','html'] as const" :key="f" class="export-format-choice" :class="{active:exportType===f}" :aria-pressed="exportType===f" :disabled="exportBusy" @click="chooseExportFormat(f)" :data-testid="'export-format-'+f"><Icon :name="f==='html'?'music':f==='gif'||f==='webp'?'wave':'image'" size="20"/><span>{{downloadFormatLabel(f)}}<small>{{f==='html'?'离线播放 · 可选音频':f==='gif'||f==='webp'?'多帧 · 无音频':'当前画面'}}</small></span></button>
    </div>
@@ -381,9 +483,10 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
    <div v-if="exportType==='html'" class="export-audio-box"><label><input type="checkbox" v-model="exportAudioConsent" :disabled="!activeAudio||exportBusy" data-testid="embed-card-audio"/> 明确同意嵌入完整本地音乐文件</label><p>默认无音频；选中后，离线卡片可提取完整原始音乐文件，播放器仅播放选定区间。请确认有权分享该音源。配乐卡片推荐20–24 FPS。</p></div>
    <p v-if="exportSettingsError" class="mc-error-text" role="alert" data-testid="export-budget-error">{{exportSettingsError}}</p>
    <div class="export-info"><span>{{exportDimensions.width}} × {{exportDimensions.height}}</span><span>{{exportAnimated?Math.max(0,exportEnd-exportStart).toFixed(2)+' 秒 · 约 '+exportFrameEstimate+' 帧':'时间 '+formatTime(uiTime)}}</span><span>本地编码 · {{quality==='high'?'高清':quality==='low'?'节能':'均衡'}}画质</span></div>
-   <p class="export-note"><Icon name="info" size="15"/> {{exportType==='html'?'生成自包含离线动效卡片，打开后由本人控制播放；文件大小取决于实际图像和所选音频。':exportAnimated?'GIF 和动态 WebP 是无声多帧图像，使用同一实时渲染引擎逐帧采样。':'静态导出采用当前帧的原始画布分辨率，而非页面截图。'}}</p>
+   <p id="export-description" class="export-note"><Icon name="info" size="15"/> {{exportType==='html'?'生成自包含离线动效卡片，打开后由本人控制播放；文件大小取决于实际图像和所选音频。':exportAnimated?'GIF 和动态 WebP 是无声多帧图像，使用同一实时渲染引擎逐帧采样。':'静态导出采用当前帧的原始画布分辨率，而非页面截图。'}}</p>
+   <p v-if="motion==='reduced'" class="export-note"><Icon name="info" size="15"/> 本次导出将使用当前减少动态设置。</p>
    <p v-if="activeAudio&&!activeAnalysis" class="export-note"><Icon name="info" size="15"/> 已跳过或未完成分析，导出基础环境动画，不生成音乐响应数据。</p>
-   <div v-if="exportBusy" class="export-progress" data-testid="export-progress" aria-live="polite"><div class="section-line"><span>{{exportProgress?exportPhaseNames[exportProgress.phase]:'准备编码'}}</span><span class="mc-mono">{{exportPercent}}%</span></div><progress :value="exportPercent" max="100"/></div>
+   <div v-if="exportBusy" class="export-progress" data-testid="export-progress"><div class="section-line"><span role="status">{{exportProgress?exportPhaseNames[exportProgress.phase]:'准备编码'}}</span><span class="mc-mono">{{exportPercent}}%</span></div><progress :value="exportPercent" max="100" aria-label="导出进度"/></div>
    <p v-if="exportError" class="mc-error-text" role="alert">{{exportError}}</p><p v-if="exportSuccess" class="export-success" role="status" data-testid="export-success"><Icon name="check" size="16"/> {{exportSuccess}}</p>
    <div class="export-dialog-actions"><button v-if="exportBusy" class="mc-button" @click="closeExport" data-testid="cancel-export">取消导出</button><button v-else class="mc-button" @click="closeExport">关闭</button><button class="mc-button mc-button--primary" :disabled="exportBusy||!!exportSettingsError||(exportAnimated&&exportEnd-exportStart<1)" @click="runExport" data-testid="download-artwork"><Icon name="download" size="18"/> {{exportBusy?'正在导出':'下载作品'}}</button></div>
   </dialog>

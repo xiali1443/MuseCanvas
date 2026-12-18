@@ -71,7 +71,7 @@ function cleanup(g:Gesture){active=null;guide.value={x:null,y:null};window.remov
 function finish(e:PointerEvent){const g=active;if(!g||g.id!==e.pointerId)return;cleanup(g);if(g.kind!=='pan'&&g.changed&&g.last.size)emit('transform',g.last,false,g.time)}
 function cancel(){const g=active;if(!g)return;cleanup(g);if(g.kind==='pan')emit('pan',g.pan);else emit('cancel')}
 function escape(e:KeyboardEvent){if(e.key==='Escape'&&active){e.preventDefault();e.stopImmediatePropagation();cancel()}}
-function keyboard(e:KeyboardEvent){const dirs:Record<string,Point>={ArrowLeft:{x:-1,y:0},ArrowRight:{x:1,y:0},ArrowUp:{x:0,y:-1},ArrowDown:{x:0,y:1}};const d=dirs[e.key];if(d&&props.mode==='select'){e.preventDefault();e.stopPropagation();emit('nudge',d.x*(e.shiftKey?10:1),d.y*(e.shiftKey?10:1))}}
+function keyboard(e:KeyboardEvent){if(e.isComposing||e.defaultPrevented||e.keyCode===229)return;if(active&&(e.key===' '||e.key==='Delete'||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'))){e.preventDefault();e.stopPropagation();return}const dirs:Record<string,Point>={ArrowLeft:{x:-1,y:0},ArrowRight:{x:1,y:0},ArrowUp:{x:0,y:-1},ArrowDown:{x:0,y:1}};const d=dirs[e.key];if(d&&props.mode==='select'){e.preventDefault();e.stopPropagation();emit('nudge',d.x*(e.shiftKey?10:1),d.y*(e.shiftKey?10:1))}}
 watch([()=>props.project.id,()=>props.committedRevision,()=>props.mode,()=>props.ready],()=>{if(active)cancel()})
 watch(()=>props.zoom,measure)
 let ro:ResizeObserver|undefined
@@ -79,17 +79,20 @@ onMounted(()=>{measure();if(svg.value){ro=new ResizeObserver(measure);ro.observe
 onBeforeUnmount(()=>{cancel();ro?.disconnect()})
 </script>
 <template>
- <svg ref="svg" :viewBox="viewBox" preserveAspectRatio="none" class="stage-overlay" :class="{panning:mode==='pan'}" data-testid="stage-overlay" tabindex="0" role="group" aria-label="画布选择和变换；方向键微调，Shift加速" @pointerdown="pointer($event)" @pointermove="move" @pointerup="finish" @pointercancel="cancel" @lostpointercapture="cancel" @keydown="keyboard" @pointerenter="measure" @focus="measure">
+ <svg ref="svg" :viewBox="viewBox" preserveAspectRatio="none" class="stage-overlay" :class="{panning:mode==='pan'}" data-testid="stage-overlay" tabindex="0" role="group" aria-label="画布选择和变换；方向键微调，Shift加速，空格播放暂停" aria-keyshortcuts="Space ArrowLeft ArrowRight ArrowUp ArrowDown Delete" @pointerdown="pointer($event)" @pointermove="move" @pointerup="finish" @pointercancel="cancel" @lostpointercapture="cancel" @keydown="keyboard" @pointerenter="measure" @focus="measure">
   <template v-if="ready&&!playing&&mode==='select'">
    <g v-for="s in selected" :key="s.layer.id" :transform="'translate('+s.t.x+' '+s.t.y+') rotate('+s.t.rotation+')'">
+    <rect :x="-s.t.width/2" :y="-s.t.height/2" :width="s.t.width" :height="s.t.height" class="muse-contrast" vector-effect="non-scaling-stroke" aria-hidden="true"/>
     <rect :x="-s.t.width/2" :y="-s.t.height/2" :width="s.t.width" :height="s.t.height" class="muse-selection" :class="{locked:s.layer.locked}" vector-effect="non-scaling-stroke" :data-testid="'selection-box-'+s.layer.id"/>
    </g>
+   <rect v-if="groupBounds" :x="groupBounds.left" :y="groupBounds.top" :width="groupBounds.right-groupBounds.left" :height="groupBounds.bottom-groupBounds.top" class="muse-contrast" vector-effect="non-scaling-stroke" aria-hidden="true"/>
    <rect v-if="groupBounds" :x="groupBounds.left" :y="groupBounds.top" :width="groupBounds.right-groupBounds.left" :height="groupBounds.bottom-groupBounds.top" class="muse-group-selection" vector-effect="non-scaling-stroke"/>
    <g v-if="single&&!single.layer.locked" :transform="'translate('+single.t.x+' '+single.t.y+') rotate('+single.t.rotation+')'">
     <template v-for="c in ['nw','ne','se','sw'] as const" :key="c">
      <rect class="muse-handle-hit" :x="localCorner(single.t,c).x-handle()*2.4" :y="localCorner(single.t,c).y-handle()*2.4" :width="handle()*4.8" :height="handle()*4.8" :data-testid="'resize-'+c" :style="{cursor:c==='nw'||c==='se'?'nwse-resize':'nesw-resize'}" @pointerdown.stop="pointer($event,'resize',c)"/>
      <rect class="muse-handle" :x="localCorner(single.t,c).x-handle()/2" :y="localCorner(single.t,c).y-handle()/2" :width="handle()" :height="handle()" vector-effect="non-scaling-stroke"/>
     </template>
+    <path :d="'M0 '+(-single.t.height/2)+'V'+(-single.t.height/2-handle()*3)" class="muse-contrast" vector-effect="non-scaling-stroke" aria-hidden="true"/>
     <path :d="'M0 '+(-single.t.height/2)+'V'+(-single.t.height/2-handle()*3)" class="muse-selection" vector-effect="non-scaling-stroke"/>
     <circle class="muse-handle-hit rotate" cx="0" :cy="-single.t.height/2-handle()*3" :r="handle()*2" data-testid="rotate-handle" @pointerdown.stop="pointer($event,'rotate')"/>
     <circle class="muse-handle" cx="0" :cy="-single.t.height/2-handle()*3" :r="handle()*.65" vector-effect="non-scaling-stroke"/>
@@ -103,8 +106,9 @@ onBeforeUnmount(()=>{cancel();ro?.disconnect()})
 .stage-overlay{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:2;touch-action:none;cursor:default;outline:none}
 .stage-overlay.panning{cursor:grab}.stage-overlay.panning:active{cursor:grabbing}
 .stage-overlay:focus-visible{outline:1px solid var(--mc-focus)}
+.muse-contrast{fill:none;stroke:#130f18;stroke-width:3.6;pointer-events:none}
 .muse-selection{fill:none;stroke:#c4b5dd;stroke-width:1.3;pointer-events:none}.muse-selection.locked{stroke:#a4a0aa;stroke-dasharray:5 3}
 .muse-group-selection{fill:none;stroke:#ddd0f1;stroke-width:1.2;stroke-dasharray:4 3;pointer-events:none}
-.muse-handle{fill:#f2eeee;stroke:#75658d;stroke-width:1;pointer-events:none}
+.muse-handle{fill:#f2eeee;stroke:#211829;stroke-width:1.5;pointer-events:none}
 .muse-handle-hit{fill:transparent;pointer-events:all}.muse-handle-hit.rotate{cursor:grab}.muse-snap-guide{stroke:#e4c9a0;stroke-width:1;stroke-dasharray:5 3;pointer-events:none}
 </style>

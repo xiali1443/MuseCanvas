@@ -1,4 +1,4 @@
-import {computed, onBeforeUnmount, onMounted, ref, shallowRef, watch} from 'vue'
+import {computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch} from 'vue'
 import type {Asset, AssetResolver, AudioAnalysis, AudioFeatureKey, BlendMode, EffectId, Command, Easing, Keyframe, KeyframeTrack, PropertyRef, TextLayer, Transform, TimeRange, TemplateId, ExportFormat, ExportProgress, ExportSettings, Layer, MotionMode, ParamValue, Project, RenderQuality, ValidationContext} from '../contracts'
 import {applyTransaction} from '../contracts'
 import {analyzeDecodedAudio, AudioTransport, createDemoMusicBlobAsync, decodeLocalAudio, DEMO_MUSIC_KEY, DEMO_MUSIC_NAME} from '../audio'
@@ -13,6 +13,9 @@ import {validateExtendedSettings,EXTENDED_EXPORT_LIMITS} from '../export/extende
 import { addEffectCommand, ASPECTS, audioMime, checkByteSize, cleanName, createProject, decodeImageFile, newId, nameOf, sceneLayer, ProjectHistory, resetParamsCommands } from './projectModel'
 import type {Aspect} from './projectModel'
 import {useStageStatus} from './stageStatus'
+import {decodeLyricsFile} from '../project/lyrics'
+import {scopeForStudioKey,studioHotkey} from './studioHotkeys'
+import {loopDraft,playbackLoopStart,transportLoopFor,type ProjectLoop} from './loopRegion'
 import {getLocalProjectStore,ProjectStorageError,type OpenedProject,type ProjectSnapshot,type StoredProjectSummary} from '../storage'
 import {exportProjectFile,importProjectFile} from '../project'
 import {addKeyCommand,alignTransforms,authoredTransform,authoredValue,duplicateCommands,editKeyCommand,makeImageLayer,makeTextLayer,moveKeyCommand,propertyCommands,reorderIndex,targetIsAnimatable,transformCommands,type Align} from './editorCommands'
@@ -22,7 +25,9 @@ type Page='home'|'create'|'editor'
 type Phase='idle'|'decode'|'analyze'|'complete'|'skipped'|'error'
 type ExportType=Extract<ExportFormat,'png'|'jpg'|'gif'|'webp'|'html'>
 const animatedFormat=(fmt:ExportType)=>fmt==='gif'||fmt==='webp'||fmt==='html'
-const initialMotion=()=>globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'reduced':'normal'
+const MOTION_KEY='musecanvas-motion-v1'
+function savedMotion():MotionMode|null{try{const v=globalThis.localStorage?.getItem(MOTION_KEY);return v==='reduced'||v==='normal'?v:null}catch{return null}}
+const initialMotion=():MotionMode=>globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'reduced':savedMotion()??'normal'
 const errorMessage=(e:unknown)=>e instanceof Error?e.message:String(e)
 export const formatTime=(seconds:number)=>{
  const c=Math.max(0,Math.round((Number.isFinite(seconds)?seconds:0)*100)),s=Math.floor(c/100),m=Math.floor(s/60)
@@ -31,8 +36,9 @@ export const formatTime=(seconds:number)=>{
 export function useStudio(validation:ValidationContext){
  const page=ref<Page>('home'),motion=ref<MotionMode>(initialMotion()),quality=ref<RenderQuality>('balanced')
  const rootError=ref(''),photoError=ref(''),audioError=ref('')
- const storage=getLocalProjectStore(validation),recentProjects=shallowRef<readonly StoredProjectSummary[]>([]),storageState=ref<'idle'|'saving'|'saved'|'error'>('idle'),storageError=ref(''),storageBusy=ref(false),portableBusy=ref(false),savedRevision=ref<number|null>(null),lastSavedAt=ref<number|null>(null),allowUnsavedReplace=ref(false)
+ const storage=getLocalProjectStore(validation),recentProjects=shallowRef<readonly StoredProjectSummary[]>([]),storageState=ref<'idle'|'saving'|'saved'|'error'>('idle'),saveError=ref(''),openError=ref(''),recentError=ref(''),portableError=ref(''),portableMessage=ref(''),manualSaveAnnouncement=ref(''),storageBusy=ref(false),portableBusy=ref(false),savedRevision=ref<number|null>(null),lastSavedAt=ref<number|null>(null),allowUnsavedReplace=ref(false)
  const storageProgress=ref(''),storageConflict=ref(false)
+ const storageError=computed(()=>saveError.value||openError.value||recentError.value||portableError.value)
  let saveTimer:ReturnType<typeof setTimeout>|undefined,saveFlight:Promise<boolean>|null=null,openCtrl:AbortController|null=null,portableCtrl:AbortController|null=null,listToken=0
  const photo=shallowRef<Photo|null>(null),draftAudio=shallowRef<AudioImport|null>(null)
  const phase=ref<Phase>('idle'),progress=ref(0),phaseLabel=ref(''),photoBusy=ref(false)
@@ -64,6 +70,9 @@ export function useStudio(validation:ValidationContext){
  let pendingRevision:number|null=null
  const addingImage=ref(false)
  let imageGeneration=0
+ const lyricsBusy=ref(false),lyricsError=shallowRef<{layerId:string;message:string}|null>(null),lyricsNotice=shallowRef<{layerId:string;assetId:string;message:string}|null>(null)
+ let lyricsGeneration=0,lyricsController:AbortController|null=null
+ function cancelLyrics(){lyricsGeneration++;lyricsController?.abort();lyricsController=null;lyricsBusy.value=false;lyricsError.value=null;lyricsNotice.value=null}
  const mediaMotion=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')
  const bytes=new Map<string,Blob>()
  const assetResolver:AssetResolver=async(asset,signal)=>{
@@ -79,12 +88,12 @@ export function useStudio(validation:ValidationContext){
  }
  async function refreshRecent(){
   const token=++listToken
-  try{const items=await storage.list();if(!dead&&token===listToken)recentProjects.value=items}
-  catch(e){if(!dead&&token===listToken&&!storageError.value){storageError.value=errorMessage(e);storageState.value='error'}}
+  try{const items=await storage.list();if(!dead&&token===listToken){recentProjects.value=items;recentError.value=''}}
+  catch(e){if(!dead&&token===listToken)recentError.value=errorMessage(e)}
  }
  function scheduleSave(){
   clearTimeout(saveTimer);saveTimer=undefined
-  if(dead||!project.value||(!dirty.value&&(!editorDirty.value||playing.value||scrubbing.value))||storageBusy.value||addingImage.value||exportBusy.value||portableBusy.value)return
+  if(dead||!project.value||(!dirty.value&&(!editorDirty.value||playing.value||scrubbing.value))||storageBusy.value||addingImage.value||lyricsBusy.value||exportBusy.value||portableBusy.value)return
   saveTimer=setTimeout(()=>{void saveCurrent('auto')},850)
  }
  async function saveCurrent(mode:'manual'|'auto'='manual'):Promise<boolean>{
@@ -97,18 +106,19 @@ export function useStudio(validation:ValidationContext){
   let flight=pending();while(flight){await flight;if(dead||project.value?.id!==id)return false;if(mode==='auto'&&!dirty.value&&!editorDirty.value)return true;flight=pending()}
   const snap=snapshot();if(!snap)return true
   if(mode==='auto'&&!dirty.value&&!editorDirty.value)return true
-  storageState.value='saving';storageError.value='';storageConflict.value=false
+  storageState.value='saving';saveError.value='';storageConflict.value=false
   const expectedRevision=savedRevision.value,signature=editorSignature.value
   const task=(async()=>{
    try{
     const summary=await storage.save(snap,{expectedRevision,mode,resolveAsset:assetResolver})
     if(dead||project.value?.id!==id)return false
+    if(mode==='manual')manualSaveAnnouncement.value='工程已保存，修订 '+summary.revision
     savedRevision.value=summary.revision;savedEditorSignature.value=signature;lastSavedAt.value=summary.savedAt;storageState.value='saved'
     const previous=recentProjects.value.filter(a=>a.id!==summary.id)
     recentProjects.value=[summary,...previous].sort((a,b)=>b.savedAt-a.savedAt)
     return true
    }catch(e){
-    if(!dead&&project.value?.id===id){storageError.value=errorMessage(e);storageState.value='error';storageConflict.value=e instanceof ProjectStorageError&&e.code==='conflict'}
+    if(!dead&&project.value?.id===id){saveError.value=errorMessage(e);storageState.value='error';storageConflict.value=e instanceof ProjectStorageError&&e.code==='conflict'}
     return false
    }
   })()
@@ -126,7 +136,7 @@ export function useStudio(validation:ValidationContext){
  }
  function resetSavedState(revision:number|null,at:number|null){
   clearTimeout(saveTimer);saveTimer=undefined;savedRevision.value=revision;savedEditorSignature.value='';lastSavedAt.value=at
-  storageState.value=revision===null?'idle':'saved';storageError.value='';storageConflict.value=false;allowUnsavedReplace.value=false
+  storageState.value=revision===null?'idle':'saved';saveError.value='';openError.value='';portableError.value='';portableMessage.value='';manualSaveAnnouncement.value='';storageConflict.value=false;allowUnsavedReplace.value=false
  }
  async function openStored(id:string,restore=false){
   if(storageBusy.value||portableBusy.value||exportBusy.value)return
@@ -138,7 +148,7 @@ export function useStudio(validation:ValidationContext){
  }
  async function loadProject(load:(signal:AbortSignal)=>Promise<OpenedProject>){
   if(storageBusy.value)return
-  storageBusy.value=true;storageProgress.value='检查本地作品';rootError.value='';storageError.value=''
+  storageBusy.value=true;storageProgress.value='检查本地作品';rootError.value='';openError.value=''
   const ctl=new AbortController();openCtrl=ctl
   try{
    if(!await saveBeforeReplace()||ctl.signal.aborted||dead)return
@@ -165,11 +175,11 @@ export function useStudio(validation:ValidationContext){
     if(nextTransport){
      nextTransport.setMuted(muted.value);nextTransport.setVolume(volume.value)
      const loop=opened.project.timeline.loop
-     if(loop.enabled){if(loop.end>nextTransport.duration+.001)throw new Error('已保存循环超出实际音频。');nextTransport.setLoop({...loop,end:Math.min(loop.end,nextTransport.duration)})}
+     if(loop.enabled){const actual=transportLoopFor(loop,nextTransport.duration);if(actual)nextTransport.setLoop(actual)}
      nextTransport.seek(opened.editor.timeSec)
     }
    }catch(e){nextTransport?.dispose();throw e}
-   pause();transport?.dispose();transport=nextTransport;activeAudio.value=nextAudio;imageGeneration++;addingImage.value=false
+   pause();transport?.dispose();transport=nextTransport;activeAudio.value=nextAudio;imageGeneration++;addingImage.value=false;cancelLyrics()
    clearDraft();bytes.clear();for(const [key,blob] of opened.assets)bytes.set(key,blob)
    history=nextHistory;selectedId.value=opened.editor.selectedLayerId??opened.project.layers.at(-1)?.id??'';selectedIds.value=selectedId.value?[selectedId.value]:[]
    resetSavedState(opened.expectedRevision,opened.summary?.savedAt??null)
@@ -178,18 +188,18 @@ export function useStudio(validation:ValidationContext){
    project.value=null;publish(opened.project);uiTime.value=opened.editor.timeSec;clockOffset=uiTime.value;clockAnchor=performance.now()
    if(opened.expectedRevision!==null)savedEditorSignature.value=editorSignature.value
    scrubbing.value=false;resetPreviewStatus();panel.value='layers';page.value='editor';rootError.value='';scheduleTick()
-  }catch(e){if(!ctl.signal.aborted&&!dead){storageError.value=errorMessage(e);storageState.value='error'}}
+  }catch(e){if(!ctl.signal.aborted&&!dead)openError.value=errorMessage(e)}
   finally{if(openCtrl===ctl){openCtrl=null;storageBusy.value=false;storageProgress.value='';if(dirty.value||editorDirty.value)scheduleSave()}}
  }
  function cancelOpen(){openCtrl?.abort()}
  async function downloadProject(){
   if(!project.value||portableBusy.value||storageBusy.value)return
-  pause();cancelPreview();const snap=snapshot();if(!snap)return;portableBusy.value=true;storageError.value='';const ctl=new AbortController();portableCtrl=ctl
+  pause();cancelPreview();const snap=snapshot();if(!snap)return;portableBusy.value=true;portableError.value='';portableMessage.value='';const ctl=new AbortController();portableCtrl=ctl
   try{
    const result=await exportProjectFile(snap,validation,{signal:ctl.signal,resolveAsset:assetResolver})
    if(dead||ctl.signal.aborted)return
-   const url=URL.createObjectURL(result.blob),a=document.createElement('a');a.href=url;a.download=result.filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
-  }catch(e){if(!ctl.signal.aborted&&!dead)storageError.value=errorMessage(e)}
+   const url=URL.createObjectURL(result.blob),a=document.createElement('a');a.href=url;a.download=result.filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);portableMessage.value='已生成工程备份 · '+result.filename
+  }catch(e){if(!ctl.signal.aborted&&!dead)portableError.value=errorMessage(e)}
   finally{portableBusy.value=false;portableCtrl=null;if(dirty.value||editorDirty.value)scheduleSave()}
  }
  function saveAsCopy(){
@@ -201,7 +211,7 @@ export function useStudio(validation:ValidationContext){
  function beforeUnload(e:BeforeUnloadEvent){if(dirty.value){e.preventDefault();e.returnValue=''}}
  watch(project,scheduleSave)
  watch([selectedId,uiTime,playing,scrubbing],()=>{if(!playing.value&&!scrubbing.value&&editorDirty.value)scheduleSave()})
- watch([addingImage,exportBusy,portableBusy,storageBusy],()=>{if(dirty.value||editorDirty.value)scheduleSave()})
+ watch([addingImage,lyricsBusy,exportBusy,portableBusy,storageBusy],()=>{if(dirty.value||editorDirty.value)scheduleSave()})
  const analysisRecommendations=computed(()=>draftAudio.value?.analysis?recommendStyles(draftAudio.value.analysis):[])
  const activeAnalysis=computed(()=>activeAudio.value?.analysis??null)
  const draftBusy=computed(()=>photoBusy.value||phase.value==='decode'||phase.value==='analyze')
@@ -234,7 +244,8 @@ export function useStudio(validation:ValidationContext){
  function selectExportDuration(seconds:number){if(!project.value||exportBusy.value)return;exportLength.value=Math.max(0,Math.min(30,seconds,project.value.duration-Math.max(0,exportStart.value)))}
 
  function getCtx(){if(!ctx||ctx.state==='closed'){ctx=new AudioContext()}return ctx}
- function motionChanged(e:MediaQueryListEvent){motion.value=e.matches?'reduced':'normal'}
+ function setMotionMode(value:MotionMode){motion.value=value;try{globalThis.localStorage?.setItem(MOTION_KEY,value)}catch{/* restricted browser: retain this session preference */}}
+ function motionChanged(e:MediaQueryListEvent){motion.value=e.matches?'reduced':savedMotion()??'normal'}
  function releaseOldPhoto(){if(photo.value){URL.revokeObjectURL(photo.value.url);photo.value=null}}
  function cancelAudio(){generation++;decodeCtrl?.abort();analysisCtrl?.abort();decodeCtrl=null;analysisCtrl=null}
  function clearDraft(){
@@ -288,12 +299,29 @@ export function useStudio(validation:ValidationContext){
   if(IMPLEMENTED_TEMPLATE_IDS.includes(templateId))draftTemplate.value=templateId
   if(example){draftTitle.value=(nameOf[templateId]??'夜海生灵')+' · 潮汐之间';void demoAudio(true)}
  }
- function publish(p:Project){
-  const old=project.value?.timeline.loop,next=p.timeline.loop
-  if(transport&&old&&project.value?.id===p.id&&(old.enabled!==next.enabled||old.start!==next.start||old.end!==next.end)){
-   // Sync real transport on undo / redo; ordinary parameter revisions must not recreate a source.
-   transport.setLoop(next)
+ /** Prepare runtime loop before a history mutation. A rejected audio range
+  * must never move the history cursor while leaving the committed project old. */
+ function prepareLoop(next:Project,previous:Project){
+  const old=previous.timeline.loop,loop=next.timeline.loop
+  if(next.id!==previous.id||(loop.enabled===old.enabled&&loop.start===old.start&&loop.end===old.end))return
+  const current=getTime()
+  if(transport){
+   const actual=transportLoopFor(loop,transport.duration)
+   if(actual&&(old.enabled||loop.enabled)){
+    try{transport.setLoop(actual)}catch(error){
+     // A source restart can fail after WebAudio changed its loop. Stop and
+     // restore the previously authored transport region before rejecting.
+     try{transport.pause();playing.value=false;const previousLoop=transportLoopFor(old,transport.duration);if(previousLoop)transport.setLoop(previousLoop)}catch{/* Preserve the original failure; editing state remains intact. */}
+     throw error
+    }
+   }
+   uiTime.value=Math.min(next.duration,transport.currentTime);clockOffset=uiTime.value;clockAnchor=performance.now()
+  }else{
+   const at=playing.value?playbackLoopStart(current,loop,next.duration):Math.min(next.duration,current)
+   uiTime.value=at;clockOffset=at;clockAnchor=performance.now()
   }
+ }
+ function publish(p:Project){
   project.value=p;preview.value=null;pendingRevision=null;hasUndo.value=Boolean(history?.canUndo);hasRedo.value=Boolean(history?.canRedo)
   selectedIds.value=selectedIds.value.filter(id=>p.layers.some(l=>l.id===id))
   if(selectedId.value&&!selectedIds.value.includes(selectedId.value))selectedId.value=selectedIds.value.at(-1)??''
@@ -317,16 +345,16 @@ export function useStudio(validation:ValidationContext){
   }catch(e){rootError.value=errorMessage(e)}
   finally{storageBusy.value=false;storageProgress.value='';scheduleSave()}
  }
- function goHome(){if(storageBusy.value)return;imageGeneration++;addingImage.value=false;pause();cancelAudio();cancelPreview();page.value='home';clearDraft();rootError.value='';resetPreviewStatus();void refreshRecent()}
+ function goHome(){if(storageBusy.value)return;imageGeneration++;addingImage.value=false;cancelLyrics();pause();cancelAudio();cancelPreview();page.value='home';clearDraft();rootError.value='';resetPreviewStatus();void refreshRecent()}
  function resumeEditor(){if(!storageBusy.value&&project.value){clearDraft();page.value='editor';resetPreviewStatus();rootError.value='';scheduleTick()}}
  function execute(ops:readonly Command[]){
   if(!history||!project.value)return false
-  try{rootError.value='';publish(history.commit(ops));return true}
+  try{rootError.value='';publish(history.commit(ops,prepareLoop));return true}
   catch(e){rootError.value=errorMessage(e);cancelPreview();return false}
  }
  function applyAssistantCommands(ops:readonly Command[]){if(!ops.length||!project.value)return;pause();cancelPreview();execute(ops)}
- function undo(){if(!history)return;cancelPreview();try{publish(history.undo())}catch(e){rootError.value=errorMessage(e)}}
- function redo(){if(!history)return;cancelPreview();try{publish(history.redo())}catch(e){rootError.value=errorMessage(e)}}
+ function undo(){if(!history)return;cancelPreview();try{publish(history.undo(prepareLoop))}catch(e){rootError.value=errorMessage(e)}}
+ function redo(){if(!history)return;cancelPreview();try{publish(history.redo(prepareLoop))}catch(e){rootError.value=errorMessage(e)}}
  function selectLayer(id:string,additive=false){
   if(id&&!project.value?.layers.some(l=>l.id===id))return
   cancelPreview()
@@ -376,6 +404,31 @@ export function useStudio(validation:ValidationContext){
   finally{if(token===imageGeneration){addingImage.value=false;scheduleSave()}}
  }
  function clearSceneCover(layerId:string){if(execute([{op:'setSceneCover',layerId,assetId:null}]))resetPreviewStatus()}
+ async function bindLyrics(layerId:string,file:File){
+  const p=project.value,l=p?.layers.find(a=>a.id===layerId),session=history
+  if(!p||l?.kind!=='text'||l.locked||lyricsBusy.value||storageBusy.value)return
+  const token=++lyricsGeneration,ctl=new AbortController();lyricsController=ctl;lyricsBusy.value=true;lyricsError.value=null;lyricsNotice.value=null
+  try{
+   const result=await decodeLyricsFile(file,newId('lyrics'),p.duration,ctl.signal),cur=project.value?.layers.find(x=>x.id===layerId)
+   if(dead||ctl.signal.aborted||token!==lyricsGeneration||history!==session||page.value!=='editor'||project.value?.id!==p.id||cur?.kind!=='text'||cur.locked)return
+   const existing=project.value.assets.find(a=>a.kind==='lyrics'&&a.sha256===result.asset.sha256&&a.name===result.asset.name&&bytes.has(a.id))
+   const asset=existing??result.asset
+   const notice={layerId,assetId:asset.id,message:'已导入 '+result.cueCount+' 个定时节点。'+(result.skippedCount?'已忽略 '+result.skippedCount+' 个无效或超时条目。':'')}
+   // A same-file reimport is a no-op. Do not reset the stage readiness flag:
+   // the renderer's preparation key has not changed and will not reprepare.
+   if(existing&&cur.lyricsAssetId===asset.id){lyricsNotice.value=notice;return}
+   if(!existing)bytes.set(asset.id,result.blob)
+   const ops:Command[]=[...(existing?[]:[{op:'putAsset' as const,asset}]),{op:'setLyrics',layerId,assetId:asset.id}]
+   if(execute(ops)){lyricsNotice.value=notice;resetPreviewStatus()}
+   else{if(!existing)bytes.delete(asset.id);lyricsError.value={layerId,message:'未能绑定歌词，原内容保持不变。'}}
+  }catch(e){if(!ctl.signal.aborted&&token===lyricsGeneration)lyricsError.value={layerId,message:errorMessage(e)+' 原内容保持不变。'}}
+  finally{if(token===lyricsGeneration){lyricsController=null;lyricsBusy.value=false;scheduleSave()}}
+ }
+ function clearLyrics(layerId:string){if(execute([{op:'setLyrics',layerId,assetId:null}])){lyricsError.value=null;lyricsNotice.value=null;resetPreviewStatus()}}
+ function useAudioFilename(layerId:string){
+  const l=project.value?.layers.find(a=>a.id===layerId),audio=activeAudio.value?.asset
+  if(l?.kind==='text'&&audio&&!l.locked)setText(l,{text:audio.name})
+ }
  function addText(){
   const p=project.value;if(!p)return;const layer=makeTextLayer(p)
   if(execute([{op:'addLayer',layer}]))selectNew(layer.id)
@@ -516,7 +569,11 @@ export function useStudio(validation:ValidationContext){
  async function play(){
   if(!project.value||playing.value)return
   rootError.value=''
-  try{if(transport){if(transport.currentTime>=project.value.duration)transport.seek(0);const current=transport;await current.play();if(transport!==current)return;playing.value=current.state==='playing'}else {if(clockOffset>=project.value.duration)clockOffset=0;clockAnchor=performance.now();playing.value=true};scheduleTick()}
+  try{const p=project.value;if(transport){const current=transport,at=playbackLoopStart(current.currentTime,p.timeline.loop,p.duration);if(at!==current.currentTime)current.seek(at)
+   // Entering a loop from outside it changes the actual transport immediately.
+   // Publish the playhead before reporting playback, not on a later RAF.
+   uiTime.value=at;await current.play();if(transport!==current)return
+   uiTime.value=Math.min(p.duration,current.currentTime);playing.value=current.state==='playing'}else {clockOffset=playbackLoopStart(clockOffset,p.timeline.loop,p.duration);uiTime.value=clockOffset;clockAnchor=performance.now();playing.value=true};scheduleTick()}
   catch(e){rootError.value=errorMessage(e);playing.value=false}
  }
  function pause(){
@@ -525,16 +582,23 @@ export function useStudio(validation:ValidationContext){
  function togglePlay(){if(playing.value)pause();else void play()}
  function seek(t:number){
   if(!project.value)return
-  const value=Math.max(0,Math.min(project.value.duration,t));transport?.seek(value);clockOffset=value;clockAnchor=performance.now();uiTime.value=value;if(transport?.state==='ended')playing.value=false
+  const p=project.value,value=Math.max(0,Math.min(p.duration,t)),loop=p.timeline.loop;transport?.seek(value);const at=playing.value&&loop.enabled&&(value<loop.start||value>=loop.end)?loop.start:value;clockOffset=at;clockAnchor=performance.now();uiTime.value=at;if(transport?.state==='ended')playing.value=false
  }
  function beginSeek(){seekResume=playing.value;pause();scrubbing.value=true}
  function finishSeek(cancel=false){scrubbing.value=false;const resume=seekResume;seekResume=false;if(resume&&!cancel)void play()}
  function toggleMuted(){muted.value=!muted.value;transport?.setMuted(muted.value)}
  function setVolume(value:number){volume.value=Math.max(0,Math.min(1,value));transport?.setVolume(volume.value)}
- function toggleLoop(){const p=project.value;if(!p)return;const loop={...p.timeline.loop,enabled:!p.timeline.loop.enabled}
-   if(transport&&p.duration<.05){rootError.value='音频过短，无法循环播放。';return}
-   execute([{op:'updateTimeline',timeline:{loop}}])
+ function setLoopRegion(loop:ProjectLoop){
+  const p=project.value;if(!p)return false
+  // Disabling a previously imported short range is always valid. Enabling
+  // or changing endpoints requires the stronger audio/clock authoring bound.
+  if(loop.enabled||loop.start!==p.timeline.loop.start||loop.end!==p.timeline.loop.end){
+   const valid=loopDraft(String(loop.start),String(loop.end),loop.enabled,p.duration,!!transport)
+   if(!valid.loop){rootError.value=valid.error;return false}
+  }
+  return execute([{op:'updateTimeline',timeline:{loop}}])
  }
+ function toggleLoop(){const p=project.value;if(p)setLoopRegion({...p.timeline.loop,enabled:!p.timeline.loop.enabled})}
  function openExport(){
   if(!project.value||exportBusy.value)return
   pause();cancelPreview();exportError.value='';exportSuccess.value='';exportOpen.value=true;exportType.value='png';exportAudioConsent.value=false;exportStart.value=0;exportLength.value=Math.min(3,project.value.duration);exportProgress.value=null
@@ -560,22 +624,45 @@ export function useStudio(validation:ValidationContext){
    finally{exportBusy.value=false;exportCtrl=null}
  }
  const clearPreviewOnEscape=(e:KeyboardEvent)=>{
-  if(e.target instanceof HTMLElement&&e.target.closest('dialog[open]:not(.studio-dialog)'))return
-  if(e.key==='Escape'){
-   if(exportOpen.value){closeExport();return}
-   if(preview.value){cancelPreview();return}
+  const scope=scopeForStudioKey(e.target)
+  const action=studioHotkey(e,{scope,modal:!!document.querySelector('dialog[open]')||exportOpen.value,editor:page.value==='editor',preview:!!preview.value,busy:storageBusy.value||portableBusy.value||exportBusy.value||storageState.value==='saving'})
+  if(!action)return
+  e.preventDefault()
+  if(action==='undo')undo()
+  else if(action==='redo')redo()
+  else if(action==='cancel-preview')cancelPreview()
+  else if(action==='play-pause')togglePlay()
+  else if(action==='save')void saveCurrent('manual')
+  else if(action==='save-pending-input'){
+   const field=e.target instanceof HTMLInputElement||e.target instanceof HTMLTextAreaElement?e.target:null
+   const draft=field?.value,start=field?.selectionStart,end=field?.selectionEnd,direction=field?.selectionDirection
+   rootError.value='请先完成当前字段输入（Tab 或 Enter），再保存工程。'
+   // Rendering the warning must not erase a raw uncommitted field controlled
+   // by its change event. Restore only the same still-focused field's draft.
+   if(field&&draft!==undefined)void nextTick(()=>{
+    if(!field.isConnected||document.activeElement!==field||field.value===draft)return
+    field.value=draft
+    if(start!==null&&start!==undefined&&end!==null&&end!==undefined)try{field.setSelectionRange(start,end,direction??undefined)}catch{/* number input */}
+   })
   }
-  if(page.value!=='editor'||exportOpen.value||e.target instanceof HTMLInputElement||e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLSelectElement|| (e.target instanceof HTMLElement&&e.target.isContentEditable))return
-  const mod=e.ctrlKey||e.metaKey
-  if(mod&&e.key.toLowerCase()==='z'){e.preventDefault();if(e.shiftKey)redo();else undo()}
-  if(e.key==='Delete'&&!(e.target instanceof HTMLElement&&e.target.closest('.timeline-panel'))){e.preventDefault();removeSelected()}
+  else if(action==='delete-layers'){
+   removeSelected()
+   // A focused layer button may have disappeared; never fall back to an
+   // arbitrary document/body shortcut context.
+   if(scope==='layer')void nextTick(()=>{
+    if(document.activeElement?.isConnected&&document.activeElement!==document.body)return
+    const target=document.querySelector<HTMLElement>('.studio-layer-row.selected .layer-select,.studio-layer-row .layer-select')
+    if(target)target.focus({preventScroll:true})
+    else document.querySelector<SVGSVGElement>('.stage-overlay')?.focus({preventScroll:true})
+   })
+  }
  }
  onMounted(()=>{void refreshRecent();window.addEventListener('beforeunload',beforeUnload);mediaMotion?.addEventListener('change',motionChanged);document.addEventListener('keydown',clearPreviewOnEscape)})
- onBeforeUnmount(()=>{dead=true;clearTimeout(saveTimer);openCtrl?.abort();portableCtrl?.abort();window.removeEventListener('beforeunload',beforeUnload);storage.close();imageGeneration++;cancelAudio();photoGeneration++;releaseOldPhoto();exportCtrl?.abort();cancelAnimationFrame(uiRaf);transport?.dispose();if(ctx)void ctx.close().catch(()=>{});mediaMotion?.removeEventListener('change',motionChanged);document.removeEventListener('keydown',clearPreviewOnEscape);bytes.clear()})
- return {page,motion,quality,rootError,recentProjects,storageState,storageError,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
+ onBeforeUnmount(()=>{dead=true;clearTimeout(saveTimer);openCtrl?.abort();portableCtrl?.abort();window.removeEventListener('beforeunload',beforeUnload);storage.close();imageGeneration++;cancelLyrics();cancelAudio();photoGeneration++;releaseOldPhoto();exportCtrl?.abort();cancelAnimationFrame(uiRaf);transport?.dispose();if(ctx)void ctx.close().catch(()=>{});mediaMotion?.removeEventListener('change',motionChanged);document.removeEventListener('keydown',clearPreviewOnEscape);bytes.clear()})
+ return {page,motion,setMotionMode,quality,rootError,recentProjects,storageState,storageError,saveError,openError,recentError,portableError,portableMessage,manualSaveAnnouncement,storageBusy,storageProgress,portableBusy,savedRevision,lastSavedAt,dirty,allowUnsavedReplace,storageConflict,saveCurrent,refreshRecent,openStored,importPortable,cancelOpen,downloadProject,saveAsCopy,photoError,audioError,photo,draftAudio,phase,progress,phaseLabel,photoBusy,initAspect,draftTemplate,draftTitle,draftBusy,analysisRecommendations,
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportAnimated,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportAudioConsent,exportImageQuality,exportFrameEstimate,exportSettingsError,chooseExportFormat,selectExportDuration,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
- studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport}
+ undo,redo,selectLayer,changeScene,applyAssistantCommands,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,bindLyrics,clearLyrics,useAudioFilename,lyricsBusy,lyricsError,lyricsNotice,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,setLoopRegion,openExport,closeExport,runExport}
 }

@@ -1,0 +1,137 @@
+{
+  "results": [
+    {
+      "desktopZoom": true,
+      "before": {
+        "w": 1351,
+        "sw": 1351,
+        "left": 0,
+        "track": 1147,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 1147
+      },
+      "zoomed": {
+        "w": 1351,
+        "sw": 3645,
+        "left": 612,
+        "track": 3441,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 3441
+      },
+      "scrolled": {
+        "w": 1351,
+        "sw": 3645,
+        "left": 1412,
+        "track": 3441,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 3441
+      },
+      "reset": {
+        "w": 1351,
+        "sw": 1351,
+        "left": 0,
+        "track": 1147,
+        "labelX": 0,
+        "labelWidth": 204,
+        "ruler": 1147
+      },
+      "actualSeek": 13.182,
+      "expectedSeek": 13.182214472537053
+    },
+    {
+      "nativeZoomLoop": true,
+      "actualSamples": [
+        2.017,
+        2.017,
+        2.107,
+        2.25,
+        2.348,
+        2.45,
+        2.45,
+        2.45,
+        2.769,
+        2.769,
+        2.92,
+        3.068,
+        3.068,
+        3.329,
+        3.329,
+        3.509,
+        3.649,
+        3.759,
+        3.869,
+        3.988,
+        2.09,
+        2.2,
+        2.307,
+        2.409,
+        2.569,
+        2.638,
+        2.778,
+        2.9,
+        2.958,
+        3.109,
+        3.228,
+        3.3,
+        3.448,
+        3.538,
+        3.669,
+        3.73,
+        3.849,
+        3.959,
+        2.02,
+        2.168,
+        2.278,
+        2.389,
+        2.499,
+        2.569,
+        2.699,
+        2.838,
+        2.949,
+        3.01,
+        3.137,
+        3.259,
+        3.338,
+        3.448,
+        3.558,
+        3.698,
+        3.759,
+        3.828,
+        3.988,
+        2.098,
+        2.2
+      ],
+      "cycles": 3,
+      "firstPlayingSample": 2.017,
+      "loop": [
+        2,
+        4
+      ],
+      "zoomedTrack": 3441,
+      "nativeAudioStarts": [
+        {
+          "loop": true,
+          "start": 2,
+          "end": 4,
+          "offset": 2,
+          "duration": 30,
+          "state": "running"
+        }
+      ],
+      "fixtureSHA256": "63dadef92abb38746edd75aaba0f367a9bae7508bbdd80fce1ed3be19e313eee"
+    },
+    {
+      "mobile": 390,
+      "noPageOverflow": true
+    },
+    {
+      "mobile": 320,
+      "noPageOverflow": true
+    }
+  ],
+  "errors": [],
+  "jsSHA": "8ba7bd7dfa1117c4ca99bc569f9656828592aae3dca5a7a338801f94ad436caf"
+}
