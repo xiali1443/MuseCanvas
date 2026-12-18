@@ -1,0 +1,1181 @@
+{
+  "deep-sea": {
+    "waterColor": {
+      "kind": "color",
+      "label": "水色",
+      "default": "#104858",
+      "animatable": true
+    },
+    "bellColor": {
+      "kind": "color",
+      "label": "水母透光色",
+      "default": "#9DDAE7",
+      "animatable": true
+    },
+    "driftSpeed": {
+      "kind": "number",
+      "label": "浮游速度",
+      "default": 0.58,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "pulseStrength": {
+      "kind": "number",
+      "label": "伞体收缩幅度",
+      "default": 0.32,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "tentacleSway": {
+      "kind": "number",
+      "label": "触须摆动",
+      "default": 0.42,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "lightStrength": {
+      "kind": "number",
+      "label": "水下光柱强度",
+      "default": 0.44,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "planktonDensity": {
+      "kind": "number",
+      "label": "浮游颗粒密度",
+      "default": 0.32,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "afterglow-highway": {
+    "skyColor": {
+      "kind": "color",
+      "label": "天空色",
+      "default": "#9E5556",
+      "animatable": true
+    },
+    "sunColor": {
+      "kind": "color",
+      "label": "日落暖色",
+      "default": "#F6AE73",
+      "animatable": true
+    },
+    "driveSpeed": {
+      "kind": "number",
+      "label": "道路推进速度",
+      "default": 0.75,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "cloudSpeed": {
+      "kind": "number",
+      "label": "云层速度",
+      "default": 0.45,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "reflectionStrength": {
+      "kind": "number",
+      "label": "路面反光强度",
+      "default": 0.48,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "cityLights": {
+      "kind": "number",
+      "label": "远城灯火强度",
+      "default": 0.37,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.34,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "bloom-within": {
+    "petalColor": {
+      "kind": "color",
+      "label": "花瓣色",
+      "default": "#E7ABB6",
+      "animatable": true
+    },
+    "coreColor": {
+      "kind": "color",
+      "label": "花蕊色",
+      "default": "#E7B76C",
+      "animatable": true
+    },
+    "bloom": {
+      "kind": "number",
+      "label": "开合状态",
+      "default": 0.7,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "breathStrength": {
+      "kind": "number",
+      "label": "花瓣呼吸幅度",
+      "default": 0.26,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "pollenDensity": {
+      "kind": "number",
+      "label": "花粉密度",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "lightStrength": {
+      "kind": "number",
+      "label": "透光强度",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "shattered-orbit": {
+    "coreColor": {
+      "kind": "color",
+      "label": "星体裂隙色",
+      "default": "#D78B43",
+      "animatable": true
+    },
+    "rockColor": {
+      "kind": "color",
+      "label": "碎片材质色",
+      "default": "#5D595B",
+      "animatable": true
+    },
+    "fragmentDensity": {
+      "kind": "number",
+      "label": "碎片密度",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "orbitRadius": {
+      "kind": "number",
+      "label": "轨道半径",
+      "default": 1,
+      "min": 0.6,
+      "max": 1.6,
+      "step": 0.05,
+      "animatable": true
+    },
+    "orbitSpeed": {
+      "kind": "number",
+      "label": "轨道速度",
+      "default": 0.35,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "scatter": {
+      "kind": "number",
+      "label": "扩散幅度",
+      "default": 0.3,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "coreGlow": {
+      "kind": "number",
+      "label": "裂隙亮度",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "digital-echo": {
+    "color": {
+      "kind": "color",
+      "label": "流场主色",
+      "default": "#78EDD9",
+      "animatable": true
+    },
+    "accentColor": {
+      "kind": "color",
+      "label": "频带亮色",
+      "default": "#E0FA91",
+      "animatable": true
+    },
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.64,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "flowSpeed": {
+      "kind": "number",
+      "label": "流场速度",
+      "default": 0.6,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "waveHeight": {
+      "kind": "number",
+      "label": "波峰幅度",
+      "default": 0.52,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "twist": {
+      "kind": "number",
+      "label": "扭曲程度",
+      "default": 0.45,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "gridVisible": {
+      "kind": "boolean",
+      "label": "显示流场网格",
+      "default": true,
+      "animatable": false
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.58,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "vinyl-memories": {
+    "labelColor": {
+      "kind": "color",
+      "label": "唱片标签色",
+      "default": "#B35F42",
+      "animatable": true
+    },
+    "ambientColor": {
+      "kind": "color",
+      "label": "环境色温",
+      "default": "#E7B883",
+      "animatable": true
+    },
+    "rpm": {
+      "kind": "enum",
+      "label": "转速（RPM）",
+      "default": "33.33",
+      "options": [
+        "33.33",
+        "45"
+      ],
+      "animatable": false
+    },
+    "gloss": {
+      "kind": "number",
+      "label": "唱片反射",
+      "default": 0.52,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "grooveContrast": {
+      "kind": "number",
+      "label": "纹理可见度",
+      "default": 0.44,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "lightStrength": {
+      "kind": "number",
+      "label": "环境照度",
+      "default": 0.37,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "rain": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.48,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#A9D4E6",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": -95,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.48,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "snow": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.56,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#EBF6FF",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": -80,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.16,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "fireflies": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.35,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.52,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#FFE6A0",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 0,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.45,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "petals": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.33,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.56,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#F2B7B7",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": -80,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.52,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "bokeh": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.28,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.38,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#F2D1B3",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 20,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.33,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.16,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "grain": {
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.16,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "颗粒尺度",
+      "default": 0.72,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "ripple": {
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.26,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.66,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "波长",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.35,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "stars": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.35,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#C5DFFF",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 0,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.47,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "spectrum": {
+    "form": {
+      "kind": "enum",
+      "label": "频谱形态",
+      "default": "linear",
+      "options": [
+        "linear",
+        "circular",
+        "mirror"
+      ],
+      "animatable": false
+    },
+    "color": {
+      "kind": "color",
+      "label": "频谱色",
+      "default": "#91E3D7",
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "频谱幅度 / 尺寸",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.7,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.8,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "edge-glow": {
+    "color": {
+      "kind": "color",
+      "label": "边缘发光色",
+      "default": "#ACDEF5",
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "描边宽度",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.26,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.24,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "dynamic-light": {
+    "color": {
+      "kind": "color",
+      "label": "光源色",
+      "default": "#FFEBC0",
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.55,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 35,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "光斑尺寸",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.32,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.24,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "meteors": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.16,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.8,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#D5E8FF",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": -35,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.48,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.32,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "fog": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.46,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.3,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#B4C6D2",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 0,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.34,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.18,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "aurora": {
+    "color": {
+      "kind": "color",
+      "label": "主色",
+      "default": "#5FCDB4",
+      "animatable": true
+    },
+    "secondaryColor": {
+      "kind": "color",
+      "label": "副色",
+      "default": "#9AA1E7",
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.37,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "带宽",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.36,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.24,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  },
+  "dust": {
+    "density": {
+      "kind": "number",
+      "label": "数量 / 密度",
+      "default": 0.25,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "speed": {
+      "kind": "number",
+      "label": "速度",
+      "default": 0.35,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "animatable": true
+    },
+    "size": {
+      "kind": "number",
+      "label": "大小",
+      "default": 1,
+      "min": 0.25,
+      "max": 3,
+      "step": 0.05,
+      "animatable": true
+    },
+    "color": {
+      "kind": "color",
+      "label": "颜色",
+      "default": "#F7DFB0",
+      "animatable": true
+    },
+    "direction": {
+      "kind": "number",
+      "label": "方向（°）",
+      "default": 10,
+      "min": -180,
+      "max": 180,
+      "step": 5,
+      "animatable": true
+    },
+    "strength": {
+      "kind": "number",
+      "label": "效果强度",
+      "default": 0.25,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    },
+    "audioResponse": {
+      "kind": "number",
+      "label": "音乐响应",
+      "default": 0.12,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "animatable": true
+    }
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "schema": "muse.qa-matrix/v1",
+  "status": "plan-only",
+  "gate": {
+    "finalMinScore": 92,
+    "minimums": {
+      "visualBrand": 18,
+      "flagshipTemplates": 18,
+      "editor": 13,
+      "generalEffects": 9
+    },
+    "blockingIssues": 0,
+    "seriousIssues": 0
+  },
+  "tests": [
+    {
+      "id": "D01",
+      "stage": "v0.1",
+      "priority": "P0",
+      "title": "Visual direction A/B/C",
+      "criteria": "Three distinct layout+brand systems, same content; each home+editor concept; explicit mock status.",
+      "evidence": "Images + source + review notes + approval message as applicable",
+      "scope": "concept",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "D02",
+      "stage": "v0.1",
+      "priority": "P0",
+      "title": "Concept portfolios",
+      "criteria": "Six visually distinct authored template concepts; motion component and fit plan; static vs rendered clearly labeled.",
+      "evidence": "Images + source + review notes + approval message as applicable",
+      "scope": "concept",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "D03",
+      "stage": "v0.1",
+      "priority": "P0",
+      "title": "Design user gate",
+      "criteria": "User makes explicit design choice before production locks final UI/assets; choices/rejections retained.",
+      "evidence": "Images + source + review notes + approval message as applicable",
+      "scope": "concept",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "D04",
+      "stage": "v0.1",
+      "priority": "P0",
+      "title": "Interface/asset contract",
+      "criteria": "Shared versioned schemas, source ownership, dependency license and offline/AI limits; fixture plan and QA gates.",
+      "evidence": "Images + source + review notes + approval message as applicable",
+      "scope": "concept",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "D05",
+      "stage": "v0.1",
+      "priority": "P0",
+      "title": "Concept browser visuals",
+      "criteria": "Actual browser-produced screenshots at 1366x768 and 1440x900 (optional mobile preview), no critical crop/obstruction; concept review only.",
+      "evidence": "Images + source + review notes + approval message as applicable",
+      "scope": "concept",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C01",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Strict project schema",
+      "criteria": "Valid fixture accepted; unknown properties/schema/keys, unsafe property paths, oversized arrays/strings and nested unknown commands rejected; no prototype pollution.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C02",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Reference integrity",
+      "criteria": "Unique bounded IDs; existing correct asset/layer/track/mapping references; duplicate wrong kind/no scene uniqueness reject.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C03",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Asset provenance",
+      "criteria": "No external URL/remote fetch; builtin only registered key; local blob mime/size/digest/decode verified; missing/stale assets flagged.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C04",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Numbers and ranges",
+      "criteria": "JS nonfinite incl NaN/±Inf, negative/out-of-bounds range, size, opacity, seed, duration, viewport, duplicate frame times rejected; limits documented.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C05",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Descriptors",
+      "criteria": "Param registry types/ranges, unknown key, enums/options and animatable checks; mismatched property ref rejected.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C06",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Atomic commands",
+      "criteria": "Invalid op N leaves full project unchanged; stale baseRevision rejected; lock/missing ref and repeated IDs no partial writes.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C07",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Interpolation/mapping",
+      "criteria": "Known hold/linear/ease endpoint/position and audio-add/multiply clamp oracle; same-target tracks and mapping ordering deterministic.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C08",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Rendering determinism",
+      "criteria": "Same project/time/seed/features/viewport/quality/motion produces same scene; A→B→A; png actual pixel/equivalent documented tolerance.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C09",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Async stale guard",
+      "criteria": "Rapid A→B→A asset decode/project/template setup; old result cannot overwrite new; resource dispose/cancel verified.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "C10",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Export bounds",
+      "criteria": "Static/dynamic format/time/fps/dimensions/quality limits; GIF/WebP no audio; embed only explicit; reject resource over-budget before allocation.",
+      "evidence": "Independent valid JSON + mutation tests + UI import/result/pixel traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A01",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Real file input",
+      "criteria": "Upload independent PNG+WAV; actual MIME and decode/duration/waveform; corrupted/fake/empty/large rejected and retry.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A02",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Tempo 60/90/120/150",
+      "criteria": "Each known independent PCM fixture expected BPM relative error ≤3%; confidence explicit, no half/double auto-pass.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A03",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Bands and silence",
+      "criteria": "65/800/6000Hz dominant low/mid/high; 0 silence no confidence/beat; bins finite, 32, valid normalized.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A04",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Transients and high-energy",
+      "criteria": "Known step + nonperiodic pulse fixture actual response; high energy interval corresponds; no random fake data.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A05",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Transport/seek and loop",
+      "criteria": "Pause, seek, resume, defined loop, audio-clock/playhead coherent; old async analysis guard.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A06",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "Many audio types",
+      "criteria": "WAV + supported compressed audio with truthful limitation; altered sample rates, stereo, short/long tracks, errors.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A07",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Measured output AV sync",
+      "criteria": "Real common-timebase captured PCM/output image response to known pulse; report per-onset/max/p95; target abs≤80ms; unavailable physical playback explicitly unverified.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "A08",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Smooth normalized audio control",
+      "criteria": "Steps/muted/strongbeat show relevant independent params, attack/release and bounded effects, no whole viewport flashes.",
+      "evidence": "Oracle JSON+actual load+numeric outputs+waveform/render traces",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E01",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Entry & working layout",
+      "criteria": "Top projects,save,undo,redo,canvas dimensions,preview,export; resource/layers, canvas, inspector, bottom timeline; no horizontal page overflow at 1366.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E02",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Layer operations",
+      "criteria": "Add/delete/duplicate/reorder/hide/lock/rename/opacity; actual project and pixels respond; scene bottom constraint; undo.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E03",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Canvas editing",
+      "criteria": "Native drag resize rotate zoom pan selection, multi-select, alignment snapping; correct transformed coordinates and no stale gesture.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E04",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "History",
+      "criteria": "Continuous drag is 1 transaction, cancel no state change, undo/redo/redo invalidation, reset/AI batch atomic, hidden/locked guards.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E05",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Timeline / keyframes",
+      "criteria": "Visible ruler/wave/playhead/tracks, zoom/loop, add/delete/move frames, interpolation, keyboard seek/pause and restored exact time frames.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E06",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Text and lyrics",
+      "criteria": "Unicode/song+artist/name/paragraph, face,size/weight/spacing/align/stroke/shadow/color; actual LRC faithful timing, text safe.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E07",
+      "stage": "v0.3",
+      "priority": "P0",
+      "title": "Usable controls",
+      "criteria": "Every displayed editor action works or independently disabled with honest reason; no fake modern controls. Keyboard focus meaningful.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "E08",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Viewport mobile/desktop",
+      "criteria": "Actual 1366,1440,1920,2560,390 screenshots; controls reachable; mobile simplification preview/template/basic adjust/export; no clipping.",
+      "evidence": "Playwright UI events + project snapshot + pixel output + screenshot per required size",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T01",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Letters from the Deep",
+      "criteria": "User-revised whale primary subject, original jellyfish archived concept. Actual visually distinct semantic independent actions (body segmented flex, tail beat with inertia, independent pectoral fins, caustics/rays/bubbles/fish scale); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T02",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Afterglow Highway",
+      "criteria": "Actual visually distinct 3+ semantic independent actions (perspective road marking; cloud/sky; reflection or city glow); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T03",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Bloom Within",
+      "criteria": "Actual visually distinct 3+ semantic independent actions (separate petals; bloom/breath; pollen/translucency); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T04",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "Shattered Orbit",
+      "criteria": "Actual visually distinct 3+ semantic independent actions (fragments+depth; orbit; expansion/energy); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T05",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "Digital Echo",
+      "criteria": "Actual visually distinct 3+ semantic independent actions (grid/geometry; spectral movement; layered coherent flow); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "T06",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "Vinyl Memories",
+      "criteria": "Actual visually distinct 3+ semantic independent actions (disc angular motion; stylus tracking; material/highlight motion/paused slowdown); parameters/mapping, 4 canvas ratios, silent/low/high/beat/peak/play-pause/seek/switch, actual export; no pre-generated movie or whole-image transform.",
+      "evidence": "Actual freeze build frames+motion capture + individual effect/control proofs + audio fixture + decoded export",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX01",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "rain",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX02",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "fireflies",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX03",
+      "stage": "v0.2",
+      "priority": "P0",
+      "title": "dynamic-light",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX04",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "petals",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX05",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "ripple",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX06",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "spectrum",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX07",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "snow",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX08",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "bokeh",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX09",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "grain",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX10",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "stars",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX11",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "edge-glow",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX12",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "meteors",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX13",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "fog",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX14",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "aurora",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX15",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "dust",
+      "criteria": "Actual visual behavior matches effect; relevant controls (count/speed/color/opacity/direction/time/order etc.) validated at min/intermediate/max, hide/enable yields actual fixed-time pixels; independent motion not static fake.",
+      "evidence": "Before/after render at same time + motion frames + settings UI check",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "FX16",
+      "stage": "v0.5",
+      "priority": "P0",
+      "title": "Stacked effects",
+      "criteria": "3+ combined control, add/delete/reorder/mix/range without corrupting others; independent actual pixels.",
+      "evidence": "render comparisons+layer snapshots",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "S01",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Comfort normal motion",
+      "criteria": "Actual normal swipe/seek/template switch/audio step no broad-area adjacent mean linear-Y jump≥0.10; stable page/scene geometry, no obvious flash/shake; local intentional effects reviewed. Not medical certification.",
+      "evidence": "Actual frames + timestamps + luminance script+visual review",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "S02",
+      "stage": "v0.4",
+      "priority": "P0",
+      "title": "Reduced motion",
+      "criteria": "OS preference respected and manual option applies visibly; limited animation; rapid selections don't cycle full-page brightness, correct end states.",
+      "evidence": "playwright simulated prefers-reduced-motion + actual frames",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I01",
+      "stage": "v0.6",
+      "priority": "P0",
+      "title": "Offline mode truth",
+      "criteria": "Explicit local rule helper; disconnected still works; unsupported intent clear. No pretend LLM or external paid/default request.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I02",
+      "stage": "v0.6",
+      "priority": "P0",
+      "title": "30+ command oracle",
+      "criteria": "Single and combined effects, template, color, quantity/strength/size, aspect, interval/keys, high energy, remove tested against predetermined schema change.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I03",
+      "stage": "v0.6",
+      "priority": "P0",
+      "title": "Invalid/malicious/refusal",
+      "criteria": "Out-of-range/NaN/conflicting/unknown/unsupported arbitrary JS/path/URL rejected or clear safe partial proposal; no unapproved change.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I04",
+      "stage": "v0.6",
+      "priority": "P0",
+      "title": "Actual preview/apply",
+      "criteria": "Model state unchanged before confirm; actual fixed-time before/after visible; cancel unchanged; confirm correct baseRevision and operation atomic.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I05",
+      "stage": "v0.6",
+      "priority": "P0",
+      "title": "Undo and sessions",
+      "criteria": "Multi-step commands, confirmation, undo/redo, stale previews and repeated apply safe; lossless restoration of business state.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "I06",
+      "stage": "v0.6",
+      "priority": "P1",
+      "title": "Optional real adapter",
+      "criteria": "Appropriate clear capability/secret handling/timeout/structured validation; fake model fixture labeled; real external API only if authorized and tested; absent real call not claimed.",
+      "evidence": "Prompt/expected operations + actual project diffs + raster compare + negative test",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X01",
+      "stage": "v0.7",
+      "priority": "P0",
+      "title": "PNG/JPG actual",
+      "criteria": "Magic and decode dimensions ≥1080 target, correct aspect, text/image orientation, fixed render preview parity (tolerant color for lossy JPG).",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X02",
+      "stage": "v0.7",
+      "priority": "P0",
+      "title": "GIF actual",
+      "criteria": "True GIF multi-frame, nonidentical frames, loop, duration correct; no audio; quality preview parity; cancel retry.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X03",
+      "stage": "v0.7",
+      "priority": "P1",
+      "title": "Animated WebP actual",
+      "criteria": "True animated WEBP (ANIM/ANMF + decode), loop and duration, frames vary; no audio flag.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X04",
+      "stage": "v0.7",
+      "priority": "P1",
+      "title": "Offline HTML card",
+      "criteria": "Actually reopens offline; program render/music playback only explicitly embedded, no external requests; honest file size and media permission.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X05",
+      "stage": "v0.7",
+      "priority": "P0",
+      "title": "Project persistence",
+      "criteria": "Local save+auto-save+refresh, actual Blob asset reconciliation, recent/open, missing assets; retained project accurate.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X06",
+      "stage": "v0.7",
+      "priority": "P0",
+      "title": "Project export/import",
+      "criteria": "Fresh profile roundtrip actual project/asset bytes, schema version/migration/unknown rejection; continue editing and export.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X07",
+      "stage": "v0.7",
+      "priority": "P0",
+      "title": "Interrupted/failed/declined export",
+      "criteria": "Progress from measured work, cancel no false success/stale callback; repeat success; oversize/abort/perf failure report.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X08",
+      "stage": "v0.7",
+      "priority": "P1",
+      "title": "Four ratios/selected interval",
+      "criteria": "1:1 9:16 16:9 4:5 and 15/30/custom interval, safe composition and actual dimensions/duration.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "X09",
+      "stage": "v0.7",
+      "priority": "P2",
+      "title": "Video if implemented",
+      "criteria": "Real local WebM/MP4 decode and output A/V sync, not AI video; no unsupported button.",
+      "evidence": "Actual download bytes + independent decode/magic + same-time reference/persistence+negative cases",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P01",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Offline/privacy",
+      "criteria": "Fresh browser app static root+subpath, no backend/account/API key, 0 private data requests; user media stays browser; no illicit bundled music.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P02",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Normal+low FPS",
+      "criteria": "Per-template actual render frame rate distribution, device/config; desktop target60, low30 (58/28 engineering approximations); separate software/hardware; no empty-rAF inference.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P03",
+      "stage": "v0.9",
+      "priority": "P0",
+      "title": "Long endurance",
+      "criteria": "30 min actual run, 50 switch cycles, multiple file uploads/effect add-delete/undo-redo/exports/cancel; no crash, resource leak counter review.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P04",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Graphics recovery",
+      "criteria": "Context unavailable/lost, hidden/resume, quality degradation, worker/decode failure clear recoverable handling.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P05",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Visual accessible controls",
+      "criteria": "Actual text contrast (4.5 small/3 large), meaningful focus, control contrast3, mobile touch, viewport clipping checks including states.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P06",
+      "stage": "v0.8",
+      "priority": "P0",
+      "title": "Compatibility",
+      "criteria": "Chromium full; other browser/physical mobile as available; report truthful support/capability fallback and unverified.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P07",
+      "stage": "v1.0",
+      "priority": "P0",
+      "title": "Release artifact replay",
+      "criteria": "Fresh frozen exact dist hash independent smoke+full cases, no new issue; version tag verified if approved; source/repro instructions and asset licenses.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "P08",
+      "stage": "v1.0",
+      "priority": "P0",
+      "title": "Portfolio honesty",
+      "criteria": "Actual UI shots, real programmatic exported work, first-person decision vs AI contribution distinguished; no fabricated user metrics/launch or video.",
+      "evidence": "Independent reports+actual screenshots/traces+hashes",
+      "scope": "product",
+      "result": "NOT_RUN"
+    }
+  ]
+}

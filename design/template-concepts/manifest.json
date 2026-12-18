@@ -1,0 +1,112 @@
+[
+  {
+    "file": "01-letters-from-the-deep.webp",
+    "sha256": "f7fa1356cd312409969518834d7d6f0141817d09d9dc98d12f786f96239b1bbd",
+    "bytes": 179242,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "02-afterglow-highway.webp",
+    "sha256": "dfdbdad8f58c25b405d9731619cf3db21d45d2638a193d3d42cbdb29fb78ca62",
+    "bytes": 301940,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "03-bloom-within.webp",
+    "sha256": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "bytes": 213944,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "04-shattered-orbit.webp",
+    "sha256": "c927c9ab0fccb7401f0ef432581aabb664fe91c46e3d697992a84ffc77590a8a",
+    "bytes": 185468,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "05-digital-echo.webp",
+    "sha256": "244038efe269b13887ad64841dabe4e3f0e258150a53afa643dc3d4f333a00a6",
+    "bytes": 491750,
+    "width": 1672,
+    "height": 941,
+    "source": "Original programmatic WebGL2 rendered screenshot",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "06-vinyl-memories.webp",
+    "sha256": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "bytes": 403586,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 initial visual exploration",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "v2/01-letters-from-the-deep-v2.webp",
+    "sha256": "da0fac8cf966f5252d0305253f7bfe75d579d35215744cd73a615b226a2a4313",
+    "bytes": 192232,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 revised concept based on user feedback",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "v2/02-afterglow-highway-v2.webp",
+    "sha256": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "bytes": 274280,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 revised concept based on user feedback",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": "02-afterglow-highway.webp (own concept)"
+  },
+  {
+    "file": "v2/04-shattered-orbit-v2.webp",
+    "sha256": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "bytes": 326390,
+    "width": 1672,
+    "height": 941,
+    "source": "Built-in static image generation; original project prompt",
+    "purpose": "v0.1 revised concept based on user feedback",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  },
+  {
+    "file": "v2/05-digital-echo-v2.webp",
+    "sha256": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "bytes": 339798,
+    "width": 1672,
+    "height": 941,
+    "source": "Original programmatic WebGL2 rendered screenshot",
+    "purpose": "v0.1 revised concept based on user feedback",
+    "releaseStatus": "Concept only; final product selection and any public publication require user authorization",
+    "referenceAsset": null
+  }
+]

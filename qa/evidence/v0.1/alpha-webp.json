@@ -1,0 +1,62 @@
+{
+  "path": "experiments/ai-export/evidence/webp-1s-160x160-alpha.webp",
+  "sha256": "51c5269bb3cdffcd353bcd7b67d5f5ef59489dc5c799b000ce64cebce9f7f687",
+  "byteLength": 36720,
+  "magicFormat": "WEBP",
+  "decoderFormat": "WEBP",
+  "width": 160,
+  "height": 160,
+  "webpContainer": {
+    "animChunk": true,
+    "containerFrameCount": 10,
+    "containerDurationsMs": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "loop": 0
+  },
+  "frameCount": 10,
+  "distinctDecodedFrames": 10,
+  "frameDurationsMs": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "durationSec": 1.0,
+  "loop": 0,
+  "firstFrameSHA256": "a3ebd5c7821be1c23c52859e20e7ed2cab4be23ff9d770bdddb95425ca67cbe6",
+  "lastFrameSHA256": "1547913c5af4b8a8fb3a8568f3651c273299a57d89fd1e93a99719f378355a2d",
+  "decodedFrameSHA256": [
+    "a3ebd5c7821be1c23c52859e20e7ed2cab4be23ff9d770bdddb95425ca67cbe6",
+    "0f6e245588cf32a3585cbb43f254fedacce32eae1519c9114e53101535fd848e",
+    "cde1b5562d2a1f85db03da2e8389ae602c0c08e6277a7bda12110683d9b75382",
+    "1534cb9961824705bbd45d74dfd71c6ce74d443ebb46db46f95ce265fb412b14",
+    "7fca21d67bd1cd16ecda23d1e2158d2431175de7e3d7abbd39ea1971602c9e98",
+    "fcb81c699dbd88a67d11e1f470757cd6b381b9f97457deaae88c96647b5303c5",
+    "61a94b5af75164f524ad31cc3e5f453d296050d9b8d5e291f11b82b44a0514c1",
+    "c3fdd989f14951d8d0ceaae3c1d90ad95bba244e58b995ce1b2f8c5dcd6f2ded",
+    "d9d3db222c9d63f26c9ca7e984d1b387801e8418dc088ee8a576ce8fa7ef9f03",
+    "1547913c5af4b8a8fb3a8568f3651c273299a57d89fd1e93a99719f378355a2d"
+  ],
+  "decodedModes": [
+    "RGBA"
+  ],
+  "durationToleranceSec": 0.12,
+  "failures": [],
+  "result": "PASS (media properties only)"
+}

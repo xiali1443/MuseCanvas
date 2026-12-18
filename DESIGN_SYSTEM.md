@@ -1,0 +1,8 @@
+# MuseCanvas design system · exploration
+**Selected: B / Aurora Atelier (极光工作室).** User explicitly confirmed B. The other two retain historical exploration value. Brand tokens and components will be finalized using B; revised flagship concepts are visual references, not rendered runtime assets.
+See [original visual exploration & design tokens](design/DESIGN_EXPLORATION.md) and [visual decision log](design/DECISIONS.md).
+- **A / Obsidian Studio**: efficient cold-dark studio, lime accent, compact icon rail, persistent property and layer panels, horizontally dense time ruler.
+- **B / Aurora Atelier**: warm-black digital gallery, low-saturation lilac, hero art as editorial feature, central chapter tools/large preview.
+- **C / Analog Lab**: warm off-white/tan with rust accent, hardware-inspired control knobs/physical screen enclosure, explicit numeric fine tuning.
+Shared invariants: original name and brand mark, real artwork as focal point, no large gratuitous gradients/glass, no decorative fake interactions in implementation, consistent focus/selected/hover/disabled/error states, strong readable contrast, stable geometry and motion. Desktop 1366×768 and above core controls visible; inspector scrolls independently with fixed primary operations where needed; mobile basic creation via deliberate simplified controls. Animation comfort boundary: no repeated full-field flashing, smooth bounded transitions and opt-in preview playback, explicit reduced-motion.
+Actual 1440×900/1366×768 screenshots and measurements in design/exploration/screens; these are **concept art and high-fidelity browser-rendered mockups**, not production feature evidence. Newly revised whale/highway/planet/digital concepts tracked separately until confirmation.

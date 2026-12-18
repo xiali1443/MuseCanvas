@@ -1,0 +1,1186 @@
+{
+  "evidence-extended": {
+    "scope": "Chromium local browser, deterministic proof art, shared root transaction validation; not product renderer acceptance",
+    "cases": {
+      "capabilities": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+        "offscreen": true,
+        "indexedDB": true,
+        "secureContext": true,
+        "imageDecoder": true,
+        "videoEncoder": true,
+        "png": "image/png",
+        "webp": "image/webp",
+        "jpg": "image/jpeg",
+        "estimate": {
+          "quota": 10737418240,
+          "usage": 0,
+          "usageDetails": {}
+        }
+      },
+      "stills": {
+        "api": {
+          "pngHash": "5b25cdc6d0d8e5eff790da28adb791fbccfa21350ecc5e3149f48e7427cfc6d7",
+          "pngBytes": 64201,
+          "jpgBytes": 53001
+        },
+        "png": {
+          "format": "PNG",
+          "size": [
+            1080,
+            1080
+          ],
+          "frames": 1,
+          "decodedDistinctFrames": 1,
+          "durationMs": 0,
+          "frameDurations": [
+            0
+          ],
+          "loop": null,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 64201
+        },
+        "jpg": {
+          "format": "JPEG",
+          "size": [
+            1080,
+            1080
+          ],
+          "frames": 1,
+          "decodedDistinctFrames": 1,
+          "durationMs": 0,
+          "frameDurations": [
+            0
+          ],
+          "loop": null,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              254,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              1,
+              255
+            ],
+            [
+              0,
+              0,
+              254,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 53001
+        }
+      },
+      "gif-2s-320x240": {
+        "config": {
+          "format": "gif",
+          "duration": 2,
+          "width": 320,
+          "height": 240,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 193445,
+          "mime": "image/gif",
+          "frameCount": 24,
+          "durationMs": 2000,
+          "elapsedMs": 361.80000000004657
+        },
+        "decoded": {
+          "format": "GIF",
+          "size": [
+            320,
+            240
+          ],
+          "frames": 24,
+          "decodedDistinctFrames": 24,
+          "durationMs": 2000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 193445
+        }
+      },
+      "webp-2s-320x240": {
+        "config": {
+          "format": "webp",
+          "duration": 2,
+          "width": 320,
+          "height": 240,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 150404,
+          "mime": "image/webp",
+          "frameCount": 24,
+          "durationMs": 2000,
+          "elapsedMs": 333.10000000009313
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            320,
+            240
+          ],
+          "frames": 24,
+          "decodedDistinctFrames": 24,
+          "durationMs": 2000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              2,
+              1,
+              255
+            ],
+            [
+              1,
+              255,
+              2,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              253,
+              254,
+              0,
+              255
+            ]
+          ],
+          "bytes": 150404
+        }
+      },
+      "webp-1s-160x160-alpha": {
+        "config": {
+          "format": "webp",
+          "duration": 1,
+          "width": 160,
+          "height": 160,
+          "fps": 10,
+          "transparent": true
+        },
+        "api": {
+          "bytes": 36720,
+          "mime": "image/webp",
+          "frameCount": 10,
+          "durationMs": 1000,
+          "elapsedMs": 76.69999999995343
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            160,
+            160
+          ],
+          "frames": 10,
+          "decodedDistinctFrames": 10,
+          "durationMs": 1000,
+          "loop": 0,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              2,
+              255
+            ],
+            [
+              5,
+              252,
+              5,
+              255
+            ],
+            [
+              0,
+              2,
+              255,
+              255
+            ],
+            [
+              255,
+              253,
+              0,
+              255
+            ]
+          ],
+          "bytes": 36720
+        }
+      },
+      "gif-15s-360x360": {
+        "config": {
+          "format": "gif",
+          "duration": 15,
+          "width": 360,
+          "height": 360,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 1748198,
+          "mime": "image/gif",
+          "frameCount": 180,
+          "durationMs": 15000,
+          "elapsedMs": 2139.2999999998137
+        },
+        "decoded": {
+          "format": "GIF",
+          "size": [
+            360,
+            360
+          ],
+          "frames": 180,
+          "decodedDistinctFrames": 180,
+          "durationMs": 15000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 1748198
+        }
+      },
+      "webp-15s-360x360": {
+        "config": {
+          "format": "webp",
+          "duration": 15,
+          "width": 360,
+          "height": 360,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 1411576,
+          "mime": "image/webp",
+          "frameCount": 180,
+          "durationMs": 15000,
+          "elapsedMs": 3069.2000000001863
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            360,
+            360
+          ],
+          "frames": 180,
+          "decodedDistinctFrames": 180,
+          "durationMs": 15000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              2,
+              1,
+              255
+            ],
+            [
+              2,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 1411576
+        }
+      },
+      "gif-30s-320x180": {
+        "config": {
+          "format": "gif",
+          "duration": 30,
+          "width": 320,
+          "height": 180,
+          "fps": 10,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 2006794,
+          "mime": "image/gif",
+          "frameCount": 300,
+          "durationMs": 30000,
+          "elapsedMs": 2033.3000000000466
+        },
+        "decoded": {
+          "format": "GIF",
+          "size": [
+            320,
+            180
+          ],
+          "frames": 300,
+          "decodedDistinctFrames": 300,
+          "durationMs": 30000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 2006794
+        }
+      },
+      "webp-30s-320x180": {
+        "config": {
+          "format": "webp",
+          "duration": 30,
+          "width": 320,
+          "height": 180,
+          "fps": 10,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 1648122,
+          "mime": "image/webp",
+          "frameCount": 300,
+          "durationMs": 30000,
+          "elapsedMs": 3133.8000000000466
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            320,
+            180
+          ],
+          "frames": 300,
+          "decodedDistinctFrames": 300,
+          "durationMs": 30000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              1,
+              5,
+              255
+            ],
+            [
+              3,
+              254,
+              1,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 1648122
+        }
+      },
+      "cancel-gif": {
+        "status": "aborted-no-output",
+        "err": {
+          "name": "AbortError",
+          "message": "test cancel"
+        },
+        "events": [
+          {
+            "phase": "prepare",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 3,
+            "total": 60
+          }
+        ],
+        "retryBytes": 24868,
+        "retryFrames": 5
+      },
+      "cancel-webp": {
+        "status": "aborted-no-output",
+        "err": {
+          "name": "AbortError",
+          "message": "test cancel"
+        },
+        "events": [
+          {
+            "phase": "prepare",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 3,
+            "total": 60
+          }
+        ],
+        "retryBytes": 20602,
+        "retryFrames": 5
+      },
+      "bundle-and-save": {
+        "bundleBytes": 68713,
+        "savedRevision": 1,
+        "negative": {
+          "malformed": {
+            "name": "Error",
+            "message": "工程素材完整性校验失败"
+          },
+          "trailing": {
+            "name": "Error",
+            "message": "工程素材缺失/多余尾部字节"
+          },
+          "version": {
+            "name": "Error",
+            "message": "不是受支持的 MuseCanvas 工程包"
+          },
+          "mismime": {
+            "name": "Error",
+            "message": "不支持的文件签名/素材类型（不导入 SVG、HTML 或远程 URL）"
+          },
+          "stale": {
+            "name": "RevisionConflict",
+            "message": "工程版本冲突（预期 0, 实际 1），请先加载已保存版本"
+          },
+          "crash": {
+            "name": "Error",
+            "message": "测试：提交头指针前取消事务"
+          }
+        },
+        "dedupRecords": 2
+      },
+      "refresh-recovery": {
+        "revision": 1,
+        "title": "编辑后的工程",
+        "assetHashes": [
+          {
+            "id": "image-a",
+            "sha256": "9f9afa412e477fc8fe8575e73bad358b2ec77769f54c5d4b56af8cda77550a74"
+          },
+          {
+            "id": "image-b",
+            "sha256": "9f9afa412e477fc8fe8575e73bad358b2ec77769f54c5d4b56af8cda77550a74"
+          },
+          {
+            "id": "audio",
+            "sha256": "7233fb0c75161d0b3d999e9b918710df437a9f11193be84fc33aca9f64b7e823"
+          }
+        ],
+        "stats": {
+          "heads": 1,
+          "revisions": 2,
+          "blobs": 2
+        }
+      },
+      "html-no-audio": {
+        "fileBytes": 4049,
+        "animationChanged": true,
+        "pauseStable": true,
+        "actualAudioTimeSec": 0,
+        "offlineFileUri": true,
+        "noInjectedImage": true
+      },
+      "html-with-audio": {
+        "fileBytes": 89547,
+        "animationChanged": true,
+        "pauseStable": true,
+        "actualAudioTimeSec": 0.781602,
+        "offlineFileUri": true,
+        "noInjectedImage": true
+      }
+    },
+    "errors": [],
+    "externalRequests": [],
+    "sha256": {
+      "card-audio-offline.png": "7d1ef3ffb143b42a1adf16c5d03aeb157fac13e44342fa21c26f89b7c37db99f",
+      "card-audio.html": "964110441fe6c9b72411b910fd92b11ae53ec304fe93734ab566ddeef058a549",
+      "card-offline.png": "6d271859784fc4012874c5259889ed4f8372435c2a55ecf03cb76c7a1d898b2c",
+      "card.html": "d5d7e8a2e57c1a5e7d36455884c45c3c9c54c65de852ad874a7348f052fde6a1",
+      "gif-15s-360x360.gif": "1718188ae46c50ce5533f30e720e2e0626f73a9418332b85ab1adcaa10311752",
+      "gif-2s-320x240.gif": "7868fccdca1ec967dbef2691837f3b4b4d3a551493866d5cccafbcb0ec54d181",
+      "gif-30s-320x180.gif": "7c326cbfc92f8480024ab60eb0a51346b681944cd05528f232fb78989617afbd",
+      "harness.png": "8d4f257baa2975484a0b1a6f7d1a98a28a9b6f8262bde817f95b44d57178666d",
+      "roundtrip.musecanvas": "21f9e0a88a1d6af78e871c97030d9386470b288c52cb82c666f928e21a27ed73",
+      "still.jpg": "eb3e2e87412047f0edaf851ff813371528028fff87b7c9e4a644abc7f102f6da",
+      "still.png": "5b25cdc6d0d8e5eff790da28adb791fbccfa21350ecc5e3149f48e7427cfc6d7",
+      "webp-15s-360x360.webp": "a59836701f65066d3934901742b571ac848512cdda362a6d4bbe3ec2b68517c7",
+      "webp-1s-160x160-alpha.webp": "51c5269bb3cdffcd353bcd7b67d5f5ef59489dc5c799b000ce64cebce9f7f687",
+      "webp-2s-320x240.webp": "1aed663fe186d8c9f132c46f0a856a49282582198b05a91a7ec06b1378d427ec",
+      "webp-30s-320x180.webp": "20426812075af5f80cb4416f3d5e457f486751feb36d004a7336d7307b1473e4"
+    }
+  },
+  "evidence-hardened": {
+    "scope": "Chromium local browser, deterministic proof art, shared root transaction validation; not product renderer acceptance",
+    "cases": {
+      "capabilities": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+        "offscreen": true,
+        "indexedDB": true,
+        "secureContext": true,
+        "imageDecoder": true,
+        "videoEncoder": true,
+        "png": "image/png",
+        "webp": "image/webp",
+        "jpg": "image/jpeg",
+        "estimate": {
+          "quota": 10737418240,
+          "usage": 0,
+          "usageDetails": {}
+        }
+      },
+      "stills": {
+        "api": {
+          "pngHash": "5b25cdc6d0d8e5eff790da28adb791fbccfa21350ecc5e3149f48e7427cfc6d7",
+          "pngBytes": 64201,
+          "jpgBytes": 53001
+        },
+        "png": {
+          "format": "PNG",
+          "size": [
+            1080,
+            1080
+          ],
+          "frames": 1,
+          "decodedDistinctFrames": 1,
+          "durationMs": 0,
+          "frameDurations": [
+            0
+          ],
+          "loop": null,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 64201
+        },
+        "jpg": {
+          "format": "JPEG",
+          "size": [
+            1080,
+            1080
+          ],
+          "frames": 1,
+          "decodedDistinctFrames": 1,
+          "durationMs": 0,
+          "frameDurations": [
+            0
+          ],
+          "loop": null,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              254,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              1,
+              255
+            ],
+            [
+              0,
+              0,
+              254,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 53001
+        }
+      },
+      "gif-2s-320x240": {
+        "config": {
+          "format": "gif",
+          "duration": 2,
+          "width": 320,
+          "height": 240,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 193445,
+          "mime": "image/gif",
+          "frameCount": 24,
+          "durationMs": 2000,
+          "elapsedMs": 338.69999999995343
+        },
+        "decoded": {
+          "format": "GIF",
+          "size": [
+            320,
+            240
+          ],
+          "frames": 24,
+          "decodedDistinctFrames": 24,
+          "durationMs": 2000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              0,
+              255
+            ]
+          ],
+          "bytes": 193445
+        }
+      },
+      "webp-2s-320x240": {
+        "config": {
+          "format": "webp",
+          "duration": 2,
+          "width": 320,
+          "height": 240,
+          "fps": 12,
+          "transparent": false
+        },
+        "api": {
+          "bytes": 150404,
+          "mime": "image/webp",
+          "frameCount": 24,
+          "durationMs": 2000,
+          "elapsedMs": 309.60000000009313
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            320,
+            240
+          ],
+          "frames": 24,
+          "decodedDistinctFrames": 24,
+          "durationMs": 2000,
+          "loop": 0,
+          "alphaRange": [
+            255,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              2,
+              1,
+              255
+            ],
+            [
+              1,
+              255,
+              2,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              253,
+              254,
+              0,
+              255
+            ]
+          ],
+          "bytes": 150404
+        }
+      },
+      "webp-1s-160x160-alpha": {
+        "config": {
+          "format": "webp",
+          "duration": 1,
+          "width": 160,
+          "height": 160,
+          "fps": 10,
+          "transparent": true
+        },
+        "api": {
+          "bytes": 36720,
+          "mime": "image/webp",
+          "frameCount": 10,
+          "durationMs": 1000,
+          "elapsedMs": 84.69999999995343
+        },
+        "decoded": {
+          "format": "WEBP",
+          "size": [
+            160,
+            160
+          ],
+          "frames": 10,
+          "decodedDistinctFrames": 10,
+          "durationMs": 1000,
+          "loop": 0,
+          "alphaRange": [
+            0,
+            255
+          ],
+          "firstCornerPixels": [
+            [
+              255,
+              0,
+              2,
+              255
+            ],
+            [
+              5,
+              252,
+              5,
+              255
+            ],
+            [
+              0,
+              2,
+              255,
+              255
+            ],
+            [
+              255,
+              253,
+              0,
+              255
+            ]
+          ],
+          "bytes": 36720
+        }
+      },
+      "cancel-gif": {
+        "status": "aborted-no-output",
+        "err": {
+          "name": "AbortError",
+          "message": "test cancel"
+        },
+        "events": [
+          {
+            "phase": "prepare",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 3,
+            "total": 60
+          }
+        ],
+        "retryBytes": 24868,
+        "retryFrames": 5
+      },
+      "cancel-webp": {
+        "status": "aborted-no-output",
+        "err": {
+          "name": "AbortError",
+          "message": "test cancel"
+        },
+        "events": [
+          {
+            "phase": "prepare",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 0,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 1,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "render",
+            "completed": 2,
+            "total": 60
+          },
+          {
+            "phase": "encode",
+            "completed": 3,
+            "total": 60
+          }
+        ],
+        "retryBytes": 20602,
+        "retryFrames": 5
+      },
+      "bundle-and-save": {
+        "bundleBytes": 68713,
+        "savedRevision": 1,
+        "negative": {
+          "malformed": {
+            "name": "Error",
+            "message": "工程素材完整性校验失败"
+          },
+          "trailing": {
+            "name": "Error",
+            "message": "工程素材缺失/多余尾部字节"
+          },
+          "version": {
+            "name": "Error",
+            "message": "不是受支持的 MuseCanvas 工程包"
+          },
+          "mismime": {
+            "name": "Error",
+            "message": "不支持的文件签名/素材类型（不导入 SVG、HTML 或远程 URL）"
+          },
+          "stale": {
+            "name": "RevisionConflict",
+            "message": "工程版本冲突（预期 0, 实际 1），请先加载已保存版本"
+          },
+          "crash": {
+            "name": "Error",
+            "message": "测试：提交头指针前取消事务"
+          }
+        },
+        "dedupRecords": 2
+      },
+      "refresh-recovery": {
+        "revision": 1,
+        "title": "编辑后的工程",
+        "assetHashes": [
+          {
+            "id": "image-a",
+            "sha256": "9f9afa412e477fc8fe8575e73bad358b2ec77769f54c5d4b56af8cda77550a74"
+          },
+          {
+            "id": "image-b",
+            "sha256": "9f9afa412e477fc8fe8575e73bad358b2ec77769f54c5d4b56af8cda77550a74"
+          },
+          {
+            "id": "audio",
+            "sha256": "7233fb0c75161d0b3d999e9b918710df437a9f11193be84fc33aca9f64b7e823"
+          }
+        ],
+        "stats": {
+          "heads": 1,
+          "revisions": 2,
+          "blobs": 2
+        }
+      },
+      "html-no-audio": {
+        "fileBytes": 4049,
+        "animationChanged": true,
+        "pauseStable": true,
+        "actualAudioTimeSec": 0,
+        "offlineFileUri": true,
+        "noInjectedImage": true
+      },
+      "html-with-audio": {
+        "fileBytes": 89547,
+        "animationChanged": true,
+        "pauseStable": true,
+        "actualAudioTimeSec": 0.718749,
+        "offlineFileUri": true,
+        "noInjectedImage": true
+      }
+    },
+    "errors": [],
+    "externalRequests": [],
+    "sha256": {
+      "card-audio-offline.png": "e43fd655fc30492d127f505ea3f811ca81486671b4725b3c4ccfbf25602e8e51",
+      "card-audio.html": "964110441fe6c9b72411b910fd92b11ae53ec304fe93734ab566ddeef058a549",
+      "card-offline.png": "501c95ed01ad4efbd7e3ef1504950f269137685f5ecd0e507ca146cc93a24e66",
+      "card.html": "d5d7e8a2e57c1a5e7d36455884c45c3c9c54c65de852ad874a7348f052fde6a1",
+      "gif-2s-320x240.gif": "7868fccdca1ec967dbef2691837f3b4b4d3a551493866d5cccafbcb0ec54d181",
+      "harness.png": "8d4f257baa2975484a0b1a6f7d1a98a28a9b6f8262bde817f95b44d57178666d",
+      "roundtrip.musecanvas": "21f9e0a88a1d6af78e871c97030d9386470b288c52cb82c666f928e21a27ed73",
+      "still.jpg": "eb3e2e87412047f0edaf851ff813371528028fff87b7c9e4a644abc7f102f6da",
+      "still.png": "5b25cdc6d0d8e5eff790da28adb791fbccfa21350ecc5e3149f48e7427cfc6d7",
+      "webp-1s-160x160-alpha.webp": "51c5269bb3cdffcd353bcd7b67d5f5ef59489dc5c799b000ce64cebce9f7f687",
+      "webp-2s-320x240.webp": "1aed663fe186d8c9f132c46f0a856a49282582198b05a91a7ec06b1378d427ec"
+    }
+  }
+}

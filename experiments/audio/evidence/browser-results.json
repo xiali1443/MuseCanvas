@@ -1,0 +1,425 @@
+{
+  "chromium": "158.0.8127.0",
+  "viewport": [
+    1280,
+    900
+  ],
+  "codec": [
+    {
+      "format": "mp3",
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "bpm": 120,
+      "confidence": 1,
+      "processingMs": 315.19999999995343
+    },
+    {
+      "format": "ogg",
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "bpm": 120,
+      "confidence": 1,
+      "processingMs": 304.60000000009313
+    }
+  ],
+  "tempoFixtures": [
+    {
+      "expected": 60,
+      "actual": 60,
+      "relativeError": 0.0,
+      "confidence": 1,
+      "meanOnsetErrorMs": 0.0,
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 1
+      },
+      "analysisRate": 24000,
+      "processingMs": 798.5999999998603
+    },
+    {
+      "expected": 90,
+      "actual": 90,
+      "relativeError": 0.0,
+      "confidence": 0.998,
+      "meanOnsetErrorMs": 1.666666666666218,
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 1
+      },
+      "analysisRate": 24000,
+      "processingMs": 216.10000000009313
+    },
+    {
+      "expected": 120,
+      "actual": 120,
+      "relativeError": 0.0,
+      "confidence": 1,
+      "meanOnsetErrorMs": 0.0,
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 2
+      },
+      "analysisRate": 24000,
+      "processingMs": 362.69999999995343
+    },
+    {
+      "expected": 150,
+      "actual": 150,
+      "relativeError": 0.0,
+      "confidence": 1,
+      "meanOnsetErrorMs": 1.4471182872700317e-12,
+      "decoded": {
+        "duration": 12,
+        "sampleRate": 48000,
+        "channels": 1
+      },
+      "analysisRate": 24000,
+      "processingMs": 198.89999999990687
+    }
+  ],
+  "checks": [
+    {
+      "name": "actual file input WAV 60 BPM",
+      "pass": true,
+      "details": {
+        "expected": 60,
+        "actual": 60,
+        "relativeError": 0.0,
+        "confidence": 1,
+        "meanOnsetErrorMs": 0.0,
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 1
+        },
+        "analysisRate": 24000,
+        "processingMs": 798.5999999998603
+      }
+    },
+    {
+      "name": "actual file input WAV 90 BPM",
+      "pass": true,
+      "details": {
+        "expected": 90,
+        "actual": 90,
+        "relativeError": 0.0,
+        "confidence": 0.998,
+        "meanOnsetErrorMs": 1.666666666666218,
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 1
+        },
+        "analysisRate": 24000,
+        "processingMs": 216.10000000009313
+      }
+    },
+    {
+      "name": "actual file input WAV 120 BPM",
+      "pass": true,
+      "details": {
+        "expected": 120,
+        "actual": 120,
+        "relativeError": 0.0,
+        "confidence": 1,
+        "meanOnsetErrorMs": 0.0,
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        "analysisRate": 24000,
+        "processingMs": 362.69999999995343
+      }
+    },
+    {
+      "name": "actual file input WAV 150 BPM",
+      "pass": true,
+      "details": {
+        "expected": 150,
+        "actual": 150,
+        "relativeError": 0.0,
+        "confidence": 1,
+        "meanOnsetErrorMs": 1.4471182872700317e-12,
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 1
+        },
+        "analysisRate": 24000,
+        "processingMs": 198.89999999990687
+      }
+    },
+    {
+      "name": "actual compressed mp3 decode",
+      "pass": true,
+      "details": {
+        "format": "mp3",
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        "bpm": 120,
+        "confidence": 1,
+        "processingMs": 315.19999999995343
+      }
+    },
+    {
+      "name": "actual compressed ogg decode",
+      "pass": true,
+      "details": {
+        "format": "ogg",
+        "decoded": {
+          "duration": 12,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        "bpm": 120,
+        "confidence": 1,
+        "processingMs": 304.60000000009313
+      }
+    },
+    {
+      "name": "SHA-256 keyed local analysis cache avoids repeat DSP",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "native seek and deterministic fixed-time sampling",
+      "pass": true,
+      "details": {
+        "seek0": 3.725,
+        "seek1": 10.071
+      }
+    },
+    {
+      "name": "actual audio graph vs decoded analysis + envelope alignment (not physical A/V latency)",
+      "pass": true,
+      "details": {
+        "tapSupported": true,
+        "tapError": "",
+        "clock": {
+          "state": "playing",
+          "currentTime": 3.168,
+          "visualTime": 3.1310305000000476,
+          "loop": {
+            "enabled": false,
+            "start": 0,
+            "end": 12
+          },
+          "lastClock": 3.1573333333333338,
+          "contextState": "running"
+        },
+        "eventCount": 6,
+        "measuredAlignment": [
+          {
+            "assetSec": 0.3309791666666668,
+            "nearestAnalysisBeatMs": 0.9791666666668086,
+            "visualPulsePeakMs": 49.999999999999986,
+            "pulse": 0.9991101323937376
+          },
+          {
+            "assetSec": 0.8309791666666668,
+            "nearestAnalysisBeatMs": 0.9791666666667531,
+            "visualPulsePeakMs": 50.00000000000004,
+            "pulse": 0.9991101323937374
+          },
+          {
+            "assetSec": 1.3309791666666668,
+            "nearestAnalysisBeatMs": 0.9791666666667531,
+            "visualPulsePeakMs": 50.00000000000004,
+            "pulse": 0.9991101323937374
+          },
+          {
+            "assetSec": 1.8309791666666673,
+            "nearestAnalysisBeatMs": 0.9791666666671972,
+            "visualPulsePeakMs": 50.00000000000004,
+            "pulse": 0.9991101323937371
+          },
+          {
+            "assetSec": 2.3309791666666673,
+            "nearestAnalysisBeatMs": 0.9791666666671972,
+            "visualPulsePeakMs": 49.99999999999982,
+            "pulse": 0.9991101323937374
+          },
+          {
+            "assetSec": 2.8309791666666673,
+            "nearestAnalysisBeatMs": 0.9791666666671972,
+            "visualPulsePeakMs": 49.99999999999982,
+            "pulse": 0.9991101323937371
+          }
+        ]
+      }
+    },
+    {
+      "name": "pause/resume and rapid playback seek",
+      "pass": true,
+      "details": {
+        "pausedAt": 3.4186666666666667,
+        "afterScrub": 6.838
+      }
+    },
+    {
+      "name": "real AudioBufferSource loop interval",
+      "pass": true,
+      "details": {
+        "sequence": [
+          1.3813333333333329,
+          1.5599999999999994,
+          1.7306666666666668,
+          1.3013333333333332,
+          1.4826666666666664,
+          1.6533333333333329,
+          1.2320000000000002,
+          1.4026666666666658,
+          1.5840000000000005,
+          1.762666666666667,
+          1.3333333333333326,
+          1.5039999999999998,
+          1.6853333333333327,
+          1.256,
+          1.4346666666666665
+        ]
+      }
+    },
+    {
+      "name": "malformed compressed file errors clearly",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "compressed duration metadata precheck rejects >600s before decode",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "terminate actual DSP worker during spectrum computation",
+      "pass": true,
+      "details": {
+        "progress": [
+          {
+            "phase": "spectrum",
+            "fraction": 0.20800000000000002
+          },
+          {
+            "phase": "spectrum",
+            "fraction": 0.21209554493945118
+          },
+          {
+            "phase": "spectrum",
+            "fraction": 0.21619108987890234
+          }
+        ]
+      }
+    },
+    {
+      "name": "recover after cancel; original local 30s example WAV",
+      "pass": true,
+      "details": {
+        "decoded": {
+          "duration": 30,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        "analysis": {
+          "bpm": 96,
+          "confidence": 0.854,
+          "beats": [
+            0.645,
+            1.26,
+            1.865,
+            2.495,
+            3.12,
+            4.38,
+            5.065,
+            5.625,
+            6.305,
+            6.875,
+            7.515000000000001,
+            8.125,
+            8.765,
+            9.375,
+            10,
+            10.625,
+            11.245000000000001,
+            11.875,
+            12.535,
+            13.125,
+            13.75,
+            14.375,
+            15.045,
+            15.625,
+            16.25,
+            16.875,
+            17.515,
+            18.16,
+            18.745,
+            19.375,
+            20,
+            20.625,
+            21.25,
+            21.875,
+            22.5,
+            23.125,
+            23.75,
+            24.375,
+            25.025000000000002,
+            25.625,
+            26.265,
+            28.125,
+            28.755,
+            29.425
+          ],
+          "balance": {
+            "low": 0.630314161271916,
+            "mid": 0.3693788935189715,
+            "high": 0.0003069452091125481
+          },
+          "segments": [
+            {
+              "start": 7.72,
+              "end": 9.34,
+              "score": 0.6773595809936523
+            },
+            {
+              "start": 9.620000000000001,
+              "end": 11.14,
+              "score": 0.6663453578948975
+            },
+            {
+              "start": 15.860000000000001,
+              "end": 19.38,
+              "score": 0.7119585871696472
+            },
+            {
+              "start": 24.64,
+              "end": 25.62,
+              "score": 0.6579843163490295
+            }
+          ],
+          "frameStep": 0.02,
+          "frameStride": 38,
+          "frames": 57038,
+          "analysisRate": 24000
+        }
+      }
+    },
+    {
+      "name": "zero JS page errors and external requests",
+      "pass": true,
+      "details": null
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

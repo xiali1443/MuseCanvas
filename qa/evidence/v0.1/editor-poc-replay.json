@@ -1,0 +1,46 @@
+{
+  "browser": "158.0.8127.0",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mobileEmulated": [
+    390,
+    844
+  ],
+  "passes": [
+    "1366px viewport no horizontal overflow",
+    "native pointer gesture previews without writing committed project",
+    "native pointer drag commits exactly one history step",
+    "undo drag restores artboard values",
+    "redo drag restores new artboard values",
+    "Escape cancels drag without history mutation",
+    "multi-select by Shift on visible layer controls",
+    "Zoom-aware native group drag maintains relative spacing",
+    "SVG corner handle resizes model",
+    "rotation handle edits logical transform",
+    "locked layer disables numeric transform",
+    "locked layer has no transform handles",
+    "unlock restores editability",
+    "visibility updates rendered canvas pixels",
+    "visibility restore",
+    "rename input changes model",
+    "duplicate creates unique layer ID",
+    "reorder layer updates array",
+    "delete removes layer",
+    "add text & actual text inspector",
+    "timeline numeric display matches interpolation",
+    "seek changes actual raster",
+    "same time after seek restores identical pixels",
+    "inspector creates keyframe when animated property edited",
+    "keyframe inspector command is reversible",
+    "play/pause progresses clock without project history writes",
+    "390px simulated viewport no horizontal overflow",
+    "touch layer selection",
+    "touch visibility control",
+    "no JS page errors"
+  ],
+  "count": 30,
+  "errors": [],
+  "scope": "technical fixture only; not visual candidate or release"
+}

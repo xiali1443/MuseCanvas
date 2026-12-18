@@ -1,0 +1,31 @@
+{
+  "timeStart": "b80da17d",
+  "timeLater": "144a0e12",
+  "timeRevisit": "b80da17d",
+  "silent": "7380775f",
+  "syntheticLoud": "14e868c2",
+  "reducedA": "2449cbc0",
+  "reducedB": "2449cbc0",
+  "lowQuality": "0672709c",
+  "mobile": [
+    390,
+    844
+  ],
+  "restored": "b80da17d",
+  "info": {
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "WebKit WebGL",
+    "debug": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "error": 0,
+    "highPoints": 15400,
+    "lowPoints": 2500,
+    "mainTriangles": 30240
+  },
+  "viewport": [
+    1672,
+    941
+  ],
+  "errors": [],
+  "remoteRequests": [],
+  "note": "Hashes compare one browser/software GPU only; deterministic synthetic feature fixture, not audio analysis or hardware FPS."
+}

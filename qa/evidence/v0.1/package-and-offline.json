@@ -1,0 +1,34 @@
+{
+  "project": {
+    "assetRefs": 3,
+    "uniqueRecords": 2,
+    "payloadByteLength": 66706,
+    "shaVerified": true
+  },
+  "cards": [
+    {
+      "file": "card.html",
+      "actualDynamicPixels": true,
+      "audio": {
+        "currentTime": 0,
+        "paused": true,
+        "readyState": 0
+      },
+      "expectedAudio": false,
+      "remote": [],
+      "errors": []
+    },
+    {
+      "file": "card-audio.html",
+      "actualDynamicPixels": true,
+      "audio": {
+        "currentTime": 0.493804,
+        "paused": false,
+        "readyState": 4
+      },
+      "expectedAudio": true,
+      "remote": [],
+      "errors": []
+    }
+  ]
+}

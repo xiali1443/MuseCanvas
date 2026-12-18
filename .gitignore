@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+.cache/
+.env*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+qa/evidence/

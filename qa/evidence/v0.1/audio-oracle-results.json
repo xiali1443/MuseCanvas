@@ -1,0 +1,121 @@
+{
+  "testsPass": 10,
+  "testsFail": 0,
+  "scope": "actual independent WAV PCM, no physical audio/video sync test",
+  "observations": [
+    {
+      "file": "rhythm-60bpm.wav",
+      "expected": 60,
+      "actual": 60,
+      "confidence": 1,
+      "beats": 32
+    },
+    {
+      "file": "rhythm-90bpm.wav",
+      "expected": 90,
+      "actual": 90,
+      "confidence": 0.998,
+      "beats": 47
+    },
+    {
+      "file": "rhythm-120bpm.wav",
+      "expected": 120,
+      "actual": 120,
+      "confidence": 1,
+      "beats": 63
+    },
+    {
+      "file": "rhythm-150bpm.wav",
+      "expected": 150,
+      "actual": 150,
+      "confidence": 1,
+      "beats": 79
+    },
+    {
+      "file": "tone-low-65hz.wav",
+      "balance": {
+        "low": 0.9999999530558004,
+        "mid": 4.645163344349884e-08,
+        "high": 4.925661088528006e-10
+      }
+    },
+    {
+      "file": "tone-mid-800hz.wav",
+      "balance": {
+        "low": 3.050084938349121e-10,
+        "mid": 0.9999999992370122,
+        "high": 4.579793971543062e-10
+      }
+    },
+    {
+      "file": "tone-high-6000hz.wav",
+      "balance": {
+        "low": 1.4007771566362504e-13,
+        "mid": 2.8852317448900025e-11,
+        "high": 0.9999999999710075
+      }
+    },
+    {
+      "fixture": "energy-step.wav",
+      "quiet": 0.09906492146352927,
+      "loud": 0.9993488214232705,
+      "returnQuiet": 0.11920162795909843,
+      "silent": 0.005033682920925743,
+      "highEnergyRegions": [
+        {
+          "start": 1.94,
+          "end": 4.08,
+          "score": 0.9999998807907104
+        }
+      ]
+    },
+    {
+      "fixture": "sync-pulses.wav",
+      "note": "Logical analysis only, not physical A/V sync",
+      "measured": [
+        {
+          "expected": 0.7,
+          "observedLogicalPeakSec": 0.7600000000000001,
+          "score": 0.9109566211700437,
+          "featurePeakDeltaMs": 60.00000000000016
+        },
+        {
+          "expected": 1.8,
+          "observedLogicalPeakSec": 1.8600000000000003,
+          "score": 0.9109566211700435,
+          "featurePeakDeltaMs": 60.00000000000028
+        },
+        {
+          "expected": 3.2,
+          "observedLogicalPeakSec": 3.2599999999999962,
+          "score": 0.9109566211700122,
+          "featurePeakDeltaMs": 59.99999999999606
+        },
+        {
+          "expected": 4.95,
+          "observedLogicalPeakSec": 5.019999999999996,
+          "score": 0.9919813275337138,
+          "featurePeakDeltaMs": 69.99999999999585
+        },
+        {
+          "expected": 7.18,
+          "observedLogicalPeakSec": 7.239999999999996,
+          "score": 0.9109566211700076,
+          "featurePeakDeltaMs": 59.99999999999606
+        },
+        {
+          "expected": 8.1,
+          "observedLogicalPeakSec": 8.159999999999997,
+          "score": 0.9109566211700166,
+          "featurePeakDeltaMs": 59.999999999996945
+        },
+        {
+          "expected": 10.65,
+          "observedLogicalPeakSec": 10.719999999999997,
+          "score": 0.9919813275337173,
+          "featurePeakDeltaMs": 69.99999999999673
+        }
+      ]
+    }
+  ]
+}

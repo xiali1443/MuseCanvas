@@ -1,0 +1,26 @@
+{
+  "path": "experiments/ai-export/evidence/still.png",
+  "sha256": "5b25cdc6d0d8e5eff790da28adb791fbccfa21350ecc5e3149f48e7427cfc6d7",
+  "byteLength": 64201,
+  "magicFormat": "PNG",
+  "decoderFormat": "PNG",
+  "width": 1080,
+  "height": 1080,
+  "frameCount": 1,
+  "distinctDecodedFrames": 1,
+  "frameDurationsMs": [
+    null
+  ],
+  "durationSec": null,
+  "loop": null,
+  "firstFrameSHA256": "abd42b7cba2ec184f07609948669ad9db9baeee28bad62498b0e27f14c2acad9",
+  "lastFrameSHA256": "abd42b7cba2ec184f07609948669ad9db9baeee28bad62498b0e27f14c2acad9",
+  "decodedFrameSHA256": [
+    "abd42b7cba2ec184f07609948669ad9db9baeee28bad62498b0e27f14c2acad9"
+  ],
+  "decodedModes": [
+    "RGBA"
+  ],
+  "failures": [],
+  "result": "PASS (media properties only)"
+}

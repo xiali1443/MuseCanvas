@@ -1,0 +1,4 @@
+# Digital Echo · v0.1 renderer exploration
+A standalone WebGL2 analytical particle-and-line ribbon. This is one artistic technical exploration, **not the frozen production scene** nor a complete editor. Its still is used as the Digital Echo template concept. No AI image/video assets, fonts, or network calls.
+
+Serve the repository over HTTP, open `/experiments/renderer/digital-echo.html`. Default is a fixed illustrative synthetic feature fixture; add `?play=1&debug=1` for silent procedural movement and an explicit fixture label. The `window.echo.renderAt` function accepts time, bounded spectral features, dimensions, quality and motion mode and can be called in any order. It does not use wall-clock or mutable dynamics. A simple screenshot hash (same GPU/browser/runtime, not portable bit-exact across graphics hardware) tests replay invariants.

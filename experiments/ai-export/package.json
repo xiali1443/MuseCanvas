@@ -1,0 +1,12 @@
+{
+  "name": "musecanvas-ai-export-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "cd ../.. && npm exec -- vitest run --config experiments/ai-export/vitest.config.ts --maxWorkers 1"
+  },
+  "dependencies": {
+    "gifenc": "1.0.3"
+  }
+}

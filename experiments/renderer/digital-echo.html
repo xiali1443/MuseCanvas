@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Echo · procedural visual exploration</title>
+<style>
+  html,body{height:100%;margin:0;background:#070b0e;overflow:hidden;font-family:system-ui,sans-serif}
+  canvas{width:100%;height:100%;display:block}
+  aside{position:fixed;bottom:18px;left:20px;color:#b9c7ca;font:11px ui-monospace,monospace;letter-spacing:.12em;background:#0d141b;padding:10px 12px;border:1px solid #35434a;display:none}
+</style>
+</head>
+<body><canvas id="art" aria-label="Original procedural Digital Echo exploratory rendering"></canvas><aside id="caption"></aside>
+<script type="module">
+const canvas=document.querySelector('#art');
+const gl=canvas.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true,depth:false,powerPreference:'high-performance'});
+if(!gl) throw new Error('WebGL2 unavailable; no mock visual presented');
+let resources=[],disposed=false;
+const backgroundVertex=`#version 300 es
+const vec2 verts[3]=vec2[](vec2(-1.,-1.),vec2(3.,-1.),vec2(-1.,3.));
+out vec2 vUV;
+void main(){gl_Position=vec4(verts[gl_VertexID],0.,1.);vUV=(gl_Position.xy+1.)*.5;}`;
+const backgroundFragment=`#version 300 es
+precision highp float;in vec2 vUV;out vec4 frag;
+uniform vec2 uResolution;
+float hash(vec2 p){return fract(sin(dot(p,vec2(19.19,97.73)))*43758.5);}
+void main(){
+ vec2 p=(vUV-.5)*vec2(uResolution.x/uResolution.y,1.);
+ float light=exp(-dot(p*vec2(.9,1.8),p*vec2(.9,1.8))*3.6);
+ float cyan=exp(-length(p-vec2(-.42,.27))*3.);
+ float grain=(hash(floor(vUV*uResolution))-0.5)*.027;
+ vec3 c=vec3(.015,.023,.029)+vec3(.034,.05,.043)*light+vec3(.01,.028,.03)*cyan+grain;
+ frag=vec4(c,1.);
+}`;
+const geomVertex=`#version 300 es
+precision highp float;
+layout(location=0) in vec2 aUV;
+uniform vec2 uResolution;
+uniform float uTime,uEnergy,uLow,uMid,uHigh,uMotion,uLayer,uPoint,uSeed,uDensity;
+uniform float uSpectrum[32];
+uniform vec3 uMainColor,uAccentColor;
+out vec4 vColor;
+const float PI=3.14159265359;
+float band(float x){float i=clamp(x*31.,0.,31.);int a=int(floor(i));return mix(uSpectrum[a],uSpectrum[min(31,a+1)],fract(i));}
+void main(){
+ float u=aUV.x*2.-1.,v=aUV.y*2.-1.;
+ float t=uTime*.5*uMotion+uSeed;
+ float wave=sin(u*4.5-t*.5+v*.9)+.25*sin(u*10.+t*.65-v*2.8);
+ float tint=.45+.45*sin(u*3.6+v*1.2-t*.65);
+ float e=band(aUV.x);
+ float ribbonWidth=.87-.25*pow(abs(u),2.);
+ float twist=.35+u*1.35+.54*sin(u*3.4-t*.35);
+ float height=(wave*.44+.20*sin(u*2.+t*.2))*(.8+uLow*.6*uMotion);
+ float pulse=sin(u*8.5-t*1.8)*(.055+.15*e*uMotion);
+ float z=v*ribbonWidth*cos(twist)+.18*cos(u*3.9-t*.4)+.14*sin(u*2.2);
+ float y=height+v*ribbonWidth*sin(twist)+pulse+uLayer*.31;
+ float x=u*3.0 + .12*sin(v*PI)*cos(u*2.);
+ z+=.32*sin(u*1.6)+uLayer*.28;
+ // Stationary editorial camera. Geometry performs the movement, never camera shake.
+ float co=cos(.19),si=sin(.19);vec3 p=vec3(x*co-z*si,y,x*si+z*co);
+ float cp=cos(-.25),sp=sin(-.25);p=vec3(p.x,p.y*cp-p.z*sp,p.y*sp+p.z*cp);
+ float aspect=uResolution.x/uResolution.y;
+ float framing=min(1.,aspect/1.3);
+ float persp=5.8-p.z;
+ vec2 xy=vec2(p.x,p.y-.11)*2.60*framing/persp;
+ gl_Position=vec4(xy.x/aspect,xy.y,0.,1.);
+ gl_PointSize=clamp((2.2+1.55*pow(.5+.5*sin(v*4.+u*2.-t*.6),4.)+uHigh*.38*uMotion)*(5.8/persp)*uResolution.y/800.,1.,4.5);
+ // Restrained colors in shadow; bright accents in smoothly traveling spectral bands.
+ float trace=.5+.5*cos(u*16.+v*7.-t);
+ float envelope=.72+.28*pow(trace,5.)+.06*e;
+ float rim=.35+.65*pow(abs(v),2.);
+ float endFade=smoothstep(0.,.18,1.-abs(u));
+ float depth=clamp(.91+p.z*.22,.62,1.);
+ vec3 hue=mix(uMainColor,uAccentColor,smoothstep(.26,.82,tint));
+ float opacity=(uPoint>0.5?1.:.78)*endFade*envelope*depth*(.78+.22*rim);
+ if(abs(uLayer)>.01) opacity*=.3/(1.+abs(uLayer)*.35);
+ vColor=vec4(hue,opacity);
+}`;
+const geomFragment=`#version 300 es
+precision highp float;
+in vec4 vColor;uniform float uPoint;out vec4 frag;
+void main(){float a=vColor.a;if(uPoint>.5){float d=length(gl_PointCoord-.5)*2.;a*=1.-smoothstep(.15,1.,d);}frag=vec4(vColor.rgb,a);}`;
+function shader(type,src){
+ const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
+ if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){const e=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(e);}
+ return s;
+}
+function program(v,f){
+ const vs=shader(gl.VERTEX_SHADER,v),fs=shader(gl.FRAGMENT_SHADER,f),p=gl.createProgram();
+ gl.attachShader(p,vs);gl.attachShader(p,fs);gl.linkProgram(p);gl.deleteShader(vs);gl.deleteShader(fs);
+ if(!gl.getProgramParameter(p,gl.LINK_STATUS)){const e=gl.getProgramInfoLog(p);gl.deleteProgram(p);throw Error(e);}
+ resources.push(()=>gl.deleteProgram(p));return p;
+}
+const bg=program(backgroundVertex, backgroundFragment), geom=program(geomVertex,geomFragment);
+const loc=(p,n)=>gl.getUniformLocation(p,n);
+const L=Object.fromEntries(['uResolution','uTime','uEnergy','uLow','uMid','uHigh','uMotion','uLayer','uPoint','uSeed','uDensity','uSpectrum[0]','uMainColor','uAccentColor'].map(k=>[k,loc(geom,k)]));
+function makeMesh(quality) {
+ const density=quality==='low'?[100,35]:quality==='balanced'?[164,50]:[220,70];
+ const [nx,ny]=density,pts=[],lines=[];
+ for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){
+   const u=i/nx,v=j/ny;pts.push(u,v);
+   if(i<nx && j%4===0)lines.push(u,v,(i+1)/nx,v);
+   if(j<ny && i%11===0)lines.push(u,v,u,(j+1)/ny);
+ }
+ function buffer(array){const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(array),gl.STATIC_DRAW);resources.push(()=>gl.deleteBuffer(b));return {b,count:array.length/2};}
+ return {points:buffer(pts),lines:buffer(lines)};
+}
+const meshes=Object.fromEntries(['high','balanced','low'].map(q=>[q,makeMesh(q)]));
+const defaultFixture=Object.freeze({energy:.22,low:.27,mid:.34,high:.17,spectrum:Array.from({length:32},(_,i)=>.23+.17*Math.cos(i*.41)*Math.exp(-i/24))});
+const silent=Object.freeze({energy:0,low:0,mid:0,high:0,spectrum:Array(32).fill(0)});
+function clamp01(value){return Number.isFinite(value)?Math.max(0,Math.min(1,value)):0}
+function renderAt({timeSec=3.2,audio=defaultFixture,width=canvas.clientWidth,height=canvas.clientHeight,quality='high',motion='normal',seed=0.48,mainColor=[.47,.93,.85],accentColor=[.88,.98,.57]}={}){
+ if(disposed)throw Error('disposed');
+ const w=Math.max(1,Math.floor(width)),h=Math.max(1,Math.floor(height));
+ if(canvas.width!==w)canvas.width=w;if(canvas.height!==h)canvas.height=h;
+ gl.viewport(0,0,w,h);gl.disable(gl.BLEND);gl.useProgram(bg);
+ gl.uniform2f(loc(bg,'uResolution'),w,h);gl.drawArrays(gl.TRIANGLES,0,3);
+ gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+ gl.useProgram(geom);gl.uniform2f(L.uResolution,w,h);gl.uniform1f(L.uTime,Number.isFinite(timeSec)?timeSec:0);
+ gl.uniform1f(L.uEnergy,clamp01(audio.energy));gl.uniform1f(L.uLow,clamp01(audio.low));gl.uniform1f(L.uMid,clamp01(audio.mid));gl.uniform1f(L.uHigh,clamp01(audio.high));gl.uniform1f(L.uMotion,motion==='reduced'?0:1);gl.uniform1f(L.uSeed,seed);
+ gl.uniform3fv(L.uMainColor,mainColor);gl.uniform3fv(L.uAccentColor,accentColor);
+ gl.uniform1fv(L['uSpectrum[0]'],Float32Array.from({length:32},(_,i)=>clamp01(audio.spectrum?.[i])));
+ const mesh=meshes[quality]??meshes.high;
+ function draw(which,layer,point){
+ const {b,count}=mesh[which];
+ gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+ gl.uniform1f(L.uLayer,layer);gl.uniform1f(L.uPoint,point);
+ gl.drawArrays(point?gl.POINTS:gl.LINES,0,count);
+ }
+ for(const layer of [-1.8,1.7]){draw('lines',layer,0);draw('points',layer,1);}
+ draw('lines',0,0);draw('points',0,1);
+ gl.disableVertexAttribArray(0);
+}
+function pixelHash(){
+ const data=new Uint8Array(canvas.width*canvas.height*4);gl.readPixels(0,0,canvas.width,canvas.height,gl.RGBA,gl.UNSIGNED_BYTE,data);
+ let hash=2166136261;for(let i=0;i<data.length;i++){hash^=data[i];hash=Math.imul(hash,16777619);}return (hash>>>0).toString(16).padStart(8,'0');
+}
+window.echo={renderAt,pixelHash,defaultFixture,silent,info:()=>({webgl:gl.getParameter(gl.VERSION),renderer:gl.getParameter(gl.RENDERER),vendor:gl.getParameter(gl.VENDOR),debug:gl.getExtension('WEBGL_debug_renderer_info')?gl.getParameter(gl.getExtension('WEBGL_debug_renderer_info').UNMASKED_RENDERER_WEBGL):null,error:gl.getError(),highPoints:meshes.high.points.count,lowPoints:meshes.low.points.count}),dispose:()=>{if(!disposed){resources.forEach(fn=>fn());disposed=true;}}};
+renderAt({width:innerWidth,height:innerHeight});
+const query=new URLSearchParams(location.search);
+if(query.has('debug')) {const d=document.querySelector('#caption');d.style.display='block';d.textContent='WEBGL2 · EXPLORATORY PROCEDURAL RIBBON · synthetic audio fixture';}
+if(query.has('play')){const start=performance.now();function loop(ms){renderAt({timeSec:(ms-start)/1000,audio:silent,width:innerWidth,height:innerHeight});requestAnimationFrame(loop)}requestAnimationFrame(loop)}
+window.__ready=true;
+</script></body></html>

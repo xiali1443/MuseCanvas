@@ -1,0 +1,11 @@
+# Tasks / Stage v0.1
+- [x] Read specification; create local repository & team.
+- [x] Define product goals, stage boundaries, owner directories.
+- [x] Draft shared types and architecture (validation/registry in progress).
+- [x] 3 separate visual directions, 3 home + 3 editor mockups, logo/typography/layout tradeoffs.
+- [x] 6 distinct flagship still art concepts; asset provenance, static-only generation.
+- [ ] Technical verification: render, real PCM, editor command logic, export/project/AI.
+- [ ] Independent QA plan + preliminary checks; report actual browser limits.
+- [x] User reviewed first concepts and chose B, with whale/highway/planet/digital revisions. Formal v0.2 authorized.
+- [ ] v0.1 version snapshot and user-facing status; no GitHub push until MuseCanvas-specific authorization.
+- [ ] After visual approval: build milestones v0.2→v1.0 through actual QA and evidence cycle (PRODUCT.md).
