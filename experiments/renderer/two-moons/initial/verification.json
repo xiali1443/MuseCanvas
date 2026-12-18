@@ -1,0 +1,1042 @@
+{
+  "status": "PASS",
+  "browser": "actual Chromium via SwiftShader; software GPU",
+  "cases": {
+    "landscape": {
+      "hash": "15c9bfd8",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "later": {
+      "hash": "60afc57b",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.29484733742050884,
+            "y": 0.1503183367418397,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.46627140158786357,
+            "y": 0.3456345017443418,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.47884733742050883,
+            "y": 0.1503183367418397,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.41127140158786357,
+            "y": 0.3456345017443418,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.003372046153792023,
+          "farYaw": -0.021627039491255835,
+          "nearPhaseLightZ": 0.28260850773408347,
+          "farPhaseLightZ": 0.1686757034626773,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "seek-return": {
+      "hash": "15c9bfd8",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "loud": {
+      "hash": "21d4fc3e",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "audio-gate-quiet": {
+      "hash": "15c9bfd8",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "audio-gate-loud": {
+      "hash": "15c9bfd8",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "reduced": {
+      "hash": "54e721f",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.288,
+            "y": 0.157,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.4622222222222222,
+            "y": 0.351,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.472,
+            "y": 0.157,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.4072222222222222,
+            "y": 0.351,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0,
+          "farYaw": 0,
+          "nearPhaseLightZ": 0.2905738834969245,
+          "farPhaseLightZ": 0.1662394060578281,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "reduced-later": {
+      "hash": "54e721f",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.288,
+            "y": 0.157,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.4622222222222222,
+            "y": 0.351,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.472,
+            "y": 0.157,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.4072222222222222,
+            "y": 0.351,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0,
+          "farYaw": 0,
+          "nearPhaseLightZ": 0.2905738834969245,
+          "farPhaseLightZ": 0.1662394060578281,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-skyColor": {
+      "hash": "30b28d45",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-galaxyGlow": {
+      "hash": "2d8c9e50",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-galaxyDrift": {
+      "hash": "fcaa3c58",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-starDensity": {
+      "hash": "90a21edd",
+      "details": {
+        "points": 0,
+        "vertices": 24,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 0,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 9,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-starTwinkle": {
+      "hash": "e10e359c",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-moonScale": {
+      "hash": "465ac21d",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.4505798935282681,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.41586813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.14352,
+          "farRadius": 0.0429,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-lunarPhase": {
+      "hash": "1f1416d4",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.9510618904679897,
+          "farPhaseLightZ": 0.9358204477753825,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-moonOrbitSpeed": {
+      "hash": "44dfa505",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.3079169679623278,
+            "y": 0.1592694075612734,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.4570980225072435,
+            "y": 0.3478183398832722,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.4919169679623278,
+            "y": 0.1592694075612734,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.4020980225072435,
+            "y": 0.3478183398832722,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.037344314929364665,
+          "farYaw": 0.012810499287446726,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-moonLibration": {
+      "hash": "5981d8aa",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0,
+          "farYaw": 0,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-moonLight": {
+      "hash": "ba92948a",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "param-terrainGlow": {
+      "hash": "32824b59",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "low-quality": {
+      "hash": "8424351",
+      "details": {
+        "points": 40,
+        "vertices": 64,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.30705989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.45876813523117055,
+            "y": 0.3472218643336201,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.49105989352826807,
+            "y": 0.15744749176443767,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.40376813523117056,
+            "y": 0.3472218643336201,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 40,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "portrait": {
+      "hash": "b03c11d8",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.06591039074672464,
+            "y": 0.08329983008624349,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.11016383321233164,
+            "y": 0.35466706903192036,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.20915683624435497,
+            "y": 0.08329983008624349,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.05516383321233164,
+            "y": 0.35466706903192036,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.14324644549763033,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    },
+    "square": {
+      "hash": "182dd24f",
+      "details": {
+        "points": 94,
+        "vertices": 118,
+        "landmarks": {
+          "nearCenter": {
+            "x": 0.15118811395775397,
+            "y": 0.11041532818533037,
+            "z": 0
+          },
+          "farCenter": {
+            "x": -0.24701236633750767,
+            "y": 0.3516708527802924,
+            "z": 0
+          },
+          "nearLimb": {
+            "x": 0.33518811395775394,
+            "y": 0.11041532818533037,
+            "z": 0
+          },
+          "farLimb": {
+            "x": -0.19201236633750768,
+            "y": 0.3516708527802924,
+            "z": 0
+          }
+        },
+        "details": {
+          "nearRadius": 0.184,
+          "farRadius": 0.055,
+          "nearYaw": 0.03512834515486068,
+          "farYaw": 0.0059524483985584084,
+          "nearPhaseLightZ": 0.27958000063056276,
+          "farPhaseLightZ": 0.16221866038196514,
+          "starCount": 94,
+          "separateMoonDiscs": 2,
+          "groundLayer": true,
+          "analyticSphereShading": true
+        }
+      },
+      "glError": 0,
+      "drawCalls": 10,
+      "triangles": 18,
+      "textures": 7,
+      "geometryCount": 3,
+      "colorPrecision": "rgba16f-linear"
+    }
+  },
+  "pageConsoleErrors": [],
+  "externalRequests": []
+}

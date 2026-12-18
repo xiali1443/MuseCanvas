@@ -16,7 +16,7 @@ import {authoredTransform,type Point} from './editorCommands'
 import {CONCEPT_THUMBNAIL_LIST,CONCEPT_THUMBNAILS} from '../assets/art/catalog'
 import {IMPLEMENTED_EFFECT_IDS,IMPLEMENTED_TEMPLATE_IDS,PARAMETER_REGISTRY} from '../renderer/registry'
 import {DEMO_MUSIC_KEY} from '../audio'
-import type {EffectId, Layer, TemplateId, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
+import type {AudioFeatureKey, BlendMode, EffectId, Layer, TemplateId, ParamDescriptor, ParamValue, RenderQuality} from '../contracts'
 import {ASPECTS,nameOf} from './projectModel'
 import {formatTime,useStudio} from './useStudio'
 const editorContext:ValidationContext={registry:PARAMETER_REGISTRY,builtinKeys:new Set([DEMO_MUSIC_KEY]),supportedTemplateIds:new Set(IMPLEMENTED_TEMPLATE_IDS),supportedEffectIds:new Set(IMPLEMENTED_EFFECT_IDS)}
@@ -25,7 +25,7 @@ const {
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport
 }=useStudio(editorContext)
 const projectFileInput=ref<HTMLInputElement|null>(null)
@@ -34,9 +34,23 @@ const titleInput=ref<HTMLInputElement|null>(null),createHeading=ref<HTMLElement|
 const photoDrop=ref(false),audioDrop=ref(false)
 const availableTemplates=IMPLEMENTED_TEMPLATE_IDS
 const templateOptions=computed(()=>availableTemplates.map(id=>({id,title:id==='deep-sea'?'深海巨鲸（历史技术预览）':CONCEPT_THUMBNAILS[id].title})))
-const availableEffects=IMPLEMENTED_EFFECT_IDS.filter((e):e is 'rain'|'fireflies'|'dynamic-light'=>e==='rain'||e==='fireflies'||e==='dynamic-light')
-const effectInfo:Record<string,{title:string;desc:string;symbol:'wave'|'spark'|'wand'}>={
- rain:{title:'细雨',desc:'层叠雨丝与空间流动',symbol:'wave'},fireflies:{title:'萤火微光',desc:'微小光点，自然漂浮',symbol:'spark'},'dynamic-light':{title:'流动光影',desc:'克制的局部光照变化',symbol:'wand'}
+const availableEffects=IMPLEMENTED_EFFECT_IDS
+const effectInfo:Record<EffectId,{title:string;desc:string;symbol:'wave'|'spark'|'wand'}>={
+ rain:{title:'细雨',desc:'远近雨丝 · 空间流动',symbol:'wave'},
+ snow:{title:'飘雪',desc:'柔和层次 · 风向变化',symbol:'spark'},
+ fireflies:{title:'萤火微光',desc:'自然漂浮 · 呼吸亮度',symbol:'spark'},
+ petals:{title:'花瓣飘落',desc:'局部旋转 · 空气摆动',symbol:'wave'},
+ bokeh:{title:'散景光斑',desc:'柔和焦外 · 漂浮光点',symbol:'spark'},
+ grain:{title:'胶片颗粒',desc:'细微纹理 · 复古质感',symbol:'wand'},
+ ripple:{title:'水波纹',desc:'底图采样 · 自然折射',symbol:'wave'},
+ stars:{title:'星空粒子',desc:'远近星光 · 缓慢漂移',symbol:'spark'},
+ spectrum:{title:'音频频谱',desc:'真实频段 · 三种排列',symbol:'wave'},
+ 'edge-glow':{title:'边缘发光',desc:'依据实际图像边缘采样',symbol:'wand'},
+ 'dynamic-light':{title:'流动光影',desc:'克制的局部光照变化',symbol:'wand'},
+ meteors:{title:'流星',desc:'独立时段 · 可调拖尾',symbol:'spark'},
+ fog:{title:'烟雾与薄雾',desc:'多层噪声场 · 缓慢流动',symbol:'wave'},
+ aurora:{title:'极光',desc:'柔和帘幕 · 多层光带',symbol:'wand'},
+ dust:{title:'光尘',desc:'空气微粒 · 独立纵深',symbol:'spark'}
 }
 const aspectIndex=computed(()=>ASPECTS.findIndex(a=>a.width===project.value?.canvas.width&&a.height===project.value?.canvas.height))
 const currentScene=computed(()=>project.value?.layers.find(l=>l.kind==='scene'))
@@ -47,6 +61,17 @@ const trackName=computed(()=>activeAudio.value?.asset.name??'无音频 · 环境
 const currentPhoto=computed(()=>project.value?.layers.find(l=>l.kind==='image'))
 const sourceName=computed(()=>currentScene.value?.kind==='scene'?nameOf[currentScene.value.templateId]:'自定义图像')
 const selectedParamList=computed(()=>Object.entries(selectedDefs.value??{}))
+const mappingOptions=computed(()=>selectedParamList.value.filter(([,d])=>d.kind==='number'&&d.animatable))
+const mappingKey=ref(''),mappingFeature=ref<AudioFeatureKey>('energy'),mappingMode=ref<'add'|'multiply'>('multiply'),mappingAmount=ref(.25)
+const mapFeatureList:readonly {key:AudioFeatureKey;label:string}[]=[{key:'energy',label:'整体能量'},{key:'low',label:'低频'},{key:'mid',label:'中频'},{key:'high',label:'高频'},{key:'onset',label:'起音'},{key:'beatPulse',label:'估计节拍'}]
+const existingMappings=computed(()=>project.value?.audioMappings.filter(m=>m.target.layerId===selectedLayer.value?.id)??[])
+watch([selectedId,mappingOptions],()=>{if(!mappingOptions.value.some(([k])=>k===mappingKey.value))mappingKey.value=mappingOptions.value[0]?.[0]??''})
+watch([selectedId,mappingKey],()=>{const m=existingMappings.value.find(a=>a.target.area==='param'&&a.target.key===mappingKey.value);mappingFeature.value=m?.feature??'energy';mappingMode.value=m?.mode??'multiply';mappingAmount.value=m?.amount??.25})
+function applyMapping(){if(selectedLayer.value&&mappingKey.value)setAudioMapping(selectedLayer.value.id,mappingKey.value,mappingFeature.value,mappingAmount.value,mappingMode.value)}
+const coverInput=ref<HTMLInputElement|null>(null)
+function pickCover(e:Event){const el=e.target as HTMLInputElement,f=el.files?.[0];if(f&&selectedLayer.value?.kind==='scene')void bindSceneCover(selectedLayer.value.id,f);el.value=''}
+function enumLabel(value:string){return ({linear:'线性',ring:'环形',mirror:'镜像'} as Record<string,string>)[value]??value}
+
 const pageGallery=ref<HTMLElement|null>(null),homeGuide=ref<HTMLElement|null>(null),mobilePane=ref<'tools'|'inspector'>('tools')
 const exportPhaseNames:Record<string,string>={prepare:'准备画面',render:'渲染画面',encode:'编码',pack:'打包',complete:'完成'}
 const selectedTypeName=computed(()=>selectedLayer.value?.kind==='scene'?'旗舰场景':selectedLayer.value?.kind==='effect'?'动态特效':selectedLayer.value?.kind==='image'?'图片素材':selectedLayer.value?.kind==='text'?'文字':'')
@@ -73,7 +98,7 @@ function imageUrl(id:string){return CONCEPT_THUMBNAILS[id as keyof typeof CONCEP
 function chooseAspect(e:Event){setAspect(Number((e.target as HTMLSelectElement).value))}
 function updateQuality(e:Event){quality.value=(e.target as HTMLSelectElement).value as RenderQuality}
 function openEffects(){panel.value='effects';mobilePane.value='tools'}
-function addEffectAndInspect(which:'rain'|'fireflies'|'dynamic-light'){addEffect(which);mobilePane.value='inspector'}
+function addEffectAndInspect(which:EffectId){addEffect(which);mobilePane.value='inspector'}
 const leftCollapsed=ref(false),rightCollapsed=ref(false),leftSize=ref<number|null>(null),rightSize=ref<number|null>(null),timelineSize=ref<number|null>(null)
 const artPreview=ref(false)
 const workspaceStyle=computed(()=>({...leftSize.value&&{'--mc-left-width':leftSize.value+'px'},...rightSize.value&&{'--mc-inspector-width':rightSize.value+'px'},...timelineSize.value&&{'--mc-timeline-height':timelineSize.value+'px'}}))
@@ -290,22 +315,38 @@ function ensureCancel(e:Event){e.preventDefault();closeExport()}
     <div class="panel-title"><h2>场景 · Inspector</h2><Icon name="sliders" size="16"/></div>
     <div class="ins-selected" v-if="selectedLayer"><div class="ins-thumb"><img v-if="selectedLayer.kind==='scene'" :src="imageUrl(selectedLayer.templateId)" alt="静态概念缩略图"/><Icon v-else :name="kindIcon(selectedLayer)" size="22"/></div><div><strong>{{selectedLayer.name}}</strong><small>{{selectedTypeName}}</small></div><button class="plain-icon" @click="setVisible(selectedLayer)" :aria-label="selectedLayer.visible?'隐藏所选层':'显示所选层'"><Icon :name="selectedLayer.visible?'eye':'eyeoff'" size="17"/></button></div>
     <div class="inspector-scroll mc-scroll" v-if="selectedLayer">
+      <div v-if="selectedLayer.kind==='scene'&&selectedLayer.templateId==='vinyl-memories'" class="inspector-section">
+       <h3>唱片封面</h3><p class="ins-note">同一张本地图像用于盘芯和唱片封套，原始文件不会上传。</p>
+       <input ref="coverInput" type="file" class="hidden-file" accept="image/png,image/jpeg,image/webp" data-testid="scene-cover-input" @change="pickCover"/>
+       <div class="layer-add-row"><button class="mc-button mc-button--compact" :disabled="selectedLayer.locked||addingImage" @click="coverInput?.click()">{{selectedLayer.coverAssetId?'更换封面':'导入封面'}}</button><button v-if="selectedLayer.coverAssetId" class="mc-button mc-button--compact" :disabled="selectedLayer.locked" @click="clearSceneCover(selectedLayer.id)" data-testid="clear-scene-cover">恢复默认</button></div>
+      </div>
       <div v-if="selectedLayer.kind==='image'" class="inspector-section">
        <h3>图像属性</h3><label class="form-field">图像适配<select :value="selectedLayer.fit" class="mc-select" aria-label="图像适配" :disabled="selectedLayer.locked" @change="setImageFit(selectedLayer,($event.target as HTMLSelectElement).value as 'cover'|'contain'|'stretch')"><option value="contain">完整包含</option><option value="cover">填满画布</option><option value="stretch">拉伸</option></select></label>
       </div>
       <div v-if="selectedParamList.length" class="inspector-section">
        <div class="ins-group-title"><h3>{{selectedLayer.kind==='scene'?'场景动态':'效果控制'}}</h3><button class="mc-button mc-button--quiet mc-button--compact" @click="resetParams(selectedLayer)" :disabled="selectedLayer.locked" aria-label="恢复默认参数"><Icon name="refresh" size="13"/> 重置</button></div>
+       <p v-if="selectedLayer.kind==='effect'&&(selectedLayer.effectId==='ripple'||selectedLayer.effectId==='edge-glow')" class="ins-note">此效果采样下方已有的真实图像或场景。纯色画面没有可折射纹理或边缘时，不会凭空产生光纹。</p>
        <template v-for="[key,d] in selectedParamList" :key="selectedLayer.id+'-'+key">
         <label class="param-row" v-if="d.kind==='number'"><span class="param-label">{{d.label}} <code>{{paramText(key,d)}}</code></span><input class="mc-range" type="range" :aria-label="d.label" :data-testid="'param-'+key" :min="d.min" :max="d.max" :step="d.step" :value="currentParam(key,d)" :disabled="selectedLayer.locked||(key==='audioResponse'&&!activeAnalysis)" @input="onParamInput($event,selectedLayer!,key,d,true)" @change="onParamInput($event,selectedLayer!,key,d,false)" @pointercancel="cancelPreview"/></label>
         <label class="param-row color-param" v-else-if="d.kind==='color'"><span>{{d.label}}</span><span><code>{{paramText(key,d)}}</code><input :aria-label="d.label" type="color" :disabled="selectedLayer.locked" :data-testid="'param-'+key" :value="String(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></span></label>
         <label class="param-row check-param" v-else-if="d.kind==='boolean'"><span>{{d.label}}</span><input :aria-label="d.label" type="checkbox" :disabled="selectedLayer.locked" :checked="Boolean(currentParam(key,d))" @change="onParamInput($event,selectedLayer!,key,d,false)"/></label>
-        <label class="param-row check-param" v-else><span>{{d.label}}</span><select class="mc-select" :value="currentParam(key,d)" :disabled="selectedLayer.locked" :aria-label="d.label" @change="onParamInput($event,selectedLayer!,key,d,false)"><option v-for="option in d.options" :key="option" :value="option">{{option}}</option></select></label>
+        <label class="param-row check-param" v-else><span>{{d.label}}</span><select class="mc-select" :value="currentParam(key,d)" :disabled="selectedLayer.locked" :aria-label="d.label" :data-testid="'param-'+key" @change="onParamInput($event,selectedLayer!,key,d,false)"><option v-for="option in d.options" :key="option" :value="option">{{enumLabel(option)}}</option></select></label>
        </template>
       </div>
+      <div class="inspector-section"><label class="form-field">图层混合方式<select class="mc-select" :value="selectedLayer.blendMode" aria-label="图层混合方式" :disabled="selectedLayer.locked" @change="setLayerBlend(selectedLayer!,($event.target as HTMLSelectElement).value as BlendMode)" data-testid="layer-blend"><option value="normal">正常</option><option value="screen">滤色</option><option value="multiply">正片叠底</option><option value="add">线性加亮</option></select></label></div>
       <LayerInspector v-if="selectedTransform" :key="selectedLayer.id" :layer="selectedLayer" :project="projectVersion" :transform="selectedTransform" :multiple="selectedIds.length>1" :can-align="canAlign" :value-at="valueAt" @rename="renameLayer(selectedLayer!, $event)" @transform="(key,value,temporary)=>setTransformValue(selectedLayer!,key,value,temporary)" @range="setRange(selectedLayer!,$event)" @align="alignSelected" @text="selectedLayer?.kind==='text'&&setText(selectedLayer,$event)" @property="setProperty" @add-key="addKeyframe" @cancel="cancelPreview"/>
       <div class="inspector-section">
        <h3>音画联动</h3><p v-if="activeAnalysis" class="ins-note">真实音乐特征已连接到实时图形。{{activeAnalysis.bpm===null?'节拍估计不确定':Math.round(activeAnalysis.bpm)+' BPM · 可信度 '+Math.round(activeAnalysis.bpmConfidence*100)+'%'}}。</p><p v-else class="ins-note">无分析数据，当前场景使用自然环境运动。</p>
        <SpectrumBars :analysis="activeAnalysis" :time="uiTime"/>
+       <details v-if="mappingOptions.length" class="mapping-controls"><summary>自定义参数映射</summary>
+        <p class="ins-note">将实际音乐特征映射到某个可编辑数值；无分析数据时不产生响应。</p>
+        <label class="form-field">参数<select v-model="mappingKey" class="mc-select" :disabled="selectedLayer.locked" data-testid="mapping-param"><option v-for="[key,d] in mappingOptions" :key="key" :value="key">{{d.label}}</option></select></label>
+        <label class="form-field">音乐特征<select v-model="mappingFeature" class="mc-select" :disabled="selectedLayer.locked"><option v-for="item in mapFeatureList" :key="item.key" :value="item.key">{{item.label}}</option></select></label>
+        <label class="form-field">计算方式<select v-model="mappingMode" class="mc-select" :disabled="selectedLayer.locked"><option value="multiply">按比例增强</option><option value="add">叠加数值</option></select></label>
+        <label class="form-field">映射强度 {{Math.round(mappingAmount*100)}}%<input type="range" class="mc-range" min="0" max="1" step=".05" v-model.number="mappingAmount" :disabled="selectedLayer.locked"/></label>
+        <button class="mc-button mc-button--compact" :disabled="selectedLayer.locked||!mappingKey" @click="applyMapping" data-testid="apply-audio-mapping">添加或更新映射</button>
+        <div v-for="m in existingMappings" :key="m.id" class="mapping-row"><small>{{selectedDefs?.[m.target.key]?.label??m.target.key}} · {{mapFeatureList.find(x=>x.key===m.feature)?.label}} · {{Math.round(m.amount*100)}}%</small><button class="plain-button" :disabled="selectedLayer.locked" @click="removeAudioMapping(m.id)" :data-testid="'remove-mapping-'+m.id">移除</button></div>
+       </details>
        <div class="freq-row" v-if="activeAnalysis"><span v-for="field in ['low','mid','high'] as const" :key="field"><small>{{field==='low'?'低频':field==='mid'?'中频':'高频'}}</small><i><b :style="{width:(activeAnalysis.bandBalance[field]*100)+'%'}"/></i><code>{{Math.round(activeAnalysis.bandBalance[field]*100)}}%</code></span></div>
       </div>
     </div>

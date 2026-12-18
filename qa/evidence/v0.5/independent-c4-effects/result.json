@@ -1,0 +1,3909 @@
+{
+  "scope": "v0.5 independent frozen browser QA; six production scenes and 15 effects",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-B-mjaKj9.css": "6bbde845bb16c0b9269e999eed9db3271526c2bd281c4800608df56945952c88",
+    "assets/index-CHlNkocW.js": "404dd6f36a2e983581fd4deadbaf972505212f47ecc05dde8f4219b4b3f3a5cb",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "9f76351c806f2c7fbf94c46e0f4abe34c4cbb67ab00c1c9fb6882bda020c0b30",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "rain actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.5267746389665258,
+            "changedGt2": 0.00509508545321522,
+            "changed": 0.00509508545321522,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "rain actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.1022368197122259,
+            "changedGt2": 0.010595461794754377,
+            "changed": 0.010595461794754377,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "rain actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.0073075175319013,
+            "changedGt2": 0.009790143536136683,
+            "changed": 0.009811197608257407,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "rain actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.4106772217748231,
+            "changedGt2": 0.01502734397616679,
+            "changed": 0.015132614336770411,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "rain actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.4618087904260116,
+            "changedGt2": 0.005321416728513003,
+            "changed": 0.005321416728513003,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "rain actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.0042336230022757,
+            "changedGt2": 0.00982698816234795,
+            "changed": 0.009848042234468675,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "rain actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.48,
+          "speed": 1,
+          "size": 1,
+          "color": "#A9D4E6",
+          "direction": -95
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "rain actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 1.0182433534926074,
+            "changedGt2": 0.009995420739313742,
+            "changed": 0.010016474811434467,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "rain actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "rain actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 1.0636096153947376,
+              "changedGt2": 0.0103954481096075,
+              "changed": 0.0103954481096075,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.049408643749309,
+              "changedGt2": 0.010327022375215147,
+              "changed": 0.01035333996536605,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "rain actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-rain real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:37381/demo-subpath/assets/jelly-Df_-QrBw.png",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/2fb10fed-c711-44d3-a975-308ebb52e4c5",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/5f601e73-f3a7-470f-a777-91f0948b11cf",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/1c12abc7-525e-48c8-8f19-370bee20fd0c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c6d0a9ac-e958-458a-9c1b-2f7b87e30f34",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "snow actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.911951870391132,
+            "changedGt2": 0.012279787564412302,
+            "changed": 0.012664024380615516,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "snow actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.3481746996724338,
+            "changedGt2": 0.018406522551543,
+            "changed": 0.019001300088953454,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "snow actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.7950666800009123,
+            "changedGt2": 0.02448588587640207,
+            "changed": 0.02537542042350266,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "snow actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 5.796063239414627,
+            "changedGt2": 0.07339975893087422,
+            "changed": 0.07687368083079368,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "snow actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.31319335884385074,
+            "changedGt2": 0.012095564433355967,
+            "changed": 0.012674551416675877,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "snow actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.7427613468289935,
+            "changedGt2": 0.023991115181565055,
+            "changed": 0.024780642886092205,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "snow actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.6,
+          "speed": 0.65,
+          "size": 1,
+          "color": "#ECF6FF",
+          "direction": -88
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "snow actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 1.8073482220713346,
+            "changedGt2": 0.024459568286251166,
+            "changed": 0.02520698784653687,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "snow actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "snow actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.16453406461143832,
+              "changedGt2": 0.012090300915325786,
+              "changed": 0.013574612999836831,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.1706800991646797,
+              "changedGt2": 0.012248206456231215,
+              "changed": 0.013653565770289547,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "snow actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-snow real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/50618e31-6f37-42b1-9aec-1c6ad77bee6e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/0b1b678f-dd39-43a1-ad5c-ee0d436ad45c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c0c632f1-e353-435c-953a-e01e462f4aaf",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/d72a664d-e892-476b-b546-f279ceb22625",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "fireflies actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.19847322887004548,
+            "changedGt2": 0.004505571433834947,
+            "changed": 0.004874017695947618,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "fireflies actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.48477351959169135,
+            "changedGt2": 0.011232347476406281,
+            "changed": 0.012169253685778501,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fireflies actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.34251466328397906,
+            "changedGt2": 0.008395311258138714,
+            "changed": 0.009126940264333876,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fireflies actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.745361524735903,
+            "changedGt2": 0.04058698753072579,
+            "changed": 0.04345034133914426,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fireflies actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.15705635999656117,
+            "changedGt2": 0.004437145699442593,
+            "changed": 0.004868754177917436,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fireflies actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.3720201908551638,
+            "changedGt2": 0.008774284556311747,
+            "changed": 0.009537494670687995,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fireflies actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.35,
+          "speed": 0.52,
+          "size": 1,
+          "color": "#FFE6A0",
+          "direction": 0
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "fireflies actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 0.38121731135990006,
+            "changedGt2": 0.008969034723428445,
+            "changed": 0.009684873175533062,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "fireflies actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.009798916066186984,
+              "changedGt2": 0.0022843668250985593,
+              "changed": 0.004358192928989878,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.00909535915615279,
+              "changedGt2": 0.002100143694042224,
+              "changed": 0.004258186086416439,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "fireflies actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-fireflies real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/e11169bf-a00f-4605-86d7-4fb49b886d85",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/08ee13cb-b315-4d7d-ad2c-1b771a4947b1",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/a1cb7122-ffe8-4f2b-b870-d172aaa882e8",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/605e95f5-9cc7-4bc9-bec1-e3e69e3f1fe8",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "petals actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 1.2500890411800105,
+            "changedGt2": 0.014843120845110455,
+            "changed": 0.015016816940106429,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "petals actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.8960630639640255,
+            "changedGt2": 0.03278645380999753,
+            "changed": 0.033186481180291286,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "petals actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.8014565908895521,
+            "changedGt2": 0.022696289746140526,
+            "changed": 0.023001573791891026,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "petals actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 8.556188932225187,
+            "changedGt2": 0.0870164800749525,
+            "changed": 0.08777442667129856,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "petals actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.834804486622769,
+            "changedGt2": 0.014801012700869007,
+            "changed": 0.015090506192528963,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "petals actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.271844915704759,
+            "changedGt2": 0.02755978040602778,
+            "changed": 0.027991388884502623,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "petals actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.52,
+          "speed": 0.46,
+          "size": 1,
+          "color": "#E9A9B8",
+          "direction": -74
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "petals actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 2.344923600035792,
+            "changedGt2": 0.028359835146615296,
+            "changed": 0.028712490854637424,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "petals actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "petals actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.27596449581638044,
+              "changedGt2": 0.016627453457341818,
+              "changed": 0.016753777890066164,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.2465221304615579,
+              "changedGt2": 0.01528525635964566,
+              "changed": 0.015495797080852901,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "petals actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-petals real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/98290637-1759-4e03-be44-b51bfd7f2b18",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/26aa196d-fbf4-4a47-acc3-202418662c54",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c1e54aef-f268-489e-a4e4-d2465c7dbafb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/2872f9f6-1331-4d8e-89d8-fa83b55a9cdd",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "bokeh actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 2.5989901063406093,
+            "changedGt2": 0.045213619879254895,
+            "changed": 0.04648212772452852,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "bokeh actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 5.5713548821761485,
+            "changedGt2": 0.09924889597709317,
+            "changed": 0.10219120255596435,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "bokeh actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.8735246797587903,
+            "changedGt2": 0.07554727428718808,
+            "changed": 0.07768426260744156,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "bokeh actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 19.764971638410348,
+            "changedGt2": 0.33509134835541377,
+            "changed": 0.34330770000052635,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "bokeh actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.8213930426818676,
+            "changedGt2": 0.04485570065320259,
+            "changed": 0.046618979193313224,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "bokeh actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.454092472993766,
+            "changedGt2": 0.07201545368893661,
+            "changed": 0.07503671303826051,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "bokeh actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.56,
+          "speed": 0.38,
+          "size": 1,
+          "color": "#F4CB9F",
+          "direction": 24
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "bokeh actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 1.5438179103482519,
+            "changedGt2": 0.05240358550848216,
+            "changed": 0.057793427971387513,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "bokeh actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "bokeh actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.9324848542268681,
+              "changedGt2": 0.05476164158600325,
+              "changed": 0.05623542663445394,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.8685489007142594,
+              "changedGt2": 0.05292993731150026,
+              "changed": 0.054403722359950946,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "bokeh actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-bokeh real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/852ba9a3-223e-445b-97ae-36508729d9ce",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/3b8e93c7-55c7-4d11-b2d4-7c39eaa295b6",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/12e672f5-cecc-40de-9bb5-788a72097825",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/93492082-574f-457a-9366-56f4d63b2669",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "grain actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 15.14245009746281,
+            "changedGt2": 0.6202792822666814,
+            "changed": 0.6822677341081231,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "grain actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 23.390826740777,
+            "changedGt2": 0.9291793649039145,
+            "changed": 0.9987999178891187,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "grain actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 20.827193439551127,
+            "changedGt2": 0.7938543163479607,
+            "changed": 0.8796496602399112,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "grain actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 20.818661276824205,
+            "changedGt2": 0.79441751277719,
+            "changed": 0.8803549716559554,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "grain actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 10.235005553011522,
+            "changedGt2": 0.6222004663476974,
+            "changed": 0.6650876112576124,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "grain actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 20.74146652139357,
+            "changedGt2": 0.7931279508597957,
+            "changed": 0.8789706664140178,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "grain actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.62,
+          "speed": 0.55,
+          "size": 1,
+          "color": "#D9C9BA",
+          "direction": 30
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "grain actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 20.993808348290496,
+            "changedGt2": 0.8044234605525641,
+            "changed": 0.8916346907946333,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "grain actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "grain actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 1.0249052128128064,
+              "changedGt2": 0.23311595003868685,
+              "changed": 0.5682599335744024,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.022536629699225,
+              "changedGt2": 0.23317384873701885,
+              "changed": 0.5672861827388189,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "grain actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-grain real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/95bb6bda-bdb5-4f3a-85ee-09b412123502",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/05c2813d-be66-4132-bca7-e8d0d8fd43a2",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/8b841ced-8706-474b-aa1c-9e3f3b88da93",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/fd14db46-20ac-49ca-bd4b-b7a0dafbf42f",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "ripple actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 2.8180682537928035,
+            "changedGt2": 0.09690136693563244,
+            "changed": 0.10506508340044318,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "ripple actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.6622312754732342,
+            "changedGt2": 0.12850352918883923,
+            "changed": 0.1390989909835936,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "ripple actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 7.512210484577015,
+            "changedGt2": 0.16112681393990116,
+            "changed": 0.16711143394021696,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "ripple actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.05045783834332525,
+            "changedGt2": 0.0061741066494023274,
+            "changed": 0.01226926052835194,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "ripple actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.36248795970250597,
+            "changedGt2": 0.020301389042408163,
+            "changed": 0.029302004874017695,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "ripple actual independent parameter frequency min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.6854837436245638,
+            "changedGt2": 0.1257138646328433,
+            "changed": 0.1373251854074226,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "ripple actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "speed": 0.5,
+          "size": 1,
+          "direction": 25,
+          "color": "#EAF7FF",
+          "frequency": 0.5
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "ripple actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 4.547188316393578,
+            "changedGt2": 0.1368830498928874,
+            "changed": 0.1466731934290241,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "ripple actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "ripple actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 1.1785595856558606,
+              "changedGt2": 0.09044303031260034,
+              "changed": 0.10507561043650356,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.210379306654315,
+              "changedGt2": 0.09166943001363251,
+              "changed": 0.1060862058982983,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ripple actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-ripple real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/0af7811b-7212-4a2a-a574-034d3761fe4d",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/23e08df2-f4b7-4720-9858-c5e07e411434",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/267d134b-cd2c-4473-8282-6f4dd3159cf0",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/8b378c4e-2984-4f00-9257-d158341e5aad",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "stars actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.2079703699025021,
+            "changedGt2": 0.007011006016201108,
+            "changed": 0.00862690605146668,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "stars actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.34625702460343777,
+            "changedGt2": 0.0116429018827604,
+            "changed": 0.014216762199518914,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "stars actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.41737241670921343,
+            "changedGt2": 0.014322032560122535,
+            "changed": 0.017601204292925304,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "stars actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.9247720458066429,
+            "changedGt2": 0.06343591929974156,
+            "changed": 0.0768999984209446,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "stars actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.11162518137205879,
+            "changedGt2": 0.007342607652102512,
+            "changed": 0.009232210624937495,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "stars actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.422913146688984,
+            "changedGt2": 0.014564154389510862,
+            "changed": 0.017759109833830736,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "stars actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.63,
+          "speed": 0.24,
+          "size": 1,
+          "color": "#D2E8FF",
+          "direction": 12
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "stars actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 0.38434910458785776,
+            "changedGt2": 0.012242942938201036,
+            "changed": 0.015001026386015885,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "stars actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "stars actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.03624107614380633,
+              "changedGt2": 0.0057319711348671224,
+              "changed": 0.009369062093722203,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.037397295604436095,
+              "changedGt2": 0.005658281882444588,
+              "changed": 0.009479595972356003,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "stars actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-stars real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/d94199f9-5bc1-42e1-9abb-032ca5f776cb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/1fe8b909-3aa1-4541-8f01-d69471f22715",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c1560956-5879-40d9-87f1-7fe3777b14aa",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/671b7e85-30ce-4b07-89b1-573e27b10df7",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "spectrum actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 1.3955568889801233,
+            "changedGt2": 0.010405975145667861,
+            "changed": 0.010405975145667861,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "spectrum actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.3955568889801233,
+            "changedGt2": 0.010405975145667861,
+            "changed": 0.010405975145667861,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "spectrum actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 4.1042106389735435,
+            "changedGt2": 0.03109686452230942,
+            "changed": 0.031112655076399966,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "spectrum actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.7240056775814485,
+            "changedGt2": 0.010405975145667861,
+            "changed": 0.010405975145667861,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "spectrum actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.5533080333566682,
+            "changedGt2": 0.011479732823824787,
+            "changed": 0.011484996341854969,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "spectrum actual independent parameter layout min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.9743105230006965,
+            "changedGt2": 0.015306310431766385,
+            "changed": 0.015316837467826746,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "spectrum actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 1,
+          "density": 1,
+          "size": 1,
+          "color": "#DBCAFF",
+          "direction": 0,
+          "layout": "linear"
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "spectrum actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 1.2828579499299075,
+            "changedGt2": 0.010374394037486776,
+            "changed": 0.010405975145667861,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "spectrum actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 1.3955568889801233,
+              "changedGt2": 0.010405975145667861,
+              "changed": 0.010405975145667861,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 1.3955568889801233,
+              "changedGt2": 0.010405975145667861,
+              "changed": 0.010405975145667861,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.4495325118736194,
+              "changedGt2": 0.003973956112786664,
+              "changed": 0.003973956112786664,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.4495325118736194,
+              "changedGt2": 0.003973956112786664,
+              "changed": 0.003973956112786664,
+              "exact": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "spectrum actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-spectrum real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/92cc0939-bff1-44c2-a60b-01a0c679567d",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/bd92a03b-e674-4790-8673-6fe2bcb453b8",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/7a05a70c-c242-4f0a-80d0-ca3dc9b6144a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/31f8f515-6e6b-4702-9249-ca6413d69f0b",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "edge-glow actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 30.219669415977584,
+            "changedGt2": 0.3292962150041845,
+            "changed": 0.3366704037644681,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "edge-glow actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 4.439782721975714,
+            "changedGt2": 0.2898250932958571,
+            "changed": 0.3282435113981483,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "edge-glow actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 50.64843208570411,
+            "changedGt2": 0.5050924536942001,
+            "changed": 0.5138614747324817,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "edge-glow actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 26.340054845857875,
+            "changedGt2": 0.3305173511871865,
+            "changed": 0.33737571518051235,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "edge-glow actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.7914576611382182,
+            "changedGt2": 0.28182454588998196,
+            "changed": 0.32575386736987266,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "edge-glow actual independent parameter threshold min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 21.927944192672832,
+            "changedGt2": 0.4768799970524299,
+            "changed": 0.49671293299015196,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "edge-glow actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "speed": 0.5,
+          "size": 1,
+          "direction": 25,
+          "color": "#EDF0FF",
+          "threshold": 0.5
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "edge-glow actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 2.043818787601257,
+            "changedGt2": 0.25704916652191995,
+            "changed": 0.3217483301489049,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "edge-glow actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "edge-glow actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 2.4863508204947355,
+              "changedGt2": 0.29679399116781674,
+              "changed": 0.3297909856990215,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 2.450364147722388,
+              "changedGt2": 0.2957570781158711,
+              "changed": 0.3308647433771784,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "edge-glow actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-edge-glow real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/2c45d66e-cd66-42ce-856a-ce8213d95fbb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c7e15f6e-eeb6-4390-8560-17d0a19ab9c2",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/e789bc8c-435a-4d96-8c71-73a9274be234",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/b822cce8-df8a-4051-a693-ac0c91a6848a",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "dynamic-light actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 50.06379032951377,
+            "changedGt2": 0.9765141825493323,
+            "changed": 0.9992894250659256,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "dynamic-light actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 21.96509585743586,
+            "changedGt2": 0.9594761746856364,
+            "changed": 0.9963260644149337,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dynamic-light actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 43.838457368135714,
+            "changedGt2": 0.9221104601893814,
+            "changed": 0.9752562017401191,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dynamic-light actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 38.49022476976495,
+            "changedGt2": 0.9698926768673646,
+            "changed": 0.9992367898856237,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dynamic-light actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 15.32368530478401,
+            "changedGt2": 0.9848252775189882,
+            "changed": 0.9988157084432093,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dynamic-light actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "color": "#FFEBC0",
+          "speed": 0.55,
+          "direction": 35,
+          "size": 1
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "dynamic-light actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 11.564910581601197,
+            "changedGt2": 0.8505318784969498,
+            "changed": 0.9881781385042134,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "dynamic-light actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 4.9499965787132805,
+              "changedGt2": 0.8537847326396016,
+              "changed": 0.9798354624263765,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 4.819915748621397,
+              "changedGt2": 0.8318779705979883,
+              "changed": 0.9662450588724492,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "dynamic-light actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-dynamic-light real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/693de512-4b46-405d-82d1-53841b715738",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/59e59af9-2d8a-4720-a606-63435b453fad",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/fffa6573-d633-4c86-8414-4d1684ffff12",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/5c37edd9-5b4b-46ee-925d-0dbe7947f569",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "meteors actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.03227238354904985,
+            "changedGt2": 0.0006421491996820835,
+            "changed": 0.0007368925242253417,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "meteors actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.03227238354904985,
+            "changedGt2": 0.0006421491996820835,
+            "changed": 0.0007368925242253417,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.06426053712446991,
+            "changedGt2": 0.001263244327243443,
+            "changed": 0.0014895756025412265,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.08784636141771103,
+            "changedGt2": 0.0018790759367746214,
+            "changed": 0.0022106775726760254,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.0181012385057925,
+            "changedGt2": 0.0006526762357424456,
+            "changed": 0.0007579465963460657,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.03955358349080025,
+            "changedGt2": 0.0008947980651307721,
+            "changed": 0.0010527036060362024,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter startOffset min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.03227238354904985,
+            "changedGt2": 0.0006421491996820835,
+            "changed": 0.0007368925242253417,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter interval min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.12446816536570046,
+            "changedGt2": 0.002989678241142815,
+            "changed": 0.003710780211277614,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual independent parameter tailLength min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.06698703946410368,
+            "changedGt2": 0.0013790417239074252,
+            "changed": 0.0016106365172353899,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "meteors actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "startOffset": 2.5,
+          "audioResponse": 0,
+          "density": 0.64,
+          "speed": 0.9,
+          "size": 1,
+          "color": "#C9E8FF",
+          "direction": -30,
+          "interval": 5,
+          "tailLength": 0.2
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "meteors actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 0.05938301041650218,
+            "changedGt2": 0.0011790280387605468,
+            "changed": 0.0013527241337565202,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "meteors actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "meteors actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.0014685215304205024,
+              "changedGt2": 0.00022633127529778354,
+              "changed": 0.0006579397537726265,
+              "exact": false
+            },
+            "localized": {
+              "changedPixelCountGt2": 43,
+              "peakDelta": 15,
+              "components": 17,
+              "largestComponent": 8
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0035370841162816404,
+              "changedGt2": 0.0004684531046861101,
+              "changed": 0.0017738055761710011,
+              "exact": false
+            },
+            "localized": {
+              "changedPixelCountGt2": 89,
+              "peakDelta": 25,
+              "components": 38,
+              "largestComponent": 37
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "meteors actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-meteors real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/17add21b-5e1c-4677-bef9-5182d398ed50",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/bb319bba-ba34-48f5-812b-051baf8a4e7a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c773d966-1d59-4e46-add2-08c6b6ce102e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/5450a2e7-b3a6-4dfd-86d8-525138c3f338",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "fog actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 37.89079428241581,
+            "changedGt2": 0.8516056361751068,
+            "changed": 0.89211893445341,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "fog actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 69.64547574307716,
+            "changedGt2": 0.9336059835672967,
+            "changed": 0.9651976187844431,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fog actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 12.74585278641872,
+            "changedGt2": 0.7722265207619469,
+            "changed": 0.9027670314284661,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fog actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 21.89644028275619,
+            "changedGt2": 0.890576723670567,
+            "changed": 0.9855463794891229,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fog actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 35.85284782643023,
+            "changedGt2": 0.8694594893334807,
+            "changed": 0.906714669951102,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fog actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 5.082819701698888,
+            "changedGt2": 0.5626121787280183,
+            "changed": 0.8284408933242801,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "fog actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.53,
+          "speed": 0.32,
+          "size": 1,
+          "color": "#B4D2DD",
+          "direction": 12
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "fog actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 2.8891924184286295,
+            "changedGt2": 0.4337770479032776,
+            "changed": 0.790490928326675,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "fog actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fog actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 3.2662462870266564,
+              "changedGt2": 0.6350697679314901,
+              "changed": 0.8690278808550058,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 3.2774575804309416,
+              "changedGt2": 0.6371646481075021,
+              "changed": 0.8741071757541305,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "fog actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-fog real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/5e897cd8-5aea-44bf-8156-f5beaf85b853",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/2540518c-98dd-4f53-9678-140d3c64ad3e",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c3a373bf-e1cb-4efa-8e87-cce234e87866",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/5cbc8716-cad8-4d53-a544-84a9d167d170",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "aurora actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 34.389858253459444,
+            "changedGt2": 0.6549974471937554,
+            "changed": 0.6834993973271856,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "aurora actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 48.30911413237046,
+            "changedGt2": 0.6706774674056646,
+            "changed": 0.6949159679346482,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "aurora actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 16.964669512475414,
+            "changedGt2": 0.7159068778390101,
+            "changed": 0.7484880544458306,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "aurora actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 33.39597270690451,
+            "changedGt2": 0.8473842947149015,
+            "changed": 0.8785811660797844,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "aurora actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 25.117402769663187,
+            "changedGt2": 0.6537815745287835,
+            "changed": 0.6870206908893767,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "aurora actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 11.229770107077503,
+            "changedGt2": 0.4457568149399696,
+            "changed": 0.4655897508776916,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "aurora actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.72,
+          "speed": 0.32,
+          "size": 1,
+          "color": "#62EAC6",
+          "direction": 0
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "aurora actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 4.092797577378101,
+            "changedGt2": 0.5689073462921147,
+            "changed": 0.6868943664566523,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "aurora actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "aurora actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 2.388368677856906,
+              "changedGt2": 0.5613541979188049,
+              "changed": 0.6578555374841436,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 2.379540003614282,
+              "changedGt2": 0.5589856148052235,
+              "changed": 0.6565238674225079,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "aurora actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-aurora real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/33e8b345-23b6-4d3c-b57a-cc6f5f6c0ced",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/23fa2376-c95a-4d53-b100-33166cdcd392",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/9970a240-259c-480e-b135-4d8f966a1d82",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/50559b08-b0a6-48be-9e2b-d46611a7a61b",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "dust actual strength 0/1, hidden equals zero",
+      "passed": true,
+      "detail": {
+        "motion": {
+          "full": {
+            "mae": 0.06350083602211379,
+            "changedGt2": 0.0028054551100864795,
+            "changed": 0.0032318000705311416,
+            "exact": false
+          }
+        },
+        "noContribution": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "dust actual independent parameter density min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.1385375490603743,
+            "changedGt2": 0.005900403711832915,
+            "changed": 0.006747830114692058,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dust actual independent parameter speed min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.11811159009125186,
+            "changedGt2": 0.005410896535026081,
+            "changed": 0.006168843131372147,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dust actual independent parameter size min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.5463356264726885,
+            "changedGt2": 0.023675304099754192,
+            "changed": 0.027291340986488548,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dust actual independent parameter color min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.052286033605808115,
+            "changedGt2": 0.0027528199297846695,
+            "changed": 0.0032370635885613226,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dust actual independent parameter direction min/max",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.13026329871692977,
+            "changedGt2": 0.0054635317153278904,
+            "changed": 0.006321485154247396,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "dust actual reset and independently persisted paired author values equal",
+      "passed": true,
+      "detail": {
+        "params": {
+          "strength": 1,
+          "audioResponse": 0,
+          "density": 0.5,
+          "speed": 0.36,
+          "size": 1,
+          "color": "#F8DB9D",
+          "direction": 38
+        },
+        "seed": 26265
+      }
+    },
+    {
+      "name": "dust actual time change and deterministic A/B/A",
+      "passed": true,
+      "detail": {
+        "difference": {
+          "full": {
+            "mae": 0.1266770884323664,
+            "changedGt2": 0.005626700774263502,
+            "changed": 0.006495181249243369,
+            "exact": false
+          }
+        },
+        "repeat": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "dust actual reduced intrinsic freeze",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dust actual paired PCM 0/1 + reduced audio contract",
+      "passed": true,
+      "detail": {
+        "zero": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ],
+        "normal": [
+          {
+            "full": {
+              "mae": 0.01579932662059334,
+              "changedGt2": 0.0028949349165995567,
+              "changed": 0.0036107733687041747,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.01596951370356919,
+              "changedGt2": 0.0028422997362977467,
+              "changed": 0.003652881512945623,
+              "exact": false
+            }
+          }
+        ],
+        "reduced": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "localized": {
+              "changedPixelCountGt2": 0,
+              "peakDelta": 0,
+              "components": 0,
+              "largestComponent": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "dust actual deletion and single undo recover authored layer",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "effect-dust real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/9d14adef-2c64-4a04-a070-9d93a9c00782",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/7033fa6e-6fee-4683-9e3b-d0372ac7f576",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/223f1b24-13e9-4799-ac58-c9554741c941",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/663b458e-7bff-4b5b-ad4e-f68e06d1b540",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "actual user energy→strength add mapping canonical persisted: loud, falling release tail and settled silence",
+      "passed": true,
+      "detail": {
+        "mapping": {
+          "id": "mapping-af687948-2aac-4b1b-b8ec-a8c6eea4d18c",
+          "target": {
+            "layerId": "fx-ab72cf85-978f-456e-a130-2b213530d4d3",
+            "area": "param",
+            "key": "strength"
+          },
+          "feature": "energy",
+          "amount": 0.5,
+          "mode": "add",
+          "clampMin": 0,
+          "clampMax": 1
+        },
+        "loud": {
+          "mae": 20.45423985149861,
+          "changedGt2": 0.9509019038144715,
+          "changed": 0.9987420191907868,
+          "exact": false
+        },
+        "release": {
+          "mae": 1.0750332040262405,
+          "changedGt2": 0.04193444814645213,
+          "changed": 0.8859079831777964,
+          "exact": false
+        },
+        "quiet": {
+          "mae": 0.008804111158482774,
+          "changedGt2": 0.0,
+          "changed": 0.026343907741055966,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "actual same mapping update ID not duplicate, multiply differs from add",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 12.347658874905475,
+          "changedGt2": 0.925937037797323,
+          "changed": 0.9945259412486117,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "actual remove mapping restores unmapped fixed frame",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual mapping undo preserves exact multiply frame",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual mapping lock and save/refresh reopen exact",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "mapping real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37381/18e01cbd-eb0e-46a3-811f-857c3d8efaae",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/3ae0b7db-5043-4654-87b6-eb93235484bd",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/0c79fbd7-f69d-459f-9abe-5ed6c7865d54",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37381/c215691f-c9ed-4f96-bc25-6184e9954484",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}

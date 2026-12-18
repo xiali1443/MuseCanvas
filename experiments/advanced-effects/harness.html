@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>MuseCanvas 通用叠加效果实际 WebGL2 验证</title></head>
+<style>html,body{margin:0;background:#1b2530}canvas{display:block}</style><canvas id="canvas"></canvas>
+<script type="module">
+import * as THREE from 'three'
+import {AdvancedEffects,ADVANCED_EFFECT_IDS,ADVANCED_EFFECT_PARAMS} from '/src/effects/advanced.ts'
+import {LayerCompositor} from '/src/renderer/compositor.ts'
+import {loadBuiltin} from '/src/renderer/assets.ts'
+import {CONCEPT_THUMBNAILS} from '/src/assets/art/catalog.ts'
+import {analyzePCM} from '/src/analysis/analysis.ts'
+import {sampleAt} from '/src/analysis/sample.ts'
+import {silentFeatures} from '/src/contracts/audio.ts'
+const canvas=document.querySelector('#canvas')
+const gl=new THREE.WebGLRenderer({canvas,alpha:false,preserveDrawingBuffer:true,antialias:false})
+gl.setPixelRatio(1);gl.outputColorSpace=THREE.SRGBColorSpace;gl.toneMapping=THREE.NoToneMapping
+gl.autoClear=false;gl.info.autoReset=false
+const compositor=new LayerCompositor(gl),fx=new AdvancedEffects(),images=new Map()
+const sr=16000,pcm=new Float32Array(sr*9)
+// Original deterministic digital test signal (not a music track; no user data).
+// Real PCM analyzed by the existing production DSP, with different spectral
+// regions in the first and later sections to validate actual audio response.
+for(let i=0;i<pcm.length;i++){
+ const t=i/sr,k=t<4?[81,147,241,618,1220,3050,6030]:[240,472,935,1880,4530,7130]
+ const env=.36+.30*Math.pow(Math.max(0,Math.sin(Math.PI*2*2*t)),3)
+ pcm[i]=env*k.reduce((n,f,j)=>n+Math.sin(Math.PI*2*f*t+j*.62)*(.86/(j+2)),0)/2.0
+}
+const analysis=analyzePCM([pcm],sr)
+const copy=document.createElement('canvas'),ctx=copy.getContext('2d',{willReadFrequently:true})
+function hash(){
+ copy.width=canvas.width;copy.height=canvas.height;ctx.drawImage(canvas,0,0);let h=2166136261
+ for(const v of ctx.getImageData(0,0,copy.width,copy.height).data){h=Math.imul(h^v,16777619)}
+ return (h>>>0).toString(16).padStart(8,'0')
+}
+async function draw(o={}){
+ const {id='snow',w=640,h=360,t=3,params={},quality='high',motion='normal',seed=1934,
+  audio='silence',audioTime=2.7,backdrop='',background='#203342',blend='normal',opacity=1,transform={},overlay=[],skip=false}=o
+ const feature=audio==='pcm'?sampleAt(analysis,audioTime):silentFeatures(t)
+ const full={x:w/2,y:h/2,width:w,height:h,rotation:0,opacity}
+ compositor.resize({width:w,height:h});gl.info.reset();compositor.begin(background)
+ if(backdrop){
+  if(!images.has(backdrop)){const i=await loadBuiltin(CONCEPT_THUMBNAILS[backdrop].url);images.set(backdrop,i)}
+  const i=images.get(backdrop);compositor.beginLayer();compositor.drawImage(i.texture,i.width,i.height,w/h,'cover')
+  compositor.merge({...full,opacity:1},'normal',{width:w,height:h})
+ }
+ let count=0,targetRestored=true
+ const layers=skip?[]:[{id,params,...transform,blend,opacity},...overlay]
+ for(const layer of layers){
+  compositor.beginLayer()
+  const prev=gl.getRenderTarget(),beforeColor=gl.getClearColor(new THREE.Color()).clone(),beforeAlpha=gl.getClearAlpha(),beforeAuto=gl.autoClear
+  const a={...full,...layer},height=a.height||h,width=a.width||w
+  count+=fx.draw(gl,{effectId:layer.id,seed:layer.seed??seed,params:layer.params??{},aspect:width/height,pixelHeight:height,
+   timeSec:t,audio:feature,quality,motion})
+  targetRestored&&=gl.getRenderTarget()===prev&&gl.getClearColor(new THREE.Color()).equals(beforeColor)&&gl.getClearAlpha()===beforeAlpha&&gl.autoClear===beforeAuto
+  compositor.merge(a,layer.blend??'normal',{width:w,height:h})
+ }
+ compositor.present()
+ return {
+  hash:hash(),count,targetRestored,error:gl.getContext().getError(),width:canvas.width,height:canvas.height,
+  calls:gl.info.render.calls,triangles:gl.info.render.triangles,precision:compositor.colorPrecision,
+  audio:{energy:feature.energy,low:feature.low,mid:feature.mid,high:feature.high,onset:feature.onset,beatPulse:feature.beatPulse,spectrum:Array.from(feature.spectrum)}
+ }
+}
+window.probe={draw,ids:ADVANCED_EFFECT_IDS,descriptors:ADVANCED_EFFECT_PARAMS,dispose:()=>{
+ const before={...gl.info.memory};fx.dispose();fx.dispose()
+ compositor.dispose();for(const i of images.values())i.texture.dispose();images.clear()
+ const after={...gl.info.memory};gl.dispose();return {before,after}
+}};window.__ready=true
+</script></html>

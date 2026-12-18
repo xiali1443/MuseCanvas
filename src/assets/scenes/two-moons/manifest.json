@@ -1,0 +1,82 @@
+[
+  {
+    "file": "sky.webp",
+    "sha256": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "bytes": 408028,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "source": "Built-in original static image generation, targeted separated layer",
+    "referenceAsset": "design/template-concepts/v10/04-under-two-moons.webp",
+    "role": "subject-free detailed diagonal Milky Way background"
+  },
+  {
+    "file": "ground.png",
+    "sha256": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "bytes": 531938,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "source": "Built-in original static image generation, targeted separated layer",
+    "referenceAsset": "design/template-concepts/v10/04-under-two-moons.webp",
+    "role": "foreground independent salt flat, mountains and tiny original observer, transparent upper sky",
+    "alphaPixelCounts": {
+      "transparent": 1324464,
+      "partial": 248712,
+      "opaque": 176
+    },
+    "solidAlphaBounds": [
+      0,
+      756,
+      1671,
+      940
+    ],
+    "alphaAtLeast250": 237689
+  },
+  {
+    "file": "moon-near.png",
+    "sha256": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "bytes": 2891148,
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "source": "Built-in original static image generation, targeted separated layer",
+    "referenceAsset": "design/template-concepts/v10/04-under-two-moons.webp",
+    "role": "isolated original intact near front lunar disc texture; shader phase and surface libration",
+    "alphaPixelCounts": {
+      "transparent": 441696,
+      "partial": 1130458,
+      "opaque": 362
+    },
+    "solidAlphaBounds": [
+      27,
+      22,
+      1221,
+      1222
+    ],
+    "alphaAtLeast250": 1105488
+  },
+  {
+    "file": "moon-far.png",
+    "sha256": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "bytes": 2812838,
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "source": "Built-in original static image generation, targeted separated layer",
+    "referenceAsset": "design/template-concepts/v10/04-under-two-moons.webp",
+    "role": "distinct isolated original intact far front lunar disc texture; independent phase",
+    "alphaPixelCounts": {
+      "transparent": 405961,
+      "partial": 1165998,
+      "opaque": 557
+    },
+    "solidAlphaBounds": [
+      15,
+      21,
+      1235,
+      1237
+    ],
+    "alphaAtLeast250": 1142642
+  }
+]

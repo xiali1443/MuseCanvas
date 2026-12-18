@@ -1,0 +1,663 @@
+{
+  "scope": "v0.2 actual user-entry stage QA / regression",
+  "nativeBufferSampling": true,
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-B-mjaKj9.css": "6bbde845bb16c0b9269e999eed9db3271526c2bd281c4800608df56945952c88",
+    "assets/index-CHlNkocW.js": "404dd6f36a2e983581fd4deadbaf972505212f47ecc05dde8f4219b4b3f3a5cb",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "9f76351c806f2c7fbf94c46e0f4abe34c4cbb67ab00c1c9fb6882bda020c0b30",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "static root actual live scene/assets",
+      "passed": true,
+      "detail": {
+        "viewport": [
+          1366,
+          768
+        ]
+      }
+    },
+    {
+      "name": "root actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual upload PNG orientation fixture metadata",
+      "passed": true,
+      "detail": {
+        "w": 640,
+        "h": 360
+      }
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-60bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n60 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-90bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n90 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-120bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser WAV BPM rhythm-150bpm.wav",
+      "passed": true,
+      "detail": "节拍估计\n150 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "silence actual UI truthful uncertainty",
+      "passed": true,
+      "detail": "节拍估计\n不确定\n可信度 0%\n低频 / 中频 / 高频\n0 / 0 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "real browser frequency low",
+      "passed": true,
+      "detail": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "real browser frequency mid",
+      "passed": true,
+      "detail": [
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "name": "real browser frequency high",
+      "passed": true,
+      "detail": [
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "name": "actual static image decode orientation.jpg",
+      "passed": true,
+      "detail": {
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "name": "actual static image decode orientation-exif.jpg",
+      "passed": true,
+      "detail": {
+        "width": 360,
+        "height": 640
+      }
+    },
+    {
+      "name": "actual static image decode orientation.webp",
+      "passed": true,
+      "detail": {
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "name": "actual image header rejection, previous asset retained oversized-header.png",
+      "passed": true,
+      "detail": "图片尺寸超过本地处理上限（最长边 8192px、3277 万像素）。；保留此前图片 orientation.webp。"
+    },
+    {
+      "name": "actual image header rejection, previous asset retained animated.webp",
+      "passed": true,
+      "detail": "请选择静态 WebP 图片，不支持已有动画。；保留此前图片 orientation.webp。"
+    },
+    {
+      "name": "actual browser compressed audio decode mp3",
+      "passed": true,
+      "detail": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "actual browser compressed audio decode ogg",
+      "passed": true,
+      "detail": "节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）"
+    },
+    {
+      "name": "fake image rejected",
+      "passed": true,
+      "detail": "请选择有效的 PNG、JPEG 或 WebP 图片。；保留此前图片 orientation-alpha.png。"
+    },
+    {
+      "name": "damaged audio rejected",
+      "passed": true,
+      "detail": "无法解码音频。请尝试此浏览器支持的完整 WAV、MP3 或其他音频文件。 (Unable to decode audio data)；保留此前音频 qa-rhythm-120.ogg。"
+    },
+    {
+      "name": "rapid actual audio upload latest result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual PNG export orientation/dimensions",
+      "passed": true,
+      "detail": {
+        "bytes": 65207,
+        "uiSpecs": "1920 × 1080\n时间 00:01.00\n本地编码 · 均衡画质",
+        "notice": "静态导出采用当前帧的原始画布分辨率，而非页面截图。",
+        "suggestedFilename": "orientation-alpha.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            240,
+            60,
+            50,
+            255
+          ],
+          [
+            30,
+            210,
+            80,
+            255
+          ],
+          [
+            35,
+            95,
+            230,
+            255
+          ],
+          [
+            255,
+            215,
+            0,
+            255
+          ]
+        ],
+        "reference": [
+          [
+            240,
+            60,
+            50,
+            255
+          ],
+          [
+            30,
+            210,
+            80,
+            255
+          ],
+          [
+            35,
+            95,
+            230,
+            255
+          ],
+          [
+            255,
+            215,
+            0,
+            255
+          ]
+        ],
+        "maxCornerChannelDelta": 0
+      }
+    },
+    {
+      "name": "actual JPG export decode",
+      "passed": true,
+      "detail": {
+        "bytes": 37723,
+        "uiSpecs": "1920 × 1080\n时间 00:01.00\n本地编码 · 均衡画质",
+        "notice": "静态导出采用当前帧的原始画布分辨率，而非页面截图。",
+        "suggestedFilename": "orientation-alpha.jpg",
+        "actualFormat": "JPEG",
+        "dimensions": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "name": "upload actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34651/ff707cdf-9ccc-4ad1-a9cc-0695a58f8859",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/7ac6e38f-e1a6-492e-a0ab-1c488d6c20cd",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/41f93821-c195-47bc-865c-027de65f4cbd",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/331bb8d8-1161-4106-a16a-5b652f219914",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/f8bfb904-6ee5-43f5-9484-370be62f6f68",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/3adcb6cd-a573-4da3-a4c2-8745fed508d7",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/b3bfd66c-4f72-4f44-84c7-c4ab2c800337",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/3dc9624f-d3f0-4c33-807d-f2c659e3b1fb",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/8d10fe1c-e5bf-44e9-a782-a52f302dc750",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/680fc660-890a-4537-a7e0-bd03b453d46c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/ceb8ce01-2984-4889-abd6-f167b683bfea",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/8e3693b4-1090-4767-aee9-b9dea5247ae4",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/a37f7f4a-6946-4e3b-9fb7-f8958e69d0ee",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual analysis worker canceled; no late features overwrite",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "skipped real music retained, actual play/pause time",
+      "passed": true,
+      "detail": {
+        "timeline": 0.459
+      }
+    },
+    {
+      "name": "skip-analysis actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34651/e3fda96e-95db-4394-a06c-65c3e3cf19b9",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/570cd683-2f6b-4922-a5de-ccf298a8006f",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "native held slider multiple actual preview pixel revisions + commit",
+      "passed": true,
+      "detail": {
+        "lowToHigh": {
+          "exact": false,
+          "MAEByte": 0.1786885418476001,
+          "changedPixelFraction": 0.005137193597456668,
+          "p95PixelChannel": 0.0
+        },
+        "highToMid": {
+          "exact": false,
+          "MAEByte": 0.10519798723070525,
+          "changedPixelFraction": 0.005131930079426487,
+          "p95PixelChannel": 0.0
+        },
+        "midToCommit": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "undo restores prior actual rain scene then redo",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fireflies actual added layer changes pixel",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.0495639175311995,
+        "changedPixelFraction": 0.003026522867354082,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual added layer changes pixel",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 15.098681751909341,
+        "changedPixelFraction": 0.9699558390837267,
+        "p95PixelChannel": 46.0
+      }
+    },
+    {
+      "name": "rain actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.2854379510177012,
+        "changedPixelFraction": 0.005226673403969745,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "rain actual particle-density min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.31956791780490246,
+        "changedPixelFraction": 0.010748103817629627,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.06210293335859822,
+        "changedPixelFraction": 0.0031581108181086073,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual particle-density min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.12203334965023922,
+        "changedPixelFraction": 0.010616515866875101,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual independent strength min/max",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 33.35708890608305,
+        "changedPixelFraction": 0.980951328248775,
+        "p95PixelChannel": 92.0
+      }
+    },
+    {
+      "name": "rain actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.16177554253712095,
+        "changedPixelFraction": 0.0054056330169958994,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "fireflies actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 0.03420102428060867,
+        "changedPixelFraction": 0.003026522867354082,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "dynamic-light actual layer visibility independent",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 14.385536905156668,
+        "changedPixelFraction": 0.9691926289693505,
+        "p95PixelChannel": 44.0
+      }
+    },
+    {
+      "name": "actual audio clock seek/play/pause",
+      "passed": true,
+      "detail": {
+        "playing": 1.511,
+        "paused": 1.789
+      }
+    },
+    {
+      "name": "loop toggle actual supported full interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual GIF export canceled without download",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual animated GIF true decode",
+      "passed": true,
+      "detail": {
+        "bytes": 258287,
+        "uiSpecs": "480 × 270\n2.00 秒 · 20 帧\n本地编码 · 均衡画质",
+        "notice": "GIF 为无声动态图片，使用相同实时图形引擎逐帧采样，按当前区间导出。",
+        "suggestedFilename": "orientation-alpha.gif",
+        "dimensions": [
+          480,
+          270
+        ],
+        "frames": 20,
+        "distinctFrames": 20,
+        "durationSec": 2.0,
+        "loop": 0
+      }
+    },
+    {
+      "name": "effects actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:34651/6f18edcc-9832-4c78-b5fe-72a3800913b9",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:34651/599fbd1f-7ff3-473e-9cde-9707b63820db",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "390px emulated entry, actual render and no page horizontal overflow",
+      "passed": true,
+      "detail": {
+        "canvas": {
+          "x": 24.328125,
+          "y": 150.5,
+          "width": 341.328125,
+          "height": 192.171875
+        },
+        "timeline": {
+          "x": 94,
+          "y": 479.5,
+          "width": 296,
+          "height": 43
+        },
+        "note": "not physical device"
+      }
+    },
+    {
+      "name": "mobile touch add effect and parameter visible actual pixel change",
+      "passed": true,
+      "detail": {
+        "actualFramebuffer": {
+          "exact": false,
+          "MAEByte": 0.38685239491691104,
+          "changedPixelFraction": 0.007438294232649072,
+          "p95PixelChannel": 0.0
+        },
+        "before": {
+          "cssBox": {
+            "x": 24.328125,
+            "y": 150.5,
+            "width": 341.328125,
+            "height": 192.171875
+          },
+          "drawingBuffer": [
+            341,
+            192
+          ]
+        },
+        "after": {
+          "cssBox": {
+            "x": 24.328125,
+            "y": 50,
+            "width": 341.328125,
+            "height": 192.171875
+          },
+          "drawingBuffer": [
+            341,
+            192
+          ]
+        }
+      }
+    },
+    {
+      "name": "mobile actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "simulated actual WebGL context loss + user retry same frame recovery",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual PNG export after recovered context",
+      "passed": true,
+      "detail": {
+        "bytes": 2751036,
+        "uiSpecs": "1920 × 1080\n时间 00:02.00\n本地编码 · 均衡画质",
+        "notice": "静态导出采用当前帧的原始画布分辨率，而非页面截图。",
+        "suggestedFilename": "未命名作品.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "channelExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            21,
+            255
+          ],
+          [
+            40,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "name": "context-loss actual subpath no external request/pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}

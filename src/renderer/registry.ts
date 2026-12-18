@@ -1,18 +1,21 @@
-import type { EffectId, ParameterRegistry, TemplateId } from '../contracts/types'
+import {EFFECT_IDS,type EffectId,type ParameterRegistry,type TemplateId} from '../contracts/types'
+import {ADVANCED_EFFECT_PARAMS,ADVANCED_EFFECT_IDS} from '../effects/advancedParams'
+import {imageEffectParams} from '../effects/imageProcessing'
 import {ACTIVE_SCENE_MODULES,SCENE_MODULES,legacyParams} from './sceneDefinitions'
 /** Active renderers only. The other template/effect IDs are design concepts until implemented. */
 export const IMPLEMENTED_TEMPLATE_IDS: readonly TemplateId[] = Object.freeze(ACTIVE_SCENE_MODULES.map(m=>m.templateId))
-export const IMPLEMENTED_EFFECT_IDS: readonly EffectId[] = ['rain','fireflies','dynamic-light'] as const
+const BASIC_EFFECT_IDS=['rain','fireflies','dynamic-light'] as const
+export const IMPLEMENTED_EFFECT_IDS: readonly EffectId[] = Object.freeze(EFFECT_IDS.filter(id=>[...BASIC_EFFECT_IDS,...ADVANCED_EFFECT_IDS,'ripple','edge-glow'].includes(id)))
 export const PARAMETER_REGISTRY: ParameterRegistry = {
   "deep-sea": legacyParams,
   "luminous-reef": SCENE_MODULES.get("luminous-reef")!.params,
-  "starry-reverie": {},
+  "starry-reverie": SCENE_MODULES.get("starry-reverie")!.params,
   "afterglow-highway": SCENE_MODULES.get("afterglow-highway")!.params,
   "bloom-within": SCENE_MODULES.get("bloom-within")!.params,
   "shattered-orbit": {},
-  "two-moons": {},
+  "two-moons": SCENE_MODULES.get("two-moons")!.params,
   "digital-echo": {},
-  "vinyl-memories": {},
+  "vinyl-memories": SCENE_MODULES.get("vinyl-memories")!.params,
   "rain": {
     "density": {
       "kind": "number",
@@ -75,7 +78,7 @@ export const PARAMETER_REGISTRY: ParameterRegistry = {
       "animatable": true
     }
   },
-  "snow": {},
+  "snow": ADVANCED_EFFECT_PARAMS["snow"],
   "fireflies": {
     "density": {
       "kind": "number",
@@ -138,13 +141,13 @@ export const PARAMETER_REGISTRY: ParameterRegistry = {
       "animatable": true
     }
   },
-  "petals": {},
-  "bokeh": {},
-  "grain": {},
-  "ripple": {},
-  "stars": {},
-  "spectrum": {},
-  "edge-glow": {},
+  "petals": ADVANCED_EFFECT_PARAMS["petals"],
+  "bokeh": ADVANCED_EFFECT_PARAMS["bokeh"],
+  "grain": ADVANCED_EFFECT_PARAMS["grain"],
+  "ripple": imageEffectParams["ripple"],
+  "stars": ADVANCED_EFFECT_PARAMS["stars"],
+  "spectrum": ADVANCED_EFFECT_PARAMS["spectrum"],
+  "edge-glow": imageEffectParams["edge-glow"],
   "dynamic-light": {
     "color": {
       "kind": "color",
@@ -198,8 +201,8 @@ export const PARAMETER_REGISTRY: ParameterRegistry = {
       "animatable": true
     }
   },
-  "meteors": {},
-  "fog": {},
-  "aurora": {},
-  "dust": {}
+  "meteors": ADVANCED_EFFECT_PARAMS["meteors"],
+  "fog": ADVANCED_EFFECT_PARAMS["fog"],
+  "aurora": ADVANCED_EFFECT_PARAMS["aurora"],
+  "dust": ADVANCED_EFFECT_PARAMS["dust"]
 }

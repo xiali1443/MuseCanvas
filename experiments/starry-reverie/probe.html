@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MuseCanvas Starry Reverie — actual scene probe</title>
+<style>html,body{margin:0;background:#11151d;min-height:100%;display:grid;place-items:center}canvas{display:block;max-width:100vw;max-height:100vh}</style></head>
+<body><canvas id="canvas"></canvas><script type="module">
+import * as THREE from 'three'
+import {sceneModule} from '/src/scenes/starry-reverie/index.ts'
+import {LayerCompositor} from '/src/renderer/compositor.ts'
+import {silentFeatures} from '/src/contracts/audio.ts'
+import {analyzePCM} from '/src/analysis/analysis.ts'
+import {sampleAt} from '/src/analysis/sample.ts'
+import {synthesizeDemoPCM} from '/src/audio/demo-synth.ts'
+const canvas=document.querySelector('canvas')
+const ctx=canvas.getContext('webgl2',{alpha:false,depth:false,antialias:false,preserveDrawingBuffer:true,stencil:false})
+if(!ctx)throw Error('WebGL2 required')
+const gl=new THREE.WebGLRenderer({canvas,context:ctx,alpha:false,antialias:false,preserveDrawingBuffer:true})
+gl.setPixelRatio(1);gl.outputColorSpace=THREE.SRGBColorSpace;gl.toneMapping=THREE.NoToneMapping
+gl.autoClear=false;gl.info.autoReset=false
+const comp=new LayerCompositor(gl)
+const scene=await sceneModule.prepareScene()
+const read=document.createElement('canvas');const readCtx=read.getContext('2d',{willReadFrequently:true})
+let analysis
+function demoAudio(time){
+ if(!analysis){
+  const pcm=synthesizeDemoPCM()
+  analysis=analyzePCM(pcm.channels,pcm.sampleRate)
+ }
+ return sampleAt(analysis,time)
+}
+function hashPixels(pixels){let h=2166136261;for(const p of pixels){h ^=p; h=Math.imul(h,16777619)}return (h>>>0).toString(16)}
+function render({width=960,height=540,time=0,seed=6334,motion='normal',audioMode='silent',params={},quality='balanced'}={}){
+ const audio=audioMode==='max'?{...silentFeatures(time),energy:1,low:1,mid:1,high:1,beatPulse:1,onset:1}:
+  audioMode==='demo'?demoAudio(time):silentFeatures(time)
+ comp.resize({width,height})
+ gl.info.reset()
+ const start=performance.now()
+ comp.begin('#000000');comp.beginLayer()
+ const stats=scene.render(gl,{timeSec:time,seed,motion,params,audio,aspect:width/height,pixelHeight:height,quality})
+ comp.merge({x:width/2,y:height/2,width,height,rotation:0,opacity:1},'normal',{width,height})
+ comp.present()
+ const submissionMs=performance.now()-start
+ // Chromium may defer GPU work until the canvas is copied; finish alone is
+ // not a credible GPU time or FPS measure. Capture actual complete readback below.
+ ctx.finish()
+ const finishReturnMs=performance.now()-start
+ read.width=width;read.height=height
+ readCtx.drawImage(canvas,0,0)
+ const pix=readCtx.getImageData(0,0,width,height).data
+ const completeReadbackMs=performance.now()-start
+ return {hash:hashPixels(pix),stats,submissionMs,finishReturnMs,completeReadbackMs,glError:ctx.getError(),
+  info:{calls:gl.info.render.calls,triangles:gl.info.render.triangles,textures:gl.info.memory.textures,geometries:gl.info.memory.geometries},
+  audio:{low:audio.low,mid:audio.mid,high:audio.high,onset:audio.onset,beatPulse:audio.beatPulse},precision:comp.colorPrecision}
+}
+async function abortedPrepare(){const signal=AbortSignal.abort();try{const p=await sceneModule.prepareScene(signal);p.dispose();return 'unexpected-success'}catch(e){return e.name}}
+function dispose(){scene.dispose();comp.dispose();gl.setRenderTarget(null);gl.dispose();return {textures:gl.info.memory.textures,geometries:gl.info.memory.geometries}}
+window.starry={render,dispose,abortedPrepare,demoAudio,renderer:gl}
+window.__ready=true
+</script></body></html>

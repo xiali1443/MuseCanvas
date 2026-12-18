@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "isolated real scene+production compositor, not product QA",
+  "defaultHash": "b7d57ba7",
+  "reducedHighTwinkleHash": "5c85aa6b",
+  "viewport": [
+    581,
+    327
+  ],
+  "seed": 25370,
+  "sparseThreshold": {
+    "changedPixelCountGt2": 12,
+    "peakDelta": 15,
+    "components": 3,
+    "orLargestComponent": 10
+  },
+  "cases": [
+    {
+      "timeSec": 3.1,
+      "full": {
+        "MAEByte": 0.0018860939608148627,
+        "changedGt2": 0.00027896645559959365,
+        "pixelsGt2": 53,
+        "totalPixels": 189987,
+        "maxDelta": 22
+      },
+      "sparse": {
+        "changedPixelCountGt2": 53,
+        "peakDelta": 22,
+        "components": 36,
+        "largestComponent": 4
+      },
+      "moonAndStarGeometryUnchanged": true
+    },
+    {
+      "timeSec": 6.2,
+      "full": {
+        "MAEByte": 0.0018738124187444405,
+        "changedGt2": 0.00023159479332796455,
+        "pixelsGt2": 44,
+        "totalPixels": 189987,
+        "maxDelta": 22
+      },
+      "sparse": {
+        "changedPixelCountGt2": 44,
+        "peakDelta": 22,
+        "components": 31,
+        "largestComponent": 4
+      },
+      "moonAndStarGeometryUnchanged": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

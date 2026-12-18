@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "isolated real scene+production compositor, not product QA",
+  "defaultHash": "b7d57ba7",
+  "reducedHighDriftHash": "5c85aa6b",
+  "viewport": [
+    581,
+    327
+  ],
+  "seed": 25370,
+  "threshold": {
+    "MAEByte": 0.005,
+    "changedGt2": 0.0005
+  },
+  "cases": [
+    {
+      "timeSec": 3.1,
+      "full": {
+        "MAEByte": 0.19397818447227091,
+        "changedGt2": 0.01649586550658729,
+        "pixelsGt2": 3134,
+        "totalPixels": 189987,
+        "maxDelta": 7
+      },
+      "galaxyROI": {
+        "MAEByte": 0.3841284858314187,
+        "changedGt2": 0.03644636662612065,
+        "pixelsGt2": 1618,
+        "totalPixels": 44394,
+        "maxDelta": 7
+      },
+      "terrainROI": {
+        "MAEByte": 0.0026061173533083646,
+        "changedGt2": 0.0,
+        "pixelsGt2": 0,
+        "totalPixels": 21360,
+        "maxDelta": 2
+      },
+      "moonAndStarGeometryUnchanged": true
+    },
+    {
+      "timeSec": 6.2,
+      "full": {
+        "MAEByte": 0.22146778463789626,
+        "changedGt2": 0.02324369562127935,
+        "pixelsGt2": 4416,
+        "totalPixels": 189987,
+        "maxDelta": 7
+      },
+      "galaxyROI": {
+        "MAEByte": 0.456390503221156,
+        "changedGt2": 0.054309140874893004,
+        "pixelsGt2": 2411,
+        "totalPixels": 44394,
+        "maxDelta": 7
+      },
+      "terrainROI": {
+        "MAEByte": 0.002028714107365793,
+        "changedGt2": 0.0,
+        "pixelsGt2": 0,
+        "totalPixels": 21360,
+        "maxDelta": 2
+      },
+      "moonAndStarGeometryUnchanged": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

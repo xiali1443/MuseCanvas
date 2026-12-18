@@ -6,6 +6,9 @@ import {DEEP_SEA_ART} from '../scenes/deepSeaAssets'
 import {luminousReefScene} from '../scenes/luminous-reef'
 import {afterglowHighwayScene} from '../scenes/afterglow-highway'
 import {bloomWithinScene} from '../scenes/bloom-within'
+import {twoMoonsScene} from '../scenes/two-moons'
+import {sceneModule as starryReverieScene} from '../scenes/starry-reverie'
+import {vinylMemories} from '../scenes/vinyl-memories'
 
 export const legacyParams={
     "waterColor": {
@@ -107,6 +110,6 @@ const legacy:SceneModule={
 }
 /** Single activation source: only completed renderer modules enter this list.
  * Art direction catalog is separately maintained and not a capability check. */
-export const ACTIVE_SCENE_MODULES=Object.freeze([legacy,luminousReefScene,afterglowHighwayScene,bloomWithinScene] as const)
+export const ACTIVE_SCENE_MODULES=Object.freeze([legacy,luminousReefScene,afterglowHighwayScene,bloomWithinScene,twoMoonsScene,starryReverieScene,vinylMemories] as const)
 export const SCENE_MODULES:ReadonlyMap<TemplateId,SceneModule>=new Map(ACTIVE_SCENE_MODULES.map(m=>[m.templateId,m]))
 export const DEFAULT_SCENE_ID:TemplateId='luminous-reef'

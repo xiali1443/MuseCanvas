@@ -11,4 +11,5 @@
 - [x] v0.2 core workflow, render/audio/export and independent C2/C3 targeted regression; provisional art remains.
 - [x] v0.3 actual editable canvas, keyframe timeline, local project snapshots and portable files; independent technical QA.
 - [x] v0.4 approved marine-life, sunset highway and flower templates integrated, exact C3 independent technical acceptance and old-version regression.
-- [ ] v0.5 remaining three approved templates and all 15 effects; continue v0.6→v1.0 (PRODUCT.md).
+- [x] v0.5 remaining three approved templates and all 15 effects; independent C4 technical acceptance.
+- [ ] Continue v0.6→v1.0 (PRODUCT.md).

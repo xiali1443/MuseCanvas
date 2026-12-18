@@ -1,7 +1,7 @@
 # MuseCanvas · 让声音，有自己的形状
 Give Sound a Shape.
 
-An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.4 extends the local editor with the first three approved actual dynamic scenes, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. Three remaining approved concepts are still static references in v0.4. The legacy whale scene remains compatible with earlier saved projects.
+An original local-first AI-assisted dynamic music visual creation studio, designed as the creator-side complement to 《一年，听成一天》. v0.5 integrates all six approved actual dynamic scenes and fifteen composable effects, while retaining editable layers, keyframes, undo/redo, local autosave, recovery and portable project files. The legacy whale scene remains available only for early project compatibility and is not a seventh headline template.
 
 - [Product scope and milestones](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
@@ -55,3 +55,18 @@ Open the loopback URL shown by the development or preview server. Production sta
   themes are not presented as playable new templates.
 - [v0.4 release notes](docs/RELEASE-v0.4.md) and
   [independent technical evidence](docs/qa/v0.4-technical-report.md).
+
+
+## v0.5 six actual templates and fifteen effects
+
+- Six approved scenes are now genuinely selectable and editable, including
+  the two-moon, painterly starry coast and vinyl turntable modules.
+- Real audio-driven image overlays and two underlying-frame sampling effects,
+  custom feature mappings, blend modes and local vinyl cover binding.
+- The active capability registry and shared renderer are the source of truth
+  for preview, projects and real media export. See [v0.5 release notes](docs/RELEASE-v0.5.md),
+  [independent QA evidence](docs/qa/v0.5-technical-report.md) and
+  [optional static deployment](docs/DEPLOYMENT.md).
+- The full AI assistant and extended export UI remain future-stage work in
+  this tag; see version changelog, rather than treating all experiment modules
+  as production features.

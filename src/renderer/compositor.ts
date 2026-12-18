@@ -109,6 +109,8 @@ export class LayerCompositor{
   u.uBlend!.value=blendMode==='normal'?0:blendMode==='screen'?1:blendMode==='multiply'?2:3
   this.draw(this.composite,this.next);[this.below,this.next]=[this.next,this.below]
  }
+ /** Read-only sampling source: never the currently bound scratch target. */
+ get lowerTexture():THREE.Texture{return this.below.texture}
  get colorPrecision(){return this.precision===THREE.HalfFloatType?'rgba16f-linear' as const:'rgba8-linear' as const}
  present(){
   this.presentMat.uniforms.uTexture!.value=this.below.texture

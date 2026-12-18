@@ -37,13 +37,13 @@ export const CONCEPT_THUMBNAILS: Readonly<Record<TemplateId, ConceptThumbnail>> 
   'afterglow-highway': {
     id: 'afterglow-highway', title: '日落公路', subtitle: 'Afterglow Highway',
     url: new URL('../../../design/template-concepts/v2/02-afterglow-highway-v2.webp', import.meta.url).href,
-    revision: 2, label: '静态概念',
+    revision: 2, label: '静态概念', approved: true,
     alt: '落日照亮远方公路、道路标记和稀疏电线杆的静态概念图'
   },
   'bloom-within': {
     id: 'bloom-within', title: '花的独白', subtitle: 'Bloom Within',
     url: new URL('../../../design/template-concepts/03-bloom-within.webp', import.meta.url).href,
-    revision: 1, label: '静态概念',
+    revision: 1, label: '静态概念', approved: true,
     alt: '层叠柔粉花瓣在静谧暗色背景中透光的静态概念图'
   },
   'shattered-orbit': {
@@ -73,7 +73,7 @@ export const CONCEPT_THUMBNAILS: Readonly<Record<TemplateId, ConceptThumbnail>> 
   'vinyl-memories': {
     id: 'vinyl-memories', title: '黑胶时代', subtitle: 'Vinyl Memories',
     url: new URL('../../../design/template-concepts/06-vinyl-memories.webp', import.meta.url).href,
-    revision: 1, label: '静态概念',
+    revision: 1, label: '静态概念', approved: true,
     alt: '暖色木桌上的黑胶唱片和金属唱针静态概念图'
   }
 })

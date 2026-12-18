@@ -1,0 +1,1456 @@
+{
+  "status": "pass",
+  "timestampUTC": "2026-12-18T20:17:40.070879+00:00",
+  "sourceSHA256": {
+    "src/scenes/starry-reverie/index.ts": "48a0b38861a845a90298ddf8140548fc25c45365156d64692c7708ef9271e3f3",
+    "src/scenes/starry-reverie/motion.ts": "e47c75d0e622797b5766b27a7ca0b94eb14eb387e66ca76d06f38cdc4755367e",
+    "src/scenes/starry-reverie/shaders.ts": "2daff42f6c44cf34398116c8a688106aba6e6e76dd17e350bacd401b79ab956d",
+    "src/assets/scenes/starry-reverie/motion-map.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "src/assets/scenes/starry-reverie/light-composition-map.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "design/template-concepts/v6/05-starry-reverie-coast-B.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5"
+  },
+  "backend": {
+    "isWebGL2": true,
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "method": "Actual sceneModule + shared LayerCompositor; PNGs from WebGL2 canvas; tests not integrated editor version or physical GPU performance.",
+  "frames": {
+    "wide-silent-t1": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 209.79999999981374,
+      "finishReturnMs": 209.79999999981374,
+      "completeReadbackMs": 675.7999999998137,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35
+      }
+    },
+    "wide-silent-t4": {
+      "hash": "b40f99af",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.8999999994412065,
+      "finishReturnMs": 0.8999999994412065,
+      "completeReadbackMs": 130.3999999994412,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 4.25
+      }
+    },
+    "wide-seek-back": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.900000000372529,
+      "finishReturnMs": 0.900000000372529,
+      "completeReadbackMs": 81.09999999962747,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35
+      }
+    },
+    "wide-low-t1": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.599999999627471,
+      "finishReturnMs": 0.599999999627471,
+      "completeReadbackMs": 80.59999999962747,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "quality": "low"
+      }
+    },
+    "wide-low-t4": {
+      "hash": "b40f99af",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 83.20000000018626,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 4.25,
+        "quality": "low"
+      }
+    },
+    "wide-high-t1": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 81.70000000018626,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "quality": "high"
+      }
+    },
+    "wide-reduced-t1": {
+      "hash": "5fcb461d",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": true,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 80.09999999962747,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "motion": "reduced"
+      }
+    },
+    "wide-reduced-max-t8": {
+      "hash": "5fcb461d",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": true,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 76.90000000037253,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 1,
+        "mid": 1,
+        "high": 1,
+        "onset": 1,
+        "beatPulse": 1
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 8.7,
+        "motion": "reduced",
+        "audioMode": "max",
+        "seed": 1
+      }
+    },
+    "wide-low-reduced": {
+      "hash": "5fcb461d",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": true,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 75.29999999981374,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 1,
+        "mid": 1,
+        "high": 1,
+        "onset": 1,
+        "beatPulse": 1
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 8.7,
+        "motion": "reduced",
+        "quality": "low",
+        "audioMode": "max"
+      }
+    },
+    "wide-audio-max-t1": {
+      "hash": "e7f9aebf",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 89.3999999994412,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 1,
+        "mid": 1,
+        "high": 1,
+        "onset": 1,
+        "beatPulse": 1
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "audioMode": "max"
+      }
+    },
+    "wide-audio-disabled-silent": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.2999999998137355,
+      "finishReturnMs": 0.2999999998137355,
+      "completeReadbackMs": 82.40000000037253,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "params": {
+          "audioResponse": 0
+        }
+      }
+    },
+    "wide-audio-disabled-max": {
+      "hash": "eb456641",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.30000000074505806,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 86.5,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 1,
+        "mid": 1,
+        "high": 1,
+        "onset": 1,
+        "beatPulse": 1
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 1.35,
+        "audioMode": "max",
+        "params": {
+          "audioResponse": 0
+        }
+      }
+    },
+    "wide-controls-zero": {
+      "hash": "5fcb461d",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.599999999627471,
+      "finishReturnMs": 0.599999999627471,
+      "completeReadbackMs": 74.79999999981374,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 19,
+        "params": {
+          "skyFlow": 0,
+          "starBreath": 0,
+          "waterFlow": 0
+        }
+      }
+    },
+    "wide-sky-only": {
+      "hash": "fc4613b3",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 1.7999999998137355,
+      "finishReturnMs": 1.7999999998137355,
+      "completeReadbackMs": 114.3999999994412,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 4.3,
+        "params": {
+          "skyFlow": 1,
+          "starBreath": 0,
+          "waterFlow": 0
+        }
+      }
+    },
+    "wide-halos-only": {
+      "hash": "3ea6ba75",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 74.79999999981374,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 1,
+        "mid": 1,
+        "high": 1,
+        "onset": 1,
+        "beatPulse": 1
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 4.3,
+        "audioMode": "max",
+        "params": {
+          "skyFlow": 0,
+          "starBreath": 1,
+          "waterFlow": 0
+        }
+      }
+    },
+    "wide-water-only": {
+      "hash": "ae029bb8",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.2999999998137355,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 79.70000000018626,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 4.3,
+        "params": {
+          "skyFlow": 0,
+          "starBreath": 0,
+          "waterFlow": 1
+        }
+      }
+    },
+    "wide-demo-audio": {
+      "hash": "3783db67",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.2999999998137355,
+      "finishReturnMs": 0.2999999998137355,
+      "completeReadbackMs": 83.70000000018626,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0.4031199812889099,
+        "mid": 0.3361550271511078,
+        "high": 0.006285479757934809,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 12.5,
+        "audioMode": "demo"
+      }
+    },
+    "wide-demo-time-silent": {
+      "hash": "fbe33c49",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 77.90000000037253,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "time": 12.5
+      }
+    },
+    "square": {
+      "hash": "2f18a5a",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 872,
+          "groundSourceX": 574.0625
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 101.1000000005588,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 720,
+        "height": 720,
+        "time": 4.3
+      }
+    },
+    "square-later": {
+      "hash": "f9c6354",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 872,
+          "groundSourceX": 574.0625
+        }
+      },
+      "submissionMs": 0.2999999998137355,
+      "finishReturnMs": 0.2999999998137355,
+      "completeReadbackMs": 83.5,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 720,
+        "height": 720,
+        "time": 9.3
+      }
+    },
+    "portrait": {
+      "hash": "584c1cb2",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 1222,
+          "groundSourceX": 550
+        }
+      },
+      "submissionMs": 0.6999999992549419,
+      "finishReturnMs": 0.6999999992549419,
+      "completeReadbackMs": 99.09999999962747,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 540,
+        "height": 960,
+        "time": 4.3
+      }
+    },
+    "portrait-later": {
+      "hash": "bbad3703",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 1222,
+          "groundSourceX": 550
+        }
+      },
+      "submissionMs": 0.5,
+      "finishReturnMs": 0.5,
+      "completeReadbackMs": 85.29999999981374,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 540,
+        "height": 960,
+        "time": 9.3
+      }
+    },
+    "four-five": {
+      "hash": "b9feb266",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 1032,
+          "groundSourceX": 563.0625
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 73.5,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 576,
+        "height": 720,
+        "time": 4.3
+      }
+    },
+    "four-five-later": {
+      "hash": "ca20791d",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "layered-coast",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 1032,
+          "groundSourceX": 563.0625
+        }
+      },
+      "submissionMs": 0.39999999944120646,
+      "finishReturnMs": 0.39999999944120646,
+      "completeReadbackMs": 67.3999999994412,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 576,
+        "height": 720,
+        "time": 9.3
+      }
+    },
+    "timing-960x540-0": {
+      "hash": "cd659d2f",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.7000000001862645,
+      "finishReturnMs": 0.7000000001862645,
+      "completeReadbackMs": 94.20000000018626,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 960,
+        "height": 540,
+        "time": 2.4
+      }
+    },
+    "timing-960x540-1": {
+      "hash": "a0f77077",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 84.30000000074506,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 960,
+        "height": 540,
+        "time": 2.57
+      }
+    },
+    "timing-960x540-2": {
+      "hash": "a416d6a",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.599999999627471,
+      "finishReturnMs": 0.599999999627471,
+      "completeReadbackMs": 81.69999999925494,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 960,
+        "height": 540,
+        "time": 2.7399999999999998
+      }
+    },
+    "timing-960x540-3": {
+      "hash": "f4a7043a",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.7000000001862645,
+      "finishReturnMs": 0.7000000001862645,
+      "completeReadbackMs": 96,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 960,
+        "height": 540,
+        "time": 2.91
+      }
+    },
+    "timing-960x540-4": {
+      "hash": "316abc77",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.2999999998137355,
+      "finishReturnMs": 0.39999999944120646,
+      "completeReadbackMs": 83.3999999994412,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 960,
+        "height": 540,
+        "time": 3.08
+      }
+    },
+    "timing-1920x1080-0": {
+      "hash": "cf0a0e9",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 380.5,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "time": 2.4
+      }
+    },
+    "timing-1920x1080-1": {
+      "hash": "874e2a6f",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 359.40000000037253,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "time": 2.57
+      }
+    },
+    "timing-1920x1080-2": {
+      "hash": "d36ba9c2",
+      "stats": {
+        "points": 0,
+        "vertices": 4,
+        "details": {
+          "composition": "panorama",
+          "sourcePaintings": 1,
+          "authoredDataTextures": 2,
+          "independentAnimatedRegions": 3,
+          "stationaryForeground": true,
+          "reducedMotion": false,
+          "skySourceX": 0,
+          "groundSourceX": 0
+        }
+      },
+      "submissionMs": 0.40000000037252903,
+      "finishReturnMs": 0.40000000037252903,
+      "completeReadbackMs": 293.1000000005588,
+      "glError": 0,
+      "info": {
+        "calls": 4,
+        "triangles": 8,
+        "textures": 6,
+        "geometries": 2
+      },
+      "audio": {
+        "low": 0,
+        "mid": 0,
+        "high": 0,
+        "onset": 0,
+        "beatPulse": 0
+      },
+      "precision": "rgba16f-linear",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "time": 2.7399999999999998
+      }
+    }
+  },
+  "regionChecks": {
+    "twoNormalFrames": {
+      "land": {
+        "pixelCount": 155733,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "sky": {
+        "pixelCount": 263277,
+        "changed": 262135,
+        "meanAbsRGB": 6.291135698649458,
+        "peakAbsRGB": 88
+      },
+      "water": {
+        "pixelCount": 50429,
+        "changed": 50309,
+        "meanAbsRGB": 11.273242248177306,
+        "peakAbsRGB": 170
+      }
+    },
+    "sameTimeAudio": {
+      "land": {
+        "pixelCount": 155733,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "sky": {
+        "pixelCount": 263277,
+        "changed": 216757,
+        "meanAbsRGB": 1.1297214214179996,
+        "peakAbsRGB": 23
+      },
+      "water": {
+        "pixelCount": 50429,
+        "changed": 46473,
+        "meanAbsRGB": 2.118337993350387,
+        "peakAbsRGB": 59
+      }
+    },
+    "skyOnly": {
+      "land": {
+        "pixelCount": 155733,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "sky": {
+        "pixelCount": 263277,
+        "changed": 260311,
+        "meanAbsRGB": 7.493484049119369,
+        "peakAbsRGB": 119
+      },
+      "water": {
+        "pixelCount": 50429,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      }
+    },
+    "halosOnly": {
+      "land": {
+        "pixelCount": 155733,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "sky": {
+        "pixelCount": 263277,
+        "changed": 60844,
+        "meanAbsRGB": 0.5410094058095972,
+        "peakAbsRGB": 15
+      },
+      "water": {
+        "pixelCount": 50429,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      }
+    },
+    "waterOnly": {
+      "land": {
+        "pixelCount": 155733,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "sky": {
+        "pixelCount": 263277,
+        "changed": 0,
+        "meanAbsRGB": 0.0,
+        "peakAbsRGB": 0
+      },
+      "water": {
+        "pixelCount": 50429,
+        "changed": 50307,
+        "meanAbsRGB": 13.397046672880023,
+        "peakAbsRGB": 206
+      }
+    }
+  },
+  "narrowFixedChecks": {
+    "square": {
+      "fixedPixelCount": 91304,
+      "changed": 0
+    },
+    "portrait": {
+      "fixedPixelCount": 161702,
+      "changed": 0
+    },
+    "four-five": {
+      "fixedPixelCount": 93638,
+      "changed": 0
+    }
+  },
+  "globalLuma": {
+    "sameTimeAudio": {
+      "globalMeanLumaDelta": 0.16707248842592592,
+      "meanAbsoluteLumaDelta": 0.7977204012345679
+    },
+    "twoNormalFrames": {
+      "globalMeanLumaDelta": 0.04838062770061729,
+      "meanAbsoluteLumaDelta": 4.348707020447531
+    }
+  },
+  "timing": {
+    "960x540": {
+      "completeReadbackMsMedian": 84.30000000074506,
+      "samples": [
+        94.20000000018626,
+        84.30000000074506,
+        81.69999999925494,
+        96,
+        83.3999999994412
+      ]
+    },
+    "1920x1080": {
+      "completeReadbackMsMedian": 359.40000000037253,
+      "samples": [
+        380.5,
+        359.40000000037253,
+        293.1000000005588
+      ]
+    }
+  },
+  "abortBeforePrepare": "AbortError",
+  "dispose": {
+    "textures": 0,
+    "geometries": 0
+  },
+  "consoleErrors": []
+}

@@ -11,7 +11,7 @@ export const ASPECTS = [
 export type Aspect=typeof ASPECTS[number]
 export const nameOf:Readonly<Record<string,string>>={
   'deep-sea':'深海来信','luminous-reef':'夜海生灵','starry-reverie':'流动的星夜',rain:'细雨',fireflies:'萤火微光','dynamic-light':'流动光影',
-  'afterglow-highway':'日落公路','bloom-within':'花的独白','shattered-orbit':'破碎星辰（历史）','two-moons':'双月星穹','digital-echo':'数字回声','vinyl-memories':'黑胶时代'
+  'afterglow-highway':'日落公路','bloom-within':'花的独白','shattered-orbit':'破碎星辰（历史）','two-moons':'双月星穹','digital-echo':'数字回声','vinyl-memories':'黑胶时代',snow:'飘雪',petals:'花瓣飘落',bokeh:'散景光斑',grain:'胶片颗粒',ripple:'水波纹',stars:'星空粒子',spectrum:'音频频谱','edge-glow':'边缘发光',meteors:'流星',fog:'烟雾与薄雾',aurora:'极光',dust:'光尘'
 }
 let fallbackIds=0
 export function newId(prefix:string){return prefix+'-'+(globalThis.crypto?.randomUUID?.()??('local-'+Date.now().toString(36)+'-'+ ++fallbackIds))}

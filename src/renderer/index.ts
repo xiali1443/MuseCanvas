@@ -5,7 +5,9 @@ import {PARAMETER_REGISTRY,IMPLEMENTED_TEMPLATE_IDS,IMPLEMENTED_EFFECT_IDS} from
 import {Assets,checkAbort} from './assets'
 import {LayerCompositor} from './compositor'
 import {TextTextures} from './text'
-import {BasicEffects} from '../effects/basic'
+import {BasicEffects,type EffectFrame} from '../effects/basic'
+import {AdvancedEffects,isAdvancedEffect} from '../effects/advanced'
+import {ImageProcessingEffects} from '../effects/imageProcessing'
 import {SCENE_MODULES} from './sceneDefinitions'
 import {ScenePool} from './scenePool'
 import type {SceneRenderStats} from './sceneTypes'
@@ -51,6 +53,8 @@ class GPU implements DiagnosticRenderer{
  private readonly compositor:LayerCompositor
  private readonly assets:Assets
  private readonly effects=new BasicEffects()
+ private readonly advanced=new AdvancedEffects()
+ private readonly samplingEffects=new ImageProcessingEffects()
  private readonly texts=new TextTextures()
  private readonly scenePool=new ScenePool(SCENE_MODULES)
  private stats=initialStats('webgl2')
@@ -95,7 +99,10 @@ class GPU implements DiagnosticRenderer{
     points+=rendered.points;scene={templateId:l.templateId,stats:rendered}
     if(l.templateId==='deep-sea'&&rendered.vertices!==undefined&&rendered.landmarks)whale={vertices:rendered.vertices,landmarks:rendered.landmarks}
    }else if(l.kind==='effect'){
-    points+=this.effects.draw(this.gl,{effectId:l.effectId,seed:l.seed,params:item.params,timeSec:frame.timeSec,audio:frame.audio,aspect,pixelHeight,quality:input.quality,motion:input.motion})
+    const effectFrame:EffectFrame={effectId:l.effectId,seed:l.seed,params:item.params,timeSec:frame.timeSec,audio:frame.audio,aspect,pixelHeight,quality:input.quality,motion:input.motion}
+    if(isAdvancedEffect(l.effectId))points+=this.advanced.draw(this.gl,effectFrame)
+    else if(l.effectId==='edge-glow'||l.effectId==='ripple')points+=this.samplingEffects.draw(this.gl,effectFrame,this.compositor.lowerTexture,t,project.canvas,v)
+    else points+=this.effects.draw(this.gl,effectFrame)
    }else if(l.kind==='image'){
     const img=this.assets.image(l.assetId);this.compositor.drawImage(img.texture,img.width,img.height,aspect,l.fit)
    }else if(l.kind==='text'){
@@ -118,7 +125,7 @@ class GPU implements DiagnosticRenderer{
  dispose(){
   if(this.disposed)return;this.disposed=true;this.prepared=false;this.generation++
   this.canvas.removeEventListener('webglcontextlost',this.lostHandler);this.canvas.removeEventListener('webglcontextrestored',this.restoredHandler)
-  this.scenePool.dispose();this.texts.dispose();this.effects.dispose();this.compositor.dispose();this.assets.dispose()
+  this.scenePool.dispose();this.texts.dispose();this.effects.dispose();this.advanced.dispose();this.samplingEffects.dispose();this.compositor.dispose();this.assets.dispose()
   this.gl.setRenderTarget(null);this.gl.dispose()
   // Export canvas is detached, so force context release rather than consume a
   // new hardware context on every completed/cancelled independent export.
@@ -137,6 +144,7 @@ class CPU implements DiagnosticRenderer{
   const generation=++this.generation;if(this.disposed)throw Error('渲染器已关闭')
   validateSupport(project);this.prepared=false;this.stats.prepared=false;publishStats(this.canvas,this.stats)
   if(project.layers.some(l=>l.kind==='scene'&&l.visible))throw Error('此设备缺少 WebGL2：请新建图片项目使用简化2D模式；旗舰场景需要WebGL2。')
+  if(project.layers.some(l=>l.kind==='effect'&&l.visible&&!['rain','fireflies','dynamic-light'].includes(l.effectId)))throw Error('此设备缺少 WebGL2：高级动态特效需要 WebGL2，简化模式仅支持细雨、萤火与动态光。')
   await this.assets.prepare(project,signal);checkAbort(signal)
   if(this.disposed||generation!==this.generation)throw new DOMException('已切换素材','AbortError')
   this.prepared=true;this.stats.prepared=true;publishStats(this.canvas,this.stats)
@@ -162,6 +170,7 @@ class CPU implements DiagnosticRenderer{
      const scale=Math.min(v.width/project.canvas.width,v.height/project.canvas.height),r=this.texts.render(l,item.text,t,scale,frame.timeSec,l.lyricsAssetId?this.assets.lyrics(l.lyricsAssetId):undefined)
      ctx.drawImage(r.canvas,-t.width/2,-t.height/2,t.width,t.height)
     }else {
+     if(!['rain','fireflies','dynamic-light'].includes(l.effectId))throw Error('2D模式不支持此高级动态特效，请使用支持WebGL2的设备。')
      const p=item.params,speed=numberParam(p,'speed',.6,0,2),time=input.motion==='reduced'?0:frame.timeSec*speed
      const angle=numberParam(p,'direction',0,-180,180)*Math.PI/180
      const color=colorParam(p,'color','#FFFFFF'),strength=numberParam(p,'strength',.4),size=numberParam(p,'size',1,.25,3)

@@ -1,0 +1,71 @@
+import type {ParamDescriptor} from '../../contracts/types'
+import type {SceneFrame} from '../../renderer/sceneTypes'
+import {clamp,hash01,numberParam} from '../../renderer/math'
+import {sanitizeAudioFeatures} from '../../contracts/audio'
+
+/** The immutable original coastal painting selected by the user. Coordinates
+ * below are in its actual pixel space, not abstract percentages of a new crop. */
+export const SOURCE_SIZE = {width:1672,height:941} as const
+export type SourceRect=Readonly<{x:number;y:number;width:number;height:number}>
+export type Composition=Readonly<{
+  kind:'panorama'|'layered-coast'
+  sky:SourceRect
+  ground:SourceRect
+}>
+const W=SOURCE_SIZE.width,H=SOURCE_SIZE.height
+const finite=(v:number,fallback:number)=>Number.isFinite(v)?v:fallback
+
+/** Wide format preserves the approved whole composition. A narrow canvas uses
+ * two distinct, uniform-scale source domains: the right-hand starry
+ * sky and the central harbour/shore houses. A real authored skyline matte
+ * joins the independent source domains in the shader. This is neither a
+ * mechanical image crop nor a stretched landscape. Portrait crops have been
+ * chosen to avoid the unseparated foreground trees in the ground domain. */
+export function compositionForAspect(input:number):Composition {
+  const a=clamp(finite(input,W/H),.06,20)
+  if(a<=1.06){
+    const skyScale=800, groundScale=925
+    const skyW=a*skyScale, groundW=a*groundScale
+    const x=clamp(550+(a-9/16)*55,540,W-groundW)
+    return {kind:'layered-coast',
+      sky:{x:W-skyW,y:0,width:skyW,height:skyScale},
+      ground:{x,y:H-groundScale,width:groundW,height:groundScale}}
+  }
+  const viewW=Math.min(W,H*a),viewH=Math.min(H,W/a)
+  // Preserve the dominant right-hand gold star for a slightly narrower wide
+  // image. Exact 16:9 differs from the discrete source by <0.1%.
+  const view={x:(W-viewW)*.63,y:(H-viewH)*.43,width:viewW,height:viewH}
+  return {kind:'panorama',sky:view,ground:view}
+}
+
+const control=(label:string,def:number,min=0,max=1,step=.05):ParamDescriptor=>
+  ({kind:'number',label,default:def,min,max,step,animatable:true})
+export const starryParams=Object.freeze({
+  skyFlow:control('天空笔触流动',.58),
+  flowSpeed:control('天空流动速度',.65,0,2,.05),
+  starBreath:control('星环呼吸',.48),
+  waterFlow:control('海面波光',.48),
+  audioResponse:control('音乐响应',.38),
+}) satisfies Readonly<Record<string,ParamDescriptor>>
+
+/** No transport history, frame-number accumulator or mutable audio smoothing.
+ * Audio influences bounded amplitude, never t*audio-dependent phase (which
+ * would make abrupt feature changes discontinuously jump the whole pose). */
+export function resolveStarryFrame(f:SceneFrame){
+  const reduced=f.motion==='reduced',timeSec=reduced?0:Math.max(0,finite(f.timeSec,0))
+  const response=reduced?0:numberParam(f.params,'audioResponse',.38)
+  const a=sanitizeAudioFeatures(f.audio,timeSec)
+  const skyFlow=reduced?0:numberParam(f.params,'skyFlow',.58)
+  const flowSpeed=reduced?0:numberParam(f.params,'flowSpeed',.65,0,2)
+  return {
+    composition:compositionForAspect(f.aspect),
+    timeSec,seedPhase:reduced?0:hash01(f.seed,0,17),
+    skyFlow:flowSpeed>0?skyFlow:0,flowSpeed,
+    starBreath:reduced?0:numberParam(f.params,'starBreath',.48),
+    waterFlow:reduced?0:numberParam(f.params,'waterFlow',.48),
+    audioLow:a.low*response,audioMid:a.mid*response,audioHigh:a.high*response,
+    // A brief accent is only allowed in the stars and reflected highlights.
+    audioAccent:clamp(Math.max(a.beatPulse,a.onset*.72)*response,0,1),
+    motion:reduced?0:1,
+  } as const
+}

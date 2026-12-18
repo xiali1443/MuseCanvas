@@ -1,4 +1,20 @@
 # Changelog
+## v0.5.0 — Six flagship scenes and fifteen effects
+- Added the approved Under Two Moons, Starry Reverie and Vinyl Memories, bringing the actual flagship renderer to six scenes; editable vinyl cover and legacy whale projects preserved.
+- Fifteen independent editable effects, real audio mappings and layer blending; low-motion exact still frames and higher-range galaxy/star visibility fixed after independent failures.
+- Frozen C4: 226 root unit tests, 7 independent contract checks, 41 browser groups / 400 recorded checks passed; prior v0.2 50 and v0.3 53 passed. One physical storage-quota case remains unverified. No unresolved P0/P1 in this scope. See docs/qa/v0.5-technical-report.md.
+
+## v0.4.0 — Three approved real-time scenes
+- Actual Luminous Reef, Afterglow Highway and Bloom Within; correct gallery, selected ID, renderer, editable controls, local audio, save and export. Legacy whale file compatibility preserved.
+- Fixed reduced intrinsic motion and two insufficiently visible extreme particle parameters without changing default visual frame hashes.
+- Independent C3: 164 root unit tests, 94 new browser checks, 50 prior v0.2 and 53 prior v0.3 checks passed. Physical storage exhaustion and hardware performance not certified.
+- Verified remote tag v0.4.0; evidence in docs/qa/v0.4-technical-report.md.
+
+## v0.3.0 — Professional editor and local projects
+- Real layer transform, snap, multiple selection, ordering, locking, editable keyframe tracks, one-step history, canvas preview and controls.
+- IndexedDB transactional autosave, manual save, conflict recovery, portable binary project with content hashes, exact reopen/export match.
+- Independent technical QA: 133 root unit checks, 53 new browser checks and 59 prior-version checks pass, one explicitly unverified physical disk quota case.
+
 ## v0.2 — Actual local core workflow (technical art preview)
 - Aurora Atelier B production UI foundation, real image and music upload, true analysis and PCM-driven preview.
 - Real WebGL2 separate layers and provisional whale/canyon mesh, three independent effects, actual PNG/JPG/GIF export with cancellation.

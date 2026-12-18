@@ -1,0 +1,84 @@
+{
+  "status": "FAIL",
+  "error": "('ripple-flat', 1282, [\"THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\\n\\nMaterial Name: \\nMaterial Type: ShaderMaterial\\n\\nProgram Info Log: Fragment shader is not compiled.\\n\\nFRAGMENT\\n\\nERROR: 0:69: 'in' : function must have the same parameter qualifiers in all of its declarations\\nERROR: 0:69: 'luminance' : function already has a body\\n\\n  64:  vec2 world=uCenter+vec2(c*p.x-s*p.y,s*p.x+c*p.y);\\n  65:  return vec2(world.x/uStage.x,1.-world.y/uStage.y);\\n  66: }\\n  67: vec2 bound(vec2 uv){return clamp(uv,uTexel*.5,1.-uTexel*.5);}\\n  68: vec3 sampleColor(vec2 uv){vec4 p=texture2D(uInput,bound(uv));return p.rgb/max(p.a,1e-6);}\\n> 69: float luminance(vec3 p){return dot(p,vec3(.2126,.7152,.0722));}\\n  70: float mask(vec2 uv){return smoothstep(0.,.06,min(min(uv.x,uv.y),min(1.-uv.x,1.-uv.y)));}\\n  71: \\n  72: void main(){\\n  73:  // Isotropic metric in layer-local logical coordinates: a portrait layer\\n  74:  // cannot amplify horizontal shift just because its height is very large.\\n  75:  float span=max(min(uExtent.x,uExtent.y),1e-4);\"])",
+  "traceback": "Traceback (most recent call last):\n  File \"<project>/experiments/renderer/image-processing/verify.py\", line 53, in <module>\n    empty=render(id+'-flat',id=id,solid=True,params=prm);exact(id+'-uniform',flat,empty)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project>/experiments/renderer/image-processing/verify.py\", line 28, in render\n    assert r['error']==0,(name,r['error'],errors)\n           ^^^^^^^^^^^^^\nAssertionError: ('ripple-flat', 1282, [\"THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\\n\\nMaterial Name: \\nMaterial Type: ShaderMaterial\\n\\nProgram Info Log: Fragment shader is not compiled.\\n\\nFRAGMENT\\n\\nERROR: 0:69: 'in' : function must have the same parameter qualifiers in all of its declarations\\nERROR: 0:69: 'luminance' : function already has a body\\n\\n  64:  vec2 world=uCenter+vec2(c*p.x-s*p.y,s*p.x+c*p.y);\\n  65:  return vec2(world.x/uStage.x,1.-world.y/uStage.y);\\n  66: }\\n  67: vec2 bound(vec2 uv){return clamp(uv,uTexel*.5,1.-uTexel*.5);}\\n  68: vec3 sampleColor(vec2 uv){vec4 p=texture2D(uInput,bound(uv));return p.rgb/max(p.a,1e-6);}\\n> 69: float luminance(vec3 p){return dot(p,vec3(.2126,.7152,.0722));}\\n  70: float mask(vec2 uv){return smoothstep(0.,.06,min(min(uv.x,uv.y),min(1.-uv.x,1.-uv.y)));}\\n  71: \\n  72: void main(){\\n  73:  // Isotropic metric in layer-local logical coordinates: a portrait layer\\n  74:  // cannot amplify horizontal shift just because its height is very large.\\n  75:  float span=max(min(uExtent.x,uExtent.y),1e-4);\"])\n",
+  "checks": {
+    "ripple-zero": {
+      "MAEByte": 0.0,
+      "changedGt2": 0.0,
+      "exact": true
+    }
+  },
+  "metadata": {
+    "base": {
+      "error": 0,
+      "transform": {
+        "x": 360,
+        "y": 240,
+        "width": 720,
+        "height": 480,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "stage": {
+        "width": 720,
+        "height": 480
+      },
+      "view": {
+        "width": 720,
+        "height": 480
+      },
+      "feedbackError": "",
+      "draws": 0,
+      "precision": "rgba16f-linear"
+    },
+    "flat": {
+      "error": 0,
+      "transform": {
+        "x": 360,
+        "y": 240,
+        "width": 720,
+        "height": 480,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "stage": {
+        "width": 720,
+        "height": 480
+      },
+      "view": {
+        "width": 720,
+        "height": 480
+      },
+      "feedbackError": "",
+      "draws": 0,
+      "precision": "rgba16f-linear"
+    },
+    "ripple-zero": {
+      "error": 0,
+      "transform": {
+        "x": 360,
+        "y": 240,
+        "width": 720,
+        "height": 480,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "stage": {
+        "width": 720,
+        "height": 480
+      },
+      "view": {
+        "width": 720,
+        "height": 480
+      },
+      "feedbackError": "",
+      "draws": 0,
+      "precision": "rgba16f-linear"
+    }
+  },
+  "errors": [
+    "THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\n\nMaterial Name: \nMaterial Type: ShaderMaterial\n\nProgram Info Log: Fragment shader is not compiled.\n\nFRAGMENT\n\nERROR: 0:69: 'in' : function must have the same parameter qualifiers in all of its declarations\nERROR: 0:69: 'luminance' : function already has a body\n\n  64:  vec2 world=uCenter+vec2(c*p.x-s*p.y,s*p.x+c*p.y);\n  65:  return vec2(world.x/uStage.x,1.-world.y/uStage.y);\n  66: }\n  67: vec2 bound(vec2 uv){return clamp(uv,uTexel*.5,1.-uTexel*.5);}\n  68: vec3 sampleColor(vec2 uv){vec4 p=texture2D(uInput,bound(uv));return p.rgb/max(p.a,1e-6);}\n> 69: float luminance(vec3 p){return dot(p,vec3(.2126,.7152,.0722));}\n  70: float mask(vec2 uv){return smoothstep(0.,.06,min(min(uv.x,uv.y),min(1.-uv.x,1.-uv.y)));}\n  71: \n  72: void main(){\n  73:  // Isotropic metric in layer-local logical coordinates: a portrait layer\n  74:  // cannot amplify horizontal shift just because its height is very large.\n  75:  float span=max(min(uExtent.x,uExtent.y),1e-4);"
+  ],
+  "externalRequests": []
+}

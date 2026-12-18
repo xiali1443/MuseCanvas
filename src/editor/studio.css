@@ -434,3 +434,9 @@ h1,h2,h3,p{margin:0}
 .library-scroll label.lib-caption .mc-select{width:100%;min-width:0;font-size:12px}
 .legacy-preview-link{padding-top:0!important;padding-bottom:0!important}
 .legacy-preview-link .mc-button{white-space:normal;text-align:left;min-height:32px}
+
+.mapping-controls{margin-block:10px;font-size:12px}
+.mapping-controls summary{cursor:pointer;padding:7px 0;color:var(--mc-text,#e9e3eb)}
+.mapping-controls .form-field{margin:8px 0}
+.mapping-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;overflow-wrap:anywhere}
+.mapping-row button{color:var(--mc-muted,#bfb9c4);flex-shrink:0}

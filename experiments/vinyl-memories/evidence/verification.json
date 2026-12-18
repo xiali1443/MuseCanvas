@@ -1,0 +1,1669 @@
+{
+  "cases": {
+    "landscape": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "4cbe321630014f927e01212ff72358924855e22b36c2d95deabd6c5f4f10d025",
+      "imageMeanLuma": 66.23003612798998,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    },
+    "later": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": -0.00024087487447558867,
+            "y": 0.005698955588289951,
+            "z": 0.975554517987391
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.1894990904586612,
+            "y": 0.011989505601500234,
+            "z": 0.9755870749292311
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -5.689773361501533,
+          "rpm": 33.333333333333336,
+          "needleRadius": 0.916775,
+          "progress": 0.7035833333333333,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.03157466269304666,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "6aca6ffaf215d34ef879104845b75928cf47d72d7a91b3952c373a0f3e8bbe1c",
+      "imageMeanLuma": 66.15973071737825,
+      "lumaPercentiles": [
+        18.0,
+        58.6072,
+        129.5936,
+        156.01999999999998
+      ]
+    },
+    "repeat": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "4cbe321630014f927e01212ff72358924855e22b36c2d95deabd6c5f4f10d025",
+      "imageMeanLuma": 66.23003612798998,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    },
+    "portrait": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.2651615102911031,
+            "y": 0.22170903231962028,
+            "z": 0.9926361267934853
+          },
+          "needle": {
+            "x": 0.20871095125817488,
+            "y": 0.09246491940071919,
+            "z": 0.9925594952101963
+          },
+          "pivot": {
+            "x": 0.5125449532266128,
+            "y": 0.4874932595427572,
+            "z": 0.9929033497091927
+          },
+          "labelMarker": {
+            "x": -0.3329256532820104,
+            "y": 0.15093258222509492,
+            "z": 0.9926362395347046
+          },
+          "sleeveCenter": {
+            "x": 0.10788719692274651,
+            "y": -0.42711422949581324,
+            "z": 0.9923165929022922
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 648,
+          "depthHeight": 1152
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "53b663f1aab03906ea625fb0cfb3efdc332de8948fb6042fc6edde2c6916c713",
+      "imageMeanLuma": 80.28742981663666,
+      "lumaPercentiles": [
+        22.2808,
+        79.0966,
+        160.4332,
+        171.1496
+      ]
+    },
+    "square": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.3846446801992306,
+            "y": 0.06361982413032945,
+            "z": 0.9856149097656949
+          },
+          "needle": {
+            "x": 0.0889959905266295,
+            "y": -0.11183035146647446,
+            "z": 0.9852730050575262
+          },
+          "pivot": {
+            "x": 0.3051122963964821,
+            "y": 0.48441421776082916,
+            "z": 0.9869563073957144
+          },
+          "labelMarker": {
+            "x": -0.4442449430135232,
+            "y": -0.05807166870178398,
+            "z": 0.9854731548696909
+          },
+          "sleeveCenter": {
+            "x": 1.0539734999691743,
+            "y": -0.20228590740263133,
+            "z": 0.9863616576734859
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 800,
+          "depthHeight": 800
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "60a3b082e42568e898f4e4308987df7323020bfb7a4f972a30014389e675f99a",
+      "imageMeanLuma": 63.939426732187506,
+      "lumaPercentiles": [
+        19.0,
+        55.2502,
+        124.18959999999998,
+        152.21264000000005
+      ]
+    },
+    "4x5": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.25371266391536706,
+            "y": 0.3017050002718011,
+            "z": 0.9890759633805214
+          },
+          "needle": {
+            "x": 0.2002606447469091,
+            "y": 0.12618125082113837,
+            "z": 0.9889336568754298
+          },
+          "pivot": {
+            "x": 0.4856690165336051,
+            "y": 0.6569684477021701,
+            "z": 0.9895660227724783
+          },
+          "labelMarker": {
+            "x": -0.3185496494354904,
+            "y": 0.20539049108428134,
+            "z": 0.9890761721558521
+          },
+          "sleeveCenter": {
+            "x": 0.10444942143099803,
+            "y": -0.5880951931291816,
+            "z": 0.9884772490697865
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 720,
+          "depthHeight": 900
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 10,
+        "programs": 7
+      },
+      "hash": "c03742c6891fd86170f81516a97e298c6115d3bbfd0b42cc7060042de34142d7",
+      "imageMeanLuma": 83.16951290462963,
+      "lumaPercentiles": [
+        21.0682,
+        80.149,
+        163.2888,
+        172.01319999999998
+      ]
+    },
+    "cover": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": true,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "ab75938c34c46d55f1695f2674bce6462a2896edd967a06d612bf1708343e20f",
+      "imageMeanLuma": 67.712673736229,
+      "lumaPercentiles": [
+        18.0,
+        56.815799999999996,
+        148.21460000000002,
+        169.7064
+      ]
+    },
+    "loud": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0.085,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "260d0ce61705687c31f9f2b5e34a83e5f82b20e3dd58072ad04c10e8ad53942e",
+      "imageMeanLuma": 66.9589129736797,
+      "lumaPercentiles": [
+        18.0,
+        59.888,
+        131.322,
+        159.1948
+      ]
+    },
+    "loud-off": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "4cbe321630014f927e01212ff72358924855e22b36c2d95deabd6c5f4f10d025",
+      "imageMeanLuma": 66.23003612798998,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    },
+    "silent-off": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "4cbe321630014f927e01212ff72358924855e22b36c2d95deabd6c5f4f10d025",
+      "imageMeanLuma": 66.23003612798998,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    },
+    "reduced": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "556e57991d5a7fdf4568959e06a3c703f4a8a1b90491d158dae81ec4f1e9c9dc",
+      "imageMeanLuma": 66.3866907444916,
+      "lumaPercentiles": [
+        18.0,
+        59.3854,
+        129.7472,
+        156.30599999999998
+      ]
+    },
+    "reduced-loud": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "556e57991d5a7fdf4568959e06a3c703f4a8a1b90491d158dae81ec4f1e9c9dc",
+      "imageMeanLuma": 66.3866907444916,
+      "lumaPercentiles": [
+        18.0,
+        59.3854,
+        129.7472,
+        156.30599999999998
+      ]
+    },
+    "reduced-later": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "556e57991d5a7fdf4568959e06a3c703f4a8a1b90491d158dae81ec4f1e9c9dc",
+      "imageMeanLuma": 66.3866907444916,
+      "lumaPercentiles": [
+        18.0,
+        59.3854,
+        129.7472,
+        156.30599999999998
+      ]
+    },
+    "reduced-later-loud": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "556e57991d5a7fdf4568959e06a3c703f4a8a1b90491d158dae81ec4f1e9c9dc",
+      "imageMeanLuma": 66.3866907444916,
+      "lumaPercentiles": [
+        18.0,
+        59.3854,
+        129.7472,
+        156.30599999999998
+      ]
+    },
+    "reduced-light-override": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "ef788840282b0ab416eff00536fffebf45bf70f9c518c7041d66237c38982fa7",
+      "imageMeanLuma": 51.555327422518,
+      "lumaPercentiles": [
+        16.787399999999998,
+        38.769999999999996,
+        117.76839999999999,
+        132.5936
+      ]
+    },
+    "reduced-cover": {
+      "stats": {
+        "points": 10,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.18030310590759924,
+            "y": -0.08864642212180877,
+            "z": 0.9748157871258821
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.2515117774169014,
+            "y": -0.019681678583950823,
+            "z": 0.9753389334119208
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": 0,
+          "rpm": 0,
+          "needleRadius": 1.55,
+          "progress": 0,
+          "sleeveVisible": true,
+          "coverBound": true,
+          "windowOffset": 0,
+          "musicLift": 0,
+          "dustCount": 10,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "9442c5833f49e0f88b93c67597fda134ed0381d77ad0321b5f2eecf11d769083",
+      "imageMeanLuma": 67.9042129503708,
+      "lumaPercentiles": [
+        18.0,
+        57.12899999999999,
+        148.21460000000002,
+        173.9924
+      ]
+    },
+    "light-low": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "37d53f247563c0791bd6c22947ad42147f520449f372d167800543a50cc6322b",
+      "imageMeanLuma": 51.52301948088134,
+      "lumaPercentiles": [
+        16.787399999999998,
+        38.769999999999996,
+        117.92475,
+        132.5936
+      ]
+    },
+    "light-high": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "227265ab7549618a8b72065b19653d65ce9369ae1dd86f8a8ff874446f238205",
+      "imageMeanLuma": 71.97184589173953,
+      "lumaPercentiles": [
+        18.0722,
+        67.0377,
+        144.3654,
+        173.12615000000218
+      ]
+    },
+    "sleeve-off": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": false,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "a15d551978b69c2e67092dc99e3e27be3c1e1a070214080382760700eb064850",
+      "imageMeanLuma": 61.881879840213486,
+      "lumaPercentiles": [
+        18.0,
+        47.199400000000004,
+        126.6226,
+        157.01999999999998
+      ]
+    },
+    "low-quality": {
+      "stats": {
+        "points": 8,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 8,
+          "depthWidth": 748,
+          "depthHeight": 421
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "425d29d6535ec0af487073036cec2a3388a9fd1a220092b5d91e641b5d4e4c7b",
+      "imageMeanLuma": 66.33453675866984,
+      "lumaPercentiles": [
+        18.0,
+        59.5442,
+        129.3982,
+        156.1948
+      ]
+    },
+    "warmth-cool": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "fb3b8abe60aef28ae660905d57e55cab912be7f609728d2be432891f0e5db6f4",
+      "imageMeanLuma": 71.29033580916709,
+      "lumaPercentiles": [
+        18.0722,
+        65.46289999999999,
+        142.91129999999998,
+        179.19259999999997
+      ]
+    },
+    "patina-off": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "cc2fc04cb7135fe6a6416f672e3e86ebd0981202a76f46129b1ddfb184c7885b",
+      "imageMeanLuma": 65.51661808261531,
+      "lumaPercentiles": [
+        18.0,
+        57.6032,
+        129.33,
+        156.1948
+      ]
+    },
+    "label-blue": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "116298f488d1bc29a6ea7ee43f329fd337e4f9bb78936c7c97a5a60114c48935",
+      "imageMeanLuma": 66.10991268727496,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.5936,
+        157.01999999999998
+      ]
+    },
+    "rpm45": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.24301733511037987,
+            "y": 0.22451057578495626,
+            "z": 0.9772521626792491
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -3.3143802495372308,
+          "rpm": 45,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "4d58a873f0855c4ca85cdd59e3bf51d7fc674f4dc6bc61c6bc916bcaaf2c98e7",
+      "imageMeanLuma": 66.2339533114712,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.7316,
+        156.8678000000002
+      ]
+    },
+    "dust-zero": {
+      "stats": {
+        "points": 0,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 0,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "7af101694785ec6381e1cc678dc7e4c332099d7a2af8cd1f2887a871e9806521",
+      "imageMeanLuma": 66.22963149996785,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    },
+    "fresh-repeat": {
+      "stats": {
+        "points": 21,
+        "vertices": 67716,
+        "landmarks": {
+          "spindle": {
+            "x": -0.26029828805524674,
+            "y": 0.17613620623854365,
+            "z": 0.9759443818300279
+          },
+          "needle": {
+            "x": 0.16351705190399257,
+            "y": -0.08257785004579903,
+            "z": 0.9748633044668124
+          },
+          "pivot": {
+            "x": 0.3226730436990303,
+            "y": 0.7205258822238346,
+            "z": 0.9795368807328381
+          },
+          "labelMarker": {
+            "x": -0.31564753385891914,
+            "y": -0.006952049579622837,
+            "z": 0.9754386691665876
+          },
+          "sleeveCenter": {
+            "x": 0.9963412528676604,
+            "y": -0.27241159451837044,
+            "z": 0.9774313827186218
+          }
+        },
+        "details": {
+          "platterRadians": -0.5934119456780755,
+          "rpm": 33.333333333333336,
+          "needleRadius": 1.494725,
+          "progress": 0.06141666666666667,
+          "sleeveVisible": true,
+          "coverBound": false,
+          "windowOffset": 0.05035548764827699,
+          "musicLift": 0,
+          "dustCount": 21,
+          "depthWidth": 1152,
+          "depthHeight": 648
+        }
+      },
+      "stateOK": true,
+      "gpuError": 0,
+      "info": {
+        "geometries": 85,
+        "textures": 11,
+        "programs": 7
+      },
+      "hash": "4cbe321630014f927e01212ff72358924855e22b36c2d95deabd6c5f4f10d025",
+      "imageMeanLuma": 66.23003612798998,
+      "lumaPercentiles": [
+        18.0,
+        58.88799999999999,
+        129.6252,
+        157.01999999999998
+      ]
+    }
+  },
+  "errors": [],
+  "externalRequests": [],
+  "resourcesAfterDispose": {
+    "geometries": 0,
+    "textures": 0,
+    "borrowedCoverDisposals": 0
+  },
+  "comparisons": {
+    "landscape:later": {
+      "meanAbsoluteRGB": 1.5911694765090942,
+      "changedPercent": 15.971954303840876,
+      "lumaMeanAbs": 1.6615675826796126
+    },
+    "landscape:repeat": {
+      "meanAbsoluteRGB": 0.0,
+      "changedPercent": 0.0,
+      "lumaMeanAbs": 0.0
+    },
+    "landscape:fresh-repeat": {
+      "meanAbsoluteRGB": 0.0,
+      "changedPercent": 0.0,
+      "lumaMeanAbs": 0.0
+    },
+    "landscape:cover": {
+      "meanAbsoluteRGB": 4.380331516265869,
+      "changedPercent": 9.388395919067214,
+      "lumaMeanAbs": 4.462831133187586
+    },
+    "loud-off:silent-off": {
+      "meanAbsoluteRGB": 0.0,
+      "changedPercent": 0.0,
+      "lumaMeanAbs": 0.0
+    },
+    "landscape:loud": {
+      "meanAbsoluteRGB": 0.7118609547615051,
+      "changedPercent": 24.56329303840878,
+      "lumaMeanAbs": 0.728876845689729
+    },
+    "reduced:reduced-loud": {
+      "meanAbsoluteRGB": 0.0,
+      "changedPercent": 0.0,
+      "lumaMeanAbs": 0.0
+    },
+    "light-low:light-high": {
+      "meanAbsoluteRGB": 19.956769943237305,
+      "changedPercent": 86.55264060356653,
+      "lumaMeanAbs": 20.448826410858196
+    },
+    "landscape:sleeve-off": {
+      "meanAbsoluteRGB": 4.303908824920654,
+      "changedPercent": 8.157444915980795,
+      "lumaMeanAbs": 4.417395756976595
+    },
+    "cover:label": {
+      "meanAbsoluteRGB": 43.057926177978516
+    },
+    "cover:sleeve": {
+      "meanAbsoluteRGB": 35.88336944580078
+    }
+  },
+  "checks": {
+    "all no target state leaks or GL errors": true,
+    "exact frame repeat after seek, aspect/parameters roundtrip": true,
+    "time moves real render pixels": true,
+    "cover face actual changed": true,
+    "round label actual changed": true,
+    "audio disabled yields identical pixels": true,
+    "audio subtle but real": true,
+    "reduced freezes autonomous time/audio exactly": true,
+    "reduced allows actual authored light and cover override": true,
+    "normal remains byte identical to frozen visual pass": true,
+    "light parameter actual pixel response": true,
+    "sleeve visibility actual pixel response": true,
+    "all errors empty": true,
+    "no external requests": true,
+    "all effects adjust actual pixels": true,
+    "resource cleanup GPU geometries/textures": true,
+    "borrowed cover not disposed by scene": true
+  }
+}

@@ -1,0 +1,3388 @@
+{
+  "scope": "v0.5 independent frozen browser QA; six production scenes and 15 effects",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-B-mjaKj9.css": "6bbde845bb16c0b9269e999eed9db3271526c2bd281c4800608df56945952c88",
+    "assets/index-DW_fwSFr.js": "d56b986e21528ab072d5f094490fa0dd4b708687fc6d26396f2916c1cdffcd24",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "b383f3e5cd7f44519c4800ca8d148ab614873db93c07c011c114d2f1a2790681",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "actual root hero runtime and six concept cards; exactly six active",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 7.558645228369999,
+          "changedGt2": 0.23437113345370225,
+          "changed": 0.31493277364836997,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "actual default example creates real luminous reef with original audio",
+      "passed": true,
+      "detail": {
+        "projectId": "project-8c9c71df-d657-4bae-8d05-b7b348138420",
+        "assetCount": 1
+      }
+    },
+    {
+      "name": "luminous-reef gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 179.0,
+        "stdRGB": 57.46703610262105,
+        "sha256": "76826b4630363f1d188d7be0a51da826a365ac16f25c061239197cc6840d1e10"
+      }
+    },
+    {
+      "name": "afterglow-highway gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 162.0,
+        "stdRGB": 47.97620473385597,
+        "sha256": "7c8debe4b9d0cfbadfeaf5798cf002a60788f2c350aafc748ba5a553019a0d2a"
+      }
+    },
+    {
+      "name": "bloom-within gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 192.0,
+        "stdRGB": 64.25365708571945,
+        "sha256": "420487e60551bae62ab91875ab826d3270e839b1ea0b7ec98e8472f0bf6c2d5a"
+      }
+    },
+    {
+      "name": "two-moons gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 97.0,
+        "stdRGB": 31.197808153743374,
+        "sha256": "09971fe501d6f73806aef52611bc1573327213fc11009029e51aaa2381fb7dee"
+      }
+    },
+    {
+      "name": "starry-reverie gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 168.0,
+        "stdRGB": 53.72520325744268,
+        "sha256": "fab8b9e9a07be58272f4146faedad33c5259a819a3ae68a74787cb6843170f15"
+      }
+    },
+    {
+      "name": "vinyl-memories gallery click actual persisted scene and real soundtrack",
+      "passed": true,
+      "detail": {
+        "size": [
+          581,
+          327
+        ],
+        "p95minusP5": 141.0,
+        "stdRGB": 45.70382382339498,
+        "sha256": "4adfec04b3ed588b2ba22de906a2692a9df426c5ae4eb732f01c630b2703804d"
+      }
+    },
+    {
+      "name": "actual six gallery runtime pictures visibly distinct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gallery real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37877/1057c6a1-0a39-4ec9-857d-ac83e3bb815b",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/a02e560b-7294-4ae1-b921-5be3c0cff426",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/3b3df72c-03e0-430d-87a9-ffaef6f600ce",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/ee481b38-53de-4d53-bb88-2c50e49bbf31",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/f5659dea-28f8-458e-9571-8cae41364a5c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/30f35c42-f725-4af8-9453-ee2619cd4ee5",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/c0a0f8ad-0a20-4733-8b08-98b24dd4a106",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/a319b9ee-8ff0-43fb-b925-76feca7cdb3f",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/b19aebeb-873e-4d12-8816-edaa88ca70de",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/cea57fc4-34c6-430d-8174-5ed50276bb60",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/5b629f18-f4da-4389-b1b2-c9517ce9c81c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/dfe61381-16e7-4844-acc7-e28425b9e3de",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/0b814721-7b41-4b94-b00a-306f9488d20f",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/2eab6e55-b933-4dc4-b862-d9d3fdcb842a",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "two-moons normal actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "two-moons reduced actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "two-moons separate intrinsic regions and actual reduced-motion attenuation",
+      "passed": true,
+      "detail": {
+        "normalMAESum": 0.5742217449965875,
+        "reducedMAESum": 0.0,
+        "movingRegions": [
+          "big-moon",
+          "small-moon"
+        ],
+        "normalPairs": [
+          {
+            "full": {
+              "mae": 0.0966329275160932,
+              "changedGt2": 0.01387989704558733,
+              "changed": 0.06559922521014595,
+              "exact": false
+            },
+            "big-moon": {
+              "mae": 0.8120032840722496,
+              "changedGt2": 0.12182266009852216,
+              "changed": 0.48433497536945813,
+              "exact": false
+            },
+            "small-moon": {
+              "mae": 0.21516404742211193,
+              "changedGt2": 0.02696443341604632,
+              "changed": 0.1650951199338296,
+              "exact": false
+            },
+            "galaxy": {
+              "mae": 0.005683951284708144,
+              "changedGt2": 0.0,
+              "changed": 0.01639861242510249,
+              "exact": false
+            },
+            "terrain": {
+              "mae": 0.0011079900124843945,
+              "changedGt2": 0.0,
+              "changed": 0.0032303370786516852,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.11550965767833238,
+              "changedGt2": 0.016685352155673808,
+              "changed": 0.06638875291467311,
+              "exact": false
+            },
+            "big-moon": {
+              "mae": 0.9947126436781609,
+              "changedGt2": 0.14881773399014778,
+              "changed": 0.4963054187192118,
+              "exact": false
+            },
+            "small-moon": {
+              "mae": 0.1998345740281224,
+              "changedGt2": 0.024483043837882548,
+              "changed": 0.1641025641025641,
+              "exact": false
+            },
+            "galaxy": {
+              "mae": 0.005518763796909493,
+              "changedGt2": 2.2525566517997927e-05,
+              "changed": 0.015745370996080553,
+              "exact": false
+            },
+            "terrain": {
+              "mae": 0.0011392009987515606,
+              "changedGt2": 0.0,
+              "changed": 0.0034176029962546817,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.11667464966901245,
+              "changedGt2": 0.017327501355355893,
+              "changed": 0.06670982751451415,
+              "exact": false
+            },
+            "big-moon": {
+              "mae": 1.0001149425287357,
+              "changedGt2": 0.15403940886699508,
+              "changed": 0.4949261083743842,
+              "exact": false
+            },
+            "small-moon": {
+              "mae": 0.21246208988144472,
+              "changedGt2": 0.02696443341604632,
+              "changed": 0.16377171215880892,
+              "exact": false
+            },
+            "galaxy": {
+              "mae": 0.005931732516406121,
+              "changedGt2": 4.5051133035995854e-05,
+              "changed": 0.01653376582421048,
+              "exact": false
+            },
+            "terrain": {
+              "mae": 0.0011704119850187266,
+              "changedGt2": 0.0,
+              "changed": 0.0034644194756554307,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.11772384426302852,
+              "changedGt2": 0.017122224152178834,
+              "changed": 0.06783622037297289,
+              "exact": false
+            },
+            "big-moon": {
+              "mae": 1.0227914614121512,
+              "changedGt2": 0.15596059113300492,
+              "changed": 0.5133990147783252,
+              "exact": false
+            },
+            "small-moon": {
+              "mae": 0.16994761510890544,
+              "changedGt2": 0.014392059553349877,
+              "changed": 0.1402812241521919,
+              "exact": false
+            },
+            "galaxy": {
+              "mae": 0.005766545028607469,
+              "changedGt2": 0.0,
+              "changed": 0.016376086858584493,
+              "exact": false
+            },
+            "terrain": {
+              "mae": 0.0011079900124843945,
+              "changedGt2": 0.0,
+              "changed": 0.0032771535580524347,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.12768066587012095,
+              "changedGt2": 0.01872233363335386,
+              "changed": 0.06964160705732497,
+              "exact": false
+            },
+            "big-moon": {
+              "mae": 1.069425287356322,
+              "changedGt2": 0.16586206896551725,
+              "changed": 0.5191625615763547,
+              "exact": false
+            },
+            "small-moon": {
+              "mae": 0.3232974910394265,
+              "changedGt2": 0.031265508684863524,
+              "changed": 0.16923076923076924,
+              "exact": false
+            },
+            "galaxy": {
+              "mae": 0.007290775029658663,
+              "changedGt2": 0.00020273009866198134,
+              "changed": 0.017232058386268415,
+              "exact": false
+            },
+            "terrain": {
+              "mae": 0.0010611735330836455,
+              "changedGt2": 0.0,
+              "changed": 0.003136704119850187,
+              "exact": false
+            }
+          }
+        ],
+        "reducedPairs": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "big-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "small-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "galaxy": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "terrain": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "big-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "small-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "galaxy": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "terrain": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "big-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "small-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "galaxy": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "terrain": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "big-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "small-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "galaxy": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "terrain": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "big-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "small-moon": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "galaxy": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "terrain": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "two-moons real scene parameter skyColor min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 3.7299920520877743,
+            "changedGt2": 0.7812376636296168,
+            "changed": 0.8102501750119745,
+            "exact": false
+          },
+          "big-moon": {
+            "mae": 1.5457142857142858,
+            "changedGt2": 0.4291133004926108,
+            "changed": 0.45064039408866996,
+            "exact": false
+          },
+          "small-moon": {
+            "mae": 4.0572373862696445,
+            "changedGt2": 0.8329197684036393,
+            "changed": 0.8464846980976013,
+            "exact": false
+          },
+          "galaxy": {
+            "mae": 5.368067756904086,
+            "changedGt2": 0.999909897733928,
+            "changed": 1.0,
+            "exact": false
+          },
+          "terrain": {
+            "mae": 0.3188358302122347,
+            "changedGt2": 0.0576310861423221,
+            "changed": 0.19143258426966292,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "two-moons real scene parameter galaxyGlow min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.32947517461721065,
+            "changedGt2": 0.013332491170448504,
+            "changed": 0.3125792817403296,
+            "exact": false
+          },
+          "big-moon": {
+            "mae": 0.12981937602627258,
+            "changedGt2": 0.007635467980295567,
+            "changed": 0.1254679802955665,
+            "exact": false
+          },
+          "small-moon": {
+            "mae": 0.5353184449958643,
+            "changedGt2": 0.00380479735318445,
+            "changed": 0.5889164598842018,
+            "exact": false
+          },
+          "galaxy": {
+            "mae": 0.5987220495262122,
+            "changedGt2": 0.01705185385412443,
+            "changed": 0.5887282065143938,
+            "exact": false
+          },
+          "terrain": {
+            "mae": 0.009378901373283396,
+            "changedGt2": 4.6816479400749066e-05,
+            "changed": 0.011797752808988765,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "starry-reverie normal actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "starry-reverie reduced actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "starry-reverie separate intrinsic regions and actual reduced-motion attenuation",
+      "passed": true,
+      "detail": {
+        "normalMAESum": 7.649854990078269,
+        "reducedMAESum": 0.0,
+        "movingRegions": [
+          "sky",
+          "star-halo",
+          "water"
+        ],
+        "normalPairs": [
+          {
+            "full": {
+              "mae": 1.5416791675219883,
+              "changedGt2": 0.29600446346328957,
+              "changed": 0.6045729444646213,
+              "exact": false
+            },
+            "sky": {
+              "mae": 2.1824385805277524,
+              "changedGt2": 0.43825555699987,
+              "changed": 0.9045669223103254,
+              "exact": false
+            },
+            "star-halo": {
+              "mae": 2.342985269660252,
+              "changedGt2": 0.5101568068424804,
+              "changed": 0.9733606557377049,
+              "exact": false
+            },
+            "water": {
+              "mae": 3.7560694665957826,
+              "changedGt2": 0.6360978203083466,
+              "changed": 0.9237107921318448,
+              "exact": false
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.5373315016290587,
+              "changedGt2": 0.29767826219688714,
+              "changed": 0.6041360724681163,
+              "exact": false
+            },
+            "sky": {
+              "mae": 2.1898840215491715,
+              "changedGt2": 0.4453182546904112,
+              "changed": 0.9063650938082239,
+              "exact": false
+            },
+            "star-halo": {
+              "mae": 2.38791874554526,
+              "changedGt2": 0.5291339985744833,
+              "changed": 0.972024233784747,
+              "exact": false
+            },
+            "water": {
+              "mae": 3.686492114123693,
+              "changedGt2": 0.6248006379585327,
+              "changed": 0.9262360446570973,
+              "exact": false
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.527362398479896,
+              "changedGt2": 0.296946633190692,
+              "changed": 0.6044571470679573,
+              "exact": false
+            },
+            "sky": {
+              "mae": 2.20497710761587,
+              "changedGt2": 0.45014948654621084,
+              "changed": 0.9075133238008579,
+              "exact": false
+            },
+            "star-halo": {
+              "mae": 2.2824899025896888,
+              "changedGt2": 0.4881503920171062,
+              "changed": 0.9675694939415538,
+              "exact": false
+            },
+            "water": {
+              "mae": 3.5216861598440548,
+              "changedGt2": 0.6131711855396066,
+              "changed": 0.9298245614035088,
+              "exact": false
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.5144264256677211,
+              "changedGt2": 0.2930832109565391,
+              "changed": 0.6052729923626353,
+              "exact": false
+            },
+            "sky": {
+              "mae": 2.166320031197192,
+              "changedGt2": 0.43550413796091686,
+              "changed": 0.9047402400450626,
+              "exact": false
+            },
+            "star-halo": {
+              "mae": 2.2975172249940603,
+              "changedGt2": 0.4744297933000713,
+              "changed": 0.9721133285816108,
+              "exact": false
+            },
+            "water": {
+              "mae": 3.5358408647882333,
+              "changedGt2": 0.6197501329080276,
+              "changed": 0.9288942052099947,
+              "exact": false
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 1.5290554967796042,
+              "changedGt2": 0.2968782074562996,
+              "changed": 0.6054730060477822,
+              "exact": false
+            },
+            "sky": {
+              "mae": 2.134689544607652,
+              "changedGt2": 0.43223276571775204,
+              "changed": 0.9042852809913774,
+              "exact": false
+            },
+            "star-halo": {
+              "mae": 2.4654312188168213,
+              "changedGt2": 0.5443692088382038,
+              "changed": 0.9774590163934426,
+              "exact": false
+            },
+            "water": {
+              "mae": 3.6459773170299488,
+              "changedGt2": 0.6240031897926634,
+              "changed": 0.9255050505050505,
+              "exact": false
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ],
+        "reducedPairs": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "star-halo": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "water": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "star-halo": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "water": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "star-halo": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "water": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "star-halo": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "water": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sky": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "star-halo": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "water": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "land": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "starry-reverie real scene parameter skyFlow min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 2.45099576988601,
+            "changedGt2": 0.37390979382799877,
+            "changed": 0.5255149036513025,
+            "exact": false
+          },
+          "sky": {
+            "mae": 4.289057873680258,
+            "changedGt2": 0.6652151306382426,
+            "changed": 0.9242818146366827,
+            "exact": false
+          },
+          "star-halo": {
+            "mae": 5.402975766215253,
+            "changedGt2": 0.7538310762651461,
+            "changed": 0.993496079828938,
+            "exact": false
+          },
+          "water": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "starry-reverie real scene parameter flowSpeed min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.514796626435844,
+            "changedGt2": 0.2735555590645676,
+            "changed": 0.5046555816976951,
+            "exact": false
+          },
+          "sky": {
+            "mae": 2.7311986365671532,
+            "changedGt2": 0.4986784522726288,
+            "changed": 0.8931279518176698,
+            "exact": false
+          },
+          "star-halo": {
+            "mae": 3.32679971489665,
+            "changedGt2": 0.5971133285816108,
+            "changed": 0.9748752672843906,
+            "exact": false
+          },
+          "water": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "starry-reverie real scene parameter starBreath min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.09637150612059421,
+            "changedGt2": 0.010958644538836868,
+            "changed": 0.09715927931911131,
+            "exact": false
+          },
+          "sky": {
+            "mae": 0.07202074035559022,
+            "changedGt2": 0.0074959920273842025,
+            "changed": 0.08635556133281339,
+            "exact": false
+          },
+          "star-halo": {
+            "mae": 0.8514492753623188,
+            "changedGt2": 0.10539914468995011,
+            "changed": 0.7009087669280114,
+            "exact": false
+          },
+          "water": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "starry-reverie real scene parameter waterFlow min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.9646449493912741,
+            "changedGt2": 0.0928063499081516,
+            "changed": 0.10783895740234858,
+            "exact": false
+          },
+          "sky": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "star-halo": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "water": {
+            "mae": 9.089070529860004,
+            "changedGt2": 0.8542663476874003,
+            "changed": 0.9521531100478469,
+            "exact": false
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "starry-reverie actual preview and decoded PNG 16x9",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            581,
+            327
+          ],
+          "p95minusP5": 168.0,
+          "stdRGB": 53.723332878109936,
+          "sha256": "e373c80f36049a5b3ba24505d34d5663eb7fce932feabae0a8ce423bf224a810"
+        },
+        "cssBox": {
+          "x": 356.15625,
+          "y": 152,
+          "width": 581.265625,
+          "height": 327.140625
+        },
+        "export": {
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 5737692,
+          "sha256": "162df2ecccad21b59705641594fba622adb48ac3ff4ce9179004feafda7acf36",
+          "coarsePreviewMatch": {
+            "mae": 3.8059534143518516,
+            "changedGt2": 0.8138020833333334,
+            "changed": 0.9953342013888888,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "starry-reverie actual preview and decoded PNG 9x16",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            184,
+            327
+          ],
+          "p95minusP5": 185.0,
+          "stdRGB": 56.44920035995269,
+          "sha256": "82a438e2de6b51a61126fd5e460ce33bfdd22b644fb385f9b864d8117c3aca3c"
+        },
+        "cssBox": {
+          "x": 554.84375,
+          "y": 152.015625,
+          "width": 183.90625,
+          "height": 326.9375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "bytes": 4879479,
+          "sha256": "ca375b0f2dafd618946d4f9497a48e0d14f2dac2980b86df8e04b4f8c3776bf3",
+          "coarsePreviewMatch": {
+            "mae": 5.504462646842878,
+            "changedGt2": 0.8302243942731278,
+            "changed": 0.9949752202643172,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "starry-reverie actual preview and decoded PNG 1x1",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            327,
+            327
+          ],
+          "p95minusP5": 179.0,
+          "stdRGB": 56.35370506936392,
+          "sha256": "77f05df96c8938e5e045857fe72eb0956aebd51803431a6c797044eaac6c3c15"
+        },
+        "cssBox": {
+          "x": 483.3125,
+          "y": 152,
+          "width": 326.96875,
+          "height": 326.96875
+        },
+        "export": {
+          "dimensions": [
+            1440,
+            1440
+          ],
+          "bytes": 5291874,
+          "sha256": "c1b1ae453b9bc7fd18dd01306e1f802da66ddbfb2a442ea96bab38d645a517ac",
+          "coarsePreviewMatch": {
+            "mae": 4.3043212890625,
+            "changedGt2": 0.78240966796875,
+            "changed": 0.99407958984375,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "starry-reverie actual preview and decoded PNG 4x5",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            262,
+            328
+          ],
+          "p95minusP5": 179.0,
+          "stdRGB": 56.219201818728024,
+          "sha256": "29541359ed8b4990acfce9ed0d3095ac9115575abb353144f4422a78f150e05c"
+        },
+        "cssBox": {
+          "x": 516.015625,
+          "y": 152,
+          "width": 261.5625,
+          "height": 327.4375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "bytes": 3765285,
+          "sha256": "d463a7a77ccf1f616034916adfde5ca2a599e940551d66f22f5900fb3e29f339",
+          "coarsePreviewMatch": {
+            "mae": 5.509440104166667,
+            "changedGt2": 0.845361328125,
+            "changed": 0.996240234375,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "starry-reverie actual animated GIF",
+      "passed": true,
+      "detail": {
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "distinctFrames": 10,
+        "durationMs": 1000,
+        "sha256": "8a9df494af4ac05c8909db204af5e938da20944cefa313ab7cf0a566c3f62b66",
+        "bytes": 1099317
+      }
+    },
+    {
+      "name": "starry-reverie real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "vinyl-memories normal actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "vinyl-memories reduced actual A/B/.../A replay",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "vinyl-memories separate intrinsic regions and actual reduced-motion attenuation",
+      "passed": true,
+      "detail": {
+        "normalMAESum": 2.7494372421972733,
+        "reducedMAESum": 0.0,
+        "movingRegions": [
+          "record-outer",
+          "label",
+          "needle",
+          "wood"
+        ],
+        "normalPairs": [
+          {
+            "full": {
+              "mae": 0.564728112976151,
+              "changedGt2": 0.034770800107375766,
+              "changed": 0.2781769278950665,
+              "exact": false
+            },
+            "record-outer": {
+              "mae": 0.30292397660818715,
+              "changedGt2": 0.011176088369070825,
+              "changed": 0.4587394411955815,
+              "exact": false
+            },
+            "label": {
+              "mae": 2.741321044546851,
+              "changedGt2": 0.25499231950844853,
+              "changed": 0.7204301075268817,
+              "exact": false
+            },
+            "needle": {
+              "mae": 3.4539636363636363,
+              "changedGt2": 0.17396363636363638,
+              "changed": 0.3306181818181818,
+              "exact": false
+            },
+            "sleeve": {
+              "mae": 0.03408408408408409,
+              "changedGt2": 0.0,
+              "changed": 0.09607464607464608,
+              "exact": false
+            },
+            "wood": {
+              "mae": 0.1657142857142857,
+              "changedGt2": 0.0,
+              "changed": 0.3425,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.5641964976551027,
+              "changedGt2": 0.03618668645749446,
+              "changed": 0.2724396932421692,
+              "exact": false
+            },
+            "record-outer": {
+              "mae": 0.3046567034871128,
+              "changedGt2": 0.01091617933723197,
+              "changed": 0.46692657569850554,
+              "exact": false
+            },
+            "label": {
+              "mae": 2.581566820276498,
+              "changedGt2": 0.2488479262672811,
+              "changed": 0.7135176651305684,
+              "exact": false
+            },
+            "needle": {
+              "mae": 3.220727272727273,
+              "changedGt2": 0.16785454545454545,
+              "changed": 0.3312727272727273,
+              "exact": false
+            },
+            "sleeve": {
+              "mae": 0.032582582582582585,
+              "changedGt2": 0.0,
+              "changed": 0.09343629343629344,
+              "exact": false
+            },
+            "wood": {
+              "mae": 0.16202380952380951,
+              "changedGt2": 0.0,
+              "changed": 0.34,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.5521342688359379,
+              "changedGt2": 0.035891929447804324,
+              "changed": 0.2702290156694932,
+              "exact": false
+            },
+            "record-outer": {
+              "mae": 0.31284383799003684,
+              "changedGt2": 0.014944769330734242,
+              "changed": 0.47706302794022093,
+              "exact": false
+            },
+            "label": {
+              "mae": 2.6684075780849974,
+              "changedGt2": 0.25944700460829495,
+              "changed": 0.7059907834101382,
+              "exact": false
+            },
+            "needle": {
+              "mae": 3.008121212121212,
+              "changedGt2": 0.1546909090909091,
+              "changed": 0.3221818181818182,
+              "exact": false
+            },
+            "sleeve": {
+              "mae": 0.03178893178893179,
+              "changedGt2": 0.0,
+              "changed": 0.09041184041184042,
+              "exact": false
+            },
+            "wood": {
+              "mae": 0.1688095238095238,
+              "changedGt2": 0.0,
+              "changed": 0.3575,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.5388930119780125,
+              "changedGt2": 0.03504450304494518,
+              "changed": 0.2659813566191371,
+              "exact": false
+            },
+            "record-outer": {
+              "mae": 0.33264024258176306,
+              "changedGt2": 0.018323586744639377,
+              "changed": 0.4641975308641975,
+              "exact": false
+            },
+            "label": {
+              "mae": 2.6483870967741936,
+              "changedGt2": 0.2551459293394777,
+              "changed": 0.7086021505376344,
+              "exact": false
+            },
+            "needle": {
+              "mae": 2.9900363636363636,
+              "changedGt2": 0.1616,
+              "changed": 0.308,
+              "exact": false
+            },
+            "sleeve": {
+              "mae": 0.030072930072930073,
+              "changedGt2": 0.0,
+              "changed": 0.08629343629343629,
+              "exact": false
+            },
+            "wood": {
+              "mae": 0.1580952380952381,
+              "changedGt2": 0.0,
+              "changed": 0.3392857142857143,
+              "exact": false
+            }
+          },
+          {
+            "full": {
+              "mae": 0.529485350752069,
+              "changedGt2": 0.03434971866496129,
+              "changed": 0.259638817392769,
+              "exact": false
+            },
+            "record-outer": {
+              "mae": 0.401819363222872,
+              "changedGt2": 0.022612085769980507,
+              "changed": 0.4862897985705003,
+              "exact": false
+            },
+            "label": {
+              "mae": 2.6102406554019457,
+              "changedGt2": 0.2465437788018433,
+              "changed": 0.7162826420890938,
+              "exact": false
+            },
+            "needle": {
+              "mae": 2.9149575757575756,
+              "changedGt2": 0.16356363636363636,
+              "changed": 0.3115636363636364,
+              "exact": false
+            },
+            "sleeve": {
+              "mae": 0.029407979407979408,
+              "changedGt2": 0.0,
+              "changed": 0.08378378378378379,
+              "exact": false
+            },
+            "wood": {
+              "mae": 0.1525,
+              "changedGt2": 0.0007142857142857143,
+              "changed": 0.3264285714285714,
+              "exact": false
+            }
+          }
+        ],
+        "reducedPairs": [
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "record-outer": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "label": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "needle": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sleeve": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "wood": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "record-outer": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "label": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "needle": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sleeve": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "wood": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "record-outer": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "label": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "needle": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sleeve": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "wood": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "record-outer": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "label": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "needle": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sleeve": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "wood": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          },
+          {
+            "full": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "record-outer": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "label": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "needle": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "sleeve": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            },
+            "wood": {
+              "mae": 0.0,
+              "changedGt2": 0.0,
+              "changed": 0.0,
+              "exact": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "vinyl-memories real scene parameter rpm min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.2629197436315818,
+            "changedGt2": 0.022127829798880977,
+            "changed": 0.13198797812481908,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.6490361706735975,
+            "changedGt2": 0.020532813515269657,
+            "changed": 0.6723846653671215,
+            "exact": false
+          },
+          "label": {
+            "mae": 2.785202252944188,
+            "changedGt2": 0.2500768049155146,
+            "changed": 0.7353302611367127,
+            "exact": false
+          },
+          "needle": {
+            "mae": 0.2807030303030303,
+            "changedGt2": 0.0208,
+            "changed": 0.05323636363636364,
+            "exact": false
+          },
+          "sleeve": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter lightStrength min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 20.066404543468764,
+            "changedGt2": 0.8460789422434166,
+            "changed": 0.9265212882986731,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 49.67260125622699,
+            "changedGt2": 0.9780376868096167,
+            "changed": 1.0,
+            "exact": false
+          },
+          "label": {
+            "mae": 19.58141321044547,
+            "changedGt2": 0.8400921658986175,
+            "changed": 0.9786482334869432,
+            "exact": false
+          },
+          "needle": {
+            "mae": 7.0688,
+            "changedGt2": 0.7773818181818182,
+            "changed": 0.9080727272727273,
+            "exact": false
+          },
+          "sleeve": {
+            "mae": 6.7829257829257825,
+            "changedGt2": 0.9380308880308881,
+            "changed": 0.9457528957528958,
+            "exact": false
+          },
+          "wood": {
+            "mae": 45.812738095238096,
+            "changedGt2": 1.0,
+            "changed": 1.0,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter warmth min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 10.27860678186753,
+            "changedGt2": 0.9011142867669893,
+            "changed": 0.9614605209830146,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 20.709335066060213,
+            "changedGt2": 0.8167641325536062,
+            "changed": 1.0,
+            "exact": false
+          },
+          "label": {
+            "mae": 11.281669226830518,
+            "changedGt2": 0.8376344086021505,
+            "changed": 0.9168970814132105,
+            "exact": false
+          },
+          "needle": {
+            "mae": 4.719127272727273,
+            "changedGt2": 0.9340363636363637,
+            "changed": 0.9656,
+            "exact": false
+          },
+          "sleeve": {
+            "mae": 9.785349635349636,
+            "changedGt2": 0.9993564993564994,
+            "changed": 1.0,
+            "exact": false
+          },
+          "wood": {
+            "mae": 17.834285714285713,
+            "changedGt2": 1.0,
+            "changed": 1.0,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter labelColor min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.1185431985697267,
+            "changedGt2": 0.023412128198245143,
+            "changed": 0.02349108096869786,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "label": {
+            "mae": 32.64342037890425,
+            "changedGt2": 0.6832565284178187,
+            "changed": 0.6855606758832565,
+            "exact": false
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter patina min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 1.6149368114660476,
+            "changedGt2": 0.5002079089621921,
+            "changed": 0.7712264523362125,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.6022525449426034,
+            "changedGt2": 0.015334632878492528,
+            "changed": 0.6790123456790124,
+            "exact": false
+          },
+          "label": {
+            "mae": 0.11597542242703533,
+            "changedGt2": 0.0013824884792626728,
+            "changed": 0.1497695852534562,
+            "exact": false
+          },
+          "needle": {
+            "mae": 1.0947151515151514,
+            "changedGt2": 0.2149090909090909,
+            "changed": 0.7533090909090909,
+            "exact": false
+          },
+          "sleeve": {
+            "mae": 0.5760403260403261,
+            "changedGt2": 0.17213642213642213,
+            "changed": 0.23835263835263834,
+            "exact": false
+          },
+          "wood": {
+            "mae": 2.9153571428571428,
+            "changedGt2": 0.9785714285714285,
+            "changed": 1.0,
+            "exact": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter dustDensity min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 0.0009018160891710135,
+            "changedGt2": 9.474332454325822e-05,
+            "changed": 0.0002526488654486886,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.0008230452674897119,
+            "changedGt2": 0.0,
+            "changed": 0.0005198180636777127,
+            "exact": false
+          },
+          "label": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "wood": {
+            "mae": 0.004880952380952381,
+            "changedGt2": 0.0014285714285714286,
+            "changed": 0.0014285714285714286,
+            "exact": false
+          },
+          "sparse": {
+            "changedPixelCountGt2": 18,
+            "peakDelta": 36,
+            "components": 5,
+            "largestComponent": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories real scene parameter sleeveVisible min/max and independent location",
+      "passed": true,
+      "detail": [
+        {
+          "full": {
+            "mae": 4.326381980521474,
+            "changedGt2": 0.08201613794628053,
+            "changed": 0.08492686341697063,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "label": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 42.987923637923636,
+            "changedGt2": 0.7677606177606178,
+            "changed": 0.7693693693693694,
+            "exact": false
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "vinyl-memories actual preview and decoded PNG 16x9",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            581,
+            327
+          ],
+          "p95minusP5": 141.0,
+          "stdRGB": 45.59286419427544,
+          "sha256": "65f1119813666528a29dee16f56409b0f6172ad3c03bd0ec113e6826de54f932"
+        },
+        "cssBox": {
+          "x": 356.15625,
+          "y": 152,
+          "width": 581.265625,
+          "height": 327.140625
+        },
+        "export": {
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 2889105,
+          "sha256": "9a5ad87e0c35f55e79f6fd94115459da698acbc73504999d1d884e9478beef81",
+          "coarsePreviewMatch": {
+            "mae": 0.6641348379629629,
+            "changedGt2": 0.08561197916666667,
+            "changed": 0.6628689236111112,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "vinyl-memories actual preview and decoded PNG 9x16",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            184,
+            327
+          ],
+          "p95minusP5": 153.0,
+          "stdRGB": 48.889417661847425,
+          "sha256": "3814034d2f4b6df6a049e57b66617ea86b3d4a8edfd9b35e28dece6419bbfad5"
+        },
+        "cssBox": {
+          "x": 554.84375,
+          "y": 152.015625,
+          "width": 183.90625,
+          "height": 326.9375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "bytes": 2535285,
+          "sha256": "7ccf654776efe7bfeb71c13d3ade9c8bc0966b424d7818d36c1e686ea730203a",
+          "coarsePreviewMatch": {
+            "mae": 1.3209893538913362,
+            "changedGt2": 0.146613436123348,
+            "changed": 0.791987885462555,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "vinyl-memories actual preview and decoded PNG 1x1",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            327,
+            327
+          ],
+          "p95minusP5": 136.0,
+          "stdRGB": 43.331893998119405,
+          "sha256": "5ca728f48bac1884e3040a91271b6e2882be75326ea0dc699e411e833bdc04ce"
+        },
+        "cssBox": {
+          "x": 483.3125,
+          "y": 152,
+          "width": 326.96875,
+          "height": 326.96875
+        },
+        "export": {
+          "dimensions": [
+            1440,
+            1440
+          ],
+          "bytes": 2783805,
+          "sha256": "9ca3587c6a069e06ea8765e61c0aadc95755f9cbf1ba917cc84fd97d395e9979",
+          "coarsePreviewMatch": {
+            "mae": 0.9704182942708334,
+            "changedGt2": 0.10546875,
+            "changed": 0.754638671875,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "vinyl-memories actual preview and decoded PNG 4x5",
+      "passed": true,
+      "detail": {
+        "preview": {
+          "size": [
+            262,
+            328
+          ],
+          "p95minusP5": 164.0,
+          "stdRGB": 51.91359588655179,
+          "sha256": "055997e2abb8ba9c935e9e5c7392bec843def4688292d01e4d5bc37333378364"
+        },
+        "cssBox": {
+          "x": 516.015625,
+          "y": 152,
+          "width": 261.5625,
+          "height": 327.4375
+        },
+        "export": {
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "bytes": 1871729,
+          "sha256": "9114c9821854454030fe2be73bace09683c27d371f2874c8cebaccf9d54e2169",
+          "coarsePreviewMatch": {
+            "mae": 1.3673502604166667,
+            "changedGt2": 0.15810546875,
+            "changed": 0.8166015625,
+            "exact": false
+          }
+        }
+      }
+    },
+    {
+      "name": "vinyl-memories actual animated GIF",
+      "passed": true,
+      "detail": {
+        "size": [
+          480,
+          270
+        ],
+        "frames": 10,
+        "distinctFrames": 10,
+        "durationMs": 1000,
+        "sha256": "6083dc344d63c0be58fb2647fca3afacd755fc49a1c3639a52f57734c80caf07",
+        "bytes": 375322
+      }
+    },
+    {
+      "name": "vinyl-memories real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "real signed PCM low/high near-full amplitudes independently FFT verified",
+      "passed": true,
+      "detail": {
+        "low": {
+          "sha256": "f3957762cc551e6b284b4cbc35e5d0331c1c75cc5818ac18088577964fc2f310",
+          "rms": 0.6080935085323825,
+          "peak": 0.8599853515625,
+          "dominantHz": 65
+        },
+        "high": {
+          "sha256": "75532be3016747582dcd2816ede80daf15b1a9132e3aa4eba9e39526a5b21c8c",
+          "rms": 0.6081014738109408,
+          "peak": 0.8599853515625,
+          "dominantHz": 6000
+        },
+        "silence": {
+          "sha256": "69cb3f12fbdd46bf2f41eaddcec48e76d6c46ad836db55c34dc23370f43acfb6",
+          "rms": 0.0,
+          "peak": 0.0,
+          "dominantHz": 0
+        }
+      }
+    },
+    {
+      "name": "two-moons extreme-band low/high causal comparison + reduced static",
+      "passed": true,
+      "detail": {
+        "zero": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "big-moon": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "small-moon": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "galaxy": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "terrain": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "strong": {
+          "full": {
+            "mae": 0.10749156521235663,
+            "changedGt2": 0.017290656729144625,
+            "changed": 0.0750682941464416,
+            "exact": false
+          },
+          "big-moon": {
+            "mae": 0.8989162561576355,
+            "changedGt2": 0.16064039408866995,
+            "changed": 0.5074384236453202,
+            "exact": false
+          },
+          "small-moon": {
+            "mae": 0.0008822718500137855,
+            "changedGt2": 0.00016542597187758478,
+            "changed": 0.0016542597187758478,
+            "exact": false
+          },
+          "galaxy": {
+            "mae": 0.0015317385232238591,
+            "changedGt2": 0.00020273009866198134,
+            "changed": 0.0016443663558138486,
+            "exact": false
+          },
+          "terrain": {
+            "mae": 0.08821785268414482,
+            "changedGt2": 0.0,
+            "changed": 0.1633426966292135,
+            "exact": false
+          }
+        },
+        "reduced": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "big-moon": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "small-moon": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "galaxy": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "terrain": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "starry-reverie extreme-band low/high causal comparison + reduced static",
+      "passed": true,
+      "detail": {
+        "zero": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sky": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "star-halo": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "water": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "strong": {
+          "full": {
+            "mae": 0.8688699753141005,
+            "changedGt2": 0.16201108496897157,
+            "changed": 0.5431845336786201,
+            "exact": false
+          },
+          "sky": {
+            "mae": 0.9985340208270145,
+            "changedGt2": 0.16768490835824776,
+            "changed": 0.7741669916374193,
+            "exact": false
+          },
+          "star-halo": {
+            "mae": 2.0033262057495844,
+            "changedGt2": 0.5253029223093372,
+            "changed": 0.9639166072701354,
+            "exact": false
+          },
+          "water": {
+            "mae": 2.4372674109516215,
+            "changedGt2": 0.4722222222222222,
+            "changed": 0.9068979266347688,
+            "exact": false
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "reduced": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sky": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "star-halo": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "water": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "land": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "vinyl-memories extreme-band low/high causal comparison + reduced static",
+      "passed": true,
+      "detail": {
+        "zero": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "record-outer": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "label": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "strong": {
+          "full": {
+            "mae": 0.542482731274596,
+            "changedGt2": 0.05466689826146,
+            "changed": 0.6434861332617495,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 1.2091834524583063,
+            "changedGt2": 0.296816114359974,
+            "changed": 0.7929824561403509,
+            "exact": false
+          },
+          "label": {
+            "mae": 0.55094726062468,
+            "changedGt2": 0.053763440860215055,
+            "changed": 0.7354838709677419,
+            "exact": false
+          },
+          "needle": {
+            "mae": 0.2138909090909091,
+            "changedGt2": 0.0,
+            "changed": 0.45738181818181817,
+            "exact": false
+          },
+          "sleeve": {
+            "mae": 0.21055341055341056,
+            "changedGt2": 0.0,
+            "changed": 0.4851351351351351,
+            "exact": false
+          },
+          "wood": {
+            "mae": 1.1983333333333333,
+            "changedGt2": 0.06,
+            "changed": 0.9939285714285714,
+            "exact": false
+          }
+        },
+        "reduced": {
+          "full": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "record-outer": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "label": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "bands real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37877/67fa67a7-ea65-48a2-a5f0-f27526cb367b",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/70beac07-9113-4e96-85b2-ba1deb67283f",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/205692b1-6682-40ba-be22-2064d744b0df",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/ba24e475-8f2b-4d04-a20f-af1dfc67bbb5",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "actual low PCM spectrum linear/ring/mirror spatial witnesses",
+      "passed": true,
+      "detail": {
+        "linear": {
+          "pixelCount": 1873,
+          "centroidX": 0.21701449991867403,
+          "fraction": 0.009858569270529036
+        },
+        "ring": {
+          "pixelCount": 1050,
+          "centroidX": 0.44454716826489626,
+          "fraction": 0.005526693931690063
+        },
+        "mirror": {
+          "pixelCount": 4222,
+          "centroidX": 0.21724252358965537,
+          "fraction": 0.022222573123424235
+        }
+      }
+    },
+    {
+      "name": "actual high PCM spectrum linear/ring/mirror spatial witnesses",
+      "passed": true,
+      "detail": {
+        "linear": {
+          "pixelCount": 475,
+          "centroidX": 0.7811395959778966,
+          "fraction": 0.002500171064335981
+        },
+        "ring": {
+          "pixelCount": 249,
+          "centroidX": 0.5731635664862549,
+          "fraction": 0.001310615989515072
+        },
+        "mirror": {
+          "pixelCount": 1073,
+          "centroidX": 0.7800254405987683,
+          "fraction": 0.005647754846384226
+        }
+      }
+    },
+    {
+      "name": "actual silence PCM spectrum linear/ring/mirror spatial witnesses",
+      "passed": true,
+      "detail": {
+        "linear": {
+          "pixelCount": 0,
+          "centroidX": null,
+          "fraction": 0.0
+        },
+        "ring": {
+          "pixelCount": 0,
+          "centroidX": null,
+          "fraction": 0.0
+        },
+        "mirror": {
+          "pixelCount": 0,
+          "centroidX": null,
+          "fraction": 0.0
+        }
+      }
+    },
+    {
+      "name": "actual 65Hz and 6000Hz distinct left/right real FFT-bin spatial responses",
+      "passed": true,
+      "detail": {
+        "lowCentroid": 0.21701449991867403,
+        "highCentroid": 0.7811395959778966
+      }
+    },
+    {
+      "name": "spectrum real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37877/9e0358f5-6be1-42be-8882-48782cb7253a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/8f7eaecf-b126-40ee-8683-c8e557d427d6",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/c752be36-484c-4fde-8e8d-af6361698d5b",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/e2b90e6c-18a0-48a3-b203-4ffa04ac24d8",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/dcab3b47-7b05-4372-84a8-2075c1e394f2",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/cbc12382-1cfb-4ad6-8e35-9aba6d20d12d",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    },
+    {
+      "name": "meteor authored real time before",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.0,
+          "changedGt2": 0.0,
+          "changed": 0.0,
+          "exact": true
+        },
+        "localized": {
+          "changedPixelCountGt2": 0,
+          "peakDelta": 0,
+          "components": 0,
+          "largestComponent": 0
+        }
+      }
+    },
+    {
+      "name": "meteor authored real time first",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.0321285140562249,
+          "changedGt2": 0.0006474127177122645,
+          "changed": 0.0007368925242253417,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "meteor authored real time between",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.0,
+          "changedGt2": 0.0,
+          "changed": 0.0,
+          "exact": true
+        },
+        "localized": {
+          "changedPixelCountGt2": 0,
+          "peakDelta": 0,
+          "components": 0,
+          "largestComponent": 0
+        }
+      }
+    },
+    {
+      "name": "meteor authored real time next",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.038921961327178525,
+          "changedGt2": 0.0007211019701347987,
+          "changed": 0.000868480474979867,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "meteor interval 10 eliminates previous actual next streak",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "meteor moved first appearance absent before newly authored offset",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "meteor newly authored appearance real trail",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.0321285140562249,
+          "changedGt2": 0.0006474127177122645,
+          "changed": 0.0007368925242253417,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "meteor actual short/long independent trail length",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 0.0660132886285202,
+          "changedGt2": 0.0013474606157263392,
+          "changed": 0.0015790554090543037,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "meteor after authored start reduced held pose",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "meteor-time real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "ripple actual uniform input cannot invent optics",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "ripple actual patterned image optics",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 2.8180682537928035,
+          "changedGt2": 0.09690136693563244,
+          "changed": 0.10506508340044318,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "ripple strength0 exact source",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "ripple opacity0 exact source",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "ripple actual transformed local clipping no feedback outside mask",
+      "passed": true,
+      "detail": {
+        "maxOutside": 0,
+        "insideMAE": 1.256730955143078
+      }
+    },
+    {
+      "name": "edge-glow actual uniform input cannot invent optics",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "edge-glow actual patterned image optics",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 30.219669415977584,
+          "changedGt2": 0.3292962150041845,
+          "changed": 0.3366704037644681,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "edge-glow strength0 exact source",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "edge-glow opacity0 exact source",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "edge-glow actual transformed local clipping no feedback outside mask",
+      "passed": true,
+      "detail": {
+        "maxOutside": 0,
+        "insideMAE": 12.63331399845321
+      }
+    },
+    {
+      "name": "actual similar-luminance different-color edge detected only around boundary",
+      "passed": true,
+      "detail": {
+        "nearMAE": 23.573529411764707,
+        "flatMaxDelta": 0
+      }
+    },
+    {
+      "name": "actual two sampling effects same t deterministic chain",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual lower-layer removal changes chain sampling",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 5.241741101584143,
+          "changedGt2": 0.23810576513129847,
+          "changed": 0.2828983035681389,
+          "exact": false
+        }
+      }
+    },
+    {
+      "name": "sampling real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "actual independent linear RGB normal opacity=1",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          185.0,
+          80.0,
+          115.0
+        ],
+        "oracleRGB": [
+          185.0,
+          80.0,
+          115.0
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB screen opacity=1",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          191.0,
+          142.0,
+          196.0
+        ],
+        "oracleRGB": [
+          191.06217469447165,
+          141.60258941509787,
+          195.61794981455444
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB multiply opacity=1",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          52.0,
+          35.0,
+          79.0
+        ],
+        "oracleRGB": [
+          51.835795929746304,
+          34.56463153981973,
+          79.02982994145526
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB add opacity=1",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          197.0,
+          145.0,
+          208.0
+        ],
+        "oracleRGB": [
+          196.553616921647,
+          145.50197479564952,
+          207.57336068262546
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB normal opacity=0.5",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          144.0,
+          105.0,
+          152.0
+        ],
+        "oracleRGB": [
+          143.7307159863037,
+          105.48519764452486,
+          151.98619601752455
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB screen opacity=0.5",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          148.0,
+          134.0,
+          188.0
+        ],
+        "oracleRGB": [
+          147.93824873159718,
+          133.62818921919146,
+          188.02030462830874
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB multiply opacity=0.5",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          65.0,
+          94.0,
+          141.0
+        ],
+        "oracleRGB": [
+          64.61685999929175,
+          93.5291398072115,
+          141.23588279635842
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB add opacity=0.5",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          152.0,
+          136.0,
+          194.0
+        ],
+        "oracleRGB": [
+          151.76763579811254,
+          135.74257178501156,
+          194.4254956983132
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB normal opacity=0",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          75.0,
+          125.0,
+          180.0
+        ],
+        "oracleRGB": [
+          75.0,
+          125.0,
+          180.0
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB screen opacity=0",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          75.0,
+          125.0,
+          180.0
+        ],
+        "oracleRGB": [
+          75.0,
+          125.0,
+          180.0
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB multiply opacity=0",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          75.0,
+          125.0,
+          180.0
+        ],
+        "oracleRGB": [
+          75.0,
+          125.0,
+          180.0
+        ]
+      }
+    },
+    {
+      "name": "actual independent linear RGB add opacity=0",
+      "passed": true,
+      "detail": {
+        "actualRGB": [
+          75.0,
+          125.0,
+          180.0
+        ],
+        "oracleRGB": [
+          75.0,
+          125.0,
+          180.0
+        ]
+      }
+    },
+    {
+      "name": "blend real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [],
+        "console": []
+      }
+    },
+    {
+      "name": "actual local cover changes both independent platter label and sleeve",
+      "passed": true,
+      "detail": {
+        "pixelDifference": {
+          "full": {
+            "mae": 6.0238226826045995,
+            "changedGt2": 0.09681715064714955,
+            "changed": 0.09689610341760226,
+            "exact": false
+          },
+          "record-outer": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "label": {
+            "mae": 48.04987199180748,
+            "changedGt2": 0.6847926267281106,
+            "changed": 0.6858678955453149,
+            "exact": false
+          },
+          "needle": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          },
+          "sleeve": {
+            "mae": 46.11552981552982,
+            "changedGt2": 0.7676962676962676,
+            "changed": 0.7681467181467182,
+            "exact": false
+          },
+          "wood": {
+            "mae": 0.0,
+            "changedGt2": 0.0,
+            "changed": 0.0,
+            "exact": true
+          }
+        },
+        "asset": "asset-801410b8-aa56-4534-988b-ed63a6438419"
+      }
+    },
+    {
+      "name": "actual second local image updates both vinyl regions",
+      "passed": true,
+      "detail": {
+        "full": {
+          "mae": 7.472213011065669,
+          "changedGt2": 0.09683294120124009,
+          "changed": 0.09690136693563244,
+          "exact": false
+        },
+        "record-outer": {
+          "mae": 0.0,
+          "changedGt2": 0.0,
+          "changed": 0.0,
+          "exact": true
+        },
+        "label": {
+          "mae": 50.68550947260625,
+          "changedGt2": 0.6852534562211982,
+          "changed": 0.6860215053763441,
+          "exact": false
+        },
+        "needle": {
+          "mae": 0.0,
+          "changedGt2": 0.0,
+          "changed": 0.0,
+          "exact": true
+        },
+        "sleeve": {
+          "mae": 58.27930072930073,
+          "changedGt2": 0.7676962676962676,
+          "changed": 0.7681467181467182,
+          "exact": false
+        },
+        "wood": {
+          "mae": 0.0,
+          "changedGt2": 0.0,
+          "changed": 0.0,
+          "exact": true
+        }
+      }
+    },
+    {
+      "name": "actual clear cover restores default fixed-frame",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual cover undo restores old actual image",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual cover redo restores art default",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual vinyl cover persisted/reopened/portable fork same PNG SHA",
+      "passed": true,
+      "detail": {
+        "bundleSHA": "6ed3d3d6f85172be832341299132d8c236ff25f8ba6f754b1b584cb505c1cde6",
+        "pngSHA": "f4e6348ceae7fa35801c118f3c4094e053286599d6da405d9cc22169f6e77835",
+        "reopenReplay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "forkReplay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "actual switch clears vinyl-only cover association but Undo restores image assets and picture",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "cover real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:37877/fcbff9c5-8aeb-4d14-98dc-fd464d191d64",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/2ce46577-67e5-4a3a-a282-30d179406982",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/18463651-58ac-4a1d-ba9e-a24a57f3f13c",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/9cbd62c8-1708-4395-a0f2-20a2c59b86e7",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/95413127-4466-49f3-be08-2321f67536a7",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:37877/e50ddb8d-91e7-41ed-92ea-7d3cc0a9ea37",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    }
+  ],
+  "failures": [
+    {
+      "case": "two-moons",
+      "error": "AssertionError(('two-moons', 'galaxyDrift', [{'full': {'mae': 0.029289723331947272, 'changedGt2': 0.0, 'changed': 0.07470511140235911, 'exact': False}, 'big-moon': {'mae': 0.01555008210180624, 'changedGt2': 0.0, 'changed': 0.03857142857142857, 'exact': False}, 'small-moon': {'mae': 0.0401985111662531, 'changedGt2': 0.0, 'changed': 0.10851943755169562, 'exact': False}, 'galaxy': {'mae': 0.052619723386043156, 'changedGt2': 0.0, 'changed': 0.1358516916700455, 'exact': False}, 'terrain': {'mae': 0.0004525593008739076, 'changedGt2': 0.0, 'changed': 0.0013108614232209739, 'exact': False}}, {'full': {'mae': 0.044581997715633176, 'changedGt2': 0.0, 'changed': 0.10394395406001464, 'exact': False}, 'big-moon': {'mae': 0.02244663382594417, 'changedGt2': 0.0, 'changed': 0.052068965517241377, 'exact': False}, 'small-moon': {'mae': 0.061869313482216706, 'changedGt2': 0.0, 'changed': 0.15682382133995038, 'exact': False}, 'galaxy': {'mae': 0.08036371281404393, 'changedGt2': 0.0, 'changed': 0.18932738658377257, 'exact': False}, 'terrain': {'mae': 0.0009987515605493133, 'changedGt2': 0.0, 'changed': 0.0024812734082397003, 'exact': False}}]))",
+      "trace": "Traceback (most recent call last):\n  File \"<QA-workspace>/MuseCanvas-v05-frozen-c2/tests/browser/v05_product_qa.py\", line 1006, in <module>\n    CASES[name](page,ctx,base,folder)\n  File \"<QA-workspace>/MuseCanvas-v05-frozen-c2/tests/browser/v05_product_qa.py\", line 345, in scene_case\n    assert any(changed(d[\"full\"]) or ((scene,key) in NEW_SPARSE and sparse_pass(d[\"sparse\"])) for d in evidence),(scene,key,evidence)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('two-moons', 'galaxyDrift', [{'full': {'mae': 0.029289723331947272, 'changedGt2': 0.0, 'changed': 0.07470511140235911, 'exact': False}, 'big-moon': {'mae': 0.01555008210180624, 'changedGt2': 0.0, 'changed': 0.03857142857142857, 'exact': False}, 'small-moon': {'mae': 0.0401985111662531, 'changedGt2': 0.0, 'changed': 0.10851943755169562, 'exact': False}, 'galaxy': {'mae': 0.052619723386043156, 'changedGt2': 0.0, 'changed': 0.1358516916700455, 'exact': False}, 'terrain': {'mae': 0.0004525593008739076, 'changedGt2': 0.0, 'changed': 0.0013108614232209739, 'exact': False}}, {'full': {'mae': 0.044581997715633176, 'changedGt2': 0.0, 'changed': 0.10394395406001464, 'exact': False}, 'big-moon': {'mae': 0.02244663382594417, 'changedGt2': 0.0, 'changed': 0.052068965517241377, 'exact': False}, 'small-moon': {'mae': 0.061869313482216706, 'changedGt2': 0.0, 'changed': 0.15682382133995038, 'exact': False}, 'galaxy': {'mae': 0.08036371281404393, 'changedGt2': 0.0, 'changed': 0.18932738658377257, 'exact': False}, 'terrain': {'mae': 0.0009987515605493133, 'changedGt2': 0.0, 'changed': 0.0024812734082397003, 'exact': False}}])\n",
+      "pageErrors": [],
+      "external": [],
+      "failedRequests": [],
+      "console": []
+    },
+    {
+      "case": "mapping",
+      "error": "AssertionError(({'mae': 20.45423985149861, 'changedGt2': 0.9509019038144715, 'changed': 0.9987420191907868, 'exact': False}, {'mae': 1.0750332040262405, 'changedGt2': 0.04193444814645213, 'changed': 0.8859079831777964, 'exact': False}))",
+      "trace": "Traceback (most recent call last):\n  File \"<QA-workspace>/MuseCanvas-v05-frozen-c2/tests/browser/v05_product_qa.py\", line 1006, in <module>\n    CASES[name](page,ctx,base,folder)\n  File \"<QA-workspace>/MuseCanvas-v05-frozen-c2/tests/browser/v05_product_qa.py\", line 930, in case_mapping\n    assert changed(loud) and quiet[\"mae\"]<.10 and quiet[\"mae\"]<.25*loud[\"mae\"],(loud,quiet)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ({'mae': 20.45423985149861, 'changedGt2': 0.9509019038144715, 'changed': 0.9987420191907868, 'exact': False}, {'mae': 1.0750332040262405, 'changedGt2': 0.04193444814645213, 'changed': 0.8859079831777964, 'exact': False})\n",
+      "pageErrors": [],
+      "external": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:37877/4fb8222f-8370-4fd5-a796-52d5752cca80",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "blob:http://127.0.0.1:37877/d915cc2f-a4c5-4a94-9c41-c484951d08ea",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "console": []
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

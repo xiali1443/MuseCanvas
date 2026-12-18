@@ -24,3 +24,24 @@ not full-screen animated concept images:
 Only the scene modules actually integrated and independently verified are enabled.
 All public fixtures are synthetic; private music/audio/video is never bundled in
 the source repository.
+
+## v0.5 additional scenes and effects
+
+- Under Two Moons: original v10 concept, subject-free galaxy sky, alpha
+  terrain/person plate and two independently prepared crater maps. Provenance
+  in `src/assets/scenes/two-moons/manifest.json` and
+  `docs/renderer-two-moons.md`. Runtime shader resolves analytic spherical
+  illumination and independent movement; no footage or astronomy photo reuse.
+- Starry Reverie: original painterly concept, independent derived motion and
+  light maps in `src/assets/scenes/starry-reverie/maps.json`.
+  `docs/renderer-starry-reverie.md` records actual separate region validation.
+- Vinyl Memories: original programmatic geometry, generated wood and brass
+  texture/material, record label/sleeve art generated in
+  `src/scenes/vinyl-memories/generate_art.py`. Optional user cover stays local.
+- All fifteen effects: original programmatic particles/shaders. Ripple and
+  edge glow sample the user's underlying local project frame, not external art.
+
+Actual bundled runtime licenses are in `public/licenses/`; source copies are
+in `licenses/`. Dependency versions are exact in package-lock.json. Upstream
+dependency licenses do not grant or imply a license for this project's original
+artwork or source. Private user media is not distributed in any public version.

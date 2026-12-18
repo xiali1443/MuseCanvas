@@ -1,5 +1,5 @@
 import {computed, onBeforeUnmount, onMounted, ref, shallowRef, watch} from 'vue'
-import type {Asset, AssetResolver, AudioAnalysis, Command, Easing, Keyframe, KeyframeTrack, PropertyRef, TextLayer, Transform, TimeRange, TemplateId, ExportFormat, ExportProgress, ExportSettings, Layer, MotionMode, ParamValue, Project, RenderQuality, ValidationContext} from '../contracts'
+import type {Asset, AssetResolver, AudioAnalysis, AudioFeatureKey, BlendMode, EffectId, Command, Easing, Keyframe, KeyframeTrack, PropertyRef, TextLayer, Transform, TimeRange, TemplateId, ExportFormat, ExportProgress, ExportSettings, Layer, MotionMode, ParamValue, Project, RenderQuality, ValidationContext} from '../contracts'
 import {applyTransaction} from '../contracts'
 import {analyzeDecodedAudio, AudioTransport, createDemoMusicBlobAsync, decodeLocalAudio, DEMO_MUSIC_KEY, DEMO_MUSIC_NAME} from '../audio'
 import type {DecodedAudio} from '../audio'
@@ -323,10 +323,33 @@ export function useStudio(validation:ValidationContext){
    if(execute([{op:'addLayer',layer:scene,index:0}])){resetPreviewStatus();selectNew(scene.id)}
   }
  }
- function addEffect(which:'rain'|'fireflies'|'dynamic-light'){
+ function addEffect(which:EffectId){
   const p=project.value;if(!p)return
   const c=addEffectCommand(p,which);if(execute([c])&&c.op==='addLayer')selectNew(c.layer.id)
  }
+ function setAudioMapping(layerId:string,key:string,feature:AudioFeatureKey,amount:number,mode:'add'|'multiply'){
+  const p=project.value,l=p?.layers.find(a=>a.id===layerId)
+  if(!p||!l||l.locked)return
+  const config=l.kind==='scene'?validation.registry[l.templateId]:l.kind==='effect'?validation.registry[l.effectId]:undefined
+  const desc=config?.[key];if(desc?.kind!=='number'||!desc.animatable)return
+  const existing=p.audioMappings.find(m=>m.target.layerId===layerId&&m.target.area==='param'&&m.target.key===key)
+  execute([{op:'putMapping',mapping:{id:existing?.id??newId('mapping'),target:{layerId,area:'param',key},feature,amount:Math.max(0,Math.min(1,amount)),mode,clampMin:desc.min,clampMax:desc.max}}])
+ }
+ function removeAudioMapping(id:string){execute([{op:'removeMapping',mappingId:id}])}
+ async function bindSceneCover(layerId:string,file:File){
+  const p=project.value,l=p?.layers.find(a=>a.id===layerId)
+  if(!p||l?.kind!=='scene'||l.templateId!=='vinyl-memories'||l.locked)return
+  const token=++imageGeneration;addingImage.value=true;rootError.value=''
+  try{
+   const result=await decodeImageFile(file),cur=project.value?.layers.find(x=>x.id===layerId)
+   if(dead||token!==imageGeneration||page.value!=='editor'||project.value?.id!==p.id||cur?.kind!=='scene'||cur.templateId!=='vinyl-memories'||cur.locked)return
+   bytes.set(result.asset.id,result.blob)
+   if(execute([{op:'putAsset',asset:result.asset},{op:'setSceneCover',layerId,assetId:result.asset.id}]))resetPreviewStatus()
+   else bytes.delete(result.asset.id)
+  }catch(e){if(token===imageGeneration)rootError.value=errorMessage(e)}
+  finally{if(token===imageGeneration){addingImage.value=false;scheduleSave()}}
+ }
+ function clearSceneCover(layerId:string){if(execute([{op:'setSceneCover',layerId,assetId:null}]))resetPreviewStatus()}
  function addText(){
   const p=project.value;if(!p)return;const layer=makeTextLayer(p)
   if(execute([{op:'addLayer',layer}]))selectNew(layer.id)
@@ -360,6 +383,7 @@ export function useStudio(validation:ValidationContext){
   execute([{op:'reorderLayer',layerId:id,index:Math.min(p.layers.length-1,Math.max(min,index))}])
  }
  function reorderBy(l:Layer,delta:number){const p=project.value;if(!p)return;const i=reorderIndex(p,l.id,delta);if(i!==undefined)reorderLayer(l.id,i)}
+ function setLayerBlend(l:Layer,blendMode:BlendMode){if(!l.locked)execute([{op:'updateLayer',layerId:l.id,patch:{blendMode}}])}
  function setVisible(l:Layer){execute([{op:'updateLayer',layerId:l.id,patch:{visible:!l.visible}}])}
  function toggleLock(l:Layer){execute([{op:'updateLayer',layerId:l.id,patch:{locked:!l.locked}}])}
  function renameLayer(l:Layer,name:string){if(name.trim())execute([{op:'updateLayer',layerId:l.id,patch:{name:cleanName(name,l.name).slice(0,100)}}])}
@@ -521,6 +545,6 @@ export function useStudio(validation:ValidationContext){
  activeAudio,activeAnalysis,project,projectVersion,homeProject,hasUndo,hasRedo,selectedId,selectedIds,selectedLayer,selectedDefs,panel,previewReady,stageError,reportPreviewReady,reportPreviewError,dismissStageError,playing,uiTime,muted,volume,scrubbing,
  exportOpen,exportType,exportBusy,exportProgress,exportStart,exportLength,exportFps,exportSize,exportError,exportSuccess,exportDimensions,exportEnd,exportPercent,
  assetResolver,startCreate,setPhoto,removePhoto,setAudio,clearAudio,demoAudio,skipAnalysis,retryAnalysis,enterEditor,goHome,resumeEditor,
- undo,redo,selectLayer,changeScene,addEffect,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
+ undo,redo,selectLayer,changeScene,addEffect,setAudioMapping,removeAudioMapping,bindSceneCover,clearSceneCover,addText,addImage,addingImage,addAssetLayer,duplicateLayer,reorderLayer,reorderBy,setLayerBlend,setVisible,toggleLock,renameLayer,removeLayer,removeSelected,setTitle,setAspect,previewParam,commitParam,cancelPreview,resetParams,setImageFit,setOpacity,setProperty,setTransforms,setTransformValue,alignSelected,nudgeSelected,valueAt,setText,setRange,addKeyframe,canAnimate,moveKeyframe,editKeyframe,deleteKeyframe,
  studioClock,homeClock,play,pause,togglePlay,seek,beginSeek,finishSeek,setVolume,toggleMuted,toggleLoop,openExport,closeExport,runExport}
 }

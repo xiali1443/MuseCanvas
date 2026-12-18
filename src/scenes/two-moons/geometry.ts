@@ -1,0 +1,92 @@
+import type {SceneFrame} from '../../renderer/sceneTypes'
+import {clamp,hash01,numberParam} from '../../renderer/math'
+const lerp=(a:number,b:number,t:number)=>a+(b-a)*t
+const smooth=(a:number,b:number,t:number)=>{const q=clamp((t-a)/(b-a),0,1);return q*q*(3-2*q)}
+/** Preserve the approved default and lower settings exactly. Only the upper
+ * half opens a stronger localized texture-flow pass; reduced mode never does. */
+export function galaxyFlowBoost(drift:number,motion:0|1):number{
+ return motion*smooth(.40,1,drift)
+}
+/** Keep normal/default slow star twinkle unchanged; only strong explicit
+ * twinkle settings emphasize brighter individual stars. */
+export function starTwinkleBoost(twinkle:number,motion:number):number{
+ return motion>0?smooth(.50,1,twinkle):0
+}
+export interface MoonMotion {
+ readonly time:number;readonly motion:0|1;readonly seed:number;readonly phase:number;readonly scale:number;
+ readonly speed:number;readonly libration:number;readonly glow:number;readonly audio:number;
+ readonly low:number;readonly mid:number;readonly high:number
+}
+export function moonMotion(frame:SceneFrame):MoonMotion{
+ const motion=frame.motion==='reduced'?0:1,gate=motion*numberParam(frame.params,'audioResponse',.25)
+ return {time:motion*frame.timeSec,motion,seed:frame.seed,phase:numberParam(frame.params,'lunarPhase',.58),
+  scale:numberParam(frame.params,'moonScale',.5),speed:numberParam(frame.params,'moonOrbitSpeed',.48,0,2),
+  libration:numberParam(frame.params,'moonLibration',.5),glow:numberParam(frame.params,'moonLight',.54),audio:gate,
+  low:frame.audio.low*gate,mid:frame.audio.mid*gate,high:frame.audio.high*gate}
+}
+export interface MoonPose {
+ readonly x:number;readonly y:number;readonly radius:number;readonly yaw:number;readonly pitch:number;
+ readonly roll:number;readonly lightX:number;readonly lightY:number;readonly lightZ:number
+}
+export type MoonPair=Readonly<{near:MoonPose;far:MoonPose}>
+/** Fixed-time separately sized near/far lunar discs. Coordinates are in
+ * stage-height units. Portrait and square retain both intact lunar silhouettes
+ * and safe negative space instead of crop from one wide image. */
+export function moonPair(aspect:number,m:MoonMotion):MoonPair{
+ const a=clamp(aspect,.10,8),wide=smooth(.62,1.55,a),s=lerp(.78,1.22,m.scale)
+ const p1=hash01(m.seed,0,60)*Math.PI*2,p2=hash01(m.seed,1,60)*Math.PI*2
+ const t=m.time*m.speed
+ const nr=Math.min(.184*s,a*.31),fr=Math.min(.055*s,a*.12)
+ const x1=a*lerp(.115,.162,wide),x2=a*lerp(-.245,-.26,wide)
+ const y1=lerp(.083,.157,wide),y2=lerp(.358,.351,wide)
+ const nearMove=m.motion*Math.min(.020,a*.029),farMove=m.motion*Math.min(.011,a*.021)
+ const pose=(i:number):MoonPose=>{
+  const near=i===0,phase=near?p1:p2,orbit=t*(near?.122:.093)+phase
+  // Real sphere projection of an actual front-side texture; moderate libration
+  // reveals nearby surface texels but does not pretend to have far-side map.
+  const angle=(near?.24:.32)+m.phase*(near?1.61:1.69),incl=near?.19:.16
+  const lightTilt=m.motion*.012*Math.sin(m.time*.036+phase)
+  const yaw=m.motion*m.libration*(near?.075:.055)*Math.sin(t*.15+phase)
+  const pitch=m.motion*m.libration*(near?.045:.038)*Math.sin(t*.117+phase*.83+1)
+  const roll=m.motion*m.libration*(near?.029:.057)*Math.sin(t*.086+phase*.91)
+  return {
+   x:(near?x1:x2)+(near?nearMove:farMove)*Math.sin(orbit),
+   y:(near?y1:y2)+(near?nearMove:farMove)*.50*Math.sin(orbit*.85+1.5),
+   radius:near?nr:fr,yaw,pitch,roll,
+   lightX:Math.sin(angle+lightTilt)*Math.cos(incl),lightY:Math.sin(incl),
+   lightZ:Math.cos(angle+lightTilt)*Math.cos(incl)
+  }
+ }
+ return {near:pose(0),far:pose(1)}
+}
+export interface SkyFraming{
+ readonly fitX:number;readonly fitY:number;readonly centerX:number;readonly centerY:number
+ readonly groundFitX:number;readonly groundScale:number;readonly groundCenterX:number
+}
+/** Reframe fixed sky + bottom-anchored independent 16:9 terrain. Keep tiny
+ * observer visible in portrait rather than stretching all scene layers. */
+export function skyFraming(aspect:number):SkyFraming{
+ const a=clamp(aspect,.10,8),src=1672/941
+ const fitX=Math.min(1,a/src),fitY=Math.min(1,src/a)
+ // Keep the luminous galaxy core in the narrow composition.
+ const centerX=.5+(1-fitX)*.045,centerY=.5-(1-fitY)*.025
+ const wide=smooth(.62,1.55,a),groundScale=Math.max(lerp(.85,1,wide),a/src)
+ const groundFitX=Math.min(1,a/(src*groundScale)),groundCenterX=clamp(lerp(.31,.5,wide),groundFitX*.5,1-groundFitX*.5)
+ return {fitX,fitY,centerX,centerY,groundFitX,groundScale,groundCenterX}
+}
+export interface StarData {
+ readonly x:number;readonly y:number;readonly phase:number;readonly rate:number;
+ readonly size:number;readonly intensity:number;readonly rgb:readonly [number,number,number];readonly sparkle:number
+}
+/** Sparse true dynamic stars over the detailed, original static sky plate.
+ * Stable seeding independent of draw count; no accumulated random physics. */
+export function dynamicStars(aspect:number,seed:number,count:number):StarData[]{
+ const a=clamp(aspect,.10,8)
+ return Array.from({length:count},(_,i)=>{
+  const rx=hash01(seed,i,70),ry=hash01(seed,i,71),r=hash01(seed,i,72),
+   mag=Math.pow(r,3.6),temperature=hash01(seed,i,74)
+  const color:readonly [number,number,number]=temperature<.12?[.89,.69,.56]:temperature<.48?[.48,.66,1.]:[.79,.85,1.]
+  return {x:(rx-.5)*a,y:ry*.80-.30,size:.0015+.0075*mag,intensity:.17+.63*mag,
+   phase:hash01(seed,i,75)*Math.PI*2,rate:.24+.55*hash01(seed,i,76),rgb:color,sparkle:r>.965?1:0}
+ })
+}

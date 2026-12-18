@@ -1,0 +1,83 @@
+{
+  "source": "design/template-concepts/v6/05-starry-reverie-coast-B.webp",
+  "sourceSize": [
+    1672,
+    941
+  ],
+  "mapSize": [
+    836,
+    471
+  ],
+  "sourceSHA256": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+  "stars": [
+    [
+      296,
+      103,
+      80
+    ],
+    [
+      151,
+      265,
+      48
+    ],
+    [
+      487,
+      200,
+      56
+    ],
+    [
+      608,
+      279,
+      51
+    ],
+    [
+      807,
+      65,
+      62
+    ],
+    [
+      1164,
+      32,
+      46
+    ],
+    [
+      1531,
+      101,
+      170
+    ],
+    [
+      1155,
+      293,
+      72
+    ],
+    [
+      1317,
+      389,
+      57
+    ],
+    [
+      1599,
+      389,
+      46
+    ],
+    [
+      959,
+      463,
+      47
+    ]
+  ],
+  "productionImageCount": 1,
+  "maps": {
+    "motion-map.png": {
+      "bytes": 374327,
+      "sha256": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4"
+    },
+    "light-composition-map.png": {
+      "bytes": 52564,
+      "sha256": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e"
+    }
+  },
+  "skyMotionArea": 0.5562480317760238,
+  "waterMotionArea": 0.11497983522790764,
+  "method": "Analytic hand-authored original skyline masks, local stroke orientation structure tensor and star-centre radial phase field. No video frames or new artwork."
+}
