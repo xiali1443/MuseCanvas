@@ -1,0 +1,92 @@
+{
+  "C1SourceFiles": 181,
+  "C2SourceFiles": 181,
+  "sourceOnlyDifferences": [
+    [
+      "src/effects/advancedState.ts",
+      "0f040a382e7d8016dd86329c9528061654e069b1a3d623d47e37a59f221ac1d1",
+      "abc9729034ce893cd7fc6e41023346198b371beddfdb23d4089571d00ee4f715"
+    ]
+  ],
+  "C1DistFiles": 59,
+  "C2DistFiles": 59,
+  "distDifferences": [
+    [
+      "dist/assets/index-D6st4D5U.js",
+      "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+      null
+    ],
+    [
+      "dist/assets/index-PO59RSDz.js",
+      null,
+      "21fd6bec053f405b988a1f06263bd60786085288118787ae83d4472f175bd4a0"
+    ],
+    [
+      "dist/index.html",
+      "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+      "3d63f390580b2ca8f88940814163b8715f6de7dcdbadbc28919f048ba08b7a29"
+    ]
+  ],
+  "configAndPublicFiles": [
+    {
+      "path": "index.html",
+      "C1": "18d4b576bc4e97779abf037d5cdd2b430fc462781e78fa610361f1e277b7fd00",
+      "C2": "18d4b576bc4e97779abf037d5cdd2b430fc462781e78fa610361f1e277b7fd00",
+      "same": true
+    },
+    {
+      "path": "package.json",
+      "C1": "77eca218b5145836bb716a17ba9cd8f1ece532e374be0b127fbf3a4abb0cc077",
+      "C2": "77eca218b5145836bb716a17ba9cd8f1ece532e374be0b127fbf3a4abb0cc077",
+      "same": true
+    },
+    {
+      "path": "package-lock.json",
+      "C1": "bf06bdc91e92f148449a62f2ee3847c8d5d46d10b3cd153526ab8e84c49be6b5",
+      "C2": "bf06bdc91e92f148449a62f2ee3847c8d5d46d10b3cd153526ab8e84c49be6b5",
+      "same": true
+    },
+    {
+      "path": "tsconfig.json",
+      "C1": "529977a2e9c4e42f88c60d8f443aeeb59bf54b6ea026368a0234e7a055a21bcf",
+      "C2": "529977a2e9c4e42f88c60d8f443aeeb59bf54b6ea026368a0234e7a055a21bcf",
+      "same": true
+    },
+    {
+      "path": "vite.config.ts",
+      "C1": "abe88540e3ed7155dce740776fd5bcabc3198bea4bd66ad5ff1ab5dd46d2326c",
+      "C2": "abe88540e3ed7155dce740776fd5bcabc3198bea4bd66ad5ff1ab5dd46d2326c",
+      "same": true
+    },
+    {
+      "path": "public/THIRD_PARTY_NOTICES.md",
+      "C1": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+      "C2": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+      "same": true
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "C1": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+      "C2": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+      "same": true
+    },
+    {
+      "path": "public/licenses/gifenc-MIT.txt",
+      "C1": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+      "C2": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+      "same": true
+    },
+    {
+      "path": "public/licenses/vue-MIT.txt",
+      "C1": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175",
+      "C2": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175",
+      "same": true
+    },
+    {
+      "path": "public/licenses/three-MIT.txt",
+      "C1": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "C2": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "same": true
+    }
+  ]
+}

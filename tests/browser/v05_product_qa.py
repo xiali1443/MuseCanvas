@@ -1326,11 +1326,74 @@ def case_final_highway_cloud(page,ctx,base,folder):
  ok("real actual 75s local WAV default cloud short/long author and high-cloud P2 witness",witness)
 
 
+# C1→C2 final isolated meteors author-default/zero/reduced/silence witness.
+# All actual source bytes generated for QA, no fixture injection into renderer.
+METEOR_DEFAULT_AUDIO=.18
+METEOR_COMFORT_ROIS={"typical-trail-band":(0.,0.,1.,.65),"central-sky":(.2,.1,.8,.75)}
+def meteor_author_sig(q):
+ l=effect_layer(q,"meteors");return {"seed":l["seed"],"params":l["params"],"transform":l["transform"],"range":l["range"],"blendMode":l["blendMode"],"visible":l["visible"],"duration":q["duration"],"canvas":q["canvas"],"tracks":q["tracks"],"mappings":q["audioMappings"]}
+def meteor_luma(pa,pb):
+ a,b=aimage(pa),aimage(pb)
+ def y(z):return float(np.dot(srgb_linear(z),[.2126,.7152,.0722]).mean())
+ return {"full":abs(y(a)-y(b)),**{k:abs(y(rect(a,r))-y(rect(b,r))) for k,r in METEOR_COMFORT_ROIS.items()}}
+def case_final_meteor_witness(page,ctx,base,folder):
+ art=patterned_fixtures(folder/"inputs");src=audio_fixtures(folder/"audio")
+ path=folder/"audio"/"absolute-silence.wav"
+ with wave.open(str(path),"wb") as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000);w.writeframes(bytes(12*24000*2))
+ sources={"quiet":src["quiet"]["path"],"loud":src["loud"]["path"],"absolute-silence":path};witness={};all_paths={}
+ for name,source in sources.items():
+  q=new_project(page,base,ACTIVE[0],"QA actual meteor default isolation "+name,source,art["flat"]);q=add_effect(page,q,"meteors");validate_blobs(snapshot(page),[source,art["flat"]]);native=native_pcm_duration(page,source,q["duration"])
+  tid(page,"reduce-motion").uncheck();page.get_by_role("button",name="恢复默认参数",exact=True).click();settle(page);q=current_saved(page,q["id"])
+  sig=meteor_author_sig(q);assert sig["params"]["audioResponse"]==METEOR_DEFAULT_AUDIO and sig["params"]["strength"]==.78 and sig["params"]["startOffset"]==0
+  state_records={};all_paths[name]={}
+  # Native untouched default author .18 with all other exact defaults; then
+  # strong authored strength1 and first appearance2.5 as in original failure.
+  states=(("untouched-default",None,False,False),("author-endpoint-default-audio",None,False,True),("zero-normal",0,False,True),("high-normal",1,False,True),("high-reduced",1,True,True))
+  for state,response,reduced,strong in states:
+   if state=="author-endpoint-default-audio":param(page,"strength",1);param(page,"startOffset",2.5)
+   tid(page,"reduce-motion").set_checked(reduced);ready(page)
+   if response is not None:param(page,"audioResponse",response)
+   q=current_saved(page,q["id"]);author=meteor_author_sig(q);expected=METEOR_DEFAULT_AUDIO if response is None else response
+   assert author["params"]["audioResponse"]==expected and author["params"]["strength"]==(1 if strong else .78) and author["params"]["startOffset"]==(2.5 if strong else 0)
+   files=[]
+   for i,t0 in enumerate(CONTROL_TIMES):seek(page,t0);files.append(cap(page,folder,f"{name}-{state}-{i}"))
+   seek(page,CONTROL_TIMES[0]);repeat=agrees(files[0],cap(page,folder,f"{name}-{state}-A-return"))
+   all_paths[name][state]=files;state_records[state]={"author":author,"reduced":reduced,"frames":[{"name":f.name,"sha256":sha(f),"size":list(Image.open(f).size)} for f in files],"AtoA":repeat}
+  if name=="loud":
+   # True high-response whole-frame and sky region linear luminance comfort.
+   bright=[meteor_luma(a,b) for a,b in zip(all_paths[name]["zero-normal"],all_paths[name]["high-normal"])]
+   assert all(max(v.values())<LUMA_GUARD for v in bright),bright
+   # Actual continuous same synthetic burst trigger. Independent actual CDP
+   # timestamps/geometry, original comfort gate and real local visual sample.
+   tid(page,"reduce-motion").uncheck();seek(page,1.25);canvas=tid(page,"live-canvas");canvas.scroll_into_view_if_needed();box=canvas.bounding_box();x,y=math.ceil(box["x"]),math.ceil(box["y"]);w=math.floor(box["x"]+box["width"])-x;h=math.floor(box["y"]+box["height"])-y
+   assert 0<=x and 0<=y and x+w<=1366 and y+h<=768,(x,y,w,h)
+   rois=[("canvas",(x,y,w,h))]
+   for k,(l,t,r,b) in METEOR_COMFORT_ROIS.items():
+    sx,sy=math.ceil(x+l*w),math.ceil(y+t*h);rois.append((k,(sx,sy,math.floor(x+r*w)-sx,math.floor(y+b*h)-sy)))
+   cdir=folder/"continuous-loud";cdir.mkdir()
+   with Capture(ctx,page,cdir,format="jpeg"):
+    page.wait_for_timeout(220);act(page,"play-pause");page.wait_for_timeout(4600);act(page,"play-pause");page.wait_for_timeout(200)
+   meta=json.loads((cdir/"capture.json").read_text());assert meta["timestampValid"] and not meta["error"] and meta["frameCount"]>=5,meta
+   before=box;after_box=canvas.bounding_box();drift=max(abs(before[k]-after_box[k]) for k in ("x","y","width","height"));files=sorted(cdir.glob("frame-*.jpg"));timeline=json.loads((cdir/"timestamps.json").read_text());r=analyze_luminance(files,[timeline[f.name] for f in files],rois,LUMA_GUARD);r["layoutDriftCssPx"]=drift;(cdir/"luminance.json").write_text(json.dumps(r,indent=2)+"\n")
+   assert drift<=1 and all(v["largeMeanJumpCount"]==0 for v in r["statistics"].values()),r
+   state_records["actualComfort"]={"fixedWholeLocalLinearY":bright,"frames":len(files),"durationMs":r["durationMs"],"layoutDriftCssPx":drift,"statistics":r["statistics"]}
+  tid(page,"reduce-motion").uncheck();witness[name]={"sourceSHA256":sha(source),"nativeDuration":native,"imageSHA256":sha(art["flat"]),"states":state_records}
+ # Actual same id-independent author values and true duration across separate
+ # source projects, not different default range thumb values or an app API.
+ for state,*_ in states:
+  assert all(witness[k]["states"][state]["author"]==witness["quiet"]["states"][state]["author"] for k in sources),(state,witness)
+ for st in ("zero-normal","high-reduced"):
+  for other in ("loud","absolute-silence"):
+   for a,b in zip(all_paths["quiet"][st],all_paths[other][st]):agrees(a,b)
+ for a,b in zip(all_paths["absolute-silence"]["zero-normal"],all_paths["absolute-silence"]["high-normal"]):agrees(a,b)
+ ok("actual meteor defaults/zero/reduced/silence and high endpoint fixed/continuous native cross-candidate witness",witness)
+
+
 CASES={"gallery":case_gallery,**{s:functools.partial(scene_case,scene=s) for s in ACTIVE},"audio":case_audio,"bands":case_bands,**{"effect-"+e:functools.partial(effect_case,effect=e) for e in EFFECTS},"spectrum":case_spectrum,"meteor-time":case_meteor,"sampling":case_sampling,"blend":case_blend,"mapping":case_mapping,"cover":case_cover,"history":case_history,"race":case_race,"image":case_image,"mobile":case_mobile,"legacy":case_legacy,**{"comfort-"+s:functools.partial(case_comfort,scene=s) for s in ACTIVE}}
 # Default remains the exact historical 41-group matrix. Supplemental v1.0
 # checks require explicit --only names and have distinct result scope.
 if args.only:
- CASES.update({"final-audio-conditions":case_final_audio_conditions,**{"final-motion-"+s:functools.partial(case_final_motion,scene=s) for s in ACTIVE},**{"default-witness-"+s:functools.partial(case_final_default_witness,scene=s) for s in PATCHED_SCENES},**{"comfort-final-beat-"+s:functools.partial(case_comfort,scene=s,beat=True) for s in PATCHED_SCENES},"final-highway-long-cloud":case_final_highway_cloud})
+ CASES.update({"final-audio-conditions":case_final_audio_conditions,**{"final-motion-"+s:functools.partial(case_final_motion,scene=s) for s in ACTIVE},**{"default-witness-"+s:functools.partial(case_final_default_witness,scene=s) for s in PATCHED_SCENES},**{"comfort-final-beat-"+s:functools.partial(case_comfort,scene=s,beat=True) for s in PATCHED_SCENES},"final-highway-long-cloud":case_final_highway_cloud,"final-meteor-witness":case_final_meteor_witness})
  requested=args.only.split(",");unknown=set(requested)-set(CASES)
  if unknown:raise SystemExit("Unknown independent QA cases: "+str(sorted(unknown)))
 else:requested=list(CASES)

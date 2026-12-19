@@ -1,0 +1,58 @@
+{
+  "a": {
+    "size": [
+      160,
+      96
+    ],
+    "base": [
+      245,
+      12,
+      220
+    ],
+    "spot": [
+      12,
+      235,
+      245
+    ],
+    "spotBox": [
+      12,
+      8,
+      36,
+      24
+    ],
+    "file": "qa-marker-a.png",
+    "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+    "spotCenterPixel": [
+      24.0,
+      16.0
+    ]
+  },
+  "b": {
+    "size": [
+      120,
+      84
+    ],
+    "base": [
+      12,
+      240,
+      60
+    ],
+    "spot": [
+      250,
+      120,
+      12
+    ],
+    "spotBox": [
+      14,
+      10,
+      32,
+      28
+    ],
+    "file": "qa-marker-b.png",
+    "sha256": "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479",
+    "spotCenterPixel": [
+      23.0,
+      19.0
+    ]
+  }
+}

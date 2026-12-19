@@ -1,0 +1,1502 @@
+{
+  "scope": "v0.5 independent frozen browser QA; six production scenes and 15 effects",
+  "activeExpected": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/index-D6st4D5U.js": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "checks": [
+    {
+      "name": "actual meteor defaults/zero/reduced/silence and high endpoint fixed/continuous native cross-candidate witness",
+      "passed": true,
+      "detail": {
+        "quiet": {
+          "sourceSHA256": "9c7563ab1a69df5e06940bd2b5836ba95321e8db985276c90b748fe511015b5b",
+          "nativeDuration": {
+            "source": {
+              "rate": 24000,
+              "frames": 288000,
+              "duration": 12.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 12,
+              "rate": 44100,
+              "frames": 529200,
+              "channels": 1
+            },
+            "persistedSec": 12,
+            "nativeSourceDeltaSec": 0.0,
+            "persistedNativeDeltaSec": 0
+          },
+          "imageSHA256": "eb8e30f8eef092d36710aadfdfac6eda194be475101e6109afce34bc31735b6b",
+          "states": {
+            "untouched-default": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 0.78,
+                  "audioResponse": 0.18,
+                  "startOffset": 0,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "quiet-untouched-default-0.png",
+                  "sha256": "e387554a48a2144308704434eef4a7afc34b576dc07e122fe599c6c7f40670d1",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "quiet-untouched-default-1.png",
+                  "sha256": "0246f34ec014cd3cadc58cbbce3cb8897cd51077cd41deb73abd459e72a6303e",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "author-endpoint-default-audio": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0.18,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "quiet-author-endpoint-default-audio-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "quiet-author-endpoint-default-audio-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "zero-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "quiet-zero-normal-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "quiet-zero-normal-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "quiet-high-normal-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "quiet-high-normal-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-reduced": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": true,
+              "frames": [
+                {
+                  "name": "quiet-high-reduced-0.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "quiet-high-reduced-1.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            }
+          }
+        },
+        "loud": {
+          "sourceSHA256": "ebccf82ad435126fd83ed753de80055c704e7d986292533a292c91b160c30885",
+          "nativeDuration": {
+            "source": {
+              "rate": 24000,
+              "frames": 288000,
+              "duration": 12.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 12,
+              "rate": 44100,
+              "frames": 529200,
+              "channels": 1
+            },
+            "persistedSec": 12,
+            "nativeSourceDeltaSec": 0.0,
+            "persistedNativeDeltaSec": 0
+          },
+          "imageSHA256": "eb8e30f8eef092d36710aadfdfac6eda194be475101e6109afce34bc31735b6b",
+          "states": {
+            "untouched-default": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 0.78,
+                  "audioResponse": 0.18,
+                  "startOffset": 0,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "loud-untouched-default-0.png",
+                  "sha256": "929188481c9b3f206c36b7532cd3a84d83cdb3ffcaba63eac3aaa1adf96fa548",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "loud-untouched-default-1.png",
+                  "sha256": "bbccf8e27af41e31548ab866fa7b7f3f5ebad0f081997e5a0c1c11dc984a7f78",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "author-endpoint-default-audio": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0.18,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "loud-author-endpoint-default-audio-0.png",
+                  "sha256": "623333d0932f37f55e961f454db8b669448ef3558d47266f51d71a05d7b05f0c",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "loud-author-endpoint-default-audio-1.png",
+                  "sha256": "3003aa07f928e82c9e594d6fc0b640284593c96fc000117cfef07b145b77315f",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "zero-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "loud-zero-normal-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "loud-zero-normal-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "loud-high-normal-0.png",
+                  "sha256": "d8c13da969f168f6d2ba33d973d9aff1c25466fd679e6589fee7cfd294cf36cf",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "loud-high-normal-1.png",
+                  "sha256": "b23654483ef17c8e6663928329bf693acb041fe93a7fe95b5e22e4bc48a2f2e7",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-reduced": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": true,
+              "frames": [
+                {
+                  "name": "loud-high-reduced-0.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "loud-high-reduced-1.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "actualComfort": {
+              "fixedWholeLocalLinearY": [
+                {
+                  "full": 2.310058675208948e-06,
+                  "typical-trail-band": 3.558739040189149e-06,
+                  "central-sky": 0.0
+                },
+                {
+                  "full": 5.4588351582982725e-06,
+                  "typical-trail-band": 8.409556865481699e-06,
+                  "central-sky": 7.261017590751498e-06
+                }
+              ],
+              "frames": 38,
+              "durationMs": 3439.52099609375,
+              "layoutDriftCssPx": 0.0,
+              "statistics": {
+                "full": {
+                  "maxAdjacentMeanYDelta": 0.0026883818209171295,
+                  "p95AdjacentMeanYDelta": 1.1196359992027278e-05,
+                  "meanAdjacentMeanYDelta": 7.609071562419067e-05,
+                  "largeMeanJumpCount": 0,
+                  "largeJumpDirectionReversalCount": 0,
+                  "largestPixelAreaChange": 0.006222547584187409,
+                  "worstAdjacentFrames": [
+                    {
+                      "index": 1,
+                      "previousFrame": "frame-000000.jpg",
+                      "frame": "frame-000001.jpg",
+                      "previousTsMs": 0.0,
+                      "tsMs": 289.64599609375,
+                      "gapMs": 289.64599609375,
+                      "yBefore": 0.03280847892165184,
+                      "yAfter": 0.03012009710073471,
+                      "deltaSigned": -0.0026883818209171295,
+                      "deltaAbs": 0.0026883818209171295,
+                      "meanAbsPixelYDelta": 0.003035590285435319,
+                      "pixelAreaAbsDeltaGteGuard": 0.006222547584187409
+                    },
+                    {
+                      "index": 36,
+                      "previousFrame": "frame-000035.jpg",
+                      "frame": "frame-000036.jpg",
+                      "previousTsMs": 3172.864990234375,
+                      "tsMs": 3339.52392578125,
+                      "gapMs": 166.658935546875,
+                      "yBefore": 0.03014345094561577,
+                      "yAfter": 0.030131211504340172,
+                      "deltaSigned": -1.2239441275596619e-05,
+                      "deltaAbs": 1.2239441275596619e-05,
+                      "meanAbsPixelYDelta": 0.0001870652922661975,
+                      "pixelAreaAbsDeltaGteGuard": 0.0003936752684236213
+                    },
+                    {
+                      "index": 2,
+                      "previousFrame": "frame-000001.jpg",
+                      "frame": "frame-000002.jpg",
+                      "previousTsMs": 289.64599609375,
+                      "tsMs": 322.97900390625,
+                      "gapMs": 33.3330078125,
+                      "yBefore": 0.03012009710073471,
+                      "yAfter": 0.030131032690405846,
+                      "deltaSigned": 1.0935589671134949e-05,
+                      "deltaAbs": 1.0935589671134949e-05,
+                      "meanAbsPixelYDelta": 0.00012452734517864883,
+                      "pixelAreaAbsDeltaGteGuard": 0.00027166453147877014
+                    },
+                    {
+                      "index": 8,
+                      "previousFrame": "frame-000007.jpg",
+                      "frame": "frame-000008.jpg",
+                      "previousTsMs": 406.308837890625,
+                      "tsMs": 422.97509765625,
+                      "gapMs": 16.666259765625,
+                      "yBefore": 0.030122924596071243,
+                      "yAfter": 0.03013264201581478,
+                      "deltaSigned": 9.717419743537903e-06,
+                      "deltaAbs": 9.717419743537903e-06,
+                      "meanAbsPixelYDelta": 0.0001342994801234454,
+                      "pixelAreaAbsDeltaGteGuard": 0.0002821498291849683
+                    },
+                    {
+                      "index": 29,
+                      "previousFrame": "frame-000028.jpg",
+                      "frame": "frame-000029.jpg",
+                      "previousTsMs": 2222.903076171875,
+                      "tsMs": 2322.89794921875,
+                      "gapMs": 99.994873046875,
+                      "yBefore": 0.03014015220105648,
+                      "yAfter": 0.030130716040730476,
+                      "deltaSigned": -9.436160326004028e-06,
+                      "deltaAbs": 9.436160326004028e-06,
+                      "meanAbsPixelYDelta": 0.0001650010235607624,
+                      "pixelAreaAbsDeltaGteGuard": 0.0003612661664226452
+                    }
+                  ],
+                  "largeJumps": [],
+                  "gapsOver120ms": 10,
+                  "maxGapMs": 349.98486328125,
+                  "p95GapMs": 284.58681640624997
+                },
+                "canvas": {
+                  "maxAdjacentMeanYDelta": 0.0005968939512968063,
+                  "p95AdjacentMeanYDelta": 3.886073827743527e-05,
+                  "meanAdjacentMeanYDelta": 2.022293975224366e-05,
+                  "largeMeanJumpCount": 0,
+                  "largeJumpDirectionReversalCount": 0,
+                  "largestPixelAreaChange": 0.0035280992888021196,
+                  "worstAdjacentFrames": [
+                    {
+                      "index": 1,
+                      "previousFrame": "frame-000000.jpg",
+                      "frame": "frame-000001.jpg",
+                      "previousTsMs": 0.0,
+                      "tsMs": 289.64599609375,
+                      "gapMs": 289.64599609375,
+                      "yBefore": 0.014220766723155975,
+                      "yAfter": 0.013623872771859169,
+                      "deltaSigned": -0.0005968939512968063,
+                      "deltaAbs": 0.0005968939512968063,
+                      "meanAbsPixelYDelta": 0.0007909976411610842,
+                      "pixelAreaAbsDeltaGteGuard": 0.0035280992888021196
+                    },
+                    {
+                      "index": 36,
+                      "previousFrame": "frame-000035.jpg",
+                      "frame": "frame-000036.jpg",
+                      "previousTsMs": 3172.864990234375,
+                      "tsMs": 3339.52392578125,
+                      "gapMs": 166.658935546875,
+                      "yBefore": 0.013683064840734005,
+                      "yAfter": 0.01363783236593008,
+                      "deltaSigned": -4.523247480392456e-05,
+                      "deltaAbs": 4.523247480392456e-05,
+                      "meanAbsPixelYDelta": 7.06938881194219e-05,
+                      "pixelAreaAbsDeltaGteGuard": 0.0001882582624459629
+                    },
+                    {
+                      "index": 24,
+                      "previousFrame": "frame-000023.jpg",
+                      "frame": "frame-000024.jpg",
+                      "previousTsMs": 1422.93505859375,
+                      "tsMs": 1772.919921875,
+                      "gapMs": 349.98486328125,
+                      "yBefore": 0.013623872771859169,
+                      "yAfter": 0.013661140576004982,
+                      "deltaSigned": 3.726780414581299e-05,
+                      "deltaAbs": 3.726780414581299e-05,
+                      "meanAbsPixelYDelta": 4.571067984215915e-05,
+                      "pixelAreaAbsDeltaGteGuard": 9.064286710361178e-05
+                    },
+                    {
+                      "index": 25,
+                      "previousFrame": "frame-000024.jpg",
+                      "frame": "frame-000025.jpg",
+                      "previousTsMs": 1772.919921875,
+                      "tsMs": 1972.9130859375,
+                      "gapMs": 199.9931640625,
+                      "yBefore": 0.013661140576004982,
+                      "yAfter": 0.013695286586880684,
+                      "deltaSigned": 3.4146010875701904e-05,
+                      "deltaAbs": 3.4146010875701904e-05,
+                      "meanAbsPixelYDelta": 6.406102329492569e-05,
+                      "pixelAreaAbsDeltaGteGuard": 0.0001464230930135267
+                    },
+                    {
+                      "index": 37,
+                      "previousFrame": "frame-000036.jpg",
+                      "frame": "frame-000037.jpg",
+                      "previousTsMs": 3339.52392578125,
+                      "tsMs": 3439.52099609375,
+                      "gapMs": 99.9970703125,
+                      "yBefore": 0.01363783236593008,
+                      "yAfter": 0.013623872771859169,
+                      "deltaSigned": -1.3959594070911407e-05,
+                      "deltaAbs": 1.3959594070911407e-05,
+                      "meanAbsPixelYDelta": 2.034067983913701e-05,
+                      "pixelAreaAbsDeltaGteGuard": 2.7890112954957466e-05
+                    }
+                  ],
+                  "largeJumps": [],
+                  "gapsOver120ms": 10,
+                  "maxGapMs": 349.98486328125,
+                  "p95GapMs": 284.58681640624997
+                },
+                "typical-trail-band": {
+                  "maxAdjacentMeanYDelta": 0.0009749643504619598,
+                  "p95AdjacentMeanYDelta": 5.998108536005015e-05,
+                  "meanAdjacentMeanYDelta": 3.266430183036907e-05,
+                  "largeMeanJumpCount": 0,
+                  "largeJumpDirectionReversalCount": 0,
+                  "largestPixelAreaChange": 0.005424020662935859,
+                  "worstAdjacentFrames": [
+                    {
+                      "index": 1,
+                      "previousFrame": "frame-000000.jpg",
+                      "frame": "frame-000001.jpg",
+                      "previousTsMs": 0.0,
+                      "tsMs": 289.64599609375,
+                      "gapMs": 289.64599609375,
+                      "yBefore": 0.014597377739846706,
+                      "yAfter": 0.013622413389384747,
+                      "deltaSigned": -0.0009749643504619598,
+                      "deltaAbs": 0.0009749643504619598,
+                      "meanAbsPixelYDelta": 0.0011366074904799461,
+                      "pixelAreaAbsDeltaGteGuard": 0.005424020662935859
+                    },
+                    {
+                      "index": 36,
+                      "previousFrame": "frame-000035.jpg",
+                      "frame": "frame-000036.jpg",
+                      "previousTsMs": 3172.864990234375,
+                      "tsMs": 3339.52392578125,
+                      "gapMs": 166.658935546875,
+                      "yBefore": 0.013713776133954525,
+                      "yAfter": 0.013643959537148476,
+                      "deltaSigned": -6.981659680604935e-05,
+                      "deltaAbs": 6.981659680604935e-05,
+                      "meanAbsPixelYDelta": 0.0001091144877136685,
+                      "pixelAreaAbsDeltaGteGuard": 0.000290572535514421
+                    },
+                    {
+                      "index": 24,
+                      "previousFrame": "frame-000023.jpg",
+                      "frame": "frame-000024.jpg",
+                      "previousTsMs": 1422.93505859375,
+                      "tsMs": 1772.919921875,
+                      "gapMs": 349.98486328125,
+                      "yBefore": 0.013622413389384747,
+                      "yAfter": 0.013679935596883297,
+                      "deltaSigned": 5.7522207498550415e-05,
+                      "deltaAbs": 5.7522207498550415e-05,
+                      "meanAbsPixelYDelta": 7.055344030959532e-05,
+                      "pixelAreaAbsDeltaGteGuard": 0.00013990529487731382
+                    },
+                    {
+                      "index": 25,
+                      "previousFrame": "frame-000024.jpg",
+                      "frame": "frame-000025.jpg",
+                      "previousTsMs": 1772.919921875,
+                      "tsMs": 1972.9130859375,
+                      "gapMs": 199.9931640625,
+                      "yBefore": 0.013679935596883297,
+                      "yAfter": 0.013732639141380787,
+                      "deltaSigned": 5.270354449748993e-05,
+                      "deltaAbs": 5.270354449748993e-05,
+                      "meanAbsPixelYDelta": 9.887678606901318e-05,
+                      "pixelAreaAbsDeltaGteGuard": 0.00022600086095566079
+                    },
+                    {
+                      "index": 37,
+                      "previousFrame": "frame-000036.jpg",
+                      "frame": "frame-000037.jpg",
+                      "previousTsMs": 3339.52392578125,
+                      "tsMs": 3439.52099609375,
+                      "gapMs": 99.9970703125,
+                      "yBefore": 0.013643959537148476,
+                      "yAfter": 0.013622413389384747,
+                      "deltaSigned": -2.1546147763729095e-05,
+                      "deltaAbs": 2.1546147763729095e-05,
+                      "meanAbsPixelYDelta": 3.139540058327839e-05,
+                      "pixelAreaAbsDeltaGteGuard": 4.304778303917348e-05
+                    }
+                  ],
+                  "largeJumps": [],
+                  "gapsOver120ms": 10,
+                  "maxGapMs": 349.98486328125,
+                  "p95GapMs": 284.58681640624997
+                },
+                "central-sky": {
+                  "maxAdjacentMeanYDelta": 0.00011602230370044708,
+                  "p95AdjacentMeanYDelta": 5.729198455810545e-05,
+                  "meanAdjacentMeanYDelta": 8.864630315754865e-06,
+                  "largeMeanJumpCount": 0,
+                  "largeJumpDirectionReversalCount": 0,
+                  "largestPixelAreaChange": 0.0006098435930549577,
+                  "worstAdjacentFrames": [
+                    {
+                      "index": 36,
+                      "previousFrame": "frame-000035.jpg",
+                      "frame": "frame-000036.jpg",
+                      "previousTsMs": 3172.864990234375,
+                      "tsMs": 3339.52392578125,
+                      "gapMs": 166.658935546875,
+                      "yBefore": 0.013762573711574078,
+                      "yAfter": 0.01364655140787363,
+                      "deltaSigned": -0.00011602230370044708,
+                      "deltaAbs": 0.00011602230370044708,
+                      "meanAbsPixelYDelta": 0.00018131460819859058,
+                      "pixelAreaAbsDeltaGteGuard": 0.0004842875591907017
+                    },
+                    {
+                      "index": 32,
+                      "previousFrame": "frame-000031.jpg",
+                      "frame": "frame-000032.jpg",
+                      "previousTsMs": 2539.556884765625,
+                      "tsMs": 2622.886962890625,
+                      "gapMs": 83.330078125,
+                      "yBefore": 0.0136231929063797,
+                      "yAfter": 0.013683490455150604,
+                      "deltaSigned": 6.029754877090454e-05,
+                      "deltaAbs": 6.029754877090454e-05,
+                      "meanAbsPixelYDelta": 6.7950262746308e-05,
+                      "pixelAreaAbsDeltaGteGuard": 0.00014349261013057828
+                    },
+                    {
+                      "index": 34,
+                      "previousFrame": "frame-000033.jpg",
+                      "frame": "frame-000034.jpg",
+                      "previousTsMs": 2722.883056640625,
+                      "tsMs": 3006.205078125,
+                      "gapMs": 283.322021484375,
+                      "yBefore": 0.013718095608055592,
+                      "yAfter": 0.013774636201560497,
+                      "deltaSigned": 5.65405935049057e-05,
+                      "deltaAbs": 5.65405935049057e-05,
+                      "meanAbsPixelYDelta": 0.0002116336254402995,
+                      "pixelAreaAbsDeltaGteGuard": 0.0006098435930549577
+                    },
+                    {
+                      "index": 37,
+                      "previousFrame": "frame-000036.jpg",
+                      "frame": "frame-000037.jpg",
+                      "previousTsMs": 3339.52392578125,
+                      "tsMs": 3439.52099609375,
+                      "gapMs": 99.9970703125,
+                      "yBefore": 0.01364655140787363,
+                      "yAfter": 0.013610640540719032,
+                      "deltaSigned": -3.5910867154598236e-05,
+                      "deltaAbs": 3.5910867154598236e-05,
+                      "meanAbsPixelYDelta": 5.23256603628397e-05,
+                      "pixelAreaAbsDeltaGteGuard": 7.174630506528914e-05
+                    },
+                    {
+                      "index": 33,
+                      "previousFrame": "frame-000032.jpg",
+                      "frame": "frame-000033.jpg",
+                      "previousTsMs": 2622.886962890625,
+                      "tsMs": 2722.883056640625,
+                      "gapMs": 99.99609375,
+                      "yBefore": 0.013683490455150604,
+                      "yAfter": 0.013718095608055592,
+                      "deltaSigned": 3.4605152904987335e-05,
+                      "deltaAbs": 3.4605152904987335e-05,
+                      "meanAbsPixelYDelta": 0.00010534742614254355,
+                      "pixelAreaAbsDeltaGteGuard": 0.00028698522026115655
+                    }
+                  ],
+                  "largeJumps": [],
+                  "gapsOver120ms": 10,
+                  "maxGapMs": 349.98486328125,
+                  "p95GapMs": 284.58681640624997
+                }
+              }
+            }
+          }
+        },
+        "absolute-silence": {
+          "sourceSHA256": "69cb3f12fbdd46bf2f41eaddcec48e76d6c46ad836db55c34dc23370f43acfb6",
+          "nativeDuration": {
+            "source": {
+              "rate": 24000,
+              "frames": 288000,
+              "duration": 12.0,
+              "channels": 1
+            },
+            "native": {
+              "duration": 12,
+              "rate": 44100,
+              "frames": 529200,
+              "channels": 1
+            },
+            "persistedSec": 12,
+            "nativeSourceDeltaSec": 0.0,
+            "persistedNativeDeltaSec": 0
+          },
+          "imageSHA256": "eb8e30f8eef092d36710aadfdfac6eda194be475101e6109afce34bc31735b6b",
+          "states": {
+            "untouched-default": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 0.78,
+                  "audioResponse": 0.18,
+                  "startOffset": 0,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "absolute-silence-untouched-default-0.png",
+                  "sha256": "e387554a48a2144308704434eef4a7afc34b576dc07e122fe599c6c7f40670d1",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "absolute-silence-untouched-default-1.png",
+                  "sha256": "0246f34ec014cd3cadc58cbbce3cb8897cd51077cd41deb73abd459e72a6303e",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "author-endpoint-default-audio": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0.18,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "absolute-silence-author-endpoint-default-audio-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "absolute-silence-author-endpoint-default-audio-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "zero-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 0,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "absolute-silence-zero-normal-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "absolute-silence-zero-normal-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-normal": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": false,
+              "frames": [
+                {
+                  "name": "absolute-silence-high-normal-0.png",
+                  "sha256": "63f3134fda389b54aa1ce970907168909ad70bc203aa5e544020b7cc24cc7a67",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "absolute-silence-high-normal-1.png",
+                  "sha256": "4f22a96cd42a5b5440b50b77fd171d894cdce4b2506d0218304b3294dc9a5e68",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            },
+            "high-reduced": {
+              "author": {
+                "seed": 26265,
+                "params": {
+                  "density": 0.64,
+                  "speed": 0.9,
+                  "size": 1,
+                  "color": "#C9E8FF",
+                  "direction": -30,
+                  "strength": 1,
+                  "audioResponse": 1,
+                  "startOffset": 2.5,
+                  "interval": 5,
+                  "tailLength": 0.2
+                },
+                "transform": {
+                  "x": 960,
+                  "y": 540,
+                  "width": 1920,
+                  "height": 1080,
+                  "rotation": 0,
+                  "opacity": 1
+                },
+                "range": {
+                  "start": 0,
+                  "end": 12
+                },
+                "blendMode": "normal",
+                "visible": true,
+                "duration": 12,
+                "canvas": {
+                  "width": 1920,
+                  "height": 1080,
+                  "background": "#13191f"
+                },
+                "tracks": [],
+                "mappings": []
+              },
+              "reduced": true,
+              "frames": [
+                {
+                  "name": "absolute-silence-high-reduced-0.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                },
+                {
+                  "name": "absolute-silence-high-reduced-1.png",
+                  "sha256": "f52926b61226a7ad0509a5760ed913d0cb65f0b0ccc333c2a2a80b9054853822",
+                  "size": [
+                    507,
+                    285
+                  ]
+                }
+              ],
+              "AtoA": {
+                "exact": true,
+                "MAEByte": 0.0,
+                "changedPixelFraction": 0.0,
+                "p95PixelChannel": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "final-meteor-witness real local entry, no external request/page error/shader compilation failure",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:39577/761125b7-96e2-4a63-9d3c-6dd4b8d7c048",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:39577/9eccba92-1f0a-4721-8699-41d8beee90e3",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:39577/004a0673-eb40-4ad2-8bca-c84651ec4762",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:39577/98147e70-8a91-44e8-9604-765eb63209e5",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:39577/848fa482-43f2-456c-bf50-b6bfa829a5df",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:39577/6b589dd3-1eab-433a-a4cb-c71437498b61",
+            "failure": "net::ERR_ABORTED"
+          }
+        ],
+        "console": []
+      }
+    }
+  ],
+  "failures": [],
+  "selectedCases": [
+    "final-meteor-witness"
+  ],
+  "browser": "158.0.8127.0"
+}

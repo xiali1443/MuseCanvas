@@ -1,0 +1,1928 @@
+{
+  "scope": "v0.3 independent frozen production UI, synthetic local assets only",
+  "distManifest": {
+    "THIRD_PARTY_NOTICES.md": "0a6cf179371f4494b1eb78d7ef64c6126b17b6281560909040588a01259ef380",
+    "assets/00-rear-shadow-whorl-SijqPvvs.webp": "d3a56ca164b97d908f4123a6fa07a768740bc4f03f7629cd2cdf50cdc6d7eea3",
+    "assets/01-deep-canyon-B-BmDh1p6A.webp": "b5a04d736f2cc2e82a32cbd1d650910bb647af49c89c105b66fc0927baccb24a",
+    "assets/01-ocean-luminous-life-refined-DrrFB714.webp": "5ec4b078ccaf06fdfc09736dafc4a35d2cc6140b9cb56858233bd29dddbfe5b5",
+    "assets/01-rear-top-right-Cg0pPjb4.webp": "3b2c8675298233a93968263aa591f97ab6f6b436c8aee1401a74ecee6fc38d52",
+    "assets/02-afterglow-highway-v2-PYTmzZ-B.webp": "10a897ef1471aed0896feabaaece55f1c0306715d54a11cc6db75ad67e74daf0",
+    "assets/02-rear-far-right-BsGctqQL.webp": "77b56b912d16106d66ac534411dff5c933e2d1585c29748e432e737f8518fd42",
+    "assets/03-bloom-within-bJqnBK4Q.webp": "f5f940ddb86f920913dfa5045764a79df6372146331a6d44e91b5559e63f8c53",
+    "assets/03-rear-bottom-cup-Cu5Q3-9_.webp": "01b520974aa20d0c8d82b36e7e56c007c9b0a846c651b95fa23f2ec0bba3fd33",
+    "assets/04-rear-tall-blush-DKJBpKmG.webp": "e6870cd0fd86b185ecff6731db1d03182ee81854fca650e73578240b19d149e8",
+    "assets/04-shattered-orbit-v2-DTKQ0bE-.webp": "423684d0547c8262b25030057a3cec045494906bf669c7c947db8d9d2ca5f5d3",
+    "assets/04-under-two-moons-BL_qtIkk.webp": "655aee9f3233965e3a2bdb13d75d05be9cf1e767f90aa87b07617a4f7d1b40bf",
+    "assets/05-digital-echo-v2-Cj6mQdeB.webp": "f54703111ccc9ed48d5bed595fcd7a3cdec765a96720f1585cb3ac1b06cf223a",
+    "assets/05-ivory-left-upper-C8cLhurP.webp": "78c46b438b0e543ab42f6d9961396d92f41be68cfe35b0dbe5d79c4920c01c43",
+    "assets/05-starry-reverie-coast-B-DRuIF8CU.webp": "b4aa9dc4ad1b9360c99f4f2b256d67850fe6e3cec4fd9fc364f43d413f5368b5",
+    "assets/06-velvet-left-lower-DAAYA9au.webp": "65e05ba42bcd78f6f442904f9f6ca40328494bc2402479ee9bed415d79aa9d7f",
+    "assets/06-vinyl-memories-BEe5OLEp.webp": "b981aaaaad86bacf35b1bf03b50071381981cb652cff59d277cd2c2b5afa8109",
+    "assets/07-wide-right-lower-XLPNDH6x.webp": "2d286470af162c0ad94c46c3a0c9128a8081ff20bd2c49506cf66a935e9ea52a",
+    "assets/08-upright-silk-right-DRzZrELG.webp": "8f98629002ec83f0b92c890e7225c1fb8733de80e731a994bc46675ed64d0420",
+    "assets/09-soft-inner-left-DguGqMBg.webp": "9ff82eb5515f7ea191601caee531bfb502ae464a8055fba7861292cc1f8013d7",
+    "assets/10-fold-inner-left-BH4AFHbS.webp": "28fe9f16b964e9a1b43127174491f00e4163c44212c8db14b2370df5feb216c5",
+    "assets/11-upper-center-porcelain-DEFOrLiR.webp": "61399ae41abd2bfc7192fcd14aac786a73f92efd6f283cceed1e4526183bb935",
+    "assets/12-warm-center-left-Bdqam6yC.webp": "ac120bb6f8613e7c74ebff5d246cb703b819817565394891582c7dadd0f9b3f9",
+    "assets/13-inner-high-pink-DOqO8XSu.webp": "9a6bcc0399bc0b7dceb3815aab86a4cceb921a1f90d15c79277748da9b5ecab2",
+    "assets/14-upright-right-peach-DsKkyayK.webp": "03ef35e2ab9730963ed07758ee694111517619ba13394023fd4b27f0681f5110",
+    "assets/15-gold-stamens-C_eBBF-V.webp": "d011ac77a2304114a6f6c8c99c594613844539bfc49158eaf7c6125f74316ecf",
+    "assets/16-rolled-front-left-DrNxx29p.webp": "df56ea99f12fce485e3e0f1448a009de637e876f0ea2fc7977199e9d541b7a29",
+    "assets/17-large-front-cup-CkT947Iy.webp": "7fbc52f26600b60f024921a154bb5c5b0e69dabc3d1d07edd862556586f81393",
+    "assets/18-curled-front-right-gCP24cHw.webp": "498dc7aee7dc378cb6da27ec3c3154c8246b020c3ea8f8de95a5401694359dfa",
+    "assets/analysis.worker-DdRtU4KK.js": "7342c82ede8d372105abb6ec8af7d1e93a07d70443f8469a1cd0a4fe1ba9751f",
+    "assets/asphalt-D9KZ4JNn.webp": "ae897aaa2fdaf8319555b988be03fc889790a80a0c0e573f5c4f84b2a049ede4",
+    "assets/aurora-mark-B_aZfKK-.svg": "337d562c9bd3655bd6794df47b0203de01694607f025029d79010dd461ec0b47",
+    "assets/brush-CJtUc-tK.webp": "f4a8836410e751decf87ead8e48915d341b2ca8e8de640e73c0b11972cb571ca",
+    "assets/canyon-environment-D5GK-J0H.webp": "623124e6ae42613a78e1d09faf049e8a0ed37b656951a49cee74a5691df9c085",
+    "assets/cirrus-BUC6OoME.webp": "813d40b392802563d64af6d98534582f4713ccd1fc7a12df14053c73ea0f8349",
+    "assets/default-label-BT7oG62A.webp": "e673c1b3921b6010a2754dd342661cab1f1d8930c0af6052fa0ceeee44c7e266",
+    "assets/default-sleeve-D1k8g9g4.webp": "3e10b1ad8dece45b9bdfc4cd314468a9f7a69c9431e5d0c7333c1f8050f13643",
+    "assets/demo.worker-CLfp3PjG.js": "627131cab52c176a69ed279b0250575bbf9228cd61df4bd13c41286223ac9af7",
+    "assets/environment-C9WzMipi.webp": "1d0960e1cff0504f9ff15d00644d8e930cf6a892d3b50fdbbc62413079d05e3a",
+    "assets/favicon-CCrCP8c5.svg": "c1f6bc86df276806c0938174ffa61b7586cd29eba3e55ab0678e6355fdf38e75",
+    "assets/gif.worker-Bq522oWs.js": "463b55116aed55ec4fdae76037f787e5cde6a7238ac7785787a931c121da12ac",
+    "assets/ground-BOTtHTFd.png": "afc3ccc149fe711cfc51bbb34a4d94d27ab27e1efd5f179a6f11fa5ea5049302",
+    "assets/index-Boqvumr-.css": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+    "assets/index-D6st4D5U.js": "61eb92ab40820a86cef2e66429b8cfab8c03f65abe2bf21cc7fc76a4c3b39215",
+    "assets/jelly-Df_-QrBw.png": "8f22d1205c6509b92f31f8a13337fd93a812c758bb203928925d1cffa42a5ed7",
+    "assets/light-composition-map-DgZvtDIj.png": "0a7595e9eb628069abcbac7a5764b022617a2f5f5cb9f9a0d70cd8d97d1e757e",
+    "assets/manta-nEcJefk5.png": "c34efa5313cc2c71fecc92c5cb17ce9fdf97d83d8fc09a1f719e294ced375d7a",
+    "assets/moon-far-Bm4x6L16.png": "4c2711cc30bba4101c47a1407e0438b2ff7c83fefcd7023cbe91bd9264f524e6",
+    "assets/moon-near-D6SSchU0.png": "d70882cf2c973fb36b8545d7862be97c4c6c15eda9bac9f839d80ab5986be174",
+    "assets/motion-map-BUM5mf3-.png": "11fd949b23cbd31616414741a1c0110b4785fc8e8b2cb608c3412943b52118d4",
+    "assets/negative-space-CP_uQPYB.webp": "2f6900042c48208e4649e3e21cb3617cca20cad144aeed92390e30ec2e35f7cb",
+    "assets/sky-BszGeXzx.webp": "40d1efc87fc3c0b570855df2f0fe8c40891466e91c2f048f03f483a542d07650",
+    "assets/valley-C930lsiL.webp": "a0ae615ee7f7d6e7977ae9484ba9ccccc856f894d4fdd5b294364d8caf363e93",
+    "assets/walnut-Bfr9g9Rs.webp": "5899268225b43ee1317d0e80cb8fbabe84c43b8ad093e1152831ed3f137a9b83",
+    "assets/whale-isolated-DWDhbsfn.png": "1f1cc36ad4d70b515ba77774751f57b7fc942db23ba6a4543d01467d835f7237",
+    "index.html": "5d2d4456b48da26313b76e5ace88beb32b6918b6dbf9b4b2ffd495813535c3af",
+    "licenses/gifenc-MIT.txt": "47bc590c39d8ccccfc544875a9faebf44bafa828ef20315b396b5d0629f0cfd6",
+    "licenses/three-MIT.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "licenses/vue-MIT.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+  },
+  "markerOracle": {
+    "a": {
+      "size": [
+        160,
+        96
+      ],
+      "base": [
+        245,
+        12,
+        220
+      ],
+      "spot": [
+        12,
+        235,
+        245
+      ],
+      "spotBox": [
+        12,
+        8,
+        36,
+        24
+      ],
+      "file": "qa-marker-a.png",
+      "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+      "spotCenterPixel": [
+        24.0,
+        16.0
+      ]
+    },
+    "b": {
+      "size": [
+        120,
+        84
+      ],
+      "base": [
+        12,
+        240,
+        60
+      ],
+      "spot": [
+        250,
+        120,
+        12
+      ],
+      "spotBox": [
+        14,
+        10,
+        32,
+        28
+      ],
+      "file": "qa-marker-b.png",
+      "sha256": "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479",
+      "spotCenterPixel": [
+        23.0,
+        19.0
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "native timeline trim gates actual layer contribution at real seek times",
+      "passed": true,
+      "detail": {
+        "range": {
+          "start": 3,
+          "end": 30
+        },
+        "inside": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.14611506916153977,
+            0.39014244885840366
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "67bf6f3d9bd38bd7800503351e68fd6668c5ac5d58bc8ea7ed5df7c4ba1e60d7",
+            "witnesses": {
+              "a-base": {
+                "count": 6428,
+                "centroid": [
+                  254.57638456751712,
+                  143.11092097075294
+                ],
+                "bboxEdges": [
+                  201,
+                  111,
+                  306,
+                  174
+                ]
+              },
+              "a-spot": {
+                "count": 150,
+                "centroid": [
+                  216.5,
+                  121.0
+                ],
+                "bboxEdges": [
+                  209,
+                  116,
+                  224,
+                  126
+                ]
+              },
+              "b-base": null,
+              "b-spot": null
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              254.44791666666666,
+              143.04131054131054
+            ],
+            "spotCentroid": [
+              216.53125,
+              121.38888888888889
+            ],
+            "outerBBox": [
+              200.6875,
+              110.83333333333333,
+              306.3125,
+              174.16666666666666
+            ],
+            "areaRasterPx": 6689.583333333333
+          },
+          "tolerancePx": 4.0
+        }
+      }
+    },
+    {
+      "name": "actual key timestamp collision rejected; unique track identity and time uncorrupted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual undo after deleting animated layer restores linked IDs/frames and pixels",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "range actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "keyboard and pointer splitters, left/right folding view-only",
+      "passed": true,
+      "detail": {
+        "initial": [
+          204,
+          277,
+          215
+        ],
+        "resized": [
+          241,
+          289,
+          227
+        ]
+      }
+    },
+    {
+      "name": "pure preview hides controls without changing true compositor",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "native canvas keyboard nudge and input text shortcut isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "panels actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual physical storage quota exhaustion",
+      "passed": null,
+      "detail": {
+        "reason": "Browser CDP override did not force observed save rejection",
+        "head": {
+          "id": "project-f8194327-10f1-44a4-811c-8959b1ed9a55",
+          "title": "QA quota and atomic save",
+          "revision": 1,
+          "savedAt": 1797638229400,
+          "createdAt": 1797638228456,
+          "lastManualSavedAt": null,
+          "lastManualRevision": null,
+          "previousRevision": 0,
+          "width": 1920,
+          "height": 1080,
+          "duration": 30,
+          "assetCount": 2,
+          "assetBytes": 3756
+        }
+      }
+    },
+    {
+      "name": "explicit injected quota fault aborts real IndexedDB transaction atomically; edit stays in actual UI",
+      "passed": true,
+      "detail": "浏览器本地空间不足，原已保存工程未被覆盖。请导出工程包备份或清理不需要的本地工程。\n\n详情\n重试保存"
+    },
+    {
+      "name": "real user retry persisted prior failed edit and actual new asset hash",
+      "passed": true,
+      "detail": {
+        "expectedFixtureHashes": {
+          "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479": {
+            "name": "qa-marker-b.png",
+            "size": 311
+          }
+        },
+        "storedUniqueBlobCount": 3
+      }
+    },
+    {
+      "name": "atomic-save actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual two independently positioned image layers",
+      "passed": true,
+      "detail": {
+        "a": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.2046354828936689,
+            0.3764785666025451
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "a51250187b10166a7db933196940e67ed01b1f3689862682770d2e5ebd3a5185",
+            "witnesses": {
+              "a-base": {
+                "count": 4218,
+                "centroid": [
+                  127.30440967283073,
+                  105.97155049786629
+                ],
+                "bboxEdges": [
+                  84,
+                  80,
+                  169,
+                  131
+                ]
+              },
+              "a-spot": {
+                "count": 96,
+                "centroid": [
+                  97.0,
+                  89.0
+                ],
+                "bboxEdges": [
+                  91,
+                  85,
+                  103,
+                  93
+                ]
+              },
+              "b-base": {
+                "count": 4189,
+                "centroid": [
+                  349.41238959178804,
+                  106.05860587252327
+                ],
+                "bboxEdges": [
+                  309,
+                  78,
+                  388,
+                  133
+                ]
+              },
+              "b-spot": {
+                "count": 132,
+                "centroid": [
+                  324.0,
+                  90.5
+                ],
+                "bboxEdges": [
+                  318,
+                  85,
+                  330,
+                  96
+                ]
+              }
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              127.50833333333334,
+              105.988603988604
+            ],
+            "spotCentroid": [
+              97.175,
+              88.66666666666667
+            ],
+            "outerBBox": [
+              84.5,
+              80.22222222222223,
+              169.0,
+              130.88888888888889
+            ],
+            "areaRasterPx": 4281.333333333333
+          },
+          "tolerancePx": 4.0
+        },
+        "b": {
+          "marker": "b",
+          "centroidErrorsPx": [
+            0.038711069908042184,
+            0.18063535312638482
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "a51250187b10166a7db933196940e67ed01b1f3689862682770d2e5ebd3a5185",
+            "witnesses": {
+              "a-base": {
+                "count": 4218,
+                "centroid": [
+                  127.30440967283073,
+                  105.97155049786629
+                ],
+                "bboxEdges": [
+                  84,
+                  80,
+                  169,
+                  131
+                ]
+              },
+              "a-spot": {
+                "count": 96,
+                "centroid": [
+                  97.0,
+                  89.0
+                ],
+                "bboxEdges": [
+                  91,
+                  85,
+                  103,
+                  93
+                ]
+              },
+              "b-base": {
+                "count": 4189,
+                "centroid": [
+                  349.41238959178804,
+                  106.05860587252327
+                ],
+                "bboxEdges": [
+                  309,
+                  78,
+                  388,
+                  133
+                ]
+              },
+              "b-spot": {
+                "count": 132,
+                "centroid": [
+                  324.0,
+                  90.5
+                ],
+                "bboxEdges": [
+                  318,
+                  85,
+                  330,
+                  96
+                ]
+              }
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              349.37368830719555,
+              106.0594762197622
+            ],
+            "spotCentroid": [
+              324.13671875,
+              90.38194444444444
+            ],
+            "outerBBox": [
+              308.953125,
+              77.84722222222223,
+              388.171875,
+              133.26388888888889
+            ],
+            "areaRasterPx": 4390.0390625
+          },
+          "tolerancePx": 4.0
+        }
+      }
+    },
+    {
+      "name": "actual IDB contains original image/audio byte hashes",
+      "passed": true,
+      "detail": {
+        "expectedFixtureHashes": {
+          "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015": {
+            "name": "orientation-alpha.png",
+            "size": 3396
+          },
+          "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+            "name": "rhythm-120bpm.wav",
+            "size": 3072044
+          },
+          "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b": {
+            "name": "qa-marker-a.png",
+            "size": 360
+          },
+          "d50435de70ef55e0c599e75efa126d259abf160cf9ea06a159ec36beec792479": {
+            "name": "qa-marker-b.png",
+            "size": 311
+          }
+        },
+        "storedUniqueBlobCount": 4
+      }
+    },
+    {
+      "name": "native hold multiple previews, exactly one authored revision",
+      "passed": true,
+      "detail": {
+        "delta": [
+          180,
+          100
+        ],
+        "previewChange": {
+          "exact": false,
+          "MAEByte": 2.9790096543132982,
+          "changedPixelFraction": 0.028789923526765633,
+          "p95PixelChannel": 0.0
+        },
+        "commitReplay": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "geometry": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.32238064832374896,
+            0.29895732513701667
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "203aab30cda5dc27e178b253fa0812182040f08d4c01621165c4a57e83f52b11",
+            "witnesses": {
+              "a-base": {
+                "count": 4133,
+                "centroid": [
+                  175.34926203726107,
+                  132.46709412049358
+                ],
+                "bboxEdges": [
+                  132,
+                  107,
+                  217,
+                  157
+                ]
+              },
+              "a-spot": {
+                "count": 96,
+                "centroid": [
+                  145.0,
+                  115.0
+                ],
+                "bboxEdges": [
+                  139,
+                  111,
+                  151,
+                  119
+                ]
+              },
+              "b-base": {
+                "count": 4189,
+                "centroid": [
+                  349.41238959178804,
+                  106.05860587252327
+                ],
+                "bboxEdges": [
+                  309,
+                  78,
+                  388,
+                  133
+                ]
+              },
+              "b-spot": {
+                "count": 132,
+                "centroid": [
+                  324.0,
+                  90.5
+                ],
+                "bboxEdges": [
+                  318,
+                  85,
+                  330,
+                  96
+                ]
+              }
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              175.03958333333333,
+              132.37749287749287
+            ],
+            "spotCentroid": [
+              144.70625,
+              115.05555555555556
+            ],
+            "outerBBox": [
+              132.03125,
+              106.61111111111111,
+              216.53125,
+              157.27777777777777
+            ],
+            "areaRasterPx": 4281.333333333333
+          },
+          "tolerancePx": 4.0
+        }
+      }
+    },
+    {
+      "name": "gesture undo/redo content exact and monotonic revisions",
+      "passed": true,
+      "detail": {
+        "revisionSequence": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "restoredPixels": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "native Escape during held gesture no commit",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "native SE resize preserves opposite anchor/aspect",
+      "passed": true,
+      "detail": {
+        "marker": "a",
+        "centroidErrorsPx": [
+          0.48335854011727697,
+          0.28120198492748233
+        ],
+        "actual": {
+          "rawSize": [
+            507,
+            285
+          ],
+          "sha256": "b7e88740d434062e3318bd87906aa30a7e6e9e646e8c42f5d2aa5f95280bc3ec",
+          "witnesses": {
+            "a-base": {
+              "count": 9392,
+              "centroid": [
+                196.73189948892676,
+                145.7059199318569
+              ],
+              "bboxEdges": [
+                132,
+                107,
+                259,
+                183
+              ]
+            },
+            "a-spot": {
+              "count": 216,
+              "centroid": [
+                151.0,
+                119.0
+              ],
+              "bboxEdges": [
+                142,
+                113,
+                160,
+                125
+              ]
+            },
+            "b-base": {
+              "count": 4189,
+              "centroid": [
+                349.41238959178804,
+                106.05860587252327
+              ],
+              "bboxEdges": [
+                309,
+                78,
+                388,
+                133
+              ]
+            },
+            "b-spot": {
+              "count": 132,
+              "centroid": [
+                324.0,
+                90.5
+              ],
+              "bboxEdges": [
+                318,
+                85,
+                330,
+                96
+              ]
+            }
+          }
+        },
+        "expected": {
+          "baseCentroid": [
+            196.54375,
+            145.26068376068378
+          ],
+          "spotCentroid": [
+            151.04375,
+            119.27777777777777
+          ],
+          "outerBBox": [
+            132.03125,
+            106.61111111111111,
+            258.78125,
+            182.61111111111111
+          ],
+          "areaRasterPx": 9633.0
+        },
+        "tolerancePx": 4.0
+      }
+    },
+    {
+      "name": "native rotate handle actual corner orientation",
+      "passed": true,
+      "detail": {
+        "marker": "a",
+        "centroidErrorsPx": [
+          0.5308174060493973,
+          0.3695599495713243
+        ],
+        "actual": {
+          "rawSize": [
+            507,
+            285
+          ],
+          "sha256": "8f38e0a153b2ed6a0b241c9b613e989d6fd3b245fbd7ed30fdee36d1c76b42c9",
+          "witnesses": {
+            "a-base": {
+              "count": 9374,
+              "centroid": [
+                194.23031790057607,
+                145.81971410283762
+              ],
+              "bboxEdges": [
+                157,
+                81,
+                233,
+                208
+              ]
+            },
+            "a-spot": {
+              "count": 216,
+              "centroid": [
+                221.0,
+                100.0
+              ],
+              "bboxEdges": [
+                215,
+                91,
+                227,
+                109
+              ]
+            },
+            "b-base": {
+              "count": 4189,
+              "centroid": [
+                349.41238959178804,
+                106.05860587252327
+              ],
+              "bboxEdges": [
+                309,
+                78,
+                388,
+                133
+              ]
+            },
+            "b-spot": {
+              "count": 132,
+              "centroid": [
+                324.0,
+                90.5
+              ],
+              "bboxEdges": [
+                318,
+                85,
+                330,
+                96
+              ]
+            }
+          }
+        },
+        "expected": {
+          "baseCentroid": [
+            194.75625,
+            145.74786324786322
+          ],
+          "spotCentroid": [
+            220.75625,
+            100.27777777777777
+          ],
+          "outerBBox": [
+            157.38125,
+            81.27777777777777,
+            233.43125,
+            207.94444444444446
+          ],
+          "areaRasterPx": 9633.0
+        },
+        "tolerancePx": 4.0
+      }
+    },
+    {
+      "name": "multi-select native translate both, single authored revision",
+      "passed": true,
+      "detail": {
+        "a": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.4380869367746611,
+            0.13756486965864018
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "b11828f8c758c919294c4f4af2eb431268afca24af33a6a4b0a5a6bdfcb8d761",
+            "witnesses": {
+              "a-base": {
+                "count": 9386,
+                "centroid": [
+                  216.2914979757085,
+                  162.74696356275302
+                ],
+                "bboxEdges": [
+                  179,
+                  98,
+                  255,
+                  225
+                ]
+              },
+              "a-spot": {
+                "count": 228,
+                "centroid": [
+                  242.0,
+                  117.5
+                ],
+                "bboxEdges": [
+                  236,
+                  108,
+                  248,
+                  127
+                ]
+              },
+              "b-base": {
+                "count": 4176,
+                "centroid": [
+                  370.4712643678161,
+                  123.10704022988506
+                ],
+                "bboxEdges": [
+                  330,
+                  95,
+                  409,
+                  150
+                ]
+              },
+              "b-spot": {
+                "count": 121,
+                "centroid": [
+                  345.5,
+                  107.5
+                ],
+                "bboxEdges": [
+                  340,
+                  102,
+                  351,
+                  113
+                ]
+              }
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              215.88125,
+              162.900641025641
+            ],
+            "spotCentroid": [
+              241.88125,
+              117.43055555555556
+            ],
+            "outerBBox": [
+              178.50625,
+              98.43055555555556,
+              254.55625,
+              225.09722222222223
+            ],
+            "areaRasterPx": 9633.0
+          },
+          "tolerancePx": 4.0
+        },
+        "b": {
+          "marker": "b",
+          "centroidErrorsPx": [
+            0.1087290639858234,
+            0.24079781314956397
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "b11828f8c758c919294c4f4af2eb431268afca24af33a6a4b0a5a6bdfcb8d761",
+            "witnesses": {
+              "a-base": {
+                "count": 9386,
+                "centroid": [
+                  216.2914979757085,
+                  162.74696356275302
+                ],
+                "bboxEdges": [
+                  179,
+                  98,
+                  255,
+                  225
+                ]
+              },
+              "a-spot": {
+                "count": 228,
+                "centroid": [
+                  242.0,
+                  117.5
+                ],
+                "bboxEdges": [
+                  236,
+                  108,
+                  248,
+                  127
+                ]
+              },
+              "b-base": {
+                "count": 4176,
+                "centroid": [
+                  370.4712643678161,
+                  123.10704022988506
+                ],
+                "bboxEdges": [
+                  330,
+                  95,
+                  409,
+                  150
+                ]
+              },
+              "b-spot": {
+                "count": 121,
+                "centroid": [
+                  345.5,
+                  107.5
+                ],
+                "bboxEdges": [
+                  340,
+                  102,
+                  351,
+                  113
+                ]
+              }
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              370.49868830719555,
+              123.21225399753999
+            ],
+            "spotCentroid": [
+              345.26171875,
+              107.53472222222223
+            ],
+            "outerBBox": [
+              330.078125,
+              95.0,
+              409.296875,
+              150.41666666666666
+            ],
+            "areaRasterPx": 4390.0390625
+          },
+          "tolerancePx": 4.0
+        }
+      }
+    },
+    {
+      "name": "view-only zoom/pan no authored edit; inverse logical drag at zoom/pan",
+      "passed": true,
+      "detail": {
+        "before": {
+          "x": 393.171875,
+          "y": 152,
+          "width": 506.65625,
+          "height": 284.984375
+        },
+        "zoom": {
+          "x": 329.83984375,
+          "y": 116.376953125,
+          "width": 633.3203125,
+          "height": 356.23046875
+        },
+        "pan": {
+          "x": 371.83984375,
+          "y": 148.376953125,
+          "width": 633.3203125,
+          "height": 356.23046875
+        },
+        "viewFramebuffer": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "movement": {
+          "x": 880,
+          "y": 663,
+          "width": 480,
+          "height": 288,
+          "rotation": 90,
+          "opacity": 1
+        }
+      }
+    },
+    {
+      "name": "actual snap guide and center alignment",
+      "passed": true,
+      "detail": {
+        "x": 960,
+        "y": 705,
+        "width": 480,
+        "height": 288,
+        "rotation": 90,
+        "opacity": 1
+      }
+    },
+    {
+      "name": "locked selected layer blocks actual drag and controls",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "undo while pointer held invalidates stale gesture, no second revision",
+      "passed": true,
+      "detail": {
+        "revision": 21
+      }
+    },
+    {
+      "name": "rename and bad dimension do not corrupt project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual layer order changes overlap witness",
+      "passed": true,
+      "detail": {
+        "Btop": [
+          12,
+          240,
+          60
+        ],
+        "Atop": [
+          245,
+          12,
+          220
+        ]
+      }
+    },
+    {
+      "name": "actual opacity zero contributes no pixel",
+      "passed": true,
+      "detail": {
+        "exact": true,
+        "MAEByte": 0.0,
+        "changedPixelFraction": 0.0,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "actual visibility/duplicate unique IDs/shared asset/delete restoration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual added/edited text changes compositor output",
+      "passed": true,
+      "detail": {
+        "exact": false,
+        "MAEByte": 1.3838852555451746,
+        "changedPixelFraction": 0.02151631544344095,
+        "p95PixelChannel": 0.0
+      }
+    },
+    {
+      "name": "editor actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:43313/7fdf3bd2-47f5-47cb-b04d-7c7e2fc46b25",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/67bbd0ea-984b-4d56-924a-8b3571d12a0c",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "real keyframe endpoints and five interpolation modes via actual framebuffer",
+      "passed": true,
+      "detail": {
+        "end": {
+          "marker": "a",
+          "centroidErrorsPx": [
+            0.10643961939221333,
+            0.3498573618077881
+          ],
+          "actual": {
+            "rawSize": [
+              507,
+              285
+            ],
+            "sha256": "e65bb1c655ecaa2fe3f03b2603d424acda1d9e84be5e6869e7d8fa2735e5c451",
+            "witnesses": {
+              "a-base": {
+                "count": 4218,
+                "centroid": [
+                  291.3321479374111,
+                  105.97155049786629
+                ],
+                "bboxEdges": [
+                  248,
+                  80,
+                  333,
+                  131
+                ]
+              },
+              "a-spot": {
+                "count": 96,
+                "centroid": [
+                  261.0,
+                  89.0
+                ],
+                "bboxEdges": [
+                  255,
+                  85,
+                  267,
+                  93
+                ]
+              },
+              "b-base": null,
+              "b-spot": null
+            }
+          },
+          "expected": {
+            "baseCentroid": [
+              291.2270833333333,
+              105.988603988604
+            ],
+            "spotCentroid": [
+              260.89375,
+              88.66666666666667
+            ],
+            "outerBBox": [
+              248.21875,
+              80.22222222222223,
+              332.71875,
+              130.88888888888889
+            ],
+            "areaRasterPx": 4281.333333333333
+          },
+          "tolerancePx": 4.0
+        },
+        "midpoints": [
+          {
+            "ease": "linear",
+            "expectedX": 750.0,
+            "landmark": {
+              "marker": "a",
+              "centroidErrorsPx": [
+                0.025694810710765216,
+                0.3345177524976923
+              ],
+              "actual": {
+                "rawSize": [
+                  507,
+                  285
+                ],
+                "sha256": "c10a36cf4f39eacb62e0ada316735012586e4967bc2a75ac690c312a09c51ef1",
+                "witnesses": {
+                  "a-base": {
+                    "count": 4167,
+                    "centroid": [
+                      198.82829373650108,
+                      105.97732181425486
+                    ],
+                    "bboxEdges": [
+                      156,
+                      80,
+                      240,
+                      131
+                    ]
+                  },
+                  "a-spot": {
+                    "count": 104,
+                    "centroid": [
+                      168.5,
+                      89.0
+                    ],
+                    "bboxEdges": [
+                      162,
+                      85,
+                      175,
+                      93
+                    ]
+                  },
+                  "b-base": null,
+                  "b-spot": null
+                }
+              },
+              "expected": {
+                "baseCentroid": [
+                  198.80520833333333,
+                  105.988603988604
+                ],
+                "spotCentroid": [
+                  168.471875,
+                  88.66666666666667
+                ],
+                "outerBBox": [
+                  155.796875,
+                  80.22222222222223,
+                  240.296875,
+                  130.88888888888889
+                ],
+                "areaRasterPx": 4281.333333333333
+              },
+              "tolerancePx": 4.0
+            }
+          },
+          {
+            "ease": "ease-in",
+            "expectedX": 575.0,
+            "landmark": {
+              "marker": "a",
+              "centroidErrorsPx": [
+                0.23429470046313208,
+                0.42331960740952745
+              ],
+              "actual": {
+                "rawSize": [
+                  507,
+                  285
+                ],
+                "sha256": "55b51507cba509cb752cf7e2a959efbbce32983e062dbcb98f44cc4d017b1159",
+                "witnesses": {
+                  "a-base": {
+                    "count": 4167,
+                    "centroid": [
+                      152.82829373650108,
+                      105.97732181425486
+                    ],
+                    "bboxEdges": [
+                      110,
+                      80,
+                      194,
+                      131
+                    ]
+                  },
+                  "a-spot": {
+                    "count": 96,
+                    "centroid": [
+                      122.0,
+                      89.0
+                    ],
+                    "bboxEdges": [
+                      116,
+                      85,
+                      128,
+                      93
+                    ]
+                  },
+                  "b-base": null,
+                  "b-spot": null
+                }
+              },
+              "expected": {
+                "baseCentroid": [
+                  152.59427083333333,
+                  105.988603988604
+                ],
+                "spotCentroid": [
+                  122.2609375,
+                  88.66666666666667
+                ],
+                "outerBBox": [
+                  109.5859375,
+                  80.22222222222223,
+                  194.0859375,
+                  130.88888888888889
+                ],
+                "areaRasterPx": 4281.333333333333
+              },
+              "tolerancePx": 4.0
+            }
+          },
+          {
+            "ease": "ease-out",
+            "expectedX": 925.0,
+            "landmark": {
+              "marker": "a",
+              "centroidErrorsPx": [
+                0.31646192713803273,
+                0.46012935275566885
+              ],
+              "actual": {
+                "rawSize": [
+                  507,
+                  285
+                ],
+                "sha256": "ec8bcb99b63270e42b40d962eabcfaa4d79928b072206e19e8389acdb5aee890",
+                "witnesses": {
+                  "a-base": {
+                    "count": 4218,
+                    "centroid": [
+                      245.3321479374111,
+                      105.97155049786629
+                    ],
+                    "bboxEdges": [
+                      202,
+                      80,
+                      287,
+                      131
+                    ]
+                  },
+                  "a-spot": {
+                    "count": 96,
+                    "centroid": [
+                      215.0,
+                      89.0
+                    ],
+                    "bboxEdges": [
+                      209,
+                      85,
+                      221,
+                      93
+                    ]
+                  },
+                  "b-base": null,
+                  "b-spot": null
+                }
+              },
+              "expected": {
+                "baseCentroid": [
+                  245.01614583333333,
+                  105.988603988604
+                ],
+                "spotCentroid": [
+                  214.6828125,
+                  88.66666666666667
+                ],
+                "outerBBox": [
+                  202.0078125,
+                  80.22222222222223,
+                  286.5078125,
+                  130.88888888888889
+                ],
+                "areaRasterPx": 4281.333333333333
+              },
+              "tolerancePx": 4.0
+            }
+          },
+          {
+            "ease": "hold",
+            "expectedX": 400,
+            "landmark": {
+              "marker": "a",
+              "centroidErrorsPx": [
+                0.02030674547200332,
+                0.3370624736026063
+              ],
+              "actual": {
+                "rawSize": [
+                  507,
+                  285
+                ],
+                "sha256": "549397b699b41e00919ee0060426ab992342a57057af4b12ef853b047a2dffe0",
+                "witnesses": {
+                  "a-base": {
+                    "count": 4209,
+                    "centroid": [
+                      106.38310762651462,
+                      106.00890947968638
+                    ],
+                    "bboxEdges": [
+                      63,
+                      80,
+                      148,
+                      131
+                    ]
+                  },
+                  "a-spot": {
+                    "count": 96,
+                    "centroid": [
+                      76.0,
+                      89.0
+                    ],
+                    "bboxEdges": [
+                      70,
+                      85,
+                      82,
+                      93
+                    ]
+                  },
+                  "b-base": null,
+                  "b-spot": null
+                }
+              },
+              "expected": {
+                "baseCentroid": [
+                  106.38333333333334,
+                  105.988603988604
+                ],
+                "spotCentroid": [
+                  76.05,
+                  88.66666666666667
+                ],
+                "outerBBox": [
+                  63.375,
+                  80.22222222222223,
+                  147.875,
+                  130.88888888888889
+                ],
+                "areaRasterPx": 4281.333333333333
+              },
+              "tolerancePx": 4.0
+            }
+          },
+          {
+            "ease": "ease-in-out",
+            "expectedX": 750.0,
+            "landmark": {
+              "marker": "a",
+              "centroidErrorsPx": [
+                0.025694810710765216,
+                0.3345177524976923
+              ],
+              "actual": {
+                "rawSize": [
+                  507,
+                  285
+                ],
+                "sha256": "c10a36cf4f39eacb62e0ada316735012586e4967bc2a75ac690c312a09c51ef1",
+                "witnesses": {
+                  "a-base": {
+                    "count": 4167,
+                    "centroid": [
+                      198.82829373650108,
+                      105.97732181425486
+                    ],
+                    "bboxEdges": [
+                      156,
+                      80,
+                      240,
+                      131
+                    ]
+                  },
+                  "a-spot": {
+                    "count": 104,
+                    "centroid": [
+                      168.5,
+                      89.0
+                    ],
+                    "bboxEdges": [
+                      162,
+                      85,
+                      175,
+                      93
+                    ]
+                  },
+                  "b-base": null,
+                  "b-spot": null
+                }
+              },
+              "expected": {
+                "baseCentroid": [
+                  198.80520833333333,
+                  105.988603988604
+                ],
+                "spotCentroid": [
+                  168.471875,
+                  88.66666666666667
+                ],
+                "outerBBox": [
+                  155.796875,
+                  80.22222222222223,
+                  240.296875,
+                  130.88888888888889
+                ],
+                "areaRasterPx": 4281.333333333333
+              },
+              "tolerancePx": 4.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "keyframe scene actual random seek A/B/A exact",
+      "passed": true,
+      "detail": {
+        "different": {
+          "exact": false,
+          "MAEByte": 5.14062770338074,
+          "changedPixelFraction": 0.06000207619640818,
+          "p95PixelChannel": 0.0
+        },
+        "revisit": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "actual keyframe pointer relocation retains identity",
+      "passed": true,
+      "detail": {
+        "oldTime": 5,
+        "actualNewTime": 6
+      }
+    },
+    {
+      "name": "actual delete keyframe and one undo restores moved ID+time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real PNG export uses the same keyframed scene evaluation",
+      "passed": true,
+      "detail": {
+        "marker": "a",
+        "centroidErrorsPx": [
+          0.2175112719506962,
+          0.40000000000009095
+        ],
+        "actual": {
+          "rawSize": [
+            1920,
+            1080
+          ],
+          "sha256": "1aa51508118dea7f80ea28eadd8184ce559193acbc2e2c5629feeb93a3b311c5",
+          "witnesses": {
+            "a-base": {
+              "count": 59774,
+              "centroid": [
+                649.1076889617559,
+                401.78378559239803
+              ],
+              "bboxEdges": [
+                486,
+                304,
+                806,
+                496
+              ]
+            },
+            "a-spot": {
+              "count": 1380,
+              "centroid": [
+                534.0,
+                336.0
+              ],
+              "bboxEdges": [
+                511,
+                321,
+                557,
+                351
+              ]
+            },
+            "b-base": null,
+            "b-spot": null
+          }
+        },
+        "expected": {
+          "baseCentroid": [
+            649.271794871795,
+            401.64102564102564
+          ],
+          "spotCentroid": [
+            534.4000000000001,
+            336.0
+          ],
+          "outerBBox": [
+            486.40000000000015,
+            304.0,
+            806.4000000000001,
+            496.0
+          ],
+          "areaRasterPx": 61440.0
+        },
+        "tolerancePx": 8
+      }
+    },
+    {
+      "name": "keyframes actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:43313/d2c7c761-8cfd-49ab-8464-5ea3ea02196b",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/439c962a-1a77-412b-8fc4-e5b32802f86d",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "automatic project/editor time and explicit manual save persist exact real original bytes, keyframe and selection",
+      "passed": true,
+      "detail": {
+        "revision": 7,
+        "editor": {
+          "timeSec": 3,
+          "selectedLayerId": "image-29f6de3b-cdcd-41e1-a388-fb82e7cd7362",
+          "analysisEnabled": true
+        },
+        "bytes": {
+          "expectedFixtureHashes": {
+            "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015": {
+              "name": "orientation-alpha.png",
+              "size": 3396
+            },
+            "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+              "name": "rhythm-120bpm.wav",
+              "size": 3072044
+            },
+            "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b": {
+              "name": "qa-marker-a.png",
+              "size": 360
+            }
+          },
+          "storedUniqueBlobCount": 3
+        }
+      }
+    },
+    {
+      "name": "actual portable file independent binary parse and exact asset SHA",
+      "passed": true,
+      "detail": {
+        "byteLength": 3078892,
+        "sha256": "1e7a7e2b94edd32b3a0d7b28f15a0f560bfd622d2925029f6aa10c32da9898dd",
+        "records": {
+          "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015": {
+            "sha256": "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015",
+            "mime": "image/png",
+            "byteLength": 3396,
+            "offset": 3092,
+            "actualSha256": "61dced31eaea84993ab1595c55a77b97670bb69add457671fcfe2b9476011015"
+          },
+          "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11": {
+            "sha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11",
+            "mime": "audio/wav",
+            "byteLength": 3072044,
+            "offset": 6488,
+            "actualSha256": "e136265b9a91c2f32bb70655da9d4989d26ee4ee65cda214d1f1432c3c216a11"
+          },
+          "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b": {
+            "sha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b",
+            "mime": "image/png",
+            "byteLength": 360,
+            "offset": 3078532,
+            "actualSha256": "f48f9d244317d1e4c6b6ed91f252e619ee910bc08b2e98e6639aa77f077d9d6b"
+          }
+        }
+      }
+    },
+    {
+      "name": "browser reload → real recent works → saved position / media / tracks / compositor / exported PNG exact",
+      "passed": true,
+      "detail": {
+        "framebuffer": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "pngSHA": "b238316952bd609d041a21011c7d34b9a7e2a91564d9632eb8d1f4089f0fec4b"
+      }
+    },
+    {
+      "name": "multiple projects remain isolated; identical actual media content deduplicates",
+      "passed": true,
+      "detail": {
+        "original": "project-8c9e4195-ccc6-4eb4-8627-e162272a4fb5",
+        "other": "project-8dc20072-7578-4ac0-80cc-b9446dbfad59",
+        "uniqueBlobs": 3
+      }
+    },
+    {
+      "name": "actual portable import new ID preserves exact project and pixels",
+      "passed": true,
+      "detail": {
+        "distinctId": "project-55afce17-e5cc-4a3b-9c2b-9a5d003fcf77",
+        "framebuffer": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        },
+        "pngSHA": "b238316952bd609d041a21011c7d34b9a7e2a91564d9632eb8d1f4089f0fec4b"
+      }
+    },
+    {
+      "name": "actual malformed project rejection: bad-magic",
+      "passed": true,
+      "detail": "不是支持的 MuseCanvas 工程文件或文件版本。"
+    },
+    {
+      "name": "actual malformed project rejection: unsupported-header-version",
+      "passed": true,
+      "detail": "不是支持的 MuseCanvas 工程文件或文件版本。"
+    },
+    {
+      "name": "actual malformed project rejection: truncated-one-byte",
+      "passed": true,
+      "detail": "工程素材记录截断、重复或无效。"
+    },
+    {
+      "name": "actual malformed project rejection: payload-sha-mismatch",
+      "passed": true,
+      "detail": "素材 orientation-alpha.png 无法通过实际解码/完整性校验。"
+    },
+    {
+      "name": "actual malformed project rejection: unsupported-project-schema",
+      "passed": true,
+      "detail": "无法读取或校验工程文件。 project.schemaVersion: unsupported schema version"
+    },
+    {
+      "name": "storage actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": [
+          {
+            "url": "blob:http://127.0.0.1:43313/8b5e75a8-4a3a-4e9a-afda-705f52b7dfdd",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/ef28beae-3fce-4952-9b95-b9cce49dce4a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/723e39af-4b2d-48b2-b438-14f599cfb284",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/b226f1be-f8aa-4c65-af2b-d74b1dc698ff",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/cdca6f4d-d565-4e47-935a-dd3952608ad0",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/8c4f6ee1-77d9-43aa-968a-82efe9c85bce",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/91991566-8763-4a6d-a876-ff0906bb3e24",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/f21c630f-1f75-496d-95db-e182fbac1a7a",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/1bf7083e-539e-4a4d-b8d9-88e15e3ce908",
+            "failure": "net::ERR_ABORTED"
+          },
+          {
+            "url": "blob:http://127.0.0.1:43313/e3f17090-1bf6-4847-90a9-be8ebacd3258",
+            "failure": "net::ERR_ABORTED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "actual corrupted IDB asset is rejected, original head remains",
+      "passed": true,
+      "detail": "已保存素材记录不一致：qa-marker-b.png。"
+    },
+    {
+      "name": "actual recovery opens previous valid project as distinct saved fork, no silent overwrite",
+      "passed": true,
+      "detail": {
+        "previousRevision": 0,
+        "recoveredId": "project-2e8eb889-8ca2-4d48-bf07-0e4eeef4d74f",
+        "pixels": {
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedPixelFraction": 0.0,
+          "p95PixelChannel": 0.0
+        }
+      }
+    },
+    {
+      "name": "recovery actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "concurrent real editor tabs CAS prevents stale overwrite; preserve conflicted edit as separate copy",
+      "passed": true,
+      "detail": {
+        "firstId": "project-45a16140-10ea-498b-8c68-6d7894909c4c",
+        "copyId": "project-fada1454-ce58-4573-b3c9-a457701e129c",
+        "winnerRevision": 1
+      }
+    },
+    {
+      "name": "conflict actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    },
+    {
+      "name": "actual 390px emulated touch drag moves image in logical coordinates",
+      "passed": true,
+      "detail": {
+        "marker": "a",
+        "centroidErrorsPx": [
+          0.15553383083858371,
+          0.1666666666666572
+        ],
+        "actual": {
+          "rawSize": [
+            320,
+            180
+          ],
+          "sha256": "a8328bd864678ff4305b44e0ee1f1a3dad94329c1ce0b2f3753b95d66c5bc985",
+          "witnesses": {
+            "a-base": {
+              "count": 4083,
+              "centroid": [
+                180.84533431300514,
+                109.47281410727406
+              ],
+              "bboxEdges": [
+                138,
+                84,
+                222,
+                134
+              ]
+            },
+            "a-spot": {
+              "count": 84,
+              "centroid": [
+                151.0,
+                92.5
+              ],
+              "bboxEdges": [
+                145,
+                89,
+                157,
+                96
+              ]
+            },
+            "b-base": null,
+            "b-spot": null
+          }
+        },
+        "expected": {
+          "baseCentroid": [
+            180.74786324786325,
+            109.59401709401709
+          ],
+          "spotCentroid": [
+            150.83333333333334,
+            92.5
+          ],
+          "outerBBox": [
+            138.33333333333334,
+            84.16666666666667,
+            221.66666666666666,
+            134.16666666666666
+          ],
+          "areaRasterPx": 4166.666666666667
+        },
+        "tolerancePx": 12
+      }
+    },
+    {
+      "name": "mobile actual local entry, no external request or pageerror",
+      "passed": true,
+      "detail": {
+        "failedRequests": []
+      }
+    }
+  ],
+  "failures": [],
+  "browser": "158.0.8127.0"
+}
