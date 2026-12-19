@@ -3,7 +3,7 @@ import type {SceneModule,PreparedScene,SceneFrame,SceneRenderStats,SceneImages} 
 import {loadSceneImages,disposeSceneImages} from '../../renderer/sceneTypes'
 import {clamp,numberParam,colorParam} from '../../renderer/math'
 import {params} from './params'
-import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,starTwinkleBoost,terrainReflectionState,moonAudioAccents,type MoonPose} from './geometry'
+import {moonMotion,moonPair,skyFraming,dynamicStars,galaxyFlowBoost,galaxyVisibleFlow,starTwinkleBoost,terrainReflectionState,terrainVisibleFlow,moonAudioAccents,type MoonPose} from './geometry'
 import {quadV,discV,skyF,groundF,moonF,haloF,starV,starF} from './shaders'
 
 const art={
@@ -108,10 +108,10 @@ export class TwoMoonsScene implements PreparedScene{
   this.skyMaterial=new THREE.ShaderMaterial({vertexShader:quadV,fragmentShader:skyF,depthTest:false,depthWrite:false,toneMapped:false,
    uniforms:{uSky:{value:images.sky.texture},uFit:{value:new THREE.Vector2(1,1)},uCenter:{value:new THREE.Vector2(.5,.5)},
     uSkyColor:{value:new THREE.Color(params.skyColor.default)},uDefaultColor:{value:new THREE.Color(params.skyColor.default)},
-    uTime:{value:0},uMotion:{value:1},uGlow:{value:.40},uDrift:{value:.40},uEnergy:{value:0},uFlowBoost:{value:0},uHighAccent:{value:0}}})
+    uTime:{value:0},uMotion:{value:1},uGlow:{value:.40},uDrift:{value:.40},uEnergy:{value:0},uFlowBoost:{value:0},uVisibleFlow:{value:0},uHighAccent:{value:0}}})
   this.groundMaterial=new THREE.ShaderMaterial({vertexShader:quadV,fragmentShader:groundF,transparent:true,
    depthTest:false,depthWrite:false,blending:THREE.NormalBlending,toneMapped:false,uniforms:{uGround:{value:images.ground.texture},
-    uGroundFitX:{value:1},uGroundCenterX:{value:.5},uGroundScale:{value:1},uLight:{value:.32},uTime:{value:0},uMotion:{value:1},uEnergy:{value:0},uReflectionBoost:{value:0},uReflectionPhase:{value:0}}})
+    uGroundFitX:{value:1},uGroundCenterX:{value:.5},uGroundScale:{value:1},uLight:{value:.32},uTime:{value:0},uMotion:{value:1},uEnergy:{value:0},uReflectionBoost:{value:0},uReflectionPhase:{value:0},uVisibleReflection:{value:0}}})
   this.far=new LunarBody(images.far.texture,this.geometry,true,20)
   this.near=new LunarBody(images.near.texture,this.geometry,false,30)
   this.scene.add(quad(this.geometry,this.skyMaterial,0),this.stars.points,this.far.halo,this.far.disc,
@@ -126,12 +126,13 @@ export class TwoMoonsScene implements PreparedScene{
   ;(s.uCenter!.value as THREE.Vector2).set(fr.centerX,fr.centerY)
   ;(s.uSkyColor!.value as THREE.Color).set(colorParam(p,'skyColor',params.skyColor.default))
   const galaxyDrift=numberParam(p,'galaxyDrift',.40),accents=moonAudioAccents(frame)
-  s.uTime!.value=m.time;s.uMotion!.value=m.motion;s.uEnergy!.value=m.mid;s.uGlow!.value=numberParam(p,'galaxyGlow',.40);s.uDrift!.value=galaxyDrift;s.uFlowBoost!.value=galaxyFlowBoost(galaxyDrift,m.motion);s.uHighAccent!.value=accents.galaxy
+  s.uTime!.value=m.time;s.uMotion!.value=m.motion;s.uEnergy!.value=m.mid;s.uGlow!.value=numberParam(p,'galaxyGlow',.40);s.uDrift!.value=galaxyDrift;s.uFlowBoost!.value=galaxyFlowBoost(galaxyDrift,m.motion);s.uVisibleFlow!.value=galaxyVisibleFlow(galaxyDrift,m.motion);s.uHighAccent!.value=accents.galaxy
   const g=this.groundMaterial.uniforms
   g.uGroundFitX!.value=fr.groundFitX;g.uGroundScale!.value=fr.groundScale;g.uGroundCenterX!.value=fr.groundCenterX
   const terrainGlow=numberParam(p,'terrainGlow',.32),reflection=terrainReflectionState(terrainGlow,m.motion,m.time)
   g.uLight!.value=terrainGlow;g.uTime!.value=m.time;g.uMotion!.value=m.motion;g.uEnergy!.value=m.low
   g.uReflectionBoost!.value=reflection.boost;g.uReflectionPhase!.value=reflection.phase
+  g.uVisibleReflection!.value=terrainVisibleFlow(terrainGlow,m.motion)
   this.near.update(poses.near,m.glow,m.low,accents.lunar,accents.beat);this.far.update(poses.far,m.glow,m.mid)
   this.stars.update(frame,m.time,m.motion,m.high,accents.galaxy)
   gl.render(this.scene,this.camera)

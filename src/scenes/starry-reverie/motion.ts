@@ -48,6 +48,25 @@ export const starryParams=Object.freeze({
   audioResponse:control('音乐响应',.38),
 }) satisfies Readonly<Record<string,ParamDescriptor>>
 
+/** v1.1 motion is calibrated in original artwork pixels, not in arbitrary
+ * screen-space camera offsets. Keep the existing five property keys/ranges
+ * and default values so an authored v1.0 project remains editable; the
+ * stronger result comes from a different transport field, not migrated keys.
+ *
+ * Authoring masks provide minimum inward clearances of 12+29z (sky) and
+ * 10+22z (water) pixels for mask=smoothstep(z). The maximum of each vector
+ * is strictly below clearance/mask, even at all controls/audio = 1. This is
+ * a second, independent guard against sampling a tree/boat into the moving
+ * interior, in addition to destination-region and image-boundary feathering.
+ */
+export const STARRY_V11_MOTION=Object.freeze({
+  responsePower:.65,
+  skyBasePixels:29,skyLowPixels:3.2,skyMidPixels:2,
+  skyCrossFraction:.19,skyAngularRate:1.56,
+  waterBasePixels:23,waterLowPixels:2.8,waterMidPixels:1.1,
+  waterCrossFraction:.19,waterAngularRate:1.72,
+})
+
 /** No transport history, frame-number accumulator or mutable audio smoothing.
  * Audio influences bounded amplitude, never t*audio-dependent phase (which
  * would make abrupt feature changes discontinuously jump the whole pose). */

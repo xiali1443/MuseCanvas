@@ -1,3 +1,9 @@
+import {STARRY_V11_MOTION as tuning} from './motion'
+
+// GLSL requires floating point literals to stay floats even when the TS
+// constant is an integer; the same constants drive the CPU bound audit.
+const g=(n:number)=>Number.isInteger(n)?`${n}.0`:String(n)
+
 export const quadVertex=`
 varying vec2 vUV;
 void main(){vUV=uv;gl_Position=vec4(position.xy,0.0,1.0);}
@@ -32,57 +38,69 @@ vec3 paintAt(vec2 q){
   float sky=clamp(region/128.0,0.0,1.0);
   float water=clamp(-region/127.0,0.0,1.0);
   if(sky>0.001){
-    // Local tangent from the ORIGINAL paint stroke structure tensor and
-    // authored swirl. Two phase-offset sample paths crossfade when wrapping,
-    // preserving continuous directional flow rather than wobbling the image.
+    // Local tangent from the ORIGINAL paint tensor and authored star vortices.
+    // The previous symmetric dual-phase crossfade cancelled the first-order
+    // displacement of a straight brush stroke. A single continuous transport
+    // field now carries each pigment along its local arc; phase travels across
+    // the sky, and a much smaller cross-stream wave creates independent swirls.
+    // No camera transform, whole-frame displacement or hard phase reset.
     vec2 dir=field.rg*2.0-1.0;
+    dir/=max(1.0,length(dir));
+    vec2 h=lightField(q).rg;
     if(uSkyFlow>0.001){
-      float phase=uTime*uSpeed*0.140 + uSeed + q.x*1.46+q.y*0.92+
-                  0.14*sin(q.x*13.0-q.y*8.0);
-      float p0=fract(phase),p1=fract(phase+0.5);
-      // Max displacement <= 14 original-art pixels at the full-strength
-      // interior. The strength vanishes within 12px of static land/trees
-      // and reaches full only after 41px of clearance.
-      float distance=uSkyFlow*sky*(19.0+5.0*uLow+2.5*uMid);
-      vec2 stretch=dir*distance/uSize;
-      vec3 paint0=original(q+stretch*(p0-0.5));
-      vec3 paint1=original(q+stretch*(p1-0.5));
-      float w0=1.0-abs(p0*2.0-1.0);
-      vec3 advected=mix(paint1,paint0,w0);
-      // A subtle still fraction retains the impasto ridges during crossfade.
-      base=mix(base,advected,sky*0.88);
-      float ribbon=sin(uTime*uSpeed*0.47-q.x*16.0-q.y*11.5+uSeed*TAU);
-      float quietFlow=0.032*uSkyFlow*sky*ribbon*(0.72+0.28*uMid);
-      base*=1.0+quietFlow;
+      float t=uTime*uSpeed*${g(tuning.skyAngularRate)};
+      float phase=t-q.x*8.4-q.y*4.5+0.65*sin(q.y*8.0+q.x*2.4)+uSeed*TAU;
+      float stream=0.74*sin(phase)+0.26*sin(phase*1.57+q.y*8.1-0.8);
+      float crossStream=${g(tuning.skyCrossFraction)}*cos(phase*0.78+q.x*5.1);
+      // The map already protects stellar centres; retain a second core pin
+      // so the bright nuclei stay recognizable while their strokes circulate.
+      float corePin=1.0-0.88*smoothstep(0.72,0.96,h.r);
+      float strength=pow(uSkyFlow,${g(tuning.responsePower)});
+      float distance=sky*strength*(${g(tuning.skyBasePixels)}+${g(tuning.skyLowPixels)}*uLow+${g(tuning.skyMidPixels)}*uMid);
+      vec2 offset=(dir*stream+vec2(-dir.y,dir.x)*crossStream)*distance*corePin;
+      // Full-strength offset < 35 original pixels, within the protected
+      // inward feather (12..41px). Keep the source impasto sharp rather
+      // than averaging opposed displacements, which hid the former motion.
+      vec3 advected=original(q+offset/uSize);
+      base=mix(base,advected,sky*0.98);
+      float ribbon=sin(phase+0.9);
+      float flowingLight=strength*sky*(0.058*ribbon*(0.75+0.25*uMid)+
+                          0.026*uLow*(0.5+0.5*sin(phase*0.82-0.6)));
+      base*=1.0+flowingLight;
     }
     if(uStarBreath>0.001){
       // Every highlighted ring follows the original individually authored
       // stellar geometry. No new discs/white blobs; colour follows pigment.
-      vec2 h=lightField(q).rg;
       float th=h.g*TAU;
-      float wave=sin(uTime*0.82-th*1.8+uSeed*TAU);
-      float smaller=0.5+0.5*sin(uTime*1.19+th*2.5+uSeed*3.0);
+      float wave=sin(uTime*0.68-th*1.8+uSeed*TAU);
+      float smaller=sin(uTime*1.07+th*2.5+uSeed*3.0);
       float warm=smoothstep(0.015,0.30,base.r-base.b);
-      float breath=uStarBreath*h.r*(0.066*wave+0.026*smaller+
-                    0.10*uHigh+0.044*uMid+0.07*uAccent);
+      float breath=uStarBreath*h.r*(0.145*wave+0.035*smaller+
+                    0.12*uHigh+0.045*uMid+0.045*uAccent);
       base*=1.0+breath*(0.51+0.49*warm);
-      base+=vec3(0.010,0.005,0.000)*max(breath,0.0)*warm;
+      base+=vec3(0.016,0.008,0.000)*max(breath,0.0)*warm;
     }
   }else if(water>0.001 && uWater>0.001){
-    // A separate region-restricted wave; the village, boats and land stay
-    // byte-identical in a normal-motion render at every timestamp.
-    float t=uTime*0.63+uSeed*TAU;
-    float ripple=q.y*61.0+q.x*8.5-t;
-    float waveX=sin(ripple)*0.69+sin(q.y*109.0-q.x*15.0+t*0.71)*0.31;
-    float waveY=sin(ripple*0.76-t*0.48)*0.23;
-    float drift=water*uWater*(5.3+2.6*uLow+1.0*uMid);
+    // Independent perspective waves: dense at the horizon, broad in the
+    // nearer reflections. Painted boats/shore/land are never displaced.
+    // A motion phase this different from the sky establishes spatial depth.
+    float t=uTime*${g(tuning.waterAngularRate)}+uSeed*TAU;
+    float depth=clamp((q.y-0.66)/0.34,0.0,1.0);
+    float ripple=27.0*log(1.0+3.8*depth)+q.x*7.0-t;
+    float waveX=0.72*sin(ripple)+0.28*sin(ripple*0.61-q.x*11.0+t*0.72);
+    float waveY=${g(tuning.waterCrossFraction)}*sin(ripple*0.76-t*0.48);
+    float strength=pow(uWater,${g(tuning.responsePower)});
+    float drift=water*strength*(0.58+0.42*depth)*(${g(tuning.waterBasePixels)}+${g(tuning.waterLowPixels)}*uLow+${g(tuning.waterMidPixels)}*uMid);
     vec3 moved=original(q+vec2(waveX,waveY)*drift/uSize);
-    base=mix(base,moved,water*0.92);
+    base=mix(base,moved,water*0.98);
     // Actual painted gold reflection strokes supply the highlight mask;
-    // a moving glint is bounded and local, never a full frame flash.
+    // blue strokes move with the wave, gold highlights travel in a distinct
+    // direction. Both are bounded locally, never a full frame flash.
     float gold=smoothstep(0.018,0.36,base.r-base.b);
-    float glitter=sin(q.y*117.0-q.x*22.0-t*1.32);
-    float shine=uWater*water*gold*(0.042*glitter+0.055*uHigh+0.025*uAccent);
+    float blue=smoothstep(0.015,0.28,base.b-base.r);
+    float glitter=sin(ripple*1.32-q.x*18.0+t*0.46);
+    float shine=strength*water*(gold*(0.125*glitter+0.075*uHigh+0.035*uAccent)
+                  +blue*(0.035*sin(ripple+1.7)+0.026*uLow));
     base*=1.0+shine;
   }
   return clamp(base,vec3(0.0),vec3(1.0));

@@ -36,11 +36,19 @@ export function layerDeform(layer:PetalLayer,x:number,y:number,state:BloomState,
  }else{
   const bend=(state.openness-.72)*(.065+.030*(1-ring))*tip
   qx+=qx*bend;qy+=qy*bend
+  // Broad rooted wind: independently pivot a petal in its local plane,
+  // with a soft amplitude knee so the stronger authored endpoint cannot
+  // pull the traced textures far apart. Inner petals yield less than the
+  // outer whorl; the heart, physical source border and camera stay pinned.
+  const strength=state.flutter/(state.flutter+.25)*state.motion
+  const angle=strength*(.064-.018*ring)*tip*Math.sin(state.t*(.58+.020*ring)+phase+qy*4)
+  const c=Math.cos(angle),s=Math.sin(angle)
+  ;[qx,qy]=[qx*c-qy*s,qx*s+qy*c]
   const edge=tip*tip
-  const wave=Math.sin(state.t*.67+phase+qx*9.5-qy*6.1)
-  const cross=Math.sin(state.t*.47+phase*.77+qy*8.3+qx*4.2)
-  qx+=wave*state.flutter*state.motion*.0105*edge
-  qy+=cross*state.flutter*state.motion*.008*edge
+  const wave=Math.sin(state.t*.79+phase+qx*9.5-qy*6.1)
+  const cross=Math.sin(state.t*.59+phase*.77+qy*8.3+qx*4.2)
+  qx+=wave*strength*.0185*edge
+  qy+=cross*strength*.014*edge
  }
  return {x:rootX+originalX+(qx-originalX)*pin,y:rootY+originalY+(qy-originalY)*pin}
 }

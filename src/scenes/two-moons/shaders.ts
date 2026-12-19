@@ -2,7 +2,7 @@ export const quadV=`varying vec2 vUV;void main(){vUV=uv;gl_Position=vec4(positio
 export const discV=`varying vec2 vUV;void main(){vUV=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`
 export const skyF=`
 varying vec2 vUV;uniform sampler2D uSky;uniform vec2 uFit,uCenter;uniform vec3 uSkyColor,uDefaultColor;
-uniform float uTime,uMotion,uGlow,uDrift,uEnergy,uFlowBoost,uHighAccent;
+uniform float uTime,uMotion,uGlow,uDrift,uEnergy,uFlowBoost,uVisibleFlow,uHighAccent;
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453123);}
 float noise(vec2 p){vec2 i=floor(p);vec2 f=fract(p);vec2 u=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),u.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),u.x),u.y);}
 // Spatially averaged source color isolates diffuse galactic structure;
@@ -33,17 +33,24 @@ void main(){
  float halo=(.008+.007*uGlow+.002*uEnergy)*pattern*(1.-smoothstep(.08,.36,gray));
  c+=vec3(.29,.24,.42)*halo;
  c*=1.+band*(.055*uGlow+.027*uDrift*uMotion*(n-.5)+.016*uEnergy);
- // Upper drift settings only: move real low-frequency Milky Way color
- // along its diagonal. The original full-resolution stars, moons, and
- // terrain are never displaced. The approved <=.40 path stays identical.
- if(uFlowBoost>.00001&&band>.025){
-  float phase=uTime*.18;
+ // V1.1: a readable ribbon of low-frequency galactic matter travels in
+ // both tangent and normal directions, at different slow phases. The
+ // full-resolution star plate is not warped, nor is the ground/camera.
+ // Preserve the optional upper author control as an additional gain.
+ if(uVisibleFlow>.00001&&band>.025){
+  float phase=uTime*.34;
   vec2 tangent=normalize(vec2(1.,-.74)),normal=vec2(-tangent.y,tangent.x);
-  vec2 flow=tangent*(.012*sin(phase+uv.x*3.2+1.3)+.004*sin(phase*.76+uv.y*6.2))
-           +normal*(.007*cos(phase*.73+uv.x*5.4+1.1));
-  vec3 shift=diffuseGalaxy(uv+flow*uFlowBoost)-diffuseGalaxy(uv);
+  vec2 flow=tangent*(.044*sin(phase+uv.x*6.2+1.3)+.014*sin(phase*.76+uv.y*6.2))
+           +normal*(.021*cos(phase*.73+uv.x*8.4+1.1));
+  vec3 resting=diffuseGalaxy(uv);
+  vec3 advected=diffuseGalaxy(uv+flow*uVisibleFlow);
+  vec3 shift=advected-resting;
   float diffuseMask=band*core*(1.-smoothstep(.10,.32,gray));
-  c+=clamp(shift*mix(vec3(1.),tint,.42)*.35,vec3(-.004),vec3(.004))*diffuseMask*uFlowBoost;
+  c+=clamp(shift*mix(vec3(1.),tint,.42)*(.92+.30*uFlowBoost),vec3(-.018),vec3(.018))*diffuseMask*uVisibleFlow;
+  // A spatially phased (not whole-screen) soft density wave follows the
+  // diffuse source tint. It is intrinsic motion, not an invented beat.
+  float billow=.65*sin(phase+uv.x*18.+uv.y*6.)+.35*sin(phase*.53-uv.x*10.+uv.y*24.+1.6);
+  c+=advected*mix(vec3(1.),tint,.42)*(.18*uVisibleFlow*billow)*diffuseMask;
  }
  // Dominant measured high-band energy at upper authored response only
  // illuminates actual textured galactic highlights, never whole-screen.
@@ -55,7 +62,7 @@ void main(){
 }`
 export const groundF=`
 varying vec2 vUV;uniform sampler2D uGround;
-uniform float uGroundFitX,uGroundCenterX,uGroundScale,uLight,uTime,uMotion,uEnergy,uReflectionBoost,uReflectionPhase;
+uniform float uGroundFitX,uGroundCenterX,uGroundScale,uLight,uTime,uMotion,uEnergy,uReflectionBoost,uReflectionPhase,uVisibleReflection;
 void main(){
  vec2 uv=vec2((vUV.x-.5)*uGroundFitX+uGroundCenterX,vUV.y/uGroundScale);
  if(uv.y>.238||uv.y<0.)discard;
@@ -66,7 +73,7 @@ void main(){
  float saltMask=exp(-pow((uv.y-.073)/.038,2.))*smoothstep(.08,.58,uv.x);
  float lum=dot(p.rgb,vec3(.2126,.7152,.0722));
  float highlights=smoothstep(.025,.18,lum);
- float glint=(.035+.13*uLight+.014*uEnergy)*saltMask*highlights*(.95+.05*uMotion*sin(uv.x*7.+uTime*.06));
+ float glint=(.035+.13*uLight+.014*uEnergy)*saltMask*highlights*(.95+.05*uMotion*(uLight>0.?1.:0.)*sin(uv.x*7.+uTime*.06));
  vec3 c=p.rgb*vec3(1.+glint,1.+glint*.97,1.+glint*.90);
  // Upper authored terrain glow only: slow, broad reflected light travels
  // over the existing salt-flat highlights, not the terrain UV or observer.
@@ -77,6 +84,16 @@ void main(){
   float reflectedWave=.65*sin(uv.x*11.+uv.y*32.-uReflectionPhase)+.35*sin(uv.x*21.-uv.y*15.+uReflectionPhase*.62);
   float reflection=.08*(1.+reflectedWave)*wetBand*mineral*uReflectionBoost;
   c+=min(p.rgb*vec3(.94,.98,1.)*reflection,vec3(.018));
+ }
+ // V1.1 normal slow reflection rolls across only the wet salt streaks.
+ // The broad hills, fixed foreground figure and every terrain UV stay
+ // immobile, giving the lunar motion a stable visual reference.
+ if(uVisibleReflection>.00001){
+  float wet=exp(-pow((uv.y-.073)/.034,2.))*smoothstep(.34,.54,uv.x)*(1.-smoothstep(.985,1.,uv.x));
+  float phase=uTime*.42;
+  float sweep=.58*sin(uv.x*18.+uv.y*38.-phase)+.42*sin(uv.x*31.-uv.y*13.+phase*.65);
+  float reflection=.17*(.58+.42*sweep)*wet*smoothstep(.018,.13,lum)*uVisibleReflection;
+  c+=min(p.rgb*vec3(.90,.97,1.)*reflection,vec3(.016));
  }
  float alpha=p.a*smoothstep(.035,.24,p.a);
  gl_FragColor=vec4(c,alpha);

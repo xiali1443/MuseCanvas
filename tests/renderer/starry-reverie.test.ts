@@ -1,6 +1,6 @@
 import {describe,expect,it} from 'vitest'
 import {sceneModule} from '../../src/scenes/starry-reverie'
-import {compositionForAspect,resolveStarryFrame,SOURCE_SIZE,starryParams} from '../../src/scenes/starry-reverie/motion'
+import {compositionForAspect,resolveStarryFrame,SOURCE_SIZE,starryParams,STARRY_V11_MOTION} from '../../src/scenes/starry-reverie/motion'
 import type {SceneFrame} from '../../src/renderer/sceneTypes'
 import {silentFeatures} from '../../src/contracts/audio'
 import {CONCEPT_THUMBNAILS,CONCEPT_THUMBNAIL_LIST} from '../../src/assets/art/catalog'
@@ -86,5 +86,24 @@ describe('flowing starry night independent scene',()=>{
     expect(b.starBreath).toBe(.48);expect(b.waterFlow).toBe(1)
     expect(b.audioLow).toBe(0);expect(b.audioMid).toBe(1);expect(b.audioHigh).toBe(0)
     expect(b.audioAccent).toBeCloseTo(.72)
+  })
+
+  it('v1.1 transport is materially larger by default, but bounded inside the authored region clearance',()=>{
+    const t=STARRY_V11_MOTION
+    const maxSky=(t.skyBasePixels+t.skyLowPixels+t.skyMidPixels)*Math.hypot(1,t.skyCrossFraction)
+    const maxWater=(t.waterBasePixels+t.waterLowPixels+t.waterMidPixels)*Math.hypot(1,t.waterCrossFraction)
+    // Map-authoring clearance is 12+29z / 10+22z px, with z in [0,1]
+    // and mask=smoothstep(z). Add the mask texture's conservative 1-byte
+    // quantization allowance and retain margin at every feather position.
+    for(let i=0;i<=1000;i++){
+      const z=i/1000,mask=z*z*(3-2*z)
+      expect(maxSky*Math.min(1,mask+1/128)).toBeLessThan(12+29*z)
+      expect(maxWater*Math.min(1,mask+1/127)).toBeLessThan(10+22*z)
+    }
+    const f=resolveStarryFrame(frame)
+    expect(Math.pow(f.skyFlow,t.responsePower)*t.skyBasePixels).toBeGreaterThan(3*(.58*19*.5))
+    expect(Math.pow(f.waterFlow,t.responsePower)*t.waterBasePixels).toBeGreaterThan(5*(.48*5.3))
+    // The shader gives these amplitudes only to their respective masks;
+    // real pixel/comfort/subject-stability checks are gated on later GPU QA.
   })
 })

@@ -14,6 +14,7 @@ export const bloomParams={
 const clamp=(n:number,a:number,b:number)=>Math.max(a,Math.min(b,n))
 export const bloomRandom=(seed:number)=>{let n=(Math.trunc(seed)>>>0)+0x6D2B79F5;n=Math.imul(n^n>>>15,n|1);n^=n+Math.imul(n^n>>>7,n|61);return ((n^n>>>14)>>>0)/4294967296}
 const norm=(n:number)=>Number.isFinite(n)?clamp(n,0,1):0
+const smooth=(a:number,b:number,n:number)=>{const x=clamp((n-a)/(b-a),0,1);return x*x*(3-2*x)}
 function getNum<K extends Exclude<keyof typeof bloomParams,'petalColor'>>(f:SceneFrame,key:K){
  const v=f.params[key],d=bloomParams[key]
  return typeof v==='number'&&Number.isFinite(v)?clamp(v,d.min,d.max):d.default
@@ -24,10 +25,17 @@ export function bloomFrame(f:SceneFrame){
  const motion=f.motion==='reduced'?0:1
  const t=Math.max(0,Number.isFinite(f.timeSec)?f.timeSec:0)*motion
  const response=getNum(f,'audioResponse')*motion
- const low=norm(f.audio.low)*response,mid=norm(f.audio.mid)*response,high=norm(f.audio.high)*response,beat=norm(f.audio.beatPulse)*response
+ const low=norm(f.audio.low)*response,mid=norm(f.audio.mid)*response,high=norm(f.audio.high)*response
+ // Beat is an actual, audible analyzed event; a pulse alone on silent
+ // carrier data cannot create a glitter or light event.
+ const carrier=smooth(.005,.05,norm(f.audio.energy))*smooth(.002,.08,Math.max(norm(f.audio.low),norm(f.audio.mid),norm(f.audio.high)))
+ const beat=norm(f.audio.beatPulse)*response*carrier
  const seed=bloomRandom(f.seed+89)*Math.PI*2
  const breathSpeed=getNum(f,'breathingSpeed')
- const breathing=(Math.sin(t*breathSpeed*.72+seed)-Math.sin(seed))*.095*motion*breathSpeed
+ // V1.1 broad, slow flower opening around the authored pose. The original
+ // time-zero pose remains fixed, the natural cycle is clearly perceptible,
+ // and zero/reduced motion still has no ambient breath.
+ const breathing=(Math.sin(t*breathSpeed*1.45+seed)-Math.sin(seed))*.13*motion*Math.sqrt(breathSpeed)
  const openness=clamp(getNum(f,'openness')+breathing+.055*low,0,1)
  const flutter=getNum(f,'edgeFlutter')*(.75+.25*motion)+.10*mid
  const backlight=clamp(getNum(f,'backlight')*(1+.14*high),0,1)
@@ -45,23 +53,24 @@ export function bloomParticles(f:SceneFrame,state:ReturnType<typeof bloomFrame>)
   const k=state.colorSeed+i*319
   const r=(j:number)=>bloomRandom(k+j*1741)
   const lifetime=12+20*r(1)
-  // Preserve the approved restraint exactly through the default .35.
-  // High drift additionally exposes the existing tiny motes (not more
-  // particles), so a strong user-selected movement control is perceptible
-  // even in a compact preview. Smooth envelope, no binary flashes.
+  // V1.1 make normal drift visible without adding a swarm. This retains
+  // the smooth extra boost for the strong authored endpoint and the
+  // original particle count, fade-to-zero lifecycles and depth order.
   const driftExcess=clamp((state.pollenDrift-.35)/.65,0,1)
   const driftLift=driftExcess*driftExcess*(3-2*driftExcess)
-  const travel=state.t*state.pollenDrift*(1+.40*driftLift)
+  const travel=state.t*state.pollenDrift*(1.62+.40*driftLift)
   const f0=r(2)+travel/lifetime
   const life=f0-Math.floor(f0)
-  const angle=r(3)*Math.PI*2+life*.26
+  const angle=r(3)*Math.PI*2+life*.26+state.motion*(life-r(2))*.32
   const radius=1.18+4.25*r(4)
-  const x=Math.cos(angle)*radius+Math.sin(travel*.17+r(5)*Math.PI*2)*.18
+  const flutterPhase=r(5)*Math.PI*2
+  const x=Math.cos(angle)*radius+Math.sin(travel*.23+flutterPhase)*.18+state.motion*.09*(Math.sin(travel*.23+flutterPhase)-Math.sin(flutterPhase))
   const z=Math.sin(angle)*radius*.69
   const y=-.25+r(6)*1.4+life*2.5+.06*state.high
   const envelope=Math.sin(life*Math.PI)**1.6
-  const twinkle=.85+.15*Math.sin(travel*.8+r(7)*6.28)
-  out.push({x,y,z,size:(.0013+.0035*r(8)**2)*(1+.70*driftLift),alpha:Math.min(.94,envelope*twinkle*(.30+.46*r(9))*(1+.20*state.high)*(1+.15*driftLift))})
+  const twinkle=state.motion===0?.85+.15*Math.sin(r(7)*6.28):.90+.10*Math.sin(travel*.55+r(7)*6.28)
+  const sizeLift=1+.38*state.motion,visibility=(.30+.46*r(9))+state.motion*(.04+.02*r(9))
+  out.push({x,y,z,size:(.0013+.0035*r(8)**2)*sizeLift*(1+.70*driftLift),alpha:Math.min(.94,envelope*twinkle*visibility*(1+.20*state.high)*(1+.15*driftLift))})
  }
  return out
 }

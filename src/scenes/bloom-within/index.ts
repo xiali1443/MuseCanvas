@@ -44,10 +44,16 @@ void main(){
  }else{
   float bend=(uOpenness-.72)*(.065+.030*(1.-uRing))*tip;
   q+=q*bend;
+  // V1.1 rooted, layered wind instead of simply moving camera/frame.
+  // Soft knee keeps the maximum authored flutter bounded.
+  float strength=uFlutter/(uFlutter+.25)*uMotion;
+  float angle=strength*(.064-.018*uRing)*tip*sin(uTime*(.58+.020*uRing)+uPhase+q.y*4.);
+  float c=cos(angle),s=sin(angle);
+  q=vec2(q.x*c-q.y*s,q.x*s+q.y*c);
   float edge=tip*tip;
-  float wave=sin(uTime*.67+uPhase+q.x*9.5-q.y*6.1);
-  float cross=sin(uTime*.47+uPhase*.77+q.y*8.3+q.x*4.2);
-  q+=vec2(wave*.0105,cross*.008)*uFlutter*uMotion*edge;
+  float wave=sin(uTime*.79+uPhase+q.x*9.5-q.y*6.1);
+  float cross=sin(uTime*.59+uPhase*.77+q.y*8.3+q.x*4.2);
+  q+=vec2(wave*.0185,cross*.014)*strength*edge;
  }
  q=mix(original,q,pin);
  vec2 clip=(uRoot+q-uView.xy)*2./vec2(uAspect*uView.z,uView.z);

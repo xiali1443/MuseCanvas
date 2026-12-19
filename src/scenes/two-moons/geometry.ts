@@ -7,6 +7,12 @@ const smooth=(a:number,b:number,t:number)=>{const q=clamp((t-a)/(b-a),0,1);retur
 export function galaxyFlowBoost(drift:number,motion:0|1):number{
  return motion*smooth(.40,1,drift)
 }
+/** V1.1 diffuse movement is present at the authored default rather than
+ * only at the upper endpoint. The extra upper-range control is retained
+ * separately, and a zero drift / reduced mode still freezes the haze. */
+export function galaxyVisibleFlow(drift:number,motion:0|1):number{
+ return motion*Math.sqrt(clamp(Number.isFinite(drift)?drift:0,0,1))
+}
 /** Keep normal/default slow star twinkle unchanged; only strong explicit
  * twinkle settings emphasize brighter individual stars. */
 export function starTwinkleBoost(twinkle:number,motion:number):number{
@@ -17,6 +23,11 @@ export function starTwinkleBoost(twinkle:number,motion:number):number{
 export function terrainReflectionState(glow:number,motion:0|1,timeSec:number):Readonly<{boost:number;phase:number}>{
  const boost=motion*smooth(.32,1,glow)
  return {boost,phase:boost>0&&Number.isFinite(timeSec)?timeSec*.115:0}
+}
+/** The salt flat is an anchored surface; only its existing wet highlights
+ * travel. A stronger glow raises visibility, not camera or ground motion. */
+export function terrainVisibleFlow(glow:number,motion:0|1):number{
+ return motion*Math.sqrt(clamp(Number.isFinite(glow)?glow:0,0,1))
 }
 /** Optional upper-author musical accents, each tied to an actual analyzed
  * feature. This does not replace the original author response or invent
@@ -66,19 +77,26 @@ export function moonPair(aspect:number,m:MoonMotion):MoonPair{
  const nr=Math.min(.184*s,a*.31),fr=Math.min(.055*s,a*.12)
  const x1=a*lerp(.115,.162,wide),x2=a*lerp(-.245,-.26,wide)
  const y1=lerp(.083,.157,wide),y2=lerp(.358,.351,wide)
- const nearMove=m.motion*Math.min(.020,a*.029),farMove=m.motion*Math.min(.011,a*.021)
+ // V1.1: two different orbital ellipses. Their visible translation is
+ // intentionally much slower than foreground animation, but the large
+ // near disc crosses several pixels per second even in a compact 540p
+ // player. Portrait clamps use the same stage-height coordinate space.
+ const nearMove=m.motion*Math.min(.061,a*.053),farMove=m.motion*Math.min(.025,a*.045)
+ const nearRise=m.motion*.041,farRise=m.motion*.0125
  const pose=(i:number):MoonPose=>{
-  const near=i===0,phase=near?p1:p2,orbit=t*(near?.122:.093)+phase
+  const near=i===0,phase=near?p1:p2,orbit=t*(near?.58:.33)+phase
   // Real sphere projection of an actual front-side texture; moderate libration
   // reveals nearby surface texels but does not pretend to have far-side map.
   const angle=(near?.24:.32)+m.phase*(near?1.61:1.69),incl=near?.19:.16
   const lightTilt=m.motion*.012*Math.sin(m.time*.036+phase)
-  const yaw=m.motion*m.libration*(near?.075:.055)*Math.sin(t*.15+phase)
-  const pitch=m.motion*m.libration*(near?.045:.038)*Math.sin(t*.117+phase*.83+1)
-  const roll=m.motion*m.libration*(near?.029:.057)*Math.sin(t*.086+phase*.91)
+  const yaw=m.motion*m.libration*(near?.145:.085)*Math.sin(t*.43+phase)
+  const pitch=m.motion*m.libration*(near?.083:.055)*Math.sin(t*.31+phase*.83+1)
+  const roll=m.motion*m.libration*(near?.039:.057)*Math.sin(t*.20+phase*.91)
   return {
    x:(near?x1:x2)+(near?nearMove:farMove)*Math.sin(orbit),
-   y:(near?y1:y2)+(near?nearMove:farMove)*.50*Math.sin(orbit*.85+1.5),
+   // Orthogonal phase means a moon does not stop dead at horizontal
+   // extrema; distinct far/near rates make their relative depth readable.
+   y:(near?y1:y2)+(near?nearRise:farRise)*Math.cos(orbit),
    radius:near?nr:fr,yaw,pitch,roll,
    lightX:Math.sin(angle+lightTilt)*Math.cos(incl),lightY:Math.sin(incl),
    lightZ:Math.cos(angle+lightTilt)*Math.cos(incl)
