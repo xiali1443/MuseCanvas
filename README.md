@@ -13,6 +13,17 @@ An original local-first AI-assisted dynamic music visual creation studio, with s
 
 No AI video generation. Local music and images remain local by default. Real audio analysis, real procedural render, structured editable commands. No account, server or required paid API. The Aurora Atelier interface and six artwork directions have received user approval. Rendered templates are enabled only after real implementation and testing.
 
+## v1.1 · perceptible motion and a new Starry Reverie composition
+
+This update focuses on visual presence, not additional unrelated features. Starry Reverie uses the user-selected D lake composition, with separately authored sky-flow, star-halo and water-reflection motion fields and protected trees, village, horizon and boats. Under Two Moons has more readable near/far motion and galactic texture flow; Bloom Within has clearer independent petal wind and pollen movement, with the C1 seam defect corrected. Existing project IDs, scene controls, audio isolation, reduced-motion support, local creation and exports remain compatible.
+
+- [Perceptual motion plan](docs/qa/v1.1-perceptual-motion-plan.md)
+- [Actual C1 findings](docs/qa/v1.1-perceptual-c1-report.md) and [C2 moon/flower retest](docs/qa/v1.1-perceptual-c2-two-scenes-report.md)
+- [D Starry Reverie actual C3 visual evidence](docs/qa/v1.1-perceptual-c3-starry-D-report.md)
+- [C3 targeted functional regression](docs/qa/v1.1-targeted-functional-c3-report.md)
+
+The frozen C3 technical candidate has 473/473 unit passes, strict type/build and 63/63 actual targeted functional checks, including all changed-scene parameters, four export ratios, animated GIFs and same-project editor/history/recovery. The v1.0 independent score is historical, not a newly calculated v1.1 score; remaining capture cadence and narrow-screen perception uncertainties are disclosed in the individual report. Formal remote release is determined by the actual Git tag, not a planned version name.
+
 ## v1.0 local-first studio
 
 The v1.0 source and runtime contain all six approved dynamic templates, fifteen composable effects, a professional editor and a quick studio that operate on one editable project. A user can start from their own music, keep analysis on-device, optionally approve a configured text-model request and separately approve an image request, then edit the resulting static image and programmatic animation. Core creation remains offline. No model key, account, or paid endpoint is required by default.

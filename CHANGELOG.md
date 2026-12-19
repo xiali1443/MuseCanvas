@@ -1,4 +1,9 @@
 # Changelog
+## v1.1.0 — Perceptible motion and refreshed Starry Reverie
+- User-selected D lake composition; separate sky brush flow, star halos and water reflection maps with stable protected foreground.
+- Strengthened near/far moon and galactic drift, independently moving flower petals and pollen; C1 missed second-role motion and petal seams corrected in C2.
+- C3 complete 473 units, strict build, 63 actual targeted functional checks including scene parameters, four ratios, three GIF exports and same editable project history. Actual motion evidence and unverified measurement limits documented; no copied v1.0 numerical rating.
+
 ## v1.0.0 — Final technical candidate
 - Complete six-template/15-effect and song-specific quick/professional studio; preserve all previous local-first editing/export and data privacy.
 - Correct an independent final-regression failure in high-authored music-responsive meteor trail visibility, preserving default and reduced-motion results; actual C2 full effect/time groups and fixed-frame witnesses pass.

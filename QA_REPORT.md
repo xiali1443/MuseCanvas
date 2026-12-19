@@ -28,3 +28,11 @@
 - [UX / timed lyrics / timeline](docs/qa/v1.0-ux-regression-report.md): 8 real UX PASS, 1 native desktop 200% zoom UNVERIFIED (equivalent 683×384/DPR2 verified), full actual LRC 9/9 and timeline 4/4; context-loss actual same C2 recovery evidence reused.
 
 - [Final independent visual review](docs/qa/v1.0-final-visual-review.md) and [technical scoring](docs/qa/v1.0-technical-rubric-report.md): 13 actual final capture groups reviewed, 390 fixed weighted technical checkpoints (380 PASS, 10 UNVERIFIED, no failed release blocker); exact technical S=278/3 out of 98. All four category minimums and P0/P1 gate met. Actual deliverable scoring D1/D2 and remote verification are separate completion receipts, not included in S.
+
+
+## v1.1 visual motion scoped regression
+
+- C3 frozen production source 499eeced5246bbf9593f22a970188b1945e3fdcd: 473/473 tests and strict build; all 59 dist files verified. Official v1.0 exact tags and score remain historical.
+- [C1 results](docs/qa/v1.1-perceptual-c1-report.md): real near moon improvement, second motion role weak and real petal seam artifacts; C1 not accepted. [C2 independent actual retest](docs/qa/v1.1-perceptual-c2-two-scenes-report.md): near/far moon and galactic motion improved, flower seam correction actual; zero/silence/reduced isolation and bounded comfort retained. C3 source closure touches only starry asset/behavior and catalog entry relative to C2, with [C3 perception and four-aspect actual evidence](docs/qa/v1.1-perceptual-c3-starry-D-report.md) separately recorded.
+- [Actual C3 targeted functional checks](docs/qa/v1.1-targeted-functional-c3-report.md): 5/5 groups, 63/63 actual checks, all 22 affected parameter controls, 12 actual PNGs, 3 GIFs, real same-project Pro/Lite, undo/redo, refresh and portable reopen, 0 functional failures/unknowns in this scoped suite. Real rendered Starry sky/water are independently moving; protected land is invariant.
+- Continuous music-default screen-capture cadence and 9:16 sky structure proxy limits remain disclosed, without conflating software samples with hardware refresh or normal-speed human observation. No full repeated unaffected historical QA or newly invented full-score evaluation.
