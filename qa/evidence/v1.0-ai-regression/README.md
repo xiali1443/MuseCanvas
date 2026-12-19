@@ -1,0 +1,3 @@
+# v1.0 C2 independent legacy assistant actual regression
+
+Selected **actual** native framebuffer images, exact final distribution file SHA-256 and complete 60-case actual summary. Each original raw artifact (including non-duplicated published representatives, download bytes, and synthetic fixtures) is fingerprinted in raw-run-fingerprint-manifest.json. Four true before/after reload pairs were independently SHA compared as byte-identical; the old v0.6 history remains separate. All test fixtures, text, images and credentials are synthetic. No user's music, photo, credentials or real third-party model request are present in these files. No physical hardware certification or provider quality is implied. Documentation: ../../../docs/qa/v1.0-ai-regression-report.md.

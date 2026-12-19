@@ -1,0 +1,11 @@
+--- runner-original.py
++++ tests/browser/v10_end_to_end.py (invocation-only fix before targeted retry selection)
+@@ -989,7 +989,7 @@
+                     assert drv.save()==final
+                     assert abs(float(tid(pg,"timeline-seek").input_value())-11)<=.002
+                     replay=same_pixels(pro_frame,drv.capture("16-song-reopened"))
+-                    enter_lite(pg,final,11,drv);reopen_lite=drv.capture("17-song-reopened-lite")
++                    enter_lite(pg,final,11);reopen_lite=drv.capture("17-song-reopened-lite")
+                     assert coarse(reopen_lite,pro_frame)<=12
+                     assert mock.counts()==n,"Unexpected extra provider calls after initial approvals"
+                     return {"provenance":"CONTROLLED LOOPBACK MOCK; fixed recipe and synthetic raster, NOT actual provider output",

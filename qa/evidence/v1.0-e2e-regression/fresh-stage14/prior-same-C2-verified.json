@@ -1,0 +1,77 @@
+{
+  "priorResultSHA256": "2f0e68638202ad5e5fb1de3d46fca9dd2e0327dbf1f6440b744055c757238e9b",
+  "priorOriginalRunnerSHA256": "dab2fd69701f1de101535db318343faeba2c2176c01674c03920e39a20fe21e0",
+  "priorActualSequentialSteps": [
+    {
+      "id": "01",
+      "status": "PASS",
+      "elapsedSeconds": 6.585667090999777
+    },
+    {
+      "id": "02",
+      "status": "PASS",
+      "elapsedSeconds": 6.810205089001101
+    },
+    {
+      "id": "03",
+      "status": "PASS",
+      "elapsedSeconds": 6.179039400001784
+    },
+    {
+      "id": "04",
+      "status": "PASS",
+      "elapsedSeconds": 8.630318972001987
+    },
+    {
+      "id": "05",
+      "status": "PASS",
+      "elapsedSeconds": 7.406688178998593
+    },
+    {
+      "id": "06",
+      "status": "PASS",
+      "elapsedSeconds": 12.451088290999905
+    },
+    {
+      "id": "07",
+      "status": "PASS",
+      "elapsedSeconds": 12.951931759998843
+    },
+    {
+      "id": "08",
+      "status": "PASS",
+      "elapsedSeconds": 1.2609721219996572
+    },
+    {
+      "id": "09",
+      "status": "PASS",
+      "elapsedSeconds": 4.601693992000946
+    },
+    {
+      "id": "10",
+      "status": "PASS",
+      "elapsedSeconds": 7.413948377998167
+    },
+    {
+      "id": "11",
+      "status": "PASS",
+      "elapsedSeconds": 12.885243728000205
+    },
+    {
+      "id": "12",
+      "status": "PASS",
+      "elapsedSeconds": 31.039982925001823
+    },
+    {
+      "id": "13",
+      "status": "PASS",
+      "elapsedSeconds": 4.722543611998844
+    }
+  ],
+  "priorStage14Failure": "run.<locals>.enter_lite() takes 3 positional arguments but 4 were given",
+  "fullSameDistManifestBeforeAndAfter": true,
+  "allPriorEvidenceHashesVerified": 137,
+  "sharedQAScriptsIdentical": true,
+  "stage14OnlyInvocationFixVerified": true,
+  "noPriorBrowserStateImported": true
+}

@@ -113,6 +113,55 @@ def write_json(path, obj):
     tmp.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n")
     tmp.replace(path)
 
+def verify_prior_for_song_retry(prior_path, frozen, args, helpers):
+    """Authenticate already executed continuous original 01–13 on same F.
+
+    Stage 14 creates its own model, fixture, browser profile and project;
+    retry it fresh without loading any failed prior browser/app state. Do not
+    relabel the unchanged prior checks as having run during this retry.
+    """
+    prior_path=Path(prior_path).resolve()
+    prior=json.loads(prior_path.read_text())
+    assert prior["status"]=="FAIL" and prior["distUnchanged"]
+    assert (prior["candidate"],prior["commit"])==(args.candidate,args.commit)
+    assert prior["expectedIndexJsSHA256"]==args.expect_js.lower()
+    assert prior["expectedIndexCssSHA256"]==args.expect_css.lower()
+    assert len(prior["steps"])==14 and all(r["status"]=="PASS" for r in prior["steps"][:13])
+    assert prior["steps"][13]["status"]=="FAIL"
+    assert "enter_lite() takes 3 positional arguments but 4 were given" in prior["steps"][13]["reason"]
+    assert not prior["pageErrors"] and not prior["unexpectedRequests"] and not [m for m in prior["console"] if m["type"]=="error"]
+    folder=prior_path.parent
+    assert json.loads((folder/"dist-manifest.json").read_text())==frozen
+    assert json.loads((folder/"dist-manifest-after.json").read_text())==frozen
+    recorded=prior["qaScriptSHA256"]
+    old_runner=folder/"runner-original.py"
+    assert digest(old_runner)==recorded[Path(__file__).name]
+    for helper in helpers:
+        if helper.name!=Path(__file__).name:
+            assert digest(helper)==recorded[helper.name],("Changed shared QA helper",helper.name)
+    # Stage 14 function body itself must match the original after precisely
+    # removing the spurious fourth arg. Retry selection is outside it.
+    def song_body(path):
+        import ast
+        src=Path(path).read_text()
+        functions=[node for node in ast.walk(ast.parse(src)) if isinstance(node,ast.FunctionDef) and node.name=="song_work"]
+        assert len(functions)==1
+        return ast.get_source_segment(src,functions[0])
+    old=song_body(old_runner)
+    assert old.count('enter_lite(pg,final,11,drv)')==1
+    assert song_body(__file__)==old.replace('enter_lite(pg,final,11,drv)','enter_lite(pg,final,11)'),"Stage 14 substantive conditions changed"
+    # All original run artifacts (137 on the known run) are still actual
+    # bytes; we don't read, restore or modify a browser storage profile.
+    for name,sha in prior["evidenceSHA256"].items():
+        assert not Path(name).is_absolute() and ".." not in Path(name).parts
+        assert digest(folder/name)==sha,("Prior evidence bytes changed",name)
+    return {"priorResultSHA256":digest(prior_path),"priorOriginalRunnerSHA256":digest(old_runner),
+            "priorActualSequentialSteps":[{"id":s["id"],"status":s["status"],"elapsedSeconds":s.get("elapsedSeconds")} for s in prior["steps"][:13]],
+            "priorStage14Failure":prior["steps"][13]["reason"],
+            "fullSameDistManifestBeforeAndAfter":True,"allPriorEvidenceHashesVerified":len(prior["evidenceSHA256"]),
+            "sharedQAScriptsIdentical":True,"stage14OnlyInvocationFixVerified":True,
+            "noPriorBrowserStateImported":True}
+
 
 def run(args):
     # Heavy imports only in explicitly authorized execution.
@@ -170,6 +219,13 @@ def run(args):
         "console": [],
         "unexpectedRequests": [],
     }
+    if args.retry_song_only:
+        verified=verify_prior_for_song_retry(args.prior_run,frozen,args,helpers)
+        result["scope"]="Targeted complete fresh independent stage 14 only; earlier 13 original-work stages actually run in separate prior same-C2 original chain, revalidated by digest. Not a single-run 14/14."
+        result["priorEvidence"]=verified
+        for r in result["steps"][:13]:
+            r["status"]="NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+        write_json(out/"prior-same-C2-verified.json",verified)
 
     def flush():
         write_json(out / "result.json", result)
@@ -989,7 +1045,7 @@ def run(args):
                     assert drv.save()==final
                     assert abs(float(tid(pg,"timeline-seek").input_value())-11)<=.002
                     replay=same_pixels(pro_frame,drv.capture("16-song-reopened"))
-                    enter_lite(pg,final,11,drv);reopen_lite=drv.capture("17-song-reopened-lite")
+                    enter_lite(pg,final,11);reopen_lite=drv.capture("17-song-reopened-lite")
                     assert coarse(reopen_lite,pro_frame)<=12
                     assert mock.counts()==n,"Unexpected extra provider calls after initial approvals"
                     return {"provenance":"CONTROLLED LOOPBACK MOCK; fixed recipe and synthetic raster, NOT actual provider output",
@@ -1015,17 +1071,23 @@ def run(args):
                     mock.close()
 
             try:
-                for i,fn in enumerate((create,effects,scenes,text_order,keyframes,local_assistant,modes,
-                                       save,reload_work,png,webp,html,portable,song_work),1):
-                    if i>=10:
-                        driver.textid=state["textId"]
-                    step(i,fn)
+                if args.retry_song_only:
+                    # Same full stage14 condition sequence, fresh dedicated
+                    # project/profile; no access to first-chain state or prior
+                    # browser artifacts. The prior evidence is not re-run.
+                    step(14,song_work)
+                else:
+                    for i,fn in enumerate((create,effects,scenes,text_order,keyframes,local_assistant,modes,
+                                           save,reload_work,png,webp,html,portable,song_work),1):
+                        if i>=10:
+                            driver.textid=state["textId"]
+                        step(i,fn)
                 assert not result["pageErrors"],result["pageErrors"]
                 assert not result["unexpectedRequests"],result["unexpectedRequests"]
                 # Shader/graphics failures cannot be disguised as successful UI.
                 severe=[m for m in result["console"] if m["type"]=="error"]
                 assert not severe,severe
-                result["status"]="PASS_WORKFLOW_ONLY"
+                result["status"]="PASS_SONG_RETRY_ONLY" if args.retry_song_only else "PASS_WORKFLOW_ONLY"
             except Exception:
                 try:screenshot("failure-actual-page")
                 except Exception:pass
@@ -1057,7 +1119,7 @@ def run(args):
             flush()
     print(json.dumps({"status":result["status"],"steps":[(s["id"],s["status"]) for s in result["steps"]],
                       "result":str(out/"result.json")},ensure_ascii=False))
-    return 0 if result["status"]=="PASS_WORKFLOW_ONLY" else 1 if result["status"]=="FAIL" else 2
+    return 0 if result["status"] in ("PASS_WORKFLOW_ONLY","PASS_SONG_RETRY_ONLY") else 1 if result["status"]=="FAIL" else 2
 
 
 def main():
@@ -1074,12 +1136,15 @@ def main():
     cli.add_argument("--chromium")
     cli.add_argument("--software-gl",action="store_true")
     cli.add_argument("--headed",action="store_true")
+    cli.add_argument("--retry-song-only",action="store_true",help="Complete independent fresh stage14 only after authenticated same-F run with 01–13 PASS and known stage14 harness TypeError; no scoring from unexecuted steps.")
+    cli.add_argument("--prior-run",type=Path,help="Original full run result.json, verified before a targeted stage14 retry.")
     args=cli.parse_args()
     if args.plan_only:
         print(json.dumps({"status":"PLAN_ONLY_NOT_RUN","steps":PLAN,"score":None},ensure_ascii=False,indent=2))
         return 0
     for name in ("dist","output","candidate","commit","chromium","expect_js","expect_css"):
         if not getattr(args,name):cli.error("--execute requires --"+name.replace("_","-"))
+    if args.retry_song_only != bool(args.prior_run):cli.error("--retry-song-only requires --prior-run and vice versa")
     if not all(SHA.fullmatch(getattr(args,n)) for n in ("expect_js","expect_css")):
         cli.error("expected exact SHA-256 digests (64 hex digits)")
     if not re.fullmatch(r"[0-9a-fA-F]{40,64}",args.commit):

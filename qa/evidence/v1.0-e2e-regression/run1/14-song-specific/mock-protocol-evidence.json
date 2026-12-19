@@ -1,0 +1,29 @@
+{
+  "realThirdPartyCalls": 0,
+  "posts": [
+    {
+      "path": "/v1/chat/completions",
+      "mode": "ok",
+      "origin": "http://127.0.0.1:39657",
+      "authorizationMatchesDummy": true,
+      "cookiePresent": false,
+      "refererPresent": false,
+      "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+      "bodyBytes": 17194
+    },
+    {
+      "path": "/v1/images/generations",
+      "mode": "png",
+      "origin": "http://127.0.0.1:39657",
+      "authorizationMatchesDummy": true,
+      "cookiePresent": false,
+      "refererPresent": false,
+      "bodySHA256": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb",
+      "bodyBytes": 170,
+      "responseImageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+      "responseImageBytes": 10122
+    }
+  ],
+  "preflights": [],
+  "provenance": "Independent loopback fixture protocol, not AI inference."
+}

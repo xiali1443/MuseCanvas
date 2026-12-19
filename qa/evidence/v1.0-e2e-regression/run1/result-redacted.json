@@ -1,0 +1,1325 @@
+{
+  "status": "FAIL",
+  "candidate": "v1.0-C2",
+  "commit": "c152af9e83261cdd4db6318dbabe14b5fafaa0c3",
+  "commitProvenance": "provided by freeze owner; complete served dist verified by file hashes",
+  "expectedIndexJsSHA256": "21fd6bec053f405b988a1f06263bd60786085288118787ae83d4472f175bd4a0",
+  "expectedIndexCssSHA256": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+  "qaScriptSHA256": {
+    "v10_end_to_end.py": "dab2fd69701f1de101535db318343faeba2c2176c01674c03920e39a20fe21e0",
+    "v06_assistant_ui_qa.py": "8a97107916ab6fc38d5c3018e6dec51340bf583620905d0c41abdd2908686233",
+    "v07_export_ui_qa.py": "b359b875d58b3e4c811325293e0a7fafba21825b0b646516e77eb9ede53d3568",
+    "v06_song_ai_qa.py": "65dd5d75e813b1a697ce8322120ef520587cf7d528cf85f3d7ed365f994d61c7",
+    "browser_evidence.py": "2699aae8b4d1881313c57c0e548a8358cb05e5de7b410dac34fa182adff5c145",
+    "storage_evidence.py": "ffe5e134ce1d67b3b1515c2a05b8a3999415875e2cdaf6c21a60883f8da8c417",
+    "fixture_oracle.py": "ea32677999a385644c88df9b21b197a73e81b11303e9f5ff82788283ebec21a1",
+    "project_bundle_oracle.py": "906688177f13b7e08c3242340b76fad533e9936910bcd267d57962eea11be047"
+  },
+  "scope": "Final 14.1 actual original work plus separate song-specific Lite/Pro path; not final score or all专项",
+  "songProviderQualityVerified": false,
+  "songProviderProtocol": "ONLY independent loopback mock with fixed recipe and synthetic raster; no actual provider inference",
+  "physicalAVSyncVerified": false,
+  "physicalFPSVerified": false,
+  "realModelTested": false,
+  "userMediaUsed": false,
+  "steps": [
+    {
+      "id": "01",
+      "description": "actual homepage → creation → native image and audio import / measured 120 BPM",
+      "status": "PASS",
+      "evidence": {
+        "analysisText": "音乐分析\nLOCAL DSP / 已完成\n节拍估计\n120 BPM\n可信度 100%\n低频 / 中频 / 高频\n16 / 84 / 0%\n相对频段功率\n高能片段\n0\n候选片段（非副歌识别）\n能量曲线\n真实音频分段峰值 · 相对归一化\n0:00\n0:35\n高能量候选片段\n并非歌曲副歌识别\n\n没有足够明确的高能量候选片段。\n\n建议的视觉与配色\n由真实频段及节拍估计计算\n黑胶时代\n可创作\n\n可检测到规则脉冲，估计约 120 BPM，适合克制的唱片旋转和光影响应。\n\n#101821\n#92DAB0\n#D1E7EA\n花的独白\n可创作\n\n中频功率占比约 84%，适合花瓣和材质呼吸等细节变化。\n\n#231A31\n#B791AA\n#F4D0B5",
+        "reportedRoundedBPM": 120.0,
+        "relativeError": 0.0,
+        "projectId": "project-c406f0db-e588-48e6-b706-e47684e84a24",
+        "actualAssetHash": {
+          "expectedFixtureHashes": {
+            "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9": {
+              "name": "qa-local-original.png",
+              "size": 17345
+            },
+            "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd": {
+              "name": "qa-120bpm-original.wav",
+              "size": 3360044
+            }
+          },
+          "storedUniqueBlobCount": 2
+        },
+        "actualDuration": {
+          "nominalFixtureDurationSec": 35,
+          "actualDecodedDurationSec": 34.999977324263035,
+          "differenceSec": -2.267573696457248e-05,
+          "allInitialLayerRangesExact": true
+        },
+        "actualRenderer": {
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "renderer": "WebKit WebGL",
+          "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+        }
+      },
+      "elapsedSeconds": 6.585667090999777
+    },
+    {
+      "id": "02",
+      "description": "add three actual effects, edit rain density, verify fixed-time native pixels",
+      "status": "PASS",
+      "evidence": {
+        "effects": [
+          {
+            "effect": "rain",
+            "layerId": "fx-552e3a10-c926-408f-b2f1-edcd4092b5b6",
+            "delta": {
+              "MAEByte": 0.16031870245933533,
+              "changedGt2Pixels": 1110
+            }
+          },
+          {
+            "effect": "fireflies",
+            "layerId": "fx-432898eb-0411-4b2a-8f52-4f13e81667e0",
+            "delta": {
+              "MAEByte": 0.04731911048293114,
+              "changedGt2Pixels": 835
+            }
+          },
+          {
+            "effect": "dynamic-light",
+            "layerId": "fx-6c084f40-97d8-4892-8fe2-84f4a55f2626",
+            "delta": {
+              "MAEByte": 11.035431861877441,
+              "changedGt2Pixels": 195154
+            }
+          }
+        ],
+        "rainDensityFrom": 0.5,
+        "rainDensityTo": 0.25,
+        "parameterPixelDelta": {
+          "MAEByte": 0.05824249982833862,
+          "changedGt2Pixels": 511
+        }
+      },
+      "elapsedSeconds": 6.810205089001101
+    },
+    {
+      "id": "03",
+      "description": "add scene, switch night-ocean → starry-reverie, keep uploaded image/audio/effects",
+      "status": "PASS",
+      "evidence": {
+        "switches": [
+          {
+            "template": "luminous-reef",
+            "sceneId": "scene-de434210-a045-42c3-982e-09aa36ecc60c",
+            "delta": {
+              "MAEByte": 27.545333862304688,
+              "changedGt2Pixels": 256880
+            }
+          },
+          {
+            "template": "starry-reverie",
+            "sceneId": "scene-de434210-a045-42c3-982e-09aa36ecc60c",
+            "delta": {
+              "MAEByte": 25.221145629882812,
+              "changedGt2Pixels": 256357
+            }
+          }
+        ],
+        "realImageAndAudioRetained": true
+      },
+      "elapsedSeconds": 6.179039400001784
+    },
+    {
+      "id": "04",
+      "description": "add custom text and actual layer reorder, observe image obscuring/revealing text",
+      "status": "PASS",
+      "evidence": {
+        "authoredText": "MUSE QA 1.0",
+        "textDelta": {
+          "MAEByte": 1.2651458978652954,
+          "changedGt2Pixels": 5895
+        },
+        "maskPixels": 3035,
+        "obscuredTextEquivalentToExplicitHidden": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "zOrderBefore": [
+          "scene-de434210-a045-42c3-982e-09aa36ecc60c",
+          "image-a5f7d811-b0e8-4011-98c6-0aa974649afb",
+          "fx-552e3a10-c926-408f-b2f1-edcd4092b5b6",
+          "fx-432898eb-0411-4b2a-8f52-4f13e81667e0",
+          "fx-6c084f40-97d8-4892-8fe2-84f4a55f2626",
+          "text-f121657e-8ca6-48ce-a034-246c6a61a583"
+        ],
+        "zOrderChanged": [
+          "scene-de434210-a045-42c3-982e-09aa36ecc60c",
+          "fx-552e3a10-c926-408f-b2f1-edcd4092b5b6",
+          "fx-432898eb-0411-4b2a-8f52-4f13e81667e0",
+          "fx-6c084f40-97d8-4892-8fe2-84f4a55f2626",
+          "text-f121657e-8ca6-48ce-a034-246c6a61a583",
+          "image-a5f7d811-b0e8-4011-98c6-0aa974649afb"
+        ],
+        "restoredPixels": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "initialLayers": 5
+      },
+      "elapsedSeconds": 8.630318972001987
+    },
+    {
+      "id": "05",
+      "description": "create two text X keyframes, verify midpoint and true text-mask motion",
+      "status": "PASS",
+      "evidence": {
+        "track": "track-fb23897f-41b1-41cd-8658-dd00a9c7d281",
+        "frames": [
+          {
+            "id": "frame-eb56bd4d-aa68-4cbc-995f-94c4cd446273",
+            "time": 4.4,
+            "value": 600,
+            "easing": "linear"
+          },
+          {
+            "id": "frame-e34bddd2-44d7-4032-adea-3b3a96c218c3",
+            "time": 6.4,
+            "value": 1300,
+            "easing": "linear"
+          }
+        ],
+        "nativeTextCentroids": [
+          {
+            "time": 4.4,
+            "expectedX": 600,
+            "centroidX": 561.1439730173481,
+            "maskPixels": 3521
+          },
+          {
+            "time": 5.4,
+            "expectedX": 950,
+            "centroidX": 920.1675728674569,
+            "maskPixels": 3452
+          },
+          {
+            "time": 6.4,
+            "expectedX": 1300,
+            "centroidX": 1282.9774658795236,
+            "maskPixels": 3484
+          }
+        ]
+      },
+      "elapsedSeconds": 7.406688178998593
+    },
+    {
+      "id": "06",
+      "description": "local assistant preview before/after, confirm only then apply, actual undo/redo/undo",
+      "status": "PASS",
+      "evidence": {
+        "prompt": "雨滴密度设为80%",
+        "mode": "local rules; no request",
+        "diff": {
+          "warnings": [],
+          "diffRows": [
+            "细雨 / 数量 / 密度0.25→0.8"
+          ],
+          "alerts": []
+        },
+        "previewDelta": {
+          "sameShape": true,
+          "exact": false,
+          "MAEByte": 0.18487656256532464,
+          "changedGt2Pixels": 894,
+          "changedGt2Fraction": 0.007008027091433588,
+          "maxChannelByte": 85,
+          "shapeHW": [
+            268,
+            476
+          ]
+        },
+        "previewRepeat": {
+          "sameShape": true,
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0,
+          "changedGt2Fraction": 0.0,
+          "maxChannelByte": 0,
+          "shapeHW": [
+            268,
+            476
+          ]
+        },
+        "previewBeforeVsEditor": {
+          "meanRGBByte": 2.098271122685185,
+          "grid": [
+            128,
+            72
+          ]
+        },
+        "previewAfterVsEditor": {
+          "meanRGBByte": 2.1523799189814814,
+          "grid": [
+            128,
+            72
+          ]
+        },
+        "appliedDelta": {
+          "sameShape": true,
+          "exact": false,
+          "MAEByte": 0.13137132772760304,
+          "changedGt2Pixels": 1268,
+          "changedGt2Fraction": 0.004936156960448458,
+          "maxChannelByte": 86,
+          "shapeHW": [
+            380,
+            676
+          ]
+        },
+        "undo": {
+          "sameShape": true,
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0,
+          "changedGt2Fraction": 0.0,
+          "maxChannelByte": 0,
+          "shapeHW": [
+            380,
+            676
+          ]
+        },
+        "redo": {
+          "sameShape": true,
+          "exact": true,
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0,
+          "changedGt2Fraction": 0.0,
+          "maxChannelByte": 0,
+          "shapeHW": [
+            380,
+            676
+          ]
+        },
+        "confirmationRevisionDelta": 1,
+        "finalUndone": true
+      },
+      "elapsedSeconds": 12.451088290999905
+    },
+    {
+      "id": "07",
+      "description": "same advanced work: Pro→Lite real preview/sliders, cross-mode undo/redo, back to Pro losslessly",
+      "status": "PASS",
+      "evidence": {
+        "sameProjectId": "project-c406f0db-e588-48e6-b706-e47684e84a24",
+        "retainedOriginalTracks": 1,
+        "liteActualStrength": {
+          "from": 0.45,
+          "to": 0.85,
+          "nativeDelta": {
+            "MAEByte": 0.02580443024635315,
+            "changedGt2Pixels": 797
+          }
+        },
+        "initialCrossModeCoarseMAE": 1.4444444179534912,
+        "changedCrossModeCoarseMAE": 1.4473741054534912,
+        "oneRevisionForSlider": true,
+        "crossModeUndo": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "crossModeRedo": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "restoredProNative": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        }
+      },
+      "elapsedSeconds": 12.951931759998843
+    },
+    {
+      "id": "08",
+      "description": "manual save, actual portable-project download and independent binary verification",
+      "status": "PASS",
+      "evidence": {
+        "revision": 42,
+        "editor": {
+          "timeSec": 4.4,
+          "selectedLayerId": "fx-432898eb-0411-4b2a-8f52-4f13e81667e0",
+          "analysisEnabled": true
+        },
+        "media": {
+          "expectedFixtureHashes": {
+            "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9": {
+              "name": "qa-local-original.png",
+              "size": 17345
+            },
+            "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd": {
+              "name": "qa-120bpm-original.wav",
+              "size": 3360044
+            }
+          },
+          "storedUniqueBlobCount": 2
+        },
+        "portableFile": "07-final-work.musecanvas",
+        "portableSHA256": "7533e89d9b6ed69e39e320532a76d3f220dd03f423407f38195b9c0c5b6d2518"
+      },
+      "elapsedSeconds": 1.2609721219996572
+    },
+    {
+      "id": "09",
+      "description": "actual refresh → recent-project open; exact stored content/media, same time/frame",
+      "status": "PASS",
+      "evidence": {
+        "sameProject": true,
+        "media": {
+          "expectedFixtureHashes": {
+            "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9": {
+              "name": "qa-local-original.png",
+              "size": 17345
+            },
+            "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd": {
+              "name": "qa-120bpm-original.wav",
+              "size": 3360044
+            }
+          },
+          "storedUniqueBlobCount": 2
+        },
+        "nativeReplay": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "playheadSec": 4.4
+      },
+      "elapsedSeconds": 4.601693992000946
+    },
+    {
+      "id": "10",
+      "description": "actual high-res PNG download, decode, compare text and color to live art",
+      "status": "PASS",
+      "evidence": {
+        "file": "09-actual-HD.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "sha256": "6d60f1f7257e6c1853931e999289b68cf42e0c8a5601a1e980ded60665037d3a",
+        "actualNativeMAE": 1.3983290195465088,
+        "authoredText": {
+          "changedTextMaskPixels": 28224,
+          "visibleReferenceMAE": 18.486595153808594,
+          "hiddenReferenceMAE": 119.09224700927734
+        }
+      },
+      "elapsedSeconds": 7.413948377998167
+    },
+    {
+      "id": "11",
+      "description": "actual animated WebP download, decode loops/all frames/precise delays/text",
+      "status": "PASS",
+      "evidence": {
+        "format": "WEBP",
+        "size": [
+          480,
+          270
+        ],
+        "durationMs": 2000,
+        "sha256": "2d8d6beb0722b7153ed2bf866ef22021f8a08ac661ed238c60ae2648dba469cd",
+        "fileBytes": 2043430,
+        "delaysMs": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        "frames": 40,
+        "distinctDecodedFrames": 40,
+        "firstFrameColorSpan": 117.0,
+        "nativeFrameMAE": [
+          {
+            "index": 0,
+            "mae": 2.332465171813965
+          },
+          {
+            "index": 5,
+            "mae": 2.341796875
+          },
+          {
+            "index": 20,
+            "mae": 2.3004558086395264
+          },
+          {
+            "index": 39,
+            "mae": 2.355830430984497
+          }
+        ],
+        "authoredText": {
+          "changedTextMaskPixels": 1793,
+          "visibleReferenceMAE": 15.493772506713867,
+          "hiddenReferenceMAE": 103.89031219482422
+        }
+      },
+      "elapsedSeconds": 12.885243728000205
+    },
+    {
+      "id": "12",
+      "description": "actual silent and explicitly audio-enabled HTML downloads, independent offline file playback",
+      "status": "PASS",
+      "evidence": {
+        "11-card-silent": {
+          "file": "11-card-silent.html",
+          "decoded": {
+            "format": "HTML",
+            "size": [
+              480,
+              270
+            ],
+            "durationMs": 2000,
+            "start": 4.4,
+            "cspHashVerified": true,
+            "delaysMs": [
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50
+            ],
+            "sha256": "a90c9407a18b6ef6eee6f0412b90e85f54402adfbb994d725710a1cf53db4c13",
+            "fileBytes": 2758961,
+            "frames": 40,
+            "distinctDecodedFrames": 40,
+            "firstFrameColorSpan": 117.0,
+            "embeddedAudio": false,
+            "nativeFrameMAE": [
+              {
+                "index": 0,
+                "mae": 2.332465171813965
+              },
+              {
+                "index": 5,
+                "mae": 2.341796875
+              },
+              {
+                "index": 20,
+                "mae": 2.3004558086395264
+              },
+              {
+                "index": 39,
+                "mae": 2.355830430984497
+              }
+            ],
+            "authoredText": {
+              "changedTextMaskPixels": 1793,
+              "visibleReferenceMAE": 15.493772506713867,
+              "hiddenReferenceMAE": 103.89031219482422
+            }
+          },
+          "actualOfflinePlayback": {
+            "fileURL": true,
+            "offline": true,
+            "mobileViewport": true,
+            "networkAttempts": [],
+            "scriptErrors": [],
+            "initialPaused": true,
+            "actualNativeFirstMAE": 0.0,
+            "pausedFrameMAE": 0.0,
+            "seekFrameMAE": 0.0,
+            "endFrameMAE": 0.0,
+            "replayAndStopVerified": true,
+            "samples": [
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 0,
+                "frameTime": 0,
+                "position": 0.029,
+                "pressed": "true",
+                "clockErrorMs": 29.0
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 1,
+                "frameTime": 0.05,
+                "position": 0.062,
+                "pressed": "true",
+                "clockErrorMs": 11.999999999999996
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 1,
+                "frameTime": 0.05,
+                "position": 0.095,
+                "pressed": "true",
+                "clockErrorMs": 45.0
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 2,
+                "frameTime": 0.1,
+                "position": 0.112,
+                "pressed": "true",
+                "clockErrorMs": 11.999999999999996
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 2,
+                "frameTime": 0.1,
+                "position": 0.145,
+                "pressed": "true",
+                "clockErrorMs": 44.999999999999986
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 3,
+                "frameTime": 0.15000000000000002,
+                "position": 0.179,
+                "pressed": "true",
+                "clockErrorMs": 28.99999999999997
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 4,
+                "frameTime": 0.2,
+                "position": 0.212,
+                "pressed": "true",
+                "clockErrorMs": 11.999999999999982
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 4,
+                "frameTime": 0.2,
+                "position": 0.245,
+                "pressed": "true",
+                "clockErrorMs": 44.999999999999986
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 5,
+                "frameTime": 0.25,
+                "position": 0.279,
+                "pressed": "true",
+                "clockErrorMs": 29.000000000000025
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 6,
+                "frameTime": 0.3,
+                "position": 0.312,
+                "pressed": "true",
+                "clockErrorMs": 12.00000000000001
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 6,
+                "frameTime": 0.3,
+                "position": 0.329,
+                "pressed": "true",
+                "clockErrorMs": 29.000000000000025
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 7,
+                "frameTime": 0.35,
+                "position": 0.362,
+                "pressed": "true",
+                "clockErrorMs": 12.00000000000001
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 7,
+                "frameTime": 0.35,
+                "position": 0.395,
+                "pressed": "true",
+                "clockErrorMs": 45.00000000000004
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 8,
+                "frameTime": 0.39999999999999997,
+                "position": 0.429,
+                "pressed": "true",
+                "clockErrorMs": 29.000000000000025
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 9,
+                "frameTime": 0.44999999999999996,
+                "position": 0.462,
+                "pressed": "true",
+                "clockErrorMs": 12.000000000000066
+              },
+              {
+                "audioTime": 0,
+                "paused": true,
+                "source": "none",
+                "index": 9,
+                "frameTime": 0.44999999999999996,
+                "position": 0.495,
+                "pressed": "true",
+                "clockErrorMs": 45.00000000000004
+              }
+            ],
+            "maxSampledClockErrorMs": 45.00000000000004,
+            "audioClockGateApplied": false,
+            "physicalAudioDisplayLatencyVerified": false
+          }
+        },
+        "11-card-audio": {
+          "file": "11-card-audio.html",
+          "decoded": {
+            "format": "HTML",
+            "size": [
+              480,
+              270
+            ],
+            "durationMs": 2000,
+            "start": 4.4,
+            "cspHashVerified": true,
+            "delaysMs": [
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50,
+              50
+            ],
+            "sha256": "c0cf4f13e0a3549c02c5506f006f46419d972516dc48105e6823a26d746d976e",
+            "fileBytes": 7239129,
+            "frames": 40,
+            "distinctDecodedFrames": 40,
+            "firstFrameColorSpan": 117.0,
+            "embeddedAudio": true,
+            "embeddedAudioSha256": "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd",
+            "embeddedAudioBytes": 3360044,
+            "sourceDuration": 35.0,
+            "nativeFrameMAE": [
+              {
+                "index": 0,
+                "mae": 2.332465171813965
+              },
+              {
+                "index": 5,
+                "mae": 2.341796875
+              },
+              {
+                "index": 20,
+                "mae": 2.3004558086395264
+              },
+              {
+                "index": 39,
+                "mae": 2.355830430984497
+              }
+            ],
+            "authoredText": {
+              "changedTextMaskPixels": 1793,
+              "visibleReferenceMAE": 15.493772506713867,
+              "hiddenReferenceMAE": 103.89031219482422
+            }
+          },
+          "actualOfflinePlayback": {
+            "fileURL": true,
+            "offline": true,
+            "mobileViewport": false,
+            "networkAttempts": [],
+            "scriptErrors": [],
+            "initialPaused": true,
+            "actualNativeFirstMAE": 0.0,
+            "pausedFrameMAE": 0.0,
+            "seekFrameMAE": 0.0,
+            "endFrameMAE": 0.0,
+            "replayAndStopVerified": true,
+            "samples": [
+              {
+                "audioTime": 4.421141,
+                "paused": false,
+                "source": "embedded",
+                "index": 0,
+                "frameTime": 0,
+                "position": 0.021,
+                "pressed": "true",
+                "clockErrorMs": 21.141000000000076
+              },
+              {
+                "audioTime": 4.443045,
+                "paused": false,
+                "source": "embedded",
+                "index": 0,
+                "frameTime": 0,
+                "position": 0.033,
+                "pressed": "true",
+                "clockErrorMs": 43.044999999999334
+              },
+              {
+                "audioTime": 4.473198,
+                "paused": false,
+                "source": "embedded",
+                "index": 1,
+                "frameTime": 0.05,
+                "position": 0.066,
+                "pressed": "true",
+                "clockErrorMs": 23.19799999999965
+              },
+              {
+                "audioTime": 4.503261,
+                "paused": false,
+                "source": "embedded",
+                "index": 1,
+                "frameTime": 0.05,
+                "position": 0.1,
+                "pressed": "true",
+                "clockErrorMs": 53.260999999999825
+              },
+              {
+                "audioTime": 4.534089,
+                "paused": false,
+                "source": "embedded",
+                "index": 2,
+                "frameTime": 0.1,
+                "position": 0.133,
+                "pressed": "true",
+                "clockErrorMs": 34.08899999999945
+              },
+              {
+                "audioTime": 4.565549,
+                "paused": false,
+                "source": "embedded",
+                "index": 2,
+                "frameTime": 0.1,
+                "position": 0.15,
+                "pressed": "true",
+                "clockErrorMs": 65.5489999999995
+              },
+              {
+                "audioTime": 4.595933,
+                "paused": false,
+                "source": "embedded",
+                "index": 3,
+                "frameTime": 0.15000000000000002,
+                "position": 0.183,
+                "pressed": "true",
+                "clockErrorMs": 45.932999999999225
+              },
+              {
+                "audioTime": 4.626063,
+                "paused": false,
+                "source": "embedded",
+                "index": 4,
+                "frameTime": 0.2,
+                "position": 0.216,
+                "pressed": "true",
+                "clockErrorMs": 26.062999999999892
+              },
+              {
+                "audioTime": 4.656056,
+                "paused": false,
+                "source": "embedded",
+                "index": 4,
+                "frameTime": 0.2,
+                "position": 0.25,
+                "pressed": "true",
+                "clockErrorMs": 56.05600000000005
+              },
+              {
+                "audioTime": 4.686131,
+                "paused": false,
+                "source": "embedded",
+                "index": 5,
+                "frameTime": 0.25,
+                "position": 0.283,
+                "pressed": "true",
+                "clockErrorMs": 36.13099999999925
+              },
+              {
+                "audioTime": 4.716027,
+                "paused": false,
+                "source": "embedded",
+                "index": 5,
+                "frameTime": 0.25,
+                "position": 0.3,
+                "pressed": "true",
+                "clockErrorMs": 66.02700000000006
+              },
+              {
+                "audioTime": 4.746543,
+                "paused": false,
+                "source": "embedded",
+                "index": 6,
+                "frameTime": 0.3,
+                "position": 0.333,
+                "pressed": "true",
+                "clockErrorMs": 46.542999999999616
+              },
+              {
+                "audioTime": 4.777069,
+                "paused": false,
+                "source": "embedded",
+                "index": 7,
+                "frameTime": 0.35,
+                "position": 0.366,
+                "pressed": "true",
+                "clockErrorMs": 27.068999999999676
+              },
+              {
+                "audioTime": 4.806858,
+                "paused": false,
+                "source": "embedded",
+                "index": 7,
+                "frameTime": 0.35,
+                "position": 0.4,
+                "pressed": "true",
+                "clockErrorMs": 56.85799999999974
+              },
+              {
+                "audioTime": 4.838619,
+                "paused": false,
+                "source": "embedded",
+                "index": 8,
+                "frameTime": 0.39999999999999997,
+                "position": 0.433,
+                "pressed": "true",
+                "clockErrorMs": 38.61899999999924
+              },
+              {
+                "audioTime": 4.868841,
+                "paused": false,
+                "source": "embedded",
+                "index": 9,
+                "frameTime": 0.44999999999999996,
+                "position": 0.466,
+                "pressed": "true",
+                "clockErrorMs": 18.84099999999944
+              }
+            ],
+            "maxSampledClockErrorMs": 66.02700000000006,
+            "audioClockGateApplied": true,
+            "physicalAudioDisplayLatencyVerified": false
+          }
+        }
+      },
+      "elapsedSeconds": 31.039982925001823
+    },
+    {
+      "id": "13",
+      "description": "reopen portable file in fresh isolated context, check real data and editing",
+      "status": "PASS",
+      "evidence": {
+        "newProfile": true,
+        "importedProjectId": "project-51787011-46f2-4049-a099-e5c57500e84a",
+        "media": {
+          "expectedFixtureHashes": {
+            "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9": {
+              "name": "qa-local-original.png",
+              "size": 17345
+            },
+            "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd": {
+              "name": "qa-120bpm-original.wav",
+              "size": 3360044
+            }
+          },
+          "storedUniqueBlobCount": 2
+        },
+        "canEditImported": true
+      },
+      "elapsedSeconds": 4.722543611998844
+    },
+    {
+      "id": "14",
+      "description": "new song-specific work from Lite homepage, local measured PCM → independent text/image protocol mock approvals → decoded source + editable recipe → actual Lite play/slider/export → Pro shared history/reload",
+      "status": "FAIL",
+      "reason": "run.<locals>.enter_lite() takes 3 positional arguments but 4 were given",
+      "traceback": "Traceback (most recent call last):\n  File \"MuseCanvas/tests/browser/v10_end_to_end.py\", line 183, in step\n    rec[\"evidence\"] = fn()\n                      ^^^^\n  File \"MuseCanvas/tests/browser/v10_end_to_end.py\", line 992, in song_work\n    enter_lite(pg,final,11,drv);reopen_lite=drv.capture(\"17-song-reopened-lite\")\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: run.<locals>.enter_lite() takes 3 positional arguments but 4 were given\n",
+      "elapsedSeconds": 28.969156466999266
+    }
+  ],
+  "pageErrors": [],
+  "console": [],
+  "unexpectedRequests": [],
+  "fixtures": {
+    "image": {
+      "file": "qa-local-original.png",
+      "sha256": "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9",
+      "width": 960,
+      "height": 540
+    },
+    "audio": {
+      "file": "qa-120bpm-original.wav",
+      "sha256": "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd",
+      "seconds": 35,
+      "sampleRate": 48000,
+      "expectedBpm": 120,
+      "onsetsSec": [
+        0.65,
+        1.15,
+        1.65,
+        2.15,
+        2.65,
+        3.15,
+        3.65,
+        4.15,
+        4.65,
+        5.15,
+        5.65,
+        6.15,
+        6.65,
+        7.15,
+        7.65,
+        8.15,
+        8.65,
+        9.15,
+        9.65,
+        10.15,
+        10.65,
+        11.15,
+        11.65,
+        12.15,
+        12.65,
+        13.15,
+        13.65,
+        14.15,
+        14.65,
+        15.15,
+        15.65,
+        16.15,
+        16.65,
+        17.15,
+        17.65,
+        18.15,
+        18.65,
+        19.15,
+        19.65,
+        20.15,
+        20.65,
+        21.15,
+        21.65,
+        22.15,
+        22.65,
+        23.15,
+        23.65,
+        24.15,
+        24.65,
+        25.15,
+        25.65,
+        26.15,
+        26.65,
+        27.15,
+        27.65,
+        28.15,
+        28.65,
+        29.15,
+        29.65,
+        30.15,
+        30.65,
+        31.15,
+        31.65,
+        32.15,
+        32.65,
+        33.15,
+        33.65,
+        34.15,
+        34.65
+      ]
+    },
+    "source": "Independent procedural color geometry and periodic PCM; no licensed/user media."
+  },
+  "origin": "http://127.0.0.1:39657",
+  "browser": {
+    "version": "158.0.8127.0",
+    "headless": true,
+    "requestedSoftwareGL": true,
+    "launchFlags": [
+      "--no-sandbox",
+      "--enable-unsafe-swiftshader",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--ignore-gpu-blocklist"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "platform": "Linux x86_64",
+    "devicePixelRatio": 1,
+    "actualRenderer": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "WebKit WebGL",
+      "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    }
+  },
+  "runnerTraceback": "Traceback (most recent call last):\n  File \"MuseCanvas/tests/browser/v10_end_to_end.py\", line 1022, in run\n    step(i,fn)\n  File \"MuseCanvas/tests/browser/v10_end_to_end.py\", line 183, in step\n    rec[\"evidence\"] = fn()\n                      ^^^^\n  File \"MuseCanvas/tests/browser/v10_end_to_end.py\", line 992, in song_work\n    enter_lite(pg,final,11,drv);reopen_lite=drv.capture(\"17-song-reopened-lite\")\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: run.<locals>.enter_lite() takes 3 positional arguments but 4 were given\n",
+  "distUnchanged": true,
+  "elapsedSeconds": 153.180297076,
+  "evidenceSHA256": {
+    "01-analysis.png": "6187aad120de17f6b28285b4d599467dbf9cedfcfdef35f3ca0335f3382947d8",
+    "01-home.png": "13c109df4669b8cf5aee4a7562a73c3b781aa6e0297a539225d92b31e19751f2",
+    "01-native-import.png": "b0a68a8cee9c0776de773aea1f36256e120c1e9c5c3b7a2efe4080872b8e3691",
+    "02-effect-dynamic-light.png": "1efad0c464ca3b181f34919900dd17ae64e13df3f1e691f08aedc915d510ed50",
+    "02-effect-fireflies.png": "6854f7f7ca66b352f522f8d7dff5336d7c0f2280a6e8bff462bf4f7d8a5f66c0",
+    "02-effect-rain.png": "f52b167fb1f54f1c5f4a28126da5b1bbf1ddf471410444f5717f1c05d9011422",
+    "02-inspector.png": "cc82a3906faa62b8902be5c9659f8c8eb87f41fe1ac96551baa6734620121f14",
+    "02-no-effects.png": "b0a68a8cee9c0776de773aea1f36256e120c1e9c5c3b7a2efe4080872b8e3691",
+    "02-parameter-after.png": "800b8b44d67247bba1b3bca4d78ddbb3f6dc9a3534aa3096c865f1c33360c203",
+    "02-parameter-before.png": "1efad0c464ca3b181f34919900dd17ae64e13df3f1e691f08aedc915d510ed50",
+    "03-diy.png": "ac20e439910b7e645222df1d374d6c9cb14af2675fa75cfb0f5d69989d192daf",
+    "03-luminous-reef.png": "2fdb8e1412b662d51e2c1f426c546bbd6b255cd9659e6e48ffafd580427244e2",
+    "03-scene-switch.png": "bad5ba1e450d5a67ec663c8a6183defad93fa2cf37aa27e7821c071efcf4fecb",
+    "03-starry-reverie.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "04-before-text.png": "800b8b44d67247bba1b3bca4d78ddbb3f6dc9a3534aa3096c865f1c33360c203",
+    "04-layers.png": "4314ac512e1f3bb77bcac3cee00d568c86584f4db13b441d96ec957c99277aee",
+    "04-opaque-image-on-top.png": "b0a68a8cee9c0776de773aea1f36256e120c1e9c5c3b7a2efe4080872b8e3691",
+    "04-opaque-image-text-explicitly-hidden.png": "b0a68a8cee9c0776de773aea1f36256e120c1e9c5c3b7a2efe4080872b8e3691",
+    "04-opaque-image-text-restored.png": "b0a68a8cee9c0776de773aea1f36256e120c1e9c5c3b7a2efe4080872b8e3691",
+    "04-order-restored.png": "58e9501a84849775eb8778c8c7d8fb2a5030b274c931a61c274a01e9619911a9",
+    "04-visible-text.png": "58e9501a84849775eb8778c8c7d8fb2a5030b274c931a61c274a01e9619911a9",
+    "05-key-0-hidden.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "05-key-0-restored.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "05-key-0-shown.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "05-key-1-hidden.png": "a26782c7796264361a75a6f99d1394f40f5fe5ee088eabc122e3831b59996cc1",
+    "05-key-1-restored.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "05-key-1-shown.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "05-key-2-hidden.png": "90b9c24536060caef90455ef05fd15745758194a23fca12f0ea5483774d8f65a",
+    "05-key-2-restored.png": "dacb61988c2065d9b37d6a9f814a6a5511fa4cbb047eddc8f2e8d6934b394689",
+    "05-key-2-shown.png": "dacb61988c2065d9b37d6a9f814a6a5511fa4cbb047eddc8f2e8d6934b394689",
+    "05-keyframe-ui.png": "b6b17e71351ed4e820c011394c0cbbe9504f88b9b1e77cc2997c6d4686876ff3",
+    "06-actual-applied.png": "1cfaf0c794df005d21f18d31381a88913170afef8d9cfa4d3393289c3e8a8c15",
+    "06-assistant-after-repeat.png": "b31a74a4a5026ad7ab5a85baa3158b648a947ead44bfe9a047c23ef023712b0b",
+    "06-assistant-after-ui.png": "f9498bc589e1437fa92f31e07b4b2e635bbcd04bd341b3de5d0bc54920c29c0a",
+    "06-assistant-after.png": "b31a74a4a5026ad7ab5a85baa3158b648a947ead44bfe9a047c23ef023712b0b",
+    "06-assistant-before-ui.png": "f3ddaa85ed8d38eaa1b8c32d06ee8779538061766ee7f9e9ff7eb3b02488be1f",
+    "06-assistant-before.png": "cc4933c4215db0a4ceac846942d0d36123c7ca983b5ee1fef51532ce0718d990",
+    "06-editor-before.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "06-final-undo.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "06-redo.png": "1cfaf0c794df005d21f18d31381a88913170afef8d9cfa4d3393289c3e8a8c15",
+    "06-undo.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "06b-lite-before.png": "d205bbef7f6ceb9751861a3049829d0eeac41f9107c10e3045c1ba4ea85fd255",
+    "06b-lite-controls.png": "d1a595851d0b5a3e985a4a9b308b5adbd5e41541cab5a39e82c223793f2b2959",
+    "06b-lite-redo.png": "bc5ec8cbe382c2a87c62c337e0f4403e9e962f1245c7260e287f5fc6431e99aa",
+    "06b-lite-slider.png": "bc5ec8cbe382c2a87c62c337e0f4403e9e962f1245c7260e287f5fc6431e99aa",
+    "06b-pro-before.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "06b-pro-changed.png": "13df1ee6ff8fc55bbc23efe653b157e9d8081a51a0dc33f24187d7edb4f41ee1",
+    "06b-pro-final.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "06b-pro-undo.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "07-final-work.musecanvas": "7533e89d9b6ed69e39e320532a76d3f220dd03f423407f38195b9c0c5b6d2518",
+    "07-native-saved.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "07-saved-project.json": "2d07ff3f576369c9e5aaf84ab6b0358b9fa887263a687f9ec12ed663edfe44f2",
+    "07-saved-ui.png": "379a5b60bc946689e80ab3487d6a0cecd49d251f8cadfb02852863424d6533ad",
+    "08-recent.png": "c91d660c4d1bba6ab5378e6cbdd23af813051be3a32aafd095d34f5ddb3979db",
+    "08-reopened-editor.png": "40c728103a9bc67a3dec2114db058bec25c58c1650c9411a479974f8ed60c03e",
+    "08-reopened-native.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "09-actual-HD.png": "6d60f1f7257e6c1853931e999289b68cf42e0c8a5601a1e980ded60665037d3a",
+    "09-png-live-0.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "09-png-live-20.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "09-png-live-39.png": "ff3e913f8266aaf22772ac1eb44efca4e8324a348e78fdf8db8138612ce7d391",
+    "09-png-live-5.png": "88875ef7f7c7777e82d349ef0ee3ee0fb496af788d28367d76ec41bf63dcbc86",
+    "09-png-text-hidden.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "09-png-text-restored.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "09-png-text-shown.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "10-actual-animation-live-0.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "10-actual-animation-live-20.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "10-actual-animation-live-39.png": "ff3e913f8266aaf22772ac1eb44efca4e8324a348e78fdf8db8138612ce7d391",
+    "10-actual-animation-live-5.png": "88875ef7f7c7777e82d349ef0ee3ee0fb496af788d28367d76ec41bf63dcbc86",
+    "10-actual-animation-settings.png": "4d3690068389d93db01fc1c44fe514ce548af7d21dd18cb6bd94b064bcc91891",
+    "10-actual-animation-text-hidden.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "10-actual-animation-text-restored.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "10-actual-animation-text-shown.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "10-actual-animation.webp": "2d8d6beb0722b7153ed2bf866ef22021f8a08ac661ed238c60ae2648dba469cd",
+    "11-card-audio-end.png": "80757ec224f8969ec2dc8443bc5bf7aae081cb211009cb34f4fc59e0c1e179b5",
+    "11-card-audio-frame-0.png": "92bc763d1bd6a2bcde4f29a664e8b1c9bcfda031de68ed1ee4fc2f48bba5bb04",
+    "11-card-audio-live-0.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-audio-live-20.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "11-card-audio-live-39.png": "ff3e913f8266aaf22772ac1eb44efca4e8324a348e78fdf8db8138612ce7d391",
+    "11-card-audio-live-5.png": "88875ef7f7c7777e82d349ef0ee3ee0fb496af788d28367d76ec41bf63dcbc86",
+    "11-card-audio-offline-player.png": "1cdf445e7048d76ed75fa92965d5c1b57ee1b7eb7fdcafaf4f5fa8c886aed4e6",
+    "11-card-audio-paused.png": "861f3e9dec438b9aa83f1349a583038cb25db9f0398fe9201e9d5b918d90749a",
+    "11-card-audio-seek.png": "94f20a2d56062d0957756c3ac61597ba85331a9ab5935e05362da461b883f125",
+    "11-card-audio-settings.png": "90ef5b10b265fde7729ee2933eb15504423a800959599eb4d4059a705ef51ee6",
+    "11-card-audio-text-hidden.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "11-card-audio-text-restored.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-audio-text-shown.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-audio.html": "c0cf4f13e0a3549c02c5506f006f46419d972516dc48105e6823a26d746d976e",
+    "11-card-silent-end.png": "80757ec224f8969ec2dc8443bc5bf7aae081cb211009cb34f4fc59e0c1e179b5",
+    "11-card-silent-frame-0.png": "92bc763d1bd6a2bcde4f29a664e8b1c9bcfda031de68ed1ee4fc2f48bba5bb04",
+    "11-card-silent-live-0.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-silent-live-20.png": "5ea9566494aedc53b2c8b822dc13acfb9d9d646504cac45f02bae783f9b9fd51",
+    "11-card-silent-live-39.png": "ff3e913f8266aaf22772ac1eb44efca4e8324a348e78fdf8db8138612ce7d391",
+    "11-card-silent-live-5.png": "88875ef7f7c7777e82d349ef0ee3ee0fb496af788d28367d76ec41bf63dcbc86",
+    "11-card-silent-offline-player.png": "688fdb6d7a54481eb093cb196f0f7dfb48ea61c797d4339516187aa3c13cb8ee",
+    "11-card-silent-paused.png": "861f3e9dec438b9aa83f1349a583038cb25db9f0398fe9201e9d5b918d90749a",
+    "11-card-silent-seek.png": "94f20a2d56062d0957756c3ac61597ba85331a9ab5935e05362da461b883f125",
+    "11-card-silent-settings.png": "a54bae72005a052ba709829a97b20362c316e154dafb9f59a02bb37a57e301a8",
+    "11-card-silent-text-hidden.png": "e33667643ee80ca00be5723cff9755c29b9be38d69a02bb2f36c0349abf12283",
+    "11-card-silent-text-restored.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-silent-text-shown.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "11-card-silent.html": "a90c9407a18b6ef6eee6f0412b90e85f54402adfbb994d725710a1cf53db4c13",
+    "12-portable-edit-ui.png": "7882b9ad2530bd81c2d8f04e8fe9a5081b742a07352efc8173bfddff8b1f3916",
+    "12-portable-reopened.png": "4c95984acb3278b54b5bb3db7478367eff8dee7b0031822bcad365e4d0a2c505",
+    "14-song-specific/01-real-analysis.png": "ba5de22ccf339ed256428f73ce0e652e68f3ddb05d26938ee897e8904fb510dd",
+    "14-song-specific/02-text-consent.png": "2ed8bc0a7ba5acf55614f233a07c2a308d8bd2db3fd1e6fc43ccb0faf62ad007",
+    "14-song-specific/03-separate-image-consent.png": "8d15ef8c8b9e46e87cdc262536f2d464c113706ef7fe1093ee339a0a636dea3a",
+    "14-song-specific/04-decoded-mock-preview.png": "f1e909659ea1511879db2d44142726471993af3c37a801eeef73ff2a2927705a",
+    "14-song-specific/05-lite-fixed.png": "70ad60b04bfb4fceacd1ef1a3feec28ae565c37a562d8a30914fbd348a3a26d2",
+    "14-song-specific/06-lite-next-time.png": "b4d57869b3dd831f2c85da131567d0bad24280de30695add306fbb2eb6c355f6",
+    "14-song-specific/07-lite-after-slider.png": "4e7c788c65a65d40834c2864c18a30344f007c800367b52a0e292430d1e30ff0",
+    "14-song-specific/08-lite-real-art.png": "43add04f6920c6212d3654bd48e31549896c2a458d37162273731c1032050dd1",
+    "14-song-specific/09-lite-5second-export-ui.png": "dea7d9b6290bb6228b57768d94bb11a17e3b88f91b3277624cbcfb8444397358",
+    "14-song-specific/09-lite-real-animation.webp": "8c888f924f3c1b594b1c3fe5637dfc003ff13bc09c707e044a832b89048273b7",
+    "14-song-specific/09-lite-real-export.png": "cba07ee56e69a1a9a951184ba8a335440300b108d2b6524c0d6092c726f3d3d9",
+    "14-song-specific/09-lite-webp-live-0.png": "4e7c788c65a65d40834c2864c18a30344f007c800367b52a0e292430d1e30ff0",
+    "14-song-specific/09-lite-webp-live-30.png": "9f56d61d5be05dabaa146a238b1f6f8f7885b31fc2fd30ca6df2d2f4ec97c094",
+    "14-song-specific/09-lite-webp-live-5.png": "d10ffa0eeb1e568ec2771059d20e228b421553f822fdbe9e571f8a5f36a4f4c4",
+    "14-song-specific/09-lite-webp-live-59.png": "af238f4fbfd3163223f0ee2a80d8b7f6dbd77a172c973df3f4530c564ac01374",
+    "14-song-specific/10-pro-same-art.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/11-pro-shared-undo.png": "938b437c10760f44d499f83e2d0938cd2f021319e04df3c09f68b3fb3cd5783f",
+    "14-song-specific/12-pro-redo.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/13-pro-no-audio-mapping.png": "8df0ae17c9295875554cde3e8dc536663dbb371cfae945731c0caa05040827c5",
+    "14-song-specific/14-pro-mapping-restored.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/15-song-custom.musecanvas": "0c58d9f9690bee21c9b6b4517023afda91b9dfc93b60bf38c90068027b4a8f12",
+    "14-song-specific/16-song-reopened.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/failure-actual-song.png": "8581da0dca2aa8e1975a0217ab85c01abe19d7803f5d7839ff69ab8cd8908846",
+    "14-song-specific/fixtures/QA_PRIVATE_HIGH_FILE_9b27.wav": "d03236b4dc779dfd5138f3af39bd33b61d558b4a8a46c46f3b4f3b698826a49c",
+    "14-song-specific/fixtures/QA_PRIVATE_LONG_PCM.wav": "8e2cf0d63e17b7dca5d07c47989451662f67a5591ca640dd7252e8f6ce4f384e",
+    "14-song-specific/fixtures/QA_PRIVATE_LOW_FILE_4bdc.wav": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b",
+    "14-song-specific/fixtures/QA_PRIVATE_OWN_ART_a21d.png": "1f6331f1b86a52244d1bd416c52c4235715dcad1f70913c3228772b64d04a838",
+    "14-song-specific/mock-protocol-evidence.json": "a5de9b201f63422fd77e2dee471a0e4a03ee64f8015ec63d4336db1fb7749279",
+    "14-song-specific/mock-synthetic-response.png": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+    "dist-manifest-after.json": "cf3ec3496d2615c5f243a6f225591dded1ab8179918f72c4ab861b3a2f861228",
+    "dist-manifest.json": "cf3ec3496d2615c5f243a6f225591dded1ab8179918f72c4ab861b3a2f861228",
+    "failure-actual-page.png": "3c8e47f0265086582d64d734a8f25987e7550f1561f8c33ed09f2d171d71394e",
+    "fixtures/qa-120bpm-original.wav": "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd",
+    "fixtures/qa-local-original.png": "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9"
+  },
+  "originalRawResultSHA256": "2f0e68638202ad5e5fb1de3d46fca9dd2e0327dbf1f6440b744055c757238e9b",
+  "absolutePathsSanitizedOnly": true
+}

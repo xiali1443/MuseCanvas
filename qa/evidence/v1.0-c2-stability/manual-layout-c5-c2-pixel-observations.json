@@ -1,0 +1,335 @@
+[
+  {
+    "viewport": "1366x768",
+    "file": "01-home.png",
+    "width": 1366,
+    "height": 768,
+    "rgbMaeByte": 0.3428352372092077,
+    "exactRGB": false,
+    "maxAbsByte": 125
+  },
+  {
+    "viewport": "1366x768",
+    "file": "02-create.png",
+    "width": 1366,
+    "height": 768,
+    "rgbMaeByte": 0.010476401089962584,
+    "exactRGB": false,
+    "maxAbsByte": 10
+  },
+  {
+    "viewport": "1366x768",
+    "file": "03-editor.png",
+    "width": 1366,
+    "height": 768,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1366x768",
+    "file": "04-canvas-0.png",
+    "width": 507,
+    "height": 285,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1366x768",
+    "file": "04-canvas-2.png",
+    "width": 160,
+    "height": 284,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1366x768",
+    "file": "05-ui-ratio-0.png",
+    "width": 1366,
+    "height": 768,
+    "rgbMaeByte": 0.027954756893606637,
+    "exactRGB": false,
+    "maxAbsByte": 132
+  },
+  {
+    "viewport": "1366x768",
+    "file": "05-ui-ratio-2.png",
+    "width": 1366,
+    "height": 768,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1440x900",
+    "file": "01-home.png",
+    "width": 1440,
+    "height": 900,
+    "rgbMaeByte": 0.016796553497942388,
+    "exactRGB": false,
+    "maxAbsByte": 33
+  },
+  {
+    "viewport": "1440x900",
+    "file": "02-create.png",
+    "width": 1440,
+    "height": 900,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1440x900",
+    "file": "03-editor.png",
+    "width": 1440,
+    "height": 900,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1440x900",
+    "file": "04-canvas-0.png",
+    "width": 676,
+    "height": 380,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1440x900",
+    "file": "04-canvas-2.png",
+    "width": 214,
+    "height": 380,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1440x900",
+    "file": "05-ui-ratio-0.png",
+    "width": 1440,
+    "height": 900,
+    "rgbMaeByte": 0.02262885802469136,
+    "exactRGB": false,
+    "maxAbsByte": 132
+  },
+  {
+    "viewport": "1440x900",
+    "file": "05-ui-ratio-2.png",
+    "width": 1440,
+    "height": 900,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "01-home.png",
+    "width": 1920,
+    "height": 1080,
+    "rgbMaeByte": 0.010938786008230453,
+    "exactRGB": false,
+    "maxAbsByte": 33
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "02-create.png",
+    "width": 1920,
+    "height": 1080,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "03-editor.png",
+    "width": 1920,
+    "height": 1080,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "04-canvas-0.png",
+    "width": 907,
+    "height": 510,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "04-canvas-2.png",
+    "width": 287,
+    "height": 510,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "05-ui-ratio-0.png",
+    "width": 1920,
+    "height": 1080,
+    "rgbMaeByte": 0.0141430362654321,
+    "exactRGB": false,
+    "maxAbsByte": 132
+  },
+  {
+    "viewport": "1920x1080",
+    "file": "05-ui-ratio-2.png",
+    "width": 1920,
+    "height": 1080,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "01-home.png",
+    "width": 2560,
+    "height": 1440,
+    "rgbMaeByte": 0.09536304615162038,
+    "exactRGB": false,
+    "maxAbsByte": 84
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "02-create.png",
+    "width": 2560,
+    "height": 1440,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "03-editor.png",
+    "width": 2560,
+    "height": 1440,
+    "rgbMaeByte": 0.0009575737847222222,
+    "exactRGB": false,
+    "maxAbsByte": 15
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "04-canvas-0.png",
+    "width": 1100,
+    "height": 619,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "04-canvas-2.png",
+    "width": 468,
+    "height": 832,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "05-ui-ratio-0.png",
+    "width": 2560,
+    "height": 1440,
+    "rgbMaeByte": 0.008913031684027777,
+    "exactRGB": false,
+    "maxAbsByte": 132
+  },
+  {
+    "viewport": "2560x1440",
+    "file": "05-ui-ratio-2.png",
+    "width": 2560,
+    "height": 1440,
+    "rgbMaeByte": 0.0009575737847222222,
+    "exactRGB": false,
+    "maxAbsByte": 15
+  },
+  {
+    "viewport": "390x844",
+    "file": "01-home.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.22960870093571514,
+    "exactRGB": false,
+    "maxAbsByte": 141
+  },
+  {
+    "viewport": "390x844",
+    "file": "02-create.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.04503382346984243,
+    "exactRGB": false,
+    "maxAbsByte": 12
+  },
+  {
+    "viewport": "390x844",
+    "file": "03-editor.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "04-canvas-0.png",
+    "width": 320,
+    "height": 180,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "04-canvas-2.png",
+    "width": 127,
+    "height": 226,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "05-ui-ratio-0.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "05-ui-ratio-2.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "06-mobile-tools.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  },
+  {
+    "viewport": "390x844",
+    "file": "07-mobile-parameters.png",
+    "width": 390,
+    "height": 844,
+    "rgbMaeByte": 0.0,
+    "exactRGB": true,
+    "maxAbsByte": 0
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "cycle": 1,
+    "effect": "rain",
+    "layerId": "layer-fx-884b1461-9a68-4bd5-ada9-426585ef1590"
+  },
+  {
+    "cycle": 1,
+    "effect": "snow",
+    "layerId": "layer-fx-fa85d386-69b0-4e82-a96e-42d0da55f839"
+  },
+  {
+    "cycle": 1,
+    "effect": "fireflies",
+    "layerId": "layer-fx-d9389235-3722-4141-ba68-11e9bf6fca38"
+  },
+  {
+    "cycle": 1,
+    "effect": "petals",
+    "layerId": "layer-fx-e637b0ab-fa17-4600-aee1-f12b88de5fd6"
+  },
+  {
+    "cycle": 1,
+    "effect": "bokeh",
+    "layerId": "layer-fx-5e0c3eaf-7fc1-4881-b4f9-0a71942790c8"
+  },
+  {
+    "cycle": 1,
+    "effect": "grain",
+    "layerId": "layer-fx-71cc6957-69f8-4fbb-bd6e-8380d218761c"
+  },
+  {
+    "cycle": 1,
+    "effect": "ripple",
+    "layerId": "layer-fx-6213d384-58d4-40ab-bdf1-d6e7fee1ae1d"
+  },
+  {
+    "cycle": 1,
+    "effect": "stars",
+    "layerId": "layer-fx-10c5971a-809d-42ed-ae7b-f9708e9a30ec"
+  },
+  {
+    "cycle": 1,
+    "effect": "spectrum",
+    "layerId": "layer-fx-0646c5a8-1dd0-4b38-98b8-fec7bf4415fe"
+  },
+  {
+    "cycle": 1,
+    "effect": "edge-glow",
+    "layerId": "layer-fx-5af2ba53-b967-42a8-8369-a0bf56c00acb"
+  },
+  {
+    "cycle": 1,
+    "effect": "dynamic-light",
+    "layerId": "layer-fx-10a608b1-c4c3-4362-bd05-93b3d188bc55"
+  },
+  {
+    "cycle": 1,
+    "effect": "meteors",
+    "layerId": "layer-fx-1d5a67a3-ed2c-4bcb-a731-178ec53cf9e4"
+  },
+  {
+    "cycle": 1,
+    "effect": "fog",
+    "layerId": "layer-fx-31827705-81e3-4920-b3c0-769753be4549"
+  },
+  {
+    "cycle": 1,
+    "effect": "aurora",
+    "layerId": "layer-fx-3ee53307-f314-4f1d-bb37-72186fc65283"
+  },
+  {
+    "cycle": 1,
+    "effect": "dust",
+    "layerId": "layer-fx-49ec2546-46aa-4481-abd7-74f941164302"
+  },
+  {
+    "cycle": 2,
+    "effect": "rain",
+    "layerId": "layer-fx-7ecb9207-f7d8-432f-828e-4c674013253d"
+  },
+  {
+    "cycle": 2,
+    "effect": "snow",
+    "layerId": "layer-fx-8a2ccfae-5d3b-4242-9f18-94afcfca457a"
+  },
+  {
+    "cycle": 2,
+    "effect": "fireflies",
+    "layerId": "layer-fx-7aad41c7-d681-4bc5-9074-6800617accad"
+  },
+  {
+    "cycle": 2,
+    "effect": "petals",
+    "layerId": "layer-fx-a2b10e7e-0a0b-49f4-8bb0-243e837b8fe6"
+  },
+  {
+    "cycle": 2,
+    "effect": "bokeh",
+    "layerId": "layer-fx-d07ca332-8240-4816-8103-b3c997883ac6"
+  },
+  {
+    "cycle": 2,
+    "effect": "grain",
+    "layerId": "layer-fx-77c0d704-0a9f-4f05-91e4-828563187c9f"
+  },
+  {
+    "cycle": 2,
+    "effect": "ripple",
+    "layerId": "layer-fx-4bf99330-398a-4e8a-9fa3-83c4ca1c3718"
+  },
+  {
+    "cycle": 2,
+    "effect": "stars",
+    "layerId": "layer-fx-79b3dfd9-ae38-4a61-9d6c-a59f4268e2e3"
+  },
+  {
+    "cycle": 2,
+    "effect": "spectrum",
+    "layerId": "layer-fx-8e7210fa-679a-4eef-b510-7ea32bc2b537"
+  },
+  {
+    "cycle": 2,
+    "effect": "edge-glow",
+    "layerId": "layer-fx-08c60f24-a320-49f3-b9be-c752ca7bafff"
+  },
+  {
+    "cycle": 2,
+    "effect": "dynamic-light",
+    "layerId": "layer-fx-01b7e219-1bb4-401d-a44a-a3944b744abb"
+  },
+  {
+    "cycle": 2,
+    "effect": "meteors",
+    "layerId": "layer-fx-4c665bab-4927-44de-9dfd-03b87ca8665f"
+  },
+  {
+    "cycle": 2,
+    "effect": "fog",
+    "layerId": "layer-fx-164f6f05-973d-4837-80c3-9237b6c54a50"
+  },
+  {
+    "cycle": 2,
+    "effect": "aurora",
+    "layerId": "layer-fx-e38c7b1d-3e18-4bb7-b389-131e9c598fea"
+  },
+  {
+    "cycle": 2,
+    "effect": "dust",
+    "layerId": "layer-fx-fef69086-14d9-4931-b188-8558d1f42977"
+  }
+]

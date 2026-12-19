@@ -1,0 +1,74 @@
+{
+  "environment": {
+    "browserVersion": "158.0.8127.0",
+    "gpuDevicesAvailableFromCdp": [
+      {
+        "vendorId": 65535,
+        "deviceId": 65535,
+        "vendorString": "Google Inc. (Google)",
+        "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+        "driverVendor": "SwANGLE",
+        "driverVersion": "5.0.0"
+      }
+    ],
+    "cdpGpuInfoUnavailable": null,
+    "headless": true,
+    "nativeProbe": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "DPR": 1,
+    "mobileEmulation": false,
+    "actualRenderer": {
+      "backend": "webgl2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "maxTextureSize": 8192,
+      "maxFramebufferSize": 8192,
+      "attrs": {
+        "alpha": false,
+        "antialias": false,
+        "depth": false,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      }
+    },
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36"
+  },
+  "logs": {
+    "externalAttempted": [],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "crashes": [],
+    "downloads": [
+      {
+        "name": "QA v09 stress.gif",
+        "phase": "normal",
+        "time": 20277.747520135
+      },
+      {
+        "name": "QA v09 stress.webp",
+        "phase": "normal",
+        "time": 20281.34058511
+      },
+      {
+        "name": "QA v09 stress.gif",
+        "phase": "normal",
+        "time": 20288.947223527
+      },
+      {
+        "name": "QA v09 stress.webp",
+        "phase": "normal",
+        "time": 20292.552202953
+      }
+    ],
+    "phase": "normal"
+  }
+}

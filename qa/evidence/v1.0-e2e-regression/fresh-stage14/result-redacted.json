@@ -1,0 +1,1547 @@
+{
+  "status": "PASS_SONG_RETRY_ONLY",
+  "candidate": "v1.0-C2",
+  "commit": "c152af9e83261cdd4db6318dbabe14b5fafaa0c3",
+  "commitProvenance": "provided by freeze owner; complete served dist verified by file hashes",
+  "expectedIndexJsSHA256": "21fd6bec053f405b988a1f06263bd60786085288118787ae83d4472f175bd4a0",
+  "expectedIndexCssSHA256": "f68689989c9c3a91474a85cd942bac0c2d6a05b6dad88d849529033e1a9a8b5b",
+  "qaScriptSHA256": {
+    "v10_end_to_end.py": "ed9447050f6c8fe2ddb62e468d1487e6cd36d806d421a23f86de59094469d6c6",
+    "v06_assistant_ui_qa.py": "8a97107916ab6fc38d5c3018e6dec51340bf583620905d0c41abdd2908686233",
+    "v07_export_ui_qa.py": "b359b875d58b3e4c811325293e0a7fafba21825b0b646516e77eb9ede53d3568",
+    "v06_song_ai_qa.py": "65dd5d75e813b1a697ce8322120ef520587cf7d528cf85f3d7ed365f994d61c7",
+    "browser_evidence.py": "2699aae8b4d1881313c57c0e548a8358cb05e5de7b410dac34fa182adff5c145",
+    "storage_evidence.py": "ffe5e134ce1d67b3b1515c2a05b8a3999415875e2cdaf6c21a60883f8da8c417",
+    "fixture_oracle.py": "ea32677999a385644c88df9b21b197a73e81b11303e9f5ff82788283ebec21a1",
+    "project_bundle_oracle.py": "906688177f13b7e08c3242340b76fad533e9936910bcd267d57962eea11be047"
+  },
+  "scope": "Targeted complete fresh independent stage 14 only; earlier 13 original-work stages actually run in separate prior same-C2 original chain, revalidated by digest. Not a single-run 14/14.",
+  "songProviderQualityVerified": false,
+  "songProviderProtocol": "ONLY independent loopback mock with fixed recipe and synthetic raster; no actual provider inference",
+  "physicalAVSyncVerified": false,
+  "physicalFPSVerified": false,
+  "realModelTested": false,
+  "userMediaUsed": false,
+  "steps": [
+    {
+      "id": "01",
+      "description": "actual homepage → creation → native image and audio import / measured 120 BPM",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "02",
+      "description": "add three actual effects, edit rain density, verify fixed-time native pixels",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "03",
+      "description": "add scene, switch night-ocean → starry-reverie, keep uploaded image/audio/effects",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "04",
+      "description": "add custom text and actual layer reorder, observe image obscuring/revealing text",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "05",
+      "description": "create two text X keyframes, verify midpoint and true text-mask motion",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "06",
+      "description": "local assistant preview before/after, confirm only then apply, actual undo/redo/undo",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "07",
+      "description": "same advanced work: Pro→Lite real preview/sliders, cross-mode undo/redo, back to Pro losslessly",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "08",
+      "description": "manual save, actual portable-project download and independent binary verification",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "09",
+      "description": "actual refresh → recent-project open; exact stored content/media, same time/frame",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "10",
+      "description": "actual high-res PNG download, decode, compare text and color to live art",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "11",
+      "description": "actual animated WebP download, decode loops/all frames/precise delays/text",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "12",
+      "description": "actual silent and explicitly audio-enabled HTML downloads, independent offline file playback",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "13",
+      "description": "reopen portable file in fresh isolated context, check real data and editing",
+      "status": "NOT_RUN_PRIOR_SAME_F_EVIDENCE"
+    },
+    {
+      "id": "14",
+      "description": "new song-specific work from Lite homepage, local measured PCM → independent text/image protocol mock approvals → decoded source + editable recipe → actual Lite play/slider/export → Pro shared history/reload",
+      "status": "PASS",
+      "evidence": {
+        "provenance": "CONTROLLED LOOPBACK MOCK; fixed recipe and synthetic raster, NOT actual provider output",
+        "realProviderTextVerified": false,
+        "realProviderImageQualityVerified": false,
+        "measuredProfileVerification": {
+          "durationSec": 29.999977,
+          "rms": 0.239403,
+          "peak": 0.699996,
+          "dominantBand": "low",
+          "relativePower": {
+            "low": 0.999994,
+            "mid": 6e-06,
+            "high": 0
+          },
+          "tempo": null,
+          "candidates": [
+            {
+              "startSec": 7.88,
+              "endSec": 15.14,
+              "score": 0.999999
+            }
+          ],
+          "independentDominantHz": 95.0
+        },
+        "textApproval": {
+          "body": {
+            "profile": {
+              "durationSec": 29.999977,
+              "channels": 1,
+              "sampleRate": 44100,
+              "rms": 0.239403,
+              "peak": 0.699996,
+              "silent": false,
+              "bandPower": {
+                "low": 0.999994,
+                "mid": 6e-06,
+                "high": 0
+              },
+              "tempo": null,
+              "highEnergyCandidates": [
+                {
+                  "startSec": 7.88,
+                  "endSec": 15.14,
+                  "score": 0.999999
+                }
+              ],
+              "segments": [
+                {
+                  "startSec": 0,
+                  "endSec": 3.749977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.027261
+                },
+                {
+                  "startSec": 3.749977,
+                  "endSec": 7.499977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.027982
+                },
+                {
+                  "startSec": 7.499977,
+                  "endSec": 11.249977,
+                  "rms": 0.460795,
+                  "meanEnergy": 0.844891
+                },
+                {
+                  "startSec": 11.249977,
+                  "endSec": 14.999977,
+                  "rms": 0.494952,
+                  "meanEnergy": 0.999988
+                },
+                {
+                  "startSec": 14.999977,
+                  "endSec": 18.749977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.089398
+                },
+                {
+                  "startSec": 18.749977,
+                  "endSec": 22.499977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.027982
+                },
+                {
+                  "startSec": 22.499977,
+                  "endSec": 26.249977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.027982
+                },
+                {
+                  "startSec": 26.249977,
+                  "endSec": 29.999977,
+                  "rms": 0.014141,
+                  "meanEnergy": 0.027308
+                }
+              ],
+              "analysisStatus": "measured"
+            },
+            "brief": "QA_EXPLICIT_BRIEF dusk over a quiet harbor",
+            "aspect": "16:9",
+            "availableEffects": {
+              "rain": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.48,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "速度",
+                  "default": 1,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#A9D4E6",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向（°）",
+                  "default": -95,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.48,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.22,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "snow": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.6,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.65,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#ECF6FF",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": -88,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.58,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.2,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "fireflies": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.35,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "速度",
+                  "default": 0.52,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#FFE6A0",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向（°）",
+                  "default": 0,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.45,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.22,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "petals": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.52,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.46,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#E9A9B8",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": -74,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.68,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.24,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "bokeh": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.56,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.38,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#F4CB9F",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 24,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.39,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.25,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "grain": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.62,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.55,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#D9C9BA",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 30,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.28,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.15,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "ripple": {
+                "speed": {
+                  "kind": "number",
+                  "label": "速度",
+                  "default": 0.5,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向（°）",
+                  "default": 25,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "动画强度",
+                  "default": 0.35,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.25,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "清透水光",
+                  "default": "#EAF7FF",
+                  "animatable": true
+                },
+                "frequency": {
+                  "kind": "number",
+                  "label": "波纹密度",
+                  "default": 0.5,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "stars": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.63,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.24,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#D2E8FF",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 12,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.65,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.32,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "spectrum": {
+                "density": {
+                  "kind": "number",
+                  "label": "频带数量 / 密度",
+                  "default": 1,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "频谱尺寸",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#DBCAFF",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 0,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.84,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 1,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "layout": {
+                  "kind": "enum",
+                  "label": "频谱形式",
+                  "options": [
+                    "linear",
+                    "ring",
+                    "mirror"
+                  ],
+                  "default": "linear",
+                  "animatable": false
+                }
+              },
+              "edge-glow": {
+                "speed": {
+                  "kind": "number",
+                  "label": "速度",
+                  "default": 0.5,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向（°）",
+                  "default": 25,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "动画强度",
+                  "default": 0.35,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.25,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "边缘光",
+                  "default": "#EDF0FF",
+                  "animatable": true
+                },
+                "threshold": {
+                  "kind": "number",
+                  "label": "边缘灵敏度",
+                  "default": 0.5,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "dynamic-light": {
+                "color": {
+                  "kind": "color",
+                  "label": "光源色",
+                  "default": "#FFEBC0",
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "速度",
+                  "default": 0.55,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向（°）",
+                  "default": 35,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "光斑尺寸",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.32,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.24,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "meteors": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.64,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.9,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#C9E8FF",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": -30,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.78,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.18,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "startOffset": {
+                  "kind": "number",
+                  "label": "首次出现时间 (秒)",
+                  "default": 0,
+                  "min": 0,
+                  "max": 1800,
+                  "step": 0.1,
+                  "animatable": true
+                },
+                "interval": {
+                  "kind": "number",
+                  "label": "出现间隔 (秒)",
+                  "default": 5,
+                  "min": 2,
+                  "max": 20,
+                  "step": 0.25,
+                  "animatable": true
+                },
+                "tailLength": {
+                  "kind": "number",
+                  "label": "拖尾长度",
+                  "default": 0.2,
+                  "min": 0.04,
+                  "max": 0.48,
+                  "step": 0.01,
+                  "animatable": true
+                }
+              },
+              "fog": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.53,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.32,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#B4D2DD",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 12,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.51,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.18,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "aurora": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.72,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.32,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#62EAC6",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 0,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.64,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.22,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              },
+              "dust": {
+                "density": {
+                  "kind": "number",
+                  "label": "数量 / 密度",
+                  "default": 0.5,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "speed": {
+                  "kind": "number",
+                  "label": "运动速度",
+                  "default": 0.36,
+                  "min": 0,
+                  "max": 2,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "size": {
+                  "kind": "number",
+                  "label": "大小",
+                  "default": 1,
+                  "min": 0.25,
+                  "max": 3,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "color": {
+                  "kind": "color",
+                  "label": "颜色",
+                  "default": "#F8DB9D",
+                  "animatable": true
+                },
+                "direction": {
+                  "kind": "number",
+                  "label": "方向 (°)",
+                  "default": 38,
+                  "min": -180,
+                  "max": 180,
+                  "step": 5,
+                  "animatable": true
+                },
+                "strength": {
+                  "kind": "number",
+                  "label": "效果强度",
+                  "default": 0.57,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                },
+                "audioResponse": {
+                  "kind": "number",
+                  "label": "音乐响应",
+                  "default": 0.18,
+                  "min": 0,
+                  "max": 1,
+                  "step": 0.05,
+                  "animatable": true
+                }
+              }
+            }
+          },
+          "bodySHA256": "a32949c5513d8d1edcd055866f4dd20633e7582f044da7fa216ee1c3ea4501e4",
+          "bytes": 17194,
+          "exactApprovedJSON": true,
+          "onlyDummyAuthorization": true
+        },
+        "imageApproval": {
+          "body": {
+            "model": "qa-loopback-song-raster-model",
+            "prompt": "A quiet original harbor with turquoise water and amber lanterns",
+            "size": "1536x1024",
+            "n": 1,
+            "response_format": "b64_json"
+          },
+          "bodySHA256": "906880b192375579180199142dfe423a3cbb44245f45ea8f466308a5ebd7c5bb",
+          "bytes": 170,
+          "exactApprovedJSON": true,
+          "onlyDummyAuthorization": true
+        },
+        "imageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+        "independentRecipe": {
+          "imageAssetBytes": 10122,
+          "imageSHA256": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+          "effectIds": [
+            "rain",
+            "dynamic-light"
+          ],
+          "mappingCount": 2,
+          "revision": 1,
+          "actualAuthorEditedRecipeDensity": 0.65
+        },
+        "actualDuration": {
+          "nominalFixtureDurationSec": 30,
+          "actualDecodedDurationSec": 29.99997732426304,
+          "differenceSec": -2.2675736961019766e-05,
+          "allInitialLayerRangesExact": true
+        },
+        "media": {
+          "expectedFixtureHashes": {
+            "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86": {
+              "name": "mock-synthetic-response.png",
+              "size": 10122
+            },
+            "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b": {
+              "name": "QA_PRIVATE_LOW_FILE_4bdc.wav",
+              "size": 2880044
+            }
+          },
+          "storedUniqueBlobCount": 2
+        },
+        "actualLitePlayPosition": 11.2699319727891,
+        "nativeTimeDelta": {
+          "MAEByte": 0.8765723705291748,
+          "changedGt2Pixels": 2872
+        },
+        "actualLiteSliderOpacity": 0.2,
+        "actualSliderDelta": {
+          "MAEByte": 5.227263927459717,
+          "changedGt2Pixels": 181108
+        },
+        "pngSHA256": "cba07ee56e69a1a9a951184ba8a335440300b108d2b6524c0d6092c726f3d3d9",
+        "pngNativeMAE": 0.30942562222480774,
+        "realLiteAnimatedWebP": {
+          "format": "WEBP",
+          "size": [
+            480,
+            270
+          ],
+          "durationMs": 5000,
+          "sha256": "8c888f924f3c1b594b1c3fe5637dfc003ff13bc09c707e044a832b89048273b7",
+          "fileBytes": 409608,
+          "delaysMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84,
+            83
+          ],
+          "frames": 60,
+          "distinctDecodedFrames": 60,
+          "firstFrameColorSpan": 174.0,
+          "nativeFrameMAE": [
+            {
+              "index": 0,
+              "mae": 1.0182291269302368
+            },
+            {
+              "index": 5,
+              "mae": 1.0083550214767456
+            },
+            {
+              "index": 30,
+              "mae": 0.9649161100387573
+            },
+            {
+              "index": 59,
+              "mae": 0.9330512285232544
+            }
+          ]
+        },
+        "sameProjectCrossModeMAE": 0.17918112874031067,
+        "undoCrossModeMAE": 0.18410012125968933,
+        "mappedAudioPixelDelta": {
+          "MAEByte": 0.12539836764335632,
+          "changedGt2Pixels": 1476
+        },
+        "reopenedNativeReplay": {
+          "MAEByte": 0.0,
+          "changedGt2Pixels": 0
+        },
+        "portableSHA256": "89ca1974da3146981368bab1634cea6b7fefd998558666bbaee8fb6e6eafe079",
+        "requestCountsTextImageOptions": [
+          1,
+          1,
+          0
+        ]
+      },
+      "elapsedSeconds": 38.578874429997086
+    }
+  ],
+  "pageErrors": [],
+  "console": [],
+  "unexpectedRequests": [],
+  "priorEvidence": {
+    "priorResultSHA256": "2f0e68638202ad5e5fb1de3d46fca9dd2e0327dbf1f6440b744055c757238e9b",
+    "priorOriginalRunnerSHA256": "dab2fd69701f1de101535db318343faeba2c2176c01674c03920e39a20fe21e0",
+    "priorActualSequentialSteps": [
+      {
+        "id": "01",
+        "status": "PASS",
+        "elapsedSeconds": 6.585667090999777
+      },
+      {
+        "id": "02",
+        "status": "PASS",
+        "elapsedSeconds": 6.810205089001101
+      },
+      {
+        "id": "03",
+        "status": "PASS",
+        "elapsedSeconds": 6.179039400001784
+      },
+      {
+        "id": "04",
+        "status": "PASS",
+        "elapsedSeconds": 8.630318972001987
+      },
+      {
+        "id": "05",
+        "status": "PASS",
+        "elapsedSeconds": 7.406688178998593
+      },
+      {
+        "id": "06",
+        "status": "PASS",
+        "elapsedSeconds": 12.451088290999905
+      },
+      {
+        "id": "07",
+        "status": "PASS",
+        "elapsedSeconds": 12.951931759998843
+      },
+      {
+        "id": "08",
+        "status": "PASS",
+        "elapsedSeconds": 1.2609721219996572
+      },
+      {
+        "id": "09",
+        "status": "PASS",
+        "elapsedSeconds": 4.601693992000946
+      },
+      {
+        "id": "10",
+        "status": "PASS",
+        "elapsedSeconds": 7.413948377998167
+      },
+      {
+        "id": "11",
+        "status": "PASS",
+        "elapsedSeconds": 12.885243728000205
+      },
+      {
+        "id": "12",
+        "status": "PASS",
+        "elapsedSeconds": 31.039982925001823
+      },
+      {
+        "id": "13",
+        "status": "PASS",
+        "elapsedSeconds": 4.722543611998844
+      }
+    ],
+    "priorStage14Failure": "run.<locals>.enter_lite() takes 3 positional arguments but 4 were given",
+    "fullSameDistManifestBeforeAndAfter": true,
+    "allPriorEvidenceHashesVerified": 137,
+    "sharedQAScriptsIdentical": true,
+    "stage14OnlyInvocationFixVerified": true,
+    "noPriorBrowserStateImported": true
+  },
+  "fixtures": {
+    "image": {
+      "file": "qa-local-original.png",
+      "sha256": "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9",
+      "width": 960,
+      "height": 540
+    },
+    "audio": {
+      "file": "qa-120bpm-original.wav",
+      "sha256": "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd",
+      "seconds": 35,
+      "sampleRate": 48000,
+      "expectedBpm": 120,
+      "onsetsSec": [
+        0.65,
+        1.15,
+        1.65,
+        2.15,
+        2.65,
+        3.15,
+        3.65,
+        4.15,
+        4.65,
+        5.15,
+        5.65,
+        6.15,
+        6.65,
+        7.15,
+        7.65,
+        8.15,
+        8.65,
+        9.15,
+        9.65,
+        10.15,
+        10.65,
+        11.15,
+        11.65,
+        12.15,
+        12.65,
+        13.15,
+        13.65,
+        14.15,
+        14.65,
+        15.15,
+        15.65,
+        16.15,
+        16.65,
+        17.15,
+        17.65,
+        18.15,
+        18.65,
+        19.15,
+        19.65,
+        20.15,
+        20.65,
+        21.15,
+        21.65,
+        22.15,
+        22.65,
+        23.15,
+        23.65,
+        24.15,
+        24.65,
+        25.15,
+        25.65,
+        26.15,
+        26.65,
+        27.15,
+        27.65,
+        28.15,
+        28.65,
+        29.15,
+        29.65,
+        30.15,
+        30.65,
+        31.15,
+        31.65,
+        32.15,
+        32.65,
+        33.15,
+        33.65,
+        34.15,
+        34.65
+      ]
+    },
+    "source": "Independent procedural color geometry and periodic PCM; no licensed/user media."
+  },
+  "origin": "http://127.0.0.1:44977",
+  "browser": {
+    "version": "158.0.8127.0",
+    "headless": true,
+    "requestedSoftwareGL": true,
+    "launchFlags": [
+      "--no-sandbox",
+      "--enable-unsafe-swiftshader",
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--ignore-gpu-blocklist"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1
+  },
+  "distUnchanged": true,
+  "elapsedSeconds": 39.37368273299944,
+  "evidenceSHA256": {
+    "14-song-specific/01-real-analysis.png": "ba5de22ccf339ed256428f73ce0e652e68f3ddb05d26938ee897e8904fb510dd",
+    "14-song-specific/02-text-consent.png": "4cf4e1ed4e0f64ec40893470e84695dde8da968f6f75dee0451d80c51e902522",
+    "14-song-specific/03-separate-image-consent.png": "fdb46cbf3f3e3562340d2c6011cf84f500ecd18ee43ad3d6e956e338e6aabdcf",
+    "14-song-specific/04-decoded-mock-preview.png": "261cef02d00380f2c00a0728f36403d1d260bf8e4506ef5541fb866c77573d6f",
+    "14-song-specific/05-lite-fixed.png": "70ad60b04bfb4fceacd1ef1a3feec28ae565c37a562d8a30914fbd348a3a26d2",
+    "14-song-specific/06-lite-next-time.png": "b4d57869b3dd831f2c85da131567d0bad24280de30695add306fbb2eb6c355f6",
+    "14-song-specific/07-lite-after-slider.png": "4e7c788c65a65d40834c2864c18a30344f007c800367b52a0e292430d1e30ff0",
+    "14-song-specific/08-lite-real-art.png": "974c1d71e243c6b63bf8f734fa51db83dda8b877dc95748d61801ca3ae608d1d",
+    "14-song-specific/09-lite-5second-export-ui.png": "59217f1d3c25113d309e0dd89602dcfe6d654bf25e5009299839642ee913a35d",
+    "14-song-specific/09-lite-real-animation.webp": "8c888f924f3c1b594b1c3fe5637dfc003ff13bc09c707e044a832b89048273b7",
+    "14-song-specific/09-lite-real-export.png": "cba07ee56e69a1a9a951184ba8a335440300b108d2b6524c0d6092c726f3d3d9",
+    "14-song-specific/09-lite-webp-live-0.png": "4e7c788c65a65d40834c2864c18a30344f007c800367b52a0e292430d1e30ff0",
+    "14-song-specific/09-lite-webp-live-30.png": "9f56d61d5be05dabaa146a238b1f6f8f7885b31fc2fd30ca6df2d2f4ec97c094",
+    "14-song-specific/09-lite-webp-live-5.png": "d10ffa0eeb1e568ec2771059d20e228b421553f822fdbe9e571f8a5f36a4f4c4",
+    "14-song-specific/09-lite-webp-live-59.png": "af238f4fbfd3163223f0ee2a80d8b7f6dbd77a172c973df3f4530c564ac01374",
+    "14-song-specific/10-pro-same-art.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/11-pro-shared-undo.png": "938b437c10760f44d499f83e2d0938cd2f021319e04df3c09f68b3fb3cd5783f",
+    "14-song-specific/12-pro-redo.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/13-pro-no-audio-mapping.png": "8df0ae17c9295875554cde3e8dc536663dbb371cfae945731c0caa05040827c5",
+    "14-song-specific/14-pro-mapping-restored.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/15-song-custom.musecanvas": "89ca1974da3146981368bab1634cea6b7fefd998558666bbaee8fb6e6eafe079",
+    "14-song-specific/16-song-reopened.png": "36fa8c850a062cb5aed14ccb3107f179d9a73b1e271fcfb2915ac6779d7573eb",
+    "14-song-specific/17-song-reopened-lite.png": "4e7c788c65a65d40834c2864c18a30344f007c800367b52a0e292430d1e30ff0",
+    "14-song-specific/fixtures/QA_PRIVATE_HIGH_FILE_9b27.wav": "d03236b4dc779dfd5138f3af39bd33b61d558b4a8a46c46f3b4f3b698826a49c",
+    "14-song-specific/fixtures/QA_PRIVATE_LONG_PCM.wav": "8e2cf0d63e17b7dca5d07c47989451662f67a5591ca640dd7252e8f6ce4f384e",
+    "14-song-specific/fixtures/QA_PRIVATE_LOW_FILE_4bdc.wav": "65349f5b2f9e46339f857bd79f50d641561c34e6d00c416418db867cf4eeb57b",
+    "14-song-specific/fixtures/QA_PRIVATE_OWN_ART_a21d.png": "1f6331f1b86a52244d1bd416c52c4235715dcad1f70913c3228772b64d04a838",
+    "14-song-specific/mock-protocol-evidence.json": "55462e8e27141d751f30b7897e1900c7cad99af9e27dbb675069050deb9d51a2",
+    "14-song-specific/mock-synthetic-response.png": "2f38788cf369c3e4bf2dfe68782c7f8d6fd18c475d614386cc147aedd0f08d86",
+    "dist-manifest-after.json": "cf3ec3496d2615c5f243a6f225591dded1ab8179918f72c4ab861b3a2f861228",
+    "dist-manifest.json": "cf3ec3496d2615c5f243a6f225591dded1ab8179918f72c4ab861b3a2f861228",
+    "fixtures/qa-120bpm-original.wav": "a2d7bc2672fc72b99da5a05fffa841c0b7d87ed62d367d1c55bc6c75f4e524fd",
+    "fixtures/qa-local-original.png": "033f5c693b488f1d395413df6843829814fbe3378558303557f4d66bcd4c32c9",
+    "prior-same-C2-verified.json": "b9e4c713cd9146448170513a6fbe60626cc3ad93223fea332a1d47c05d7c44ec"
+  },
+  "originalRawResultSHA256": "eec22f310352ae8a7c6bc77a74540e449971e5a4c3b549d1821d90e06e905ca9",
+  "absolutePathsSanitizedOnly": true
+}
