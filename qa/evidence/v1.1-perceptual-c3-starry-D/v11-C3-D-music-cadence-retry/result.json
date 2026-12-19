@@ -1,0 +1,1268 @@
+{
+  "scope": "targeted exact re-capture of selected synthetic music live cadence only, not full matrix; retain first-run evidence",
+  "candidate": "v1.1-C3-D-default-music-cadence-retry",
+  "commit": "499eeced5246bbf9593f22a970188b1945e3fdcd",
+  "distManifestSHA256": "dcf2bbb597b5a349b24a1bf091ca143b63e5ea2bb4041eee032a5859c5867dae",
+  "expectedScenes": [
+    "luminous-reef",
+    "afterglow-highway",
+    "bloom-within",
+    "two-moons",
+    "starry-reverie",
+    "vinyl-memories"
+  ],
+  "selectedScenes": [
+    "starry-reverie"
+  ],
+  "states": {
+    "starry-reverie": {
+      "loud": {
+        "defaultMusicLive": {
+          "frameCount": 51,
+          "observedMs": 6083.341121673584,
+          "actualPlayheadDelta": 7.982,
+          "timestampBasis": "CDP actual",
+          "maxGapMs": 666.6409969329834,
+          "cadenceEvidenceAdequate": false,
+          "layoutDriftCSSPx": 0.0,
+          "nativeScrollOffsetStable": true,
+          "noLumaJumps": true,
+          "reviewFile": "review.mp4",
+          "reviewSHA256": "6fb5f9699073ebbc8bee257b73b736c750c189191142d3e7d36fa8f042f8dd60",
+          "frames": [
+            {
+              "file": "canvas/frame-00000.png",
+              "sha256": "7083c2e2f37628e393f398f421feee13d8dd972a6273159475ceaf0e3f684594",
+              "elapsedMs": 0.0
+            },
+            {
+              "file": "canvas/frame-00001.png",
+              "sha256": "502640782fc5a7db41dc91d133bbb6f2cdbcd13fbea1a7c00d9a737447740ec1",
+              "elapsedMs": 33.58197212219238
+            },
+            {
+              "file": "canvas/frame-00002.png",
+              "sha256": "a26084a06498fa2a23b1669396b534c6eb344d93e0f91ed771cddf5c2cc50af9",
+              "elapsedMs": 50.24909973144531
+            },
+            {
+              "file": "canvas/frame-00003.png",
+              "sha256": "5c85a42f5acc53b1c407bc1db5d166d680db60029b05294b82366c8b0f50b1ce",
+              "elapsedMs": 66.91503524780273
+            },
+            {
+              "file": "canvas/frame-00004.png",
+              "sha256": "c584455da080fa4eb90e1bdf8c724d49fec822bdffd88f9f05e9cbc986efe208",
+              "elapsedMs": 83.58001708984375
+            },
+            {
+              "file": "canvas/frame-00005.png",
+              "sha256": "92a456c9453c99b5c0069372b6ffd91ab2380eff773e5df18c28952dfcb6ed82",
+              "elapsedMs": 100.24714469909668
+            },
+            {
+              "file": "canvas/frame-00006.png",
+              "sha256": "4000ea565472cb8ca96eb4c7d116524043df6cc36a4bb8fca6dafff6de50b327",
+              "elapsedMs": 116.9130802154541
+            },
+            {
+              "file": "canvas/frame-00007.png",
+              "sha256": "fd7619e85b17f02c05659f0e0bcc723da781db7a5aa9c82139149e51f78022ac",
+              "elapsedMs": 133.57901573181152
+            },
+            {
+              "file": "canvas/frame-00008.png",
+              "sha256": "9d73dbfba42ed7425d0fa0841597baa38c7c89738ee76481efeee1edad676277",
+              "elapsedMs": 150.24399757385254
+            },
+            {
+              "file": "canvas/frame-00009.png",
+              "sha256": "2ccb6a98c30fc894212c0a61351b19e2c195fd9fb9bb9c39bb4d1423b4c32587",
+              "elapsedMs": 166.91112518310547
+            },
+            {
+              "file": "canvas/frame-00010.png",
+              "sha256": "67c98e0097c57660b912031bb83d9c20f6fc3c6a59079836664d4973feaa396b",
+              "elapsedMs": 183.5770606994629
+            },
+            {
+              "file": "canvas/frame-00011.png",
+              "sha256": "7c33fc4ba2f9a689b1e4a8b4a0e57841f7aa905216c68f459af4c3aa0f994ab5",
+              "elapsedMs": 633.5580348968506
+            },
+            {
+              "file": "canvas/frame-00012.png",
+              "sha256": "ee3ec5f6d7264827335c21b4d84e550b571f5351303d85d945544f0dc0874fe7",
+              "elapsedMs": 700.2220153808594
+            },
+            {
+              "file": "canvas/frame-00013.png",
+              "sha256": "98a92600cf2fc2e13b795c2c1b182126822a24401545844df266b5d03fd89acf",
+              "elapsedMs": 800.2190589904785
+            },
+            {
+              "file": "canvas/frame-00014.png",
+              "sha256": "4fb86b488596edebbd1ce6c81188660ddcab09f0f53067e7d663a57c4e240233",
+              "elapsedMs": 900.2139568328857
+            },
+            {
+              "file": "canvas/frame-00015.png",
+              "sha256": "8d99d08f62e361a68dbead9878763a46d1d33ecb0308b3d7bc8cf72e9dbf3391",
+              "elapsedMs": 1000.2100467681885
+            },
+            {
+              "file": "canvas/frame-00016.png",
+              "sha256": "ebf4eaf9736ef556ade851d20b96edb6d20f655db5af7f184bce98bf2e52187e",
+              "elapsedMs": 1166.8710708618164
+            },
+            {
+              "file": "canvas/frame-00017.png",
+              "sha256": "ebe93da12646f072f51e838fd3ae38984efa5b91d0992d1f2066e92c781036fd",
+              "elapsedMs": 1233.5350513458252
+            },
+            {
+              "file": "canvas/frame-00018.png",
+              "sha256": "0d266bbc2d00ff9b0fa9f28af7bbfb9badec434933371986d653fc3dfacb626a",
+              "elapsedMs": 1366.8630123138428
+            },
+            {
+              "file": "canvas/frame-00019.png",
+              "sha256": "5b3bbebee92fbbf42bf18720cda27091c8351dbcfb48f253157c4337f0d5fe61",
+              "elapsedMs": 1383.5279941558838
+            },
+            {
+              "file": "canvas/frame-00020.png",
+              "sha256": "24d4768c1f2a4dc2b3109ee47a6d00fe37d00f0ef2078bcbf149ff9f8f15f9d6",
+              "elapsedMs": 1550.1890182495117
+            },
+            {
+              "file": "canvas/frame-00021.png",
+              "sha256": "8486afeebe5f90ff88c55cb59638b8be8edad91cbc7096b4ba3708a35181b38e",
+              "elapsedMs": 2133.4991455078125
+            },
+            {
+              "file": "canvas/frame-00022.png",
+              "sha256": "8a270fda831dd70f0cf60029ec17b1c8c62f7499c8bed18643acdcf66848c132",
+              "elapsedMs": 2200.1631259918213
+            },
+            {
+              "file": "canvas/frame-00023.png",
+              "sha256": "c0e240746f87a4bd4666ec714162ce7fb29078af14c1c292775e330e1cb4922d",
+              "elapsedMs": 2300.158977508545
+            },
+            {
+              "file": "canvas/frame-00024.png",
+              "sha256": "840e5bb8dd9750f1ca3d7191f60c6786d9cea60f0970b75c5b0db42effa53605",
+              "elapsedMs": 2383.4891319274902
+            },
+            {
+              "file": "canvas/frame-00025.png",
+              "sha256": "8037bc6ad0a56fc45582dc8caebe199e6f114b660a535a17a141cdff06a3f541",
+              "elapsedMs": 2450.153112411499
+            },
+            {
+              "file": "canvas/frame-00026.png",
+              "sha256": "7e3aa27612b8223fbae43377035e6cbeecfbffce20685fa504685de513da6724",
+              "elapsedMs": 2533.4830284118652
+            },
+            {
+              "file": "canvas/frame-00027.png",
+              "sha256": "7562feed3b15e6cfa080379d71bb3726692902e1e349d2adf18bd1e552f1712b",
+              "elapsedMs": 2616.811990737915
+            },
+            {
+              "file": "canvas/frame-00028.png",
+              "sha256": "929cd4e6105a04583114e27dbe705a847bed5a25b7d5b8c0abbe3ecd6cc481aa",
+              "elapsedMs": 2716.808080673218
+            },
+            {
+              "file": "canvas/frame-00029.png",
+              "sha256": "64a605fc31876cf956d20075501ebb4074ff3230d9b96dc20d5aa6fa22a417c4",
+              "elapsedMs": 2800.137996673584
+            },
+            {
+              "file": "canvas/frame-00030.png",
+              "sha256": "5a2c10cc3fa4716443a87d7069efa896c66a4605ce02b1962f8760422e5241ed",
+              "elapsedMs": 2900.1340866088867
+            },
+            {
+              "file": "canvas/frame-00031.png",
+              "sha256": "07f2f084f47e5ce1c7c610246593c2e9ddfc57b235e20786120963e9912ec572",
+              "elapsedMs": 3566.77508354187
+            },
+            {
+              "file": "canvas/frame-00032.png",
+              "sha256": "d378b88bac4e05abfb2781166c72f4e373657e541fb5e91d464bbafa63f81406",
+              "elapsedMs": 3750.101089477539
+            },
+            {
+              "file": "canvas/frame-00033.png",
+              "sha256": "5622baf42aa17ee2ece68110469c8592c7b4f0481db4559f9a197fcd22fff341",
+              "elapsedMs": 3833.430051803589
+            },
+            {
+              "file": "canvas/frame-00034.png",
+              "sha256": "5ce6069e4d11167683f8d254337784c18bfdd5ab54301cce726a592ac0644cd2",
+              "elapsedMs": 3950.092077255249
+            },
+            {
+              "file": "canvas/frame-00035.png",
+              "sha256": "cd7826ecf3d97f56581a18f3359e3afa6ae31f0e4f7d454dc1d607b85d04954a",
+              "elapsedMs": 4066.7550563812256
+            },
+            {
+              "file": "canvas/frame-00036.png",
+              "sha256": "433f383689d1c74678353412823d1c1cb1ddd33e7cd924e43cf9cea97b9ee458",
+              "elapsedMs": 4100.085973739624
+            },
+            {
+              "file": "canvas/frame-00037.png",
+              "sha256": "fd0fbeaf8513216848c0c24b18526cf3a811dc05bd1f577246b553aecbe08647",
+              "elapsedMs": 4233.413934707642
+            },
+            {
+              "file": "canvas/frame-00038.png",
+              "sha256": "202f6674647cdd89fad998b31151d7110e46eed4a9febb9d38ac155e93c6fa1b",
+              "elapsedMs": 4266.746997833252
+            },
+            {
+              "file": "canvas/frame-00039.png",
+              "sha256": "789da7866a9a2b5c3d5c7be686351c673f3fbedff0049984a6a0ad51fee78e60",
+              "elapsedMs": 4366.742134094238
+            },
+            {
+              "file": "canvas/frame-00040.png",
+              "sha256": "784ec427c59cf223fc3f6154c619eeefa203178a18560916108b25116d476048",
+              "elapsedMs": 4450.0720500946045
+            },
+            {
+              "file": "canvas/frame-00041.png",
+              "sha256": "d1cc37b7839354c415d57d78c43bbf10b7d9a63c5fb08a703e4689ff7660ec86",
+              "elapsedMs": 5016.716957092285
+            },
+            {
+              "file": "canvas/frame-00042.png",
+              "sha256": "fb2c35a27107969406b0571bd81f75b2cbaf84e3355871cb94af15bb9bb35752",
+              "elapsedMs": 5083.3799839019775
+            },
+            {
+              "file": "canvas/frame-00043.png",
+              "sha256": "45d550c1376167a4beb8d0fc268622a046f1b07099a885cd16a6b213aa4f92ef",
+              "elapsedMs": 5183.377027511597
+            },
+            {
+              "file": "canvas/frame-00044.png",
+              "sha256": "657147769eb2a0e8f1338e474b1abb3ec3202f28ef2d09c21823920d8c1d4eba",
+              "elapsedMs": 5383.368968963623
+            },
+            {
+              "file": "canvas/frame-00045.png",
+              "sha256": "c1174f869f1efe352988bd9d0a7940ca5d33bc81d539ef3dc94c2816fed7e75a",
+              "elapsedMs": 5566.694974899292
+            },
+            {
+              "file": "canvas/frame-00046.png",
+              "sha256": "eae5f2151186f0767b3323bdddfe635f33c7c892f7d9a6823759b2a14f44d1ec",
+              "elapsedMs": 5650.025129318237
+            },
+            {
+              "file": "canvas/frame-00047.png",
+              "sha256": "6dc3b44ce7f29df20eca5408da1a32d4e5cf197109411dc8d5fe79bf6474767d",
+              "elapsedMs": 5733.354091644287
+            },
+            {
+              "file": "canvas/frame-00048.png",
+              "sha256": "052d6d45408dd8bca40ff86273a0d6cd5ddf5549108d57d211ccd3554b4ee3c4",
+              "elapsedMs": 5933.3460330963135
+            },
+            {
+              "file": "canvas/frame-00049.png",
+              "sha256": "ba3d3ed50a63179de6ca10b276e19b12fea9313bafb618aa1988a4431120f6c5",
+              "elapsedMs": 5966.679096221924
+            },
+            {
+              "file": "canvas/frame-00050.png",
+              "sha256": "409abe0d4c5a9e1c320a2c6368abc1985bf53fed4f2723c1025395da6a99da13",
+              "elapsedMs": 6083.341121673584
+            }
+          ]
+        },
+        "freshAuthor": {
+          "template": "starry-reverie",
+          "seed": 25370,
+          "params": {},
+          "duration": 12,
+          "transform": {
+            "x": 960,
+            "y": 540,
+            "width": 1920,
+            "height": 1080,
+            "rotation": 0,
+            "opacity": 1
+          },
+          "canvas": {
+            "width": 1920,
+            "height": 1080,
+            "background": "#13191f"
+          },
+          "tracks": [],
+          "mappings": []
+        },
+        "status": "CAPTURED_PENDING_VISUAL_REVIEW"
+      }
+    }
+  },
+  "errors": [
+    {
+      "scene": "starry-reverie",
+      "state": "loud/defaultMusicLive",
+      "error": "UNVERIFIED live cadence: actual delivery inadequate, recapture"
+    }
+  ],
+  "starryArtProfile": {
+    "profile": "d-lake",
+    "exactBundledAsset": "assets/05-starry-reverie-lake-D-BZoOS483.png",
+    "approvedSourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+    "preRegistered": {
+      "16:9": {
+        "artProfile": "d-lake",
+        "approvedSourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+        "sourceSize": [
+          1672,
+          941
+        ],
+        "aspect": "16:9",
+        "domainRects": {
+          "sky": [
+            0,
+            0.215,
+            1672,
+            940.5
+          ],
+          "ground": [
+            0,
+            0.215,
+            1672,
+            940.5
+          ]
+        },
+        "rois": {
+          "sky": [
+            0.18839712918660287,
+            0.07951621477937267,
+            0.7535885167464115,
+            0.5207708665603402
+          ],
+          "star-halo": [
+            0.7476076555023924,
+            0.026353003721424774,
+            0.9868421052631579,
+            0.32406698564593306
+          ],
+          "water": [
+            0.31698564593301437,
+            0.7812706007442849,
+            0.7822966507177034,
+            0.9779744816586922
+          ],
+          "anchor-village": [
+            0.4126794258373206,
+            0.627097288676236,
+            0.6339712918660287,
+            0.7110951621477937
+          ],
+          "anchor-horizon": [
+            0.39473684210526316,
+            0.5866932482721956,
+            0.4904306220095694,
+            0.6589952153110048
+          ],
+          "anchor-cypress": [
+            0.07476076555023924,
+            0.4463423710792132,
+            0.1255980861244019,
+            0.678133971291866
+          ],
+          "anchor-left-boat": [
+            0.2625598086124402,
+            0.6823870281765019,
+            0.2876794258373206,
+            0.7525624667729931
+          ],
+          "anchor-far-boat": [
+            0.6800239234449761,
+            0.70471557682084,
+            0.6931818181818182,
+            0.7376767676767676
+          ],
+          "anchor-near-boat": [
+            0.861244019138756,
+            0.6993992557150451,
+            0.9061004784688995,
+            0.8131685273790537
+          ],
+          "anchor-crescent": [
+            0.8133971291866029,
+            0.15075491759702286,
+            0.9061004784688995,
+            0.23687931951089847
+          ]
+        },
+        "visibility": {
+          "sky": {
+            "sourcePixels": [
+              315,
+              75,
+              1260,
+              490
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.18839712918660287,
+              0.07951621477937267,
+              0.7535885167464115,
+              0.5207708665603402
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "star-halo": {
+            "sourcePixels": [
+              1250,
+              25,
+              1650,
+              305
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.7476076555023924,
+              0.026353003721424774,
+              0.9868421052631579,
+              0.32406698564593306
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "water": {
+            "sourcePixels": [
+              530,
+              735,
+              1308,
+              920
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.31698564593301437,
+              0.7812706007442849,
+              0.7822966507177034,
+              0.9779744816586922
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-village": {
+            "sourcePixels": [
+              690,
+              590,
+              1060,
+              669
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.4126794258373206,
+              0.627097288676236,
+              0.6339712918660287,
+              0.7110951621477937
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-horizon": {
+            "sourcePixels": [
+              660,
+              552,
+              820,
+              620
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.39473684210526316,
+              0.5866932482721956,
+              0.4904306220095694,
+              0.6589952153110048
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-cypress": {
+            "sourcePixels": [
+              125,
+              420,
+              210,
+              638
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.07476076555023924,
+              0.4463423710792132,
+              0.1255980861244019,
+              0.678133971291866
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-left-boat": {
+            "sourcePixels": [
+              439,
+              642,
+              481,
+              708
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.2625598086124402,
+              0.6823870281765019,
+              0.2876794258373206,
+              0.7525624667729931
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-far-boat": {
+            "sourcePixels": [
+              1137,
+              663,
+              1159,
+              694
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.6800239234449761,
+              0.70471557682084,
+              0.6931818181818182,
+              0.7376767676767676
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-near-boat": {
+            "sourcePixels": [
+              1440,
+              658,
+              1515,
+              765
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.861244019138756,
+              0.6993992557150451,
+              0.9061004784688995,
+              0.8131685273790537
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-crescent": {
+            "sourcePixels": [
+              1360,
+              142,
+              1515,
+              223
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.8133971291866029,
+              0.15075491759702286,
+              0.9061004784688995,
+              0.23687931951089847
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          }
+        },
+        "caveat": "source-box projection only; matte/semantic correspondence and tiny anchors must be verified against first actual rendered frame before temporal review"
+      },
+      "1:1": {
+        "artProfile": "d-lake",
+        "approvedSourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+        "sourceSize": [
+          1672,
+          941
+        ],
+        "aspect": "1:1",
+        "domainRects": {
+          "sky": [
+            932,
+            0,
+            740,
+            740
+          ],
+          "ground": [
+            400,
+            16,
+            925,
+            925
+          ]
+        },
+        "rois": {
+          "sky": [
+            0.004054054054054054,
+            0.38513513513513514,
+            0.972972972972973,
+            0.5121621621621621
+          ],
+          "star-halo": [
+            0.4297297297297297,
+            0.033783783783783786,
+            0.9702702702702702,
+            0.41216216216216217
+          ],
+          "water": [
+            0.14054054054054055,
+            0.7772972972972974,
+            0.9816216216216216,
+            0.9772972972972973
+          ],
+          "anchor-village": [
+            0.31351351351351353,
+            0.6205405405405405,
+            0.7135135135135136,
+            0.705945945945946
+          ],
+          "anchor-horizon": [
+            0.2810810810810811,
+            0.5794594594594594,
+            0.4540540540540541,
+            0.652972972972973
+          ],
+          "anchor-left-boat": [
+            0.04216216216216216,
+            0.6767567567567567,
+            0.08756756756756756,
+            0.7481081081081081
+          ],
+          "anchor-far-boat": [
+            0.7967567567567567,
+            0.6994594594594594,
+            0.8205405405405405,
+            0.7329729729729729
+          ],
+          "anchor-crescent": [
+            0.5783783783783784,
+            0.1918918918918919,
+            0.7878378378378378,
+            0.3013513513513513
+          ]
+        },
+        "visibility": {
+          "sky": {
+            "sourcePixels": [
+              935,
+              285,
+              1652,
+              379
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.004054054054054054,
+              0.38513513513513514,
+              0.972972972972973,
+              0.5121621621621621
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "star-halo": {
+            "sourcePixels": [
+              1250,
+              25,
+              1650,
+              305
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.4297297297297297,
+              0.033783783783783786,
+              0.9702702702702702,
+              0.41216216216216217
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "water": {
+            "sourcePixels": [
+              530,
+              735,
+              1308,
+              920
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.14054054054054055,
+              0.7772972972972974,
+              0.9816216216216216,
+              0.9772972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-village": {
+            "sourcePixels": [
+              690,
+              590,
+              1060,
+              669
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.31351351351351353,
+              0.6205405405405405,
+              0.7135135135135136,
+              0.705945945945946
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-horizon": {
+            "sourcePixels": [
+              660,
+              552,
+              820,
+              620
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.2810810810810811,
+              0.5794594594594594,
+              0.4540540540540541,
+              0.652972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-cypress": {
+            "sourcePixels": [
+              125,
+              420,
+              210,
+              638
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-left-boat": {
+            "sourcePixels": [
+              439,
+              642,
+              481,
+              708
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.04216216216216216,
+              0.6767567567567567,
+              0.08756756756756756,
+              0.7481081081081081
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-far-boat": {
+            "sourcePixels": [
+              1137,
+              663,
+              1159,
+              694
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.7967567567567567,
+              0.6994594594594594,
+              0.8205405405405405,
+              0.7329729729729729
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-near-boat": {
+            "sourcePixels": [
+              1440,
+              658,
+              1515,
+              765
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-crescent": {
+            "sourcePixels": [
+              1360,
+              142,
+              1515,
+              223
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.5783783783783784,
+              0.1918918918918919,
+              0.7878378378378378,
+              0.3013513513513513
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          }
+        },
+        "caveat": "source-box projection only; matte/semantic correspondence and tiny anchors must be verified against first actual rendered frame before temporal review"
+      },
+      "9:16": {
+        "artProfile": "d-lake",
+        "approvedSourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+        "sourceSize": [
+          1672,
+          941
+        ],
+        "aspect": "9:16",
+        "domainRects": {
+          "sky": [
+            1255.75,
+            0,
+            416.25,
+            740
+          ],
+          "ground": [
+            660,
+            16,
+            520.3125,
+            925
+          ]
+        },
+        "rois": {
+          "sky": [
+            0.0,
+            0.38513513513513514,
+            0.9519519519519519,
+            0.5121621621621621
+          ],
+          "star-halo": [
+            0.0,
+            0.033783783783783786,
+            0.9471471471471471,
+            0.41216216216216217
+          ],
+          "water": [
+            0.0,
+            0.7772972972972974,
+            1.0,
+            0.9772972972972973
+          ],
+          "anchor-village": [
+            0.05765765765765766,
+            0.6205405405405405,
+            0.7687687687687688,
+            0.705945945945946
+          ],
+          "anchor-horizon": [
+            0.0,
+            0.5794594594594594,
+            0.3075075075075075,
+            0.652972972972973
+          ],
+          "anchor-far-boat": [
+            0.9167567567567567,
+            0.6994594594594594,
+            0.9590390390390391,
+            0.7329729729729729
+          ],
+          "anchor-crescent": [
+            0.25045045045045045,
+            0.1918918918918919,
+            0.6228228228228229,
+            0.3013513513513513
+          ]
+        },
+        "visibility": {
+          "sky": {
+            "sourcePixels": [
+              935,
+              285,
+              1652,
+              379
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 0.552649930264993,
+            "canvasROI": [
+              0.0,
+              0.38513513513513514,
+              0.9519519519519519,
+              0.5121621621621621
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "star-halo": {
+            "sourcePixels": [
+              1250,
+              25,
+              1650,
+              305
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 0.985625,
+            "canvasROI": [
+              0.0,
+              0.033783783783783786,
+              0.9471471471471471,
+              0.41216216216216217
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "water": {
+            "sourcePixels": [
+              530,
+              735,
+              1308,
+              920
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.6687821336760925,
+            "canvasROI": [
+              0.0,
+              0.7772972972972974,
+              1.0,
+              0.9772972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-village": {
+            "sourcePixels": [
+              690,
+              590,
+              1060,
+              669
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.05765765765765766,
+              0.6205405405405405,
+              0.7687687687687688,
+              0.705945945945946
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-horizon": {
+            "sourcePixels": [
+              660,
+              552,
+              820,
+              620
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.0,
+              0.5794594594594594,
+              0.3075075075075075,
+              0.652972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-cypress": {
+            "sourcePixels": [
+              125,
+              420,
+              210,
+              638
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-left-boat": {
+            "sourcePixels": [
+              439,
+              642,
+              481,
+              708
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-far-boat": {
+            "sourcePixels": [
+              1137,
+              663,
+              1159,
+              694
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.9167567567567567,
+              0.6994594594594594,
+              0.9590390390390391,
+              0.7329729729729729
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-near-boat": {
+            "sourcePixels": [
+              1440,
+              658,
+              1515,
+              765
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-crescent": {
+            "sourcePixels": [
+              1360,
+              142,
+              1515,
+              223
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.25045045045045045,
+              0.1918918918918919,
+              0.6228228228228229,
+              0.3013513513513513
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          }
+        },
+        "caveat": "source-box projection only; matte/semantic correspondence and tiny anchors must be verified against first actual rendered frame before temporal review"
+      },
+      "4:5": {
+        "artProfile": "d-lake",
+        "approvedSourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+        "sourceSize": [
+          1672,
+          941
+        ],
+        "aspect": "4:5",
+        "domainRects": {
+          "sky": [
+            1080,
+            0,
+            592,
+            740
+          ],
+          "ground": [
+            518.857142857143,
+            16,
+            740,
+            925
+          ]
+        },
+        "rois": {
+          "sky": [
+            0.0,
+            0.38513513513513514,
+            0.9662162162162162,
+            0.5121621621621621
+          ],
+          "star-halo": [
+            0.28716216216216217,
+            0.033783783783783786,
+            0.9628378378378378,
+            0.41216216216216217
+          ],
+          "water": [
+            0.01505791505791486,
+            0.7772972972972974,
+            1.0,
+            0.9772972972972973
+          ],
+          "anchor-village": [
+            0.23127413127413107,
+            0.6205405405405405,
+            0.7312741312741311,
+            0.705945945945946
+          ],
+          "anchor-horizon": [
+            0.19073359073359053,
+            0.5794594594594594,
+            0.40694980694980676,
+            0.652972972972973
+          ],
+          "anchor-far-boat": [
+            0.8353281853281851,
+            0.6994594594594594,
+            0.8650579150579149,
+            0.7329729729729729
+          ],
+          "anchor-crescent": [
+            0.47297297297297297,
+            0.1918918918918919,
+            0.7347972972972973,
+            0.3013513513513513
+          ]
+        },
+        "visibility": {
+          "sky": {
+            "sourcePixels": [
+              935,
+              285,
+              1652,
+              379
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 0.797768479776848,
+            "canvasROI": [
+              0.0,
+              0.38513513513513514,
+              0.9662162162162162,
+              0.5121621621621621
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "star-halo": {
+            "sourcePixels": [
+              1250,
+              25,
+              1650,
+              305
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.28716216216216217,
+              0.033783783783783786,
+              0.9628378378378378,
+              0.41216216216216217
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "water": {
+            "sourcePixels": [
+              530,
+              735,
+              1308,
+              920
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.936834373852369,
+            "canvasROI": [
+              0.01505791505791486,
+              0.7772972972972974,
+              1.0,
+              0.9772972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-village": {
+            "sourcePixels": [
+              690,
+              590,
+              1060,
+              669
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.23127413127413107,
+              0.6205405405405405,
+              0.7312741312741311,
+              0.705945945945946
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-horizon": {
+            "sourcePixels": [
+              660,
+              552,
+              820,
+              620
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.19073359073359053,
+              0.5794594594594594,
+              0.40694980694980676,
+              0.652972972972973
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-cypress": {
+            "sourcePixels": [
+              125,
+              420,
+              210,
+              638
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-left-boat": {
+            "sourcePixels": [
+              439,
+              642,
+              481,
+              708
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-far-boat": {
+            "sourcePixels": [
+              1137,
+              663,
+              1159,
+              694
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.8353281853281851,
+              0.6994594594594594,
+              0.8650579150579149,
+              0.7329729729729729
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          },
+          "anchor-near-boat": {
+            "sourcePixels": [
+              1440,
+              658,
+              1515,
+              765
+            ],
+            "domain": "ground",
+            "retainedBoxFraction": 0.0,
+            "status": "NOT_VISIBLE_IN_THIS_COMPOSITION"
+          },
+          "anchor-crescent": {
+            "sourcePixels": [
+              1360,
+              142,
+              1515,
+              223
+            ],
+            "domain": "sky",
+            "retainedBoxFraction": 1.0,
+            "canvasROI": [
+              0.47297297297297297,
+              0.1918918918918919,
+              0.7347972972972973,
+              0.3013513513513513
+            ],
+            "status": "MEASURE_AND_VISUALLY_CHECK"
+          }
+        },
+        "caveat": "source-box projection only; matte/semantic correspondence and tiny anchors must be verified against first actual rendered frame before temporal review"
+      }
+    }
+  },
+  "browser": "158.0.8127.0",
+  "distUnchanged": true,
+  "status": "FAIL_OR_UNVERIFIED_CAPTURE"
+}

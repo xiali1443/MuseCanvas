@@ -1,0 +1,357 @@
+{
+  "scope": "manual visual landmark localization in actual 9:16 sky band; narrow broad ROI proxy remains 0/7 (not pass). Normal-speed viewer still required; no relaxed threshold or replacement.",
+  "nativeSize": [
+    160,
+    284
+  ],
+  "patchPixels": 9,
+  "localSearchPixels": 7,
+  "observations": "The left pale blue brush below crescent can be traced continuously on actual ordered image crops. Approximate coordinate centers confirmed via secondary forward/backward patch correlation; matches on search edge or ambiguous are recorded, not counted as robust independent proxy.",
+  "frames": [
+    {
+      "name": "frame-00.png",
+      "t": 1.2,
+      "sha256": "25f2ca89304f093ecc31743b4ba26df8ffcb1917d76beb642aec332a9d9d7b63"
+    },
+    {
+      "name": "frame-01.png",
+      "t": 2.3,
+      "sha256": "c1c04c177685b050cd5ea317a10e4d16eba31a1aa0ddfb6382ba4685ebcffd7a"
+    },
+    {
+      "name": "frame-02.png",
+      "t": 3.4,
+      "sha256": "2e3e008b89c006aa4c7624f86c9772f169a53add962c5034e060e42665b7c9f0"
+    },
+    {
+      "name": "frame-03.png",
+      "t": 4.5,
+      "sha256": "067e08bf8ce4896954d2234389108e2207a4683d5380eb3e5a2823aa6d915b3c"
+    },
+    {
+      "name": "frame-04.png",
+      "t": 5.6,
+      "sha256": "37d81979eebc4320e51dc3e122b394058197565ad4672bda8c7ea6b677015037"
+    },
+    {
+      "name": "frame-05.png",
+      "t": 6.7,
+      "sha256": "878cd40100608e698a4447af51979594a9a7c70b4ac159988e1d62c43e7c11a4"
+    },
+    {
+      "name": "frame-06.png",
+      "t": 7.8,
+      "sha256": "59107b3f1bc9800c311d5594da724b90ba7e0e2e33fbfa4fff295827a12bd3ff"
+    },
+    {
+      "name": "frame-07.png",
+      "t": 8.9,
+      "sha256": "1696505afb64041a313e51fd1f792ef7695125b9a125fce2a8ac2c3c03ba16e1"
+    }
+  ],
+  "landmarks": {
+    "left-pale-blue-arc": {
+      "nativeCoordinates": [
+        [
+          22,
+          140
+        ],
+        [
+          23,
+          141
+        ],
+        [
+          30,
+          143
+        ],
+        [
+          33,
+          144
+        ],
+        [
+          29,
+          144
+        ],
+        [
+          26,
+          143
+        ],
+        [
+          25,
+          142
+        ],
+        [
+          26,
+          142
+        ]
+      ],
+      "pairs": [
+        {
+          "dx": 1,
+          "dy": 1,
+          "forwardNCC": 0.9180908494488165,
+          "zeroNCC": 0.5541011113619815,
+          "reverseNCC": 0.9180908494488161,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 7,
+          "dy": 2,
+          "forwardNCC": 0.9180313363123684,
+          "zeroNCC": 0.5683995756528224,
+          "reverseNCC": 0.9180313363123714,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": true
+        },
+        {
+          "dx": 3,
+          "dy": 1,
+          "forwardNCC": 0.9082095855055585,
+          "zeroNCC": 0.5397608580550066,
+          "reverseNCC": 0.9082095855055565,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -4,
+          "dy": 0,
+          "forwardNCC": 0.841565139880865,
+          "zeroNCC": 0.2442478391298582,
+          "reverseNCC": 0.8415651398808635,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -3,
+          "dy": -1,
+          "forwardNCC": 0.8839552688978168,
+          "zeroNCC": 0.4559137612391674,
+          "reverseNCC": 0.8839552688978177,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -1,
+          "dy": -1,
+          "forwardNCC": 0.9289483924399101,
+          "zeroNCC": 0.5824913909348641,
+          "reverseNCC": 0.9289483924399117,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 1,
+          "dy": 0,
+          "forwardNCC": 0.9053213517021764,
+          "zeroNCC": 0.7869812833326391,
+          "reverseNCC": 0.9053213517021775,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        }
+      ]
+    },
+    "center-arc-under-crescent": {
+      "nativeCoordinates": [
+        [
+          50,
+          134
+        ],
+        [
+          51,
+          133
+        ],
+        [
+          44,
+          130
+        ],
+        [
+          41,
+          128
+        ],
+        [
+          45,
+          130
+        ],
+        [
+          48,
+          132
+        ],
+        [
+          49,
+          133
+        ],
+        [
+          48,
+          133
+        ]
+      ],
+      "pairs": [
+        {
+          "dx": 1,
+          "dy": -1,
+          "forwardNCC": 0.8681954046095537,
+          "zeroNCC": 0.7181971976788007,
+          "reverseNCC": 0.8797103459166089,
+          "backErrorNativePx": 1.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -7,
+          "dy": -3,
+          "forwardNCC": 0.6233439122640738,
+          "zeroNCC": -0.1684229268272672,
+          "reverseNCC": 0.6343099236964059,
+          "backErrorNativePx": 13.152946437965905,
+          "atSearchEdge": true
+        },
+        {
+          "dx": -3,
+          "dy": -2,
+          "forwardNCC": 0.872954970826399,
+          "zeroNCC": 0.12723205080476663,
+          "reverseNCC": 0.8729549708263973,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 4,
+          "dy": 2,
+          "forwardNCC": 0.9270238841895315,
+          "zeroNCC": 0.4174907027844233,
+          "reverseNCC": 0.9270238841895347,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 3,
+          "dy": 2,
+          "forwardNCC": 0.794879629294095,
+          "zeroNCC": 0.31551619649174195,
+          "reverseNCC": 0.7948796292940942,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 1,
+          "dy": 1,
+          "forwardNCC": 0.8437692699356311,
+          "zeroNCC": 0.22439801112891156,
+          "reverseNCC": 0.8437692699356298,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -1,
+          "dy": 0,
+          "forwardNCC": 0.7907210691046508,
+          "zeroNCC": 0.7554323937101775,
+          "reverseNCC": 0.8021025832173081,
+          "backErrorNativePx": 1.0,
+          "atSearchEdge": false
+        }
+      ]
+    },
+    "right-rising-blue-stroke": {
+      "nativeCoordinates": [
+        [
+          107,
+          140
+        ],
+        [
+          110,
+          135
+        ],
+        [
+          109,
+          136
+        ],
+        [
+          103,
+          143
+        ],
+        [
+          103,
+          143
+        ],
+        [
+          106,
+          139
+        ],
+        [
+          109,
+          137
+        ],
+        [
+          110,
+          137
+        ]
+      ],
+      "pairs": [
+        {
+          "dx": 3,
+          "dy": -5,
+          "forwardNCC": 0.8562164173938214,
+          "zeroNCC": 0.19151244838461778,
+          "reverseNCC": 0.8562164173938227,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -1,
+          "dy": 1,
+          "forwardNCC": 0.8196280727820686,
+          "zeroNCC": 0.6840245018081076,
+          "reverseNCC": 0.8822732576677687,
+          "backErrorNativePx": 1.4142135623730951,
+          "atSearchEdge": false
+        },
+        {
+          "dx": -6,
+          "dy": 7,
+          "forwardNCC": 0.7301445507350847,
+          "zeroNCC": 0.3804262409334391,
+          "reverseNCC": 0.7313204504342754,
+          "backErrorNativePx": 2.23606797749979,
+          "atSearchEdge": true
+        },
+        {
+          "dx": 0,
+          "dy": 0,
+          "forwardNCC": 0.9141142516122392,
+          "zeroNCC": 0.9141142516122392,
+          "reverseNCC": 0.9141142516122408,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 3,
+          "dy": -4,
+          "forwardNCC": 0.8025323107721377,
+          "zeroNCC": 0.0815418553763215,
+          "reverseNCC": 0.8025323107721376,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 3,
+          "dy": -2,
+          "forwardNCC": 0.7347262284705484,
+          "zeroNCC": 0.5281801065717004,
+          "reverseNCC": 0.8174273026695477,
+          "backErrorNativePx": 1.4142135623730951,
+          "atSearchEdge": false
+        },
+        {
+          "dx": 1,
+          "dy": 0,
+          "forwardNCC": 0.9414766017896696,
+          "zeroNCC": 0.8741981511466903,
+          "reverseNCC": 0.9414766017896689,
+          "backErrorNativePx": 0.0,
+          "atSearchEdge": false
+        }
+      ]
+    }
+  }
+}

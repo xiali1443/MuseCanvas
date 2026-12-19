@@ -1,0 +1,140 @@
+{
+  "scope": "real matched default no-audio observed editor clips (VFR), no interpolation, no time speed change; side-by-side aligns first observed frame of independent actual 8s playback, not phase-lock or physical frame-rate proof. Cut each pair to shorter true observed clip length. All source default no-audio captures passed predeclared cadence. No normal speed QA claim; video for independent user review.",
+  "sources": [
+    {
+      "scene": "starry-reverie",
+      "left": {
+        "sourceVersion": "v1.0",
+        "reviewSHA256": "558b4537e56d553711cfb0df967a1ea1bb651e350f3136dfcff68936f442cc0f",
+        "captureSHA256": "d4466c24ec180a5116ea43bc3f7ff070b2eb0351b2c3acf51407949168589a27",
+        "clipSeconds": "6.520000",
+        "observedMs": 6537.822961807251,
+        "maxGapMs": 349.9870300292969
+      },
+      "right": {
+        "sourceVersion": "v1.1 候选 D",
+        "reviewSHA256": "e7e4f9a270d66d3441b6bc8d374cb34bc3c0930cabacf70fd7b1ae927f6ec691",
+        "captureSHA256": "9e06119ae64cde4bf71f09d16ddfe48ad757cf116d3e3307c58ce2d5d646424d",
+        "clipSeconds": "6.640000",
+        "observedMs": 6672.859907150269,
+        "maxGapMs": 433.3159923553467
+      },
+      "pairedClip": "1-starry-reverie-actual-ab.mp4",
+      "pairedSHA256": "2a02a3bebc6a1c008b39e7686a722567666ca45ee6134a831b37395070bfd020",
+      "pairedProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 624,
+            "r_frame_rate": "25/1",
+            "avg_frame_rate": "300/23"
+          }
+        ],
+        "format": {
+          "duration": "6.440000",
+          "size": "1773563"
+        }
+      }
+    },
+    {
+      "scene": "two-moons",
+      "left": {
+        "sourceVersion": "v1.0",
+        "reviewSHA256": "968baf2b6f33cb5ceef297838c5f0351a1cc8ff60c9e217957b9c3ab8eabed5c",
+        "captureSHA256": "acbf36737800148a30aac1870d8f899c09a67033c20323c937725bcc9f2e3bc6",
+        "clipSeconds": "7.000000",
+        "observedMs": 6937.854051589966,
+        "maxGapMs": 249.98998641967773
+      },
+      "right": {
+        "sourceVersion": "v1.1 C2",
+        "reviewSHA256": "1cd935e3688c265a844c3fb1871d7e2e48b5ec78a0df8f0c971eee894c986af8",
+        "captureSHA256": "ba60cd208f7dc410f5c5c05d9f6c84ff3bcecf114925b22a15aae87d532ed42f",
+        "clipSeconds": "6.760000",
+        "observedMs": 6805.149078369141,
+        "maxGapMs": 399.98412132263184
+      },
+      "pairedClip": "2-two-moons-actual-ab.mp4",
+      "pairedSHA256": "ba0126a1c390e32eba386f597e93b06dd45392eb41fe507834755ea8309dcad7",
+      "pairedProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 624,
+            "r_frame_rate": "25/1",
+            "avg_frame_rate": "500/33"
+          }
+        ],
+        "format": {
+          "duration": "6.600000",
+          "size": "697733"
+        }
+      }
+    },
+    {
+      "scene": "bloom-within",
+      "left": {
+        "sourceVersion": "v1.0",
+        "reviewSHA256": "565c460b879323bf20be672c987ad771037bea70a108ed69b4f3d4a8a3d1206f",
+        "captureSHA256": "5d40f7c2feaf5eea102370457921c2ccbf2374dec178089862921523282baaec",
+        "clipSeconds": "7.040000",
+        "observedMs": 7051.568984985352,
+        "maxGapMs": 266.65616035461426
+      },
+      "right": {
+        "sourceVersion": "v1.1 C2",
+        "reviewSHA256": "9d0adbfd97a630756734e207db770aabaa10fc6073cb1b5f25ae132363c09c46",
+        "captureSHA256": "b0c1535637bbb80091b7d154e45262b3330ca9531a69ff958a8b4742b674414a",
+        "clipSeconds": "7.000000",
+        "observedMs": 6955.566883087158,
+        "maxGapMs": 266.65592193603516
+      },
+      "pairedClip": "3-bloom-within-actual-ab.mp4",
+      "pairedSHA256": "b279b48ae9075c99ddf0130a3d762e5b97a4fe0b7d62017da16377ecfa645f2e",
+      "pairedProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 624,
+            "r_frame_rate": "25/1",
+            "avg_frame_rate": "1400/87"
+          }
+        ],
+        "format": {
+          "duration": "6.960000",
+          "size": "715137"
+        }
+      }
+    }
+  ],
+  "final": {
+    "file": "MuseCanvas-v1.0-v1.1-真实动态对比.mp4",
+    "sha256": "cb38638c5be1e2cfc712f1db5c032f1296d169aa69436ea76238329278bea939",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 624,
+          "r_frame_rate": "25/1",
+          "avg_frame_rate": "7400/501"
+        }
+      ],
+      "format": {
+        "duration": "20.040000",
+        "size": "3184866"
+      }
+    }
+  }
+}
