@@ -1,0 +1,13 @@
+{
+  "note": "Targeted exact author-state re-capture of flower default music live cadence. Initial UNVERIFIED 533ms evidence retained; all other accepted captures from full first C2 real run. No normal-speed perception approval implied.",
+  "sources": {
+    "two-moons/no-audio/default-live": "initial",
+    "two-moons/loud/default-live": "initial",
+    "two-moons/loud/high-live": "initial",
+    "bloom-within/no-audio/default-live": "initial",
+    "bloom-within/loud/default-live": "targeted-cadence-retry",
+    "bloom-within/loud/high-live": "initial"
+  },
+  "baselineEvidence": "../v1.1-perceptual-c1 (same v1.0 freeze; not duplicated)",
+  "candidateCommit": "006c4649866c0e02c2a2295692b6c5fa321dfec6"
+}
