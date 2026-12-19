@@ -1,0 +1,400 @@
+{
+  "frameCount": 77,
+  "observedMs": 7033.809185028076,
+  "actualPlayheadDelta": 7.979,
+  "timestampBasis": "CDP actual",
+  "maxGapMs": 333.32085609436035,
+  "cadenceEvidenceAdequate": true,
+  "layoutDriftCSSPx": 0.0,
+  "nativeScrollOffsetStable": true,
+  "noLumaJumps": true,
+  "reviewFile": "review.mp4",
+  "reviewSHA256": "11b0aae035c4cc00b3d2e168a6f3da6597ab7887139e755116afa466ce41b12e",
+  "frames": [
+    {
+      "file": "canvas/frame-00000.png",
+      "sha256": "fee05023034dfc71404c9479c7b0e24e10bb372a7e6ce560960f1795b44c976d",
+      "elapsedMs": 0.0
+    },
+    {
+      "file": "canvas/frame-00001.png",
+      "sha256": "6f4041da4ab81049cfc28a1ec2df27ce4d78ebe0649f42c411a752426c356c09",
+      "elapsedMs": 17.422199249267578
+    },
+    {
+      "file": "canvas/frame-00002.png",
+      "sha256": "085a004236273ca94b9d465c7d7e54a3a656004c67e9146573e73f8eeccec728",
+      "elapsedMs": 50.75407028198242
+    },
+    {
+      "file": "canvas/frame-00003.png",
+      "sha256": "16192ce3e03cccb0f51490fab014748622f5b73fb25470f6c3445bf20834fc46",
+      "elapsedMs": 67.42000579833984
+    },
+    {
+      "file": "canvas/frame-00004.png",
+      "sha256": "5fe3a4021c3f3bd032b3544025303a8db9e8ecd6d2d9e01e615a80b22c6fe0ff",
+      "elapsedMs": 84.08617973327637
+    },
+    {
+      "file": "canvas/frame-00005.png",
+      "sha256": "3d19219f91727ebbc36807081fa7a39dbf15ed912eb46f80972ae2f3fb00db01",
+      "elapsedMs": 100.75211524963379
+    },
+    {
+      "file": "canvas/frame-00006.png",
+      "sha256": "f1dd359f8b8578bae12f49e53a74458e31292a7d68962c70a82aab324a93b9d6",
+      "elapsedMs": 117.41805076599121
+    },
+    {
+      "file": "canvas/frame-00007.png",
+      "sha256": "4a14cf32281663a082d50c16e826df179e8e918fa1eaa0d2f5ae01c41a9c3322",
+      "elapsedMs": 134.08398628234863
+    },
+    {
+      "file": "canvas/frame-00008.png",
+      "sha256": "2f9a6a8822c2b845b6fe43f044fb78018f9cb6194f89e5f8d48989ad65f720eb",
+      "elapsedMs": 150.75111389160156
+    },
+    {
+      "file": "canvas/frame-00009.png",
+      "sha256": "dfe427c63152f3e25ce108db2575fc57cc92cfd6e9b7945d0b3cf8861ed8eede",
+      "elapsedMs": 167.41704940795898
+    },
+    {
+      "file": "canvas/frame-00010.png",
+      "sha256": "a9df8b2e8d2a82abc2cbeb1cfa3729ac4f4f6a820df770e0206590aa58a04fed",
+      "elapsedMs": 184.0829849243164
+    },
+    {
+      "file": "canvas/frame-00011.png",
+      "sha256": "3da897e011eb56d9ffd543b294b9db8106a7f9713729964caddf9ea5e2aceaca",
+      "elapsedMs": 400.7411003112793
+    },
+    {
+      "file": "canvas/frame-00012.png",
+      "sha256": "837ed654b7798e8f498c04c5e91e8177007e28f874624be783142ac5cf0e9fab",
+      "elapsedMs": 534.0690612792969
+    },
+    {
+      "file": "canvas/frame-00013.png",
+      "sha256": "1877f523a8e90e62eb808659b39cf1fee1fcc9e69f26f73b25238f2777fd3086",
+      "elapsedMs": 617.3989772796631
+    },
+    {
+      "file": "canvas/frame-00014.png",
+      "sha256": "bff5eff8421b5b4b5c317f363b46b691e3e4c191d50c7ace3d5066635a52761c",
+      "elapsedMs": 684.063196182251
+    },
+    {
+      "file": "canvas/frame-00015.png",
+      "sha256": "dac1bdf73321d419e1f319e03772bd8abf3efdac0cc8d9b730f5df1485751a06",
+      "elapsedMs": 767.3931121826172
+    },
+    {
+      "file": "canvas/frame-00016.png",
+      "sha256": "0c4d61b0d6bb0e73f7474cf848e35ff600d4b539bb90dedc9f21f32665b055ef",
+      "elapsedMs": 834.057092666626
+    },
+    {
+      "file": "canvas/frame-00017.png",
+      "sha256": "af3627a7c917aa0b732bca49d51dc0a46c7681644190ed7466273bad75dc1384",
+      "elapsedMs": 867.3880100250244
+    },
+    {
+      "file": "canvas/frame-00018.png",
+      "sha256": "33aa633c32afa8b624645f8da81821af4eacc13d43bc2f1f8816e2a2e10d255b",
+      "elapsedMs": 1000.7162094116211
+    },
+    {
+      "file": "canvas/frame-00019.png",
+      "sha256": "c633e0f61ed824ae0dba3b4772f12c3609d85457e39e667f1e819a8d0f731541",
+      "elapsedMs": 1084.0461254119873
+    },
+    {
+      "file": "canvas/frame-00020.png",
+      "sha256": "8ae5eb06739ecde2e5d82a50aec582156b3ba9e8485f3b50f94c04fc860b544e",
+      "elapsedMs": 1200.7081508636475
+    },
+    {
+      "file": "canvas/frame-00021.png",
+      "sha256": "62f0a73a9a6bd78cce110b7108d899216b4def3821fa68985c53a43dffdc3189",
+      "elapsedMs": 1484.03000831604
+    },
+    {
+      "file": "canvas/frame-00022.png",
+      "sha256": "41838a73c85cd8b09827d8af06788d50adc46c941e837bbd463085bef3859c58",
+      "elapsedMs": 1617.3582077026367
+    },
+    {
+      "file": "canvas/frame-00023.png",
+      "sha256": "7e360e8c719def6ea8d94d144ce0993bca15505f586a280ef127373717ee71c6",
+      "elapsedMs": 1700.688123703003
+    },
+    {
+      "file": "canvas/frame-00024.png",
+      "sha256": "9e05aecfbb2357fce495a18f5e3089612f6ac4ca980b7019d22e0da1fc3757f0",
+      "elapsedMs": 1767.3530578613281
+    },
+    {
+      "file": "canvas/frame-00025.png",
+      "sha256": "f2a531dc5917d3ac1258903c3c24d5720bb706886f3c68cdf5e32a0d3dccfa6a",
+      "elapsedMs": 1867.3491477966309
+    },
+    {
+      "file": "canvas/frame-00026.png",
+      "sha256": "05f53f644c1f9cf7711eff5ba0c703f475b90a4ae6be8fc100ea96a50a33ea4a",
+      "elapsedMs": 1950.679063796997
+    },
+    {
+      "file": "canvas/frame-00027.png",
+      "sha256": "4bd1a0e164c42e88035c96af23b8be48d725862d3d2cb3dccc760839ce8a6392",
+      "elapsedMs": 2034.0089797973633
+    },
+    {
+      "file": "canvas/frame-00028.png",
+      "sha256": "825704ed8ecd3da58ffe4c3b93df8ea08f4fba915c6ed3ffcedf75f549489631",
+      "elapsedMs": 2084.0060710906982
+    },
+    {
+      "file": "canvas/frame-00029.png",
+      "sha256": "356557163567f77c7c5d7810161bc0e867c71745992326d0c8ed921f63a2d427",
+      "elapsedMs": 2167.3359870910645
+    },
+    {
+      "file": "canvas/frame-00030.png",
+      "sha256": "c2e9f9fa696da2257d11c4d9699ce48da7759c99b519169918e5c17f69bf0ab3",
+      "elapsedMs": 2250.6661415100098
+    },
+    {
+      "file": "canvas/frame-00031.png",
+      "sha256": "be283556a6c448cbd2a16c49597af3180d989ebc4c24ec1253910ff806bd80f1",
+      "elapsedMs": 2583.98699760437
+    },
+    {
+      "file": "canvas/frame-00032.png",
+      "sha256": "6c66a72db48ec086d367d7ca59f627a3993ce727c3358f207a365ee964253908",
+      "elapsedMs": 2600.6531715393066
+    },
+    {
+      "file": "canvas/frame-00033.png",
+      "sha256": "fd428ddcdce4dd982e9ccea101d033d5facc0654ba21b1d8c0fc728cce843b2e",
+      "elapsedMs": 2700.6490230560303
+    },
+    {
+      "file": "canvas/frame-00034.png",
+      "sha256": "c5cb18d3edf3b3c51deb1efc140b4eff359dbf03c0d1e6dc32583d1dd6c7e898",
+      "elapsedMs": 2783.97798538208
+    },
+    {
+      "file": "canvas/frame-00035.png",
+      "sha256": "788cc6cd3aa452b5bc4d48757128ff9c88118010edc2cd1138ad7589345692e4",
+      "elapsedMs": 2867.3081398010254
+    },
+    {
+      "file": "canvas/frame-00036.png",
+      "sha256": "ab70bbe59c5a8b1f4592a7be824bc350e6814eed9d9325ae4bdc33cb8487f90b",
+      "elapsedMs": 2950.639009475708
+    },
+    {
+      "file": "canvas/frame-00037.png",
+      "sha256": "cbfc905d91c809626aeea16f861c11f5de65839426bc2d3d5a192a7705162908",
+      "elapsedMs": 3083.966016769409
+    },
+    {
+      "file": "canvas/frame-00038.png",
+      "sha256": "22ad06ae9725340476d481780bf8c701c292d137020fb1c35773200a1b85fad8",
+      "elapsedMs": 3183.9630603790283
+    },
+    {
+      "file": "canvas/frame-00039.png",
+      "sha256": "71dc5e77e5679ccd27a320f1793cfcec156ce5b235f9852832e729d97af0da35",
+      "elapsedMs": 3250.6260871887207
+    },
+    {
+      "file": "canvas/frame-00040.png",
+      "sha256": "ddc6fe90db55a8c580f3733bf8b8fbe6a80db9bbbc88e799ba3e3964163b6e4d",
+      "elapsedMs": 3350.62313079834
+    },
+    {
+      "file": "canvas/frame-00041.png",
+      "sha256": "1220c005bf52de68a28b5493c0b2f64b07a0c92445fb4dfcbda0e325551d35b9",
+      "elapsedMs": 3583.94718170166
+    },
+    {
+      "file": "canvas/frame-00042.png",
+      "sha256": "64f08c420342bcdc5c5e4770611cf858df46a32a67b53e7fba2968029a2e25b8",
+      "elapsedMs": 3667.2770977020264
+    },
+    {
+      "file": "canvas/frame-00043.png",
+      "sha256": "ad2ec965e791f84d74f6f823d4bfb0fa3673874ee37363037b0e4465c0e67596",
+      "elapsedMs": 3750.606060028076
+    },
+    {
+      "file": "canvas/frame-00044.png",
+      "sha256": "f48c371fe9fac09e857dfd11ff77ec46abe90e72f8a5fbac975cfa6c4127218f",
+      "elapsedMs": 3800.6041049957275
+    },
+    {
+      "file": "canvas/frame-00045.png",
+      "sha256": "ee9dd8848c4e904c1e2d33b6ce38e1eada0cb69a322453f6a8c8d435af8f92c7",
+      "elapsedMs": 3900.6001949310303
+    },
+    {
+      "file": "canvas/frame-00046.png",
+      "sha256": "28738259c1228a6d0808451f1e850f7a1d0603032165ed849aa0ab1f18bd70a2",
+      "elapsedMs": 3983.9301109313965
+    },
+    {
+      "file": "canvas/frame-00047.png",
+      "sha256": "bc5334f4fa9d88b599f33ced58a46cd6e6b988286595748eb5099d92663d2b4b",
+      "elapsedMs": 4067.2600269317627
+    },
+    {
+      "file": "canvas/frame-00048.png",
+      "sha256": "5febc3674ba7c65d83ae7be8353578d56b81da0e9ed66280179fc2cfd21a042f",
+      "elapsedMs": 4167.257070541382
+    },
+    {
+      "file": "canvas/frame-00049.png",
+      "sha256": "dab11a8f760fa4d54662253b9706f4a756b85168ec0df199a9f2cdf35ff3994f",
+      "elapsedMs": 4233.921051025391
+    },
+    {
+      "file": "canvas/frame-00050.png",
+      "sha256": "74614a9bed73727a48eee76fdfb3d6a96bd4b7c24e4e9f4d15d5d50fd8040e4f",
+      "elapsedMs": 4333.917140960693
+    },
+    {
+      "file": "canvas/frame-00051.png",
+      "sha256": "db8f8e5775895092d8ce3b3fb325242ddd574cb7e7566115e533c700032d245e",
+      "elapsedMs": 4583.907127380371
+    },
+    {
+      "file": "canvas/frame-00052.png",
+      "sha256": "184e7745650c28d45630b43ab6bf12ba3f0f4c4cb7350b69eee311bd95c78474",
+      "elapsedMs": 4650.57110786438
+    },
+    {
+      "file": "canvas/frame-00053.png",
+      "sha256": "33fc0c7d0ed783dbb120e472428f4000532a46c4f4c25c351b4d6585532f1a9e",
+      "elapsedMs": 4750.567197799683
+    },
+    {
+      "file": "canvas/frame-00054.png",
+      "sha256": "9f61b18a6eb21c51d631b9ab5a9b8213919761c0acf25773eddca0f411f527ff",
+      "elapsedMs": 4817.229986190796
+    },
+    {
+      "file": "canvas/frame-00055.png",
+      "sha256": "aab21ff19068cf039e45ab7d9a21d96ec4b146b28ecb47e8e05eeb9038f27a64",
+      "elapsedMs": 4900.561094284058
+    },
+    {
+      "file": "canvas/frame-00056.png",
+      "sha256": "585c837197494b592a6cc318ec12b4a77f491e128aed7fb90d770d168b2d82c0",
+      "elapsedMs": 4983.890056610107
+    },
+    {
+      "file": "canvas/frame-00057.png",
+      "sha256": "72587b439694e6b48b9d8b6ee5f16bcb35968ab8e2464a8d4539f48558a2972b",
+      "elapsedMs": 5083.88614654541
+    },
+    {
+      "file": "canvas/frame-00058.png",
+      "sha256": "607ce97ef4534611627055bb7326a03ac98b49ad3ea82894d474e64de846cc28",
+      "elapsedMs": 5167.216062545776
+    },
+    {
+      "file": "canvas/frame-00059.png",
+      "sha256": "2373258eb1040721490d9feb0619756eff7ba72c64ff929f9199e8a805b3704a",
+      "elapsedMs": 5250.547170639038
+    },
+    {
+      "file": "canvas/frame-00060.png",
+      "sha256": "fcd63b1a5517b9b12e7a68215eb458dba7aee5e5ef721ee2e69784d945811f47",
+      "elapsedMs": 5317.2101974487305
+    },
+    {
+      "file": "canvas/frame-00061.png",
+      "sha256": "687c2ddddfa1739afb9cd6c2e10518dd7c44208cc71e759ba6cd08f47a247014",
+      "elapsedMs": 5567.201137542725
+    },
+    {
+      "file": "canvas/frame-00062.png",
+      "sha256": "e6f3628faf38a6770b3b1eb8b9c2ec621c7ce8661947c5893eb649fd6810a7ea",
+      "elapsedMs": 5683.863162994385
+    },
+    {
+      "file": "canvas/frame-00063.png",
+      "sha256": "812c6de81168d5dff5defd25eb903d405de3c626139f6bff489c4d282d93e737",
+      "elapsedMs": 5767.192125320435
+    },
+    {
+      "file": "canvas/frame-00064.png",
+      "sha256": "c75c8307ddd75621d38a1256a4ff3cff6f278ebfe0d79d892c44b936d2cc2791",
+      "elapsedMs": 5850.522994995117
+    },
+    {
+      "file": "canvas/frame-00065.png",
+      "sha256": "919bd79ee0e7364a52e3d7df2ce01877af485c0caa2e532fa38790f634153f26",
+      "elapsedMs": 5933.852195739746
+    },
+    {
+      "file": "canvas/frame-00066.png",
+      "sha256": "1ec5faac73bc72515061ab7197ea4b8c17c332eb8a3c2147a137fe25eca6e0e4",
+      "elapsedMs": 6033.849000930786
+    },
+    {
+      "file": "canvas/frame-00067.png",
+      "sha256": "5a7517d1dc16b6e066e5bf03f43984bec36b0121924e28fe9164705c16e86fba",
+      "elapsedMs": 6067.18111038208
+    },
+    {
+      "file": "canvas/frame-00068.png",
+      "sha256": "72167a4155600e67f0c15773eaa7a8193b470f1e1d64966e2078c86a3ee9cbbf",
+      "elapsedMs": 6150.511026382446
+    },
+    {
+      "file": "canvas/frame-00069.png",
+      "sha256": "13b2764e1f048a854f1f7daca298b5a40e37c4ee0d450c369332ad1b59dd2953",
+      "elapsedMs": 6217.175006866455
+    },
+    {
+      "file": "canvas/frame-00070.png",
+      "sha256": "921bea4f8ee404f9e5956be9d4bc29eda931a0a1f2000969e0b14942a9d797c7",
+      "elapsedMs": 6300.5051612854
+    },
+    {
+      "file": "canvas/frame-00071.png",
+      "sha256": "afe271395e89e7a429957232eb49e394dfaa192ad4fdd6521acada6885121ac4",
+      "elapsedMs": 6550.494194030762
+    },
+    {
+      "file": "canvas/frame-00072.png",
+      "sha256": "37e01c3272697464b30f821c01f202fde33dedf209f3144d10a12dccd90f0e9d",
+      "elapsedMs": 6633.825063705444
+    },
+    {
+      "file": "canvas/frame-00073.png",
+      "sha256": "8c01a02fe4d80fb96a824dedb26c0076450cc12825329239d70984e807f08620",
+      "elapsedMs": 6700.488090515137
+    },
+    {
+      "file": "canvas/frame-00074.png",
+      "sha256": "4af4b1021acd52428f44c2f3ceba1472aa3814b99b4583e215f411a1d1199536",
+      "elapsedMs": 6767.1520709991455
+    },
+    {
+      "file": "canvas/frame-00075.png",
+      "sha256": "a8b06932d49a568cdc8e0c99ac6b08463221674856fa1456a2668782ca798292",
+      "elapsedMs": 6867.148160934448
+    },
+    {
+      "file": "canvas/frame-00076.png",
+      "sha256": "823f8159ac22ea181e0ebf41358fefd0e57cec8cc92454178873ac5c1e7f7ec7",
+      "elapsedMs": 7033.809185028076
+    }
+  ]
+}
