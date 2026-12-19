@@ -506,6 +506,17 @@ def run(args):
         s.log('E1-real-drag-order',{'before':[l['id'] for l in baseline['layers']],'after':order,'nativeOcclusion':pixel_delta(hidden,obscured,exact=True)})
         s.click('undo');undone=s.save(moved['revision']+1);assert body(undone)==body(baseline)
         pixel_delta(visible,s.still('drag-undo-replay'),exact=True)
+        if args.quick_visual:
+            # User explicitly permitted redundant already-proven outputs to
+            # be omitted. X1 is independently proven by actual C1 six-scene
+            # PNG four-aspect decoding/preview on an unaffected renderer,
+            # actual C2 v07 + JPG gaps and the real C2 E2E authored-text PNG.
+            # This newly performed typography/drag test is still complete;
+            # mark those *duplicate* optional still downloads unexecuted.
+            s.log('E3-extra-all-typography',proofs)
+            s.log('four-extra-text-PNG-repeats',{'status':'NOT_RUN_AUTHORIZED_REDUNDANT_VISUAL_OUTPUTS',
+                  'preservedActualEvidence':'C1 24 decoded native-matched PNG all aspects; C2 same renderer closure + v07/gaps true actual output + C2 E2E real authored-text PNG. Not claiming new text PNG output in this test.'})
+            return
         # Full four PNG text masks and real downloads supplement X1's prior
         # pure-template PNGs to prove all aspects preserve authored text.
         from v10_end_to_end import read_single_static

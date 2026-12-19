@@ -8,3 +8,5 @@ The initial 1.0 C1 executable was byte-identical to the accepted 0.9 C5 build. I
 Current C2 actual independent evidence: [final template regression](qa/v1.0-final-template-regression-report.md), [C2 stability including a new full 30-minute run](qa/v1.0-c2-stability-report.md), [all 14 end-to-end stages verified](qa/v1.0-e2e-regression-report.md), [60/60 original assistant checks](qa/v1.0-ai-regression-report.md), and [song/Lite unchanged-path audit](qa/v1.0-song-lite-impact.md). Refer to QA_REPORT.md for the complete final scope. No scores or remote state are inferred from plans.
 
 [Media regression](qa/v1.0-media-regression-report.md) and [UX/LRC/timeline regression](qa/v1.0-ux-regression-report.md) document actual tested formats and interaction limitations.
+
+[Final independent visual review](qa/v1.0-final-visual-review.md) and [technical rubric](qa/v1.0-technical-rubric-report.md) establish the exact C2 technical subtotal 278/3 out of 98, all required category gates and no open P0/P1. The final independent deliverable and remote receipts establish the completed formal version.

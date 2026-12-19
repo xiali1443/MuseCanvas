@@ -26,3 +26,5 @@
 
 - [Media regression](docs/qa/v1.0-media-regression-report.md): 14 original actual media checks + 6 missing JPG/GIF export format checks = 20/20; actual offline source-enabled software clock max 48.708 ms, not physical sync.
 - [UX / timed lyrics / timeline](docs/qa/v1.0-ux-regression-report.md): 8 real UX PASS, 1 native desktop 200% zoom UNVERIFIED (equivalent 683×384/DPR2 verified), full actual LRC 9/9 and timeline 4/4; context-loss actual same C2 recovery evidence reused.
+
+- [Final independent visual review](docs/qa/v1.0-final-visual-review.md) and [technical scoring](docs/qa/v1.0-technical-rubric-report.md): 13 actual final capture groups reviewed, 390 fixed weighted technical checkpoints (380 PASS, 10 UNVERIFIED, no failed release blocker); exact technical S=278/3 out of 98. All four category minimums and P0/P1 gate met. Actual deliverable scoring D1/D2 and remote verification are separate completion receipts, not included in S.

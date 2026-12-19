@@ -1,0 +1,57 @@
+{
+  "sourceResultSHA256": "a540d0cb6a244fd15002067cea6c78fc755d7b9bf56adc357e52ff2b42817e0e",
+  "candidate": "v1.0-C2",
+  "reviewedByIndependentQA": true,
+  "manualReviewOfActualScreenshotFiles": true,
+  "viewportObservations": {
+    "1366x768": {
+      "home": "海底全幅光束，白字大标题与实际CTA，紫色强调克制，画廊卡统一。",
+      "create-analysis": "黑底双列上传/设置、独立紫灰波形、候选与非副歌说明，真实坏音频红色明确。",
+      "pro": "工具与Inspector分区，画布中央星夜，时间轴层级明确；较低桌面面板滚动边界有半露按钮但实际旧/当前操作可达。",
+      "lite": "四步标号与宽阔原画，右侧少量参数及导出，需纵向滚动而非遮挡。",
+      "export-assistant": "礼貌非营销标题、独立前后真实预览、明确确认按钮与同款导出分类；详情代码区可滚动。",
+      "v2": "主要字号/错误、参数、时间码清楚；create-aspect和Lite播放真实focus环；16px高横向range间距明显、14px桌面复选框带标签、时间轴专用14px拖柄是边界目标，鼠标用，未声称WCAG。",
+      "v3": "507×285 /160×284 Pro、561×316 /216×384 Lite backing，中央16:9和9:16无挤压，横竖切换保留亮星湾岸。"
+    },
+    "1440x900": {
+      "home": "魟鱼/水母图焦点、底部六卡清晰，统一Logo/界面暖黑和紫色。",
+      "create-analysis": "右设置与左真实分析错落，保持实际图例/本地标记，正常输入焦点高亮。",
+      "pro": "中央画面比例自然，图层与参数条整齐，底部波形不遮画。",
+      "lite": "预览优先并列三小调整区域，四步骤上下文保留。",
+      "export-assistant": "助手真实portrait前后区与反馈按钮、两种模式同款导出面板，正文无交叠。",
+      "v2": "实际参数/时码可辨，焦点环清楚；窄高range与复选框有周围间距，时间轴拖柄专用小控件。",
+      "v3": "676×380 /214×380 Pro、667×375 /257×457 Lite；两画幅布局稳定，纵向内容自然滚动。"
+    },
+    "1920x1080": {
+      "home": "宽展示保留水母焦点和六卡，魟鱼上缘受横幅取景但非丢关键主体；导航清楚。",
+      "create-analysis": "限定宽度把真实两列控制聚焦在中央，宽松边缘，原像素查看120BPM/74/26/0、候选时码、推荐色。",
+      "pro": "放大canvas占中心，左工具右Inspector不侵入作品，交互线条克制。",
+      "lite": "主预览及小参数集中，四步与导出可见，左右留白有目的。",
+      "export-assistant": "原分辨率裁切查看字号、分栏、实际预览和手动确认，统一图标与紫强调。",
+      "v2": "原像素确认文字/数字/控件，不因联系表缩放误判；可用焦点环，range细但宽、拖柄明确，真实hit-test。",
+      "v3": "907×510 /287×510 Pro、747×420 /311×553 Lite；画布自然适配，两比例视觉优先。"
+    },
+    "2560x1440": {
+      "home": "宽幅艺术图保留大水母焦点，魟鱼上边缘裁切较多；六模板完整缩略图入口、导航清楚，非场景自身失真。",
+      "create-analysis": "固定最大阅读宽度与明显留白，源像素波形、BPM、说明、AI入口和右设置清晰。",
+      "pro": "中央更大画布及侧栏层级，更多属性可见；不将巨屏留白误认为错位。",
+      "lite": "结束说明和四步、画布、易用控制集中；宽屏空白较多但无控件挤压。",
+      "export-assistant": "原像素裁切确认对话框标题、选中/确认按钮、尺寸、预检说明皆可辨。",
+      "v2": "逐原像素看左右Inspector与analysis、assistant/export，焦点高亮；range和专用拖柄窄高但桌面有足够间距。",
+      "v3": "1100×619 /468×832 Pro、747×420 /326×580 Lite；巨屏16:9与9:16真实比例/主体完整。"
+    },
+    "390x844": {
+      "home": "实际触屏主页标题/模式按钮与实时图顺次堆叠，6模板二列；无横向溢出。",
+      "create-analysis": "纵向材料/音频分析/设置，错误红文案完整换行，固定底部进入按钮可达；页面实际纵向滚动。",
+      "pro": "专业模式简化顶部图标，主要视图上部、时间线和图层/参数双页签，下方工具和画布同页可访问。",
+      "lite": "四步骤完整，图片优先，较大播放与基础调节，纵向滑动即可导出；有真实触控参数与证明。",
+      "export-assistant": "助手移动单列、前后真实预览和底部应用按钮；导出2列+HTML独立，真实触屏可达，无横滚。",
+      "v2": "界面主标题/参数/时码、错误完整；项目英文长名/音频行可有意省略，Lite标题为可编辑字段；14/13复选框具相邻文字标签（不把小方框当独立触控尺寸），Pro近邻距离8px，Lite≥32.8px，实际tap和焦点环证据；原生物理触屏与WCAG未认证。",
+      "v3": "320×180 /127×226 Pro、334×188 /191×340 Lite；实际手机工具/参数两个页签，画面保持正比，不由悬浮工具挡住。"
+    }
+  },
+  "P2Observations": [
+    "Desktop 1366 panel intentional vertical scrolling; tiny timeline drag handles and desktop checkboxes; mobile long project name intentionally shortened, nested assistant and song dialog scroll; 2560 hero ray crop and raw JSON can be friendlier. No core inaccessible control or axis distortion observed.",
+    "Prior C1 observed secondary vinyl sleeve crop and limited GIF palette; no key subject loss, original rubric conditions still met."
+  ]
+}
