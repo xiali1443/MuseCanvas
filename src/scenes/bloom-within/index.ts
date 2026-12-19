@@ -28,7 +28,7 @@ varying vec2 vUv;varying float vTip;
 uniform vec4 uRect;
 uniform vec2 uRoot;
 uniform vec3 uView;
-uniform float uAspect,uTime,uOpenness,uFlutter,uMotion,uRing,uPhase,uStamen;
+uniform float uAspect,uTime,uOpenness,uFlutter,uMotion,uRing,uPhase,uSeed,uStamen;
 void main(){
  vUv=uv;
  vec2 p=uRect.xy+uv*uRect.zw;
@@ -54,6 +54,22 @@ void main(){
   float wave=sin(uTime*.79+uPhase+q.x*9.5-q.y*6.1);
   float cross=sin(uTime*.59+uPhase*.77+q.y*8.3+q.x*4.2);
   q+=vec2(wave*.0185,cross*.014)*strength*edge;
+  // Continuous shared wind on the exterior petal/whorl contact belt. The
+  // image layers contain narrow hidden overlap guards, not separate whole
+  // petals; moving the same visible outer contour oppositely creates a
+  // pale duplicate edge. Keep every layer's shared exterior point joined,
+  // while independently moving actual interior petals and tips.
+  vec2 g=p-vec2(955./941.,1.-535./941.);
+  float rootGuard=smoothstep(.265,.43,length(g));
+  float phase=uTime*.64+uSeed;
+  float sharedBend=(uOpenness-.72)*.08*rootGuard;
+  float a=strength*.082*rootGuard*sin(phase+g.x*4.6+g.y*2.3);
+  float ca=cos(a),sa=sin(a);
+  vec2 shared=vec2(g.x*ca-g.y*sa,g.x*sa+g.y*ca)-g+g*sharedBend;
+  shared+=strength*rootGuard*vec2(.014*sin(phase*.91+g.x*5.8-g.y*4.),.017*sin(phase*.80-g.y*5.7+g.x*3.3+1.2));
+  float belt=length((p-vec2(.996,.52))/vec2(.77,.62));
+  float independent=1.-smoothstep(.48,.82,belt);
+  q=original+mix(shared,q-original,independent);
  }
  q=mix(original,q,pin);
  vec2 clip=(uRoot+q-uView.xy)*2./vec2(uAspect*uView.z,uView.z);
@@ -108,7 +124,7 @@ function makeDust(material:THREE.ShaderMaterial,order:number){
 }
 function prepareLayers(images:Awaited<ReturnType<typeof loadSceneImages<typeof urls>>>):PreparedScene{
  const scene=new THREE.Scene(),camera=new THREE.Camera()
- const view={value:new THREE.Vector3(.888,.5,1)},aspect={value:16/9},time={value:0},openness={value:.72},flutter={value:.27},motion={value:1},backlight={value:.66},center={value:1},tint={value:new THREE.Color(1,1,1)}
+ const view={value:new THREE.Vector3(.888,.5,1)},aspect={value:16/9},time={value:0},openness={value:.72},flutter={value:.27},motion={value:1},backlight={value:.66},center={value:1},tint={value:new THREE.Color(1,1,1)},seed={value:0}
  const bgGeo=new THREE.PlaneGeometry(2,2)
  const bgMat=new THREE.ShaderMaterial({vertexShader:backgroundVertex,fragmentShader:backgroundFragment,uniforms:{uView:view,uAspect:aspect,uNegative:{value:images.background?.texture}},depthTest:false,depthWrite:false,blending:THREE.NoBlending,toneMapped:false})
  const bg=new THREE.Mesh(bgGeo,bgMat);bg.frustumCulled=false;bg.renderOrder=-10;scene.add(bg)
@@ -120,7 +136,7 @@ function prepareLayers(images:Awaited<ReturnType<typeof loadSceneImages<typeof u
   const mat=new THREE.ShaderMaterial({vertexShader:petalVertex,fragmentShader:petalFragment,uniforms:{
    uArt:{value:image.texture},uRect:{value:new THREE.Vector4(l.left/sourceH,1-(l.top+l.height)/sourceH,l.width/sourceH,l.height/sourceH)},
    uRoot:{value:new THREE.Vector2(l.rootX/sourceH,1-l.rootY/sourceH)},uView:view,uAspect:aspect,uTime:time,
-   uOpenness:openness,uFlutter:flutter,uMotion:motion,uRing:{value:l.ring/8},uPhase:phase,uStamen:{value:l.name==='gold-stamens'?1:0},
+   uOpenness:openness,uFlutter:flutter,uMotion:motion,uRing:{value:l.ring/8},uPhase:phase,uSeed:seed,uStamen:{value:l.name==='gold-stamens'?1:0},
    uBacklight:backlight,uCenterLight:center,uTint:tint,
   },transparent:true,depthTest:false,depthWrite:false,side:THREE.DoubleSide,blending:THREE.NormalBlending,toneMapped:false})
   const mesh=new THREE.Mesh(geometries.high,mat);mesh.frustumCulled=false;mesh.renderOrder=i+1;scene.add(mesh)
@@ -136,7 +152,7 @@ function prepareLayers(images:Awaited<ReturnType<typeof loadSceneImages<typeof u
    if(disposed)throw Error('花瓣场景已释放')
    const st=bloomFrame(frame),cam=bloomCamera(frame.aspect)
    aspect.value=cam.aspect;view.value.set(cam.cx,cam.cy,cam.scale)
-   time.value=st.t;openness.value=st.openness;flutter.value=st.flutter;motion.value=st.motion;backlight.value=st.backlight;center.value=st.centerLight
+   time.value=st.t;seed.value=st.seed;openness.value=st.openness;flutter.value=st.flutter;motion.value=st.motion;backlight.value=st.backlight;center.value=st.centerLight
    tempTint.set(st.petalColor)
    tint.value.setRGB(Math.max(.24,Math.min(2.1,tempTint.r/Math.max(.001,baseTint.r))),Math.max(.24,Math.min(2.1,tempTint.g/Math.max(.001,baseTint.g))),Math.max(.24,Math.min(2.1,tempTint.b/Math.max(.001,baseTint.b))))
    let vertices=4

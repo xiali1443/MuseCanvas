@@ -81,10 +81,10 @@ export function moonPair(aspect:number,m:MoonMotion):MoonPair{
  // intentionally much slower than foreground animation, but the large
  // near disc crosses several pixels per second even in a compact 540p
  // player. Portrait clamps use the same stage-height coordinate space.
- const nearMove=m.motion*Math.min(.061,a*.053),farMove=m.motion*Math.min(.025,a*.045)
- const nearRise=m.motion*.041,farRise=m.motion*.0125
+ const nearMove=m.motion*Math.min(.061,a*.053),farMove=m.motion*Math.min(.057,a*.060)
+ const nearRise=m.motion*.041,farRise=m.motion*.046
  const pose=(i:number):MoonPose=>{
-  const near=i===0,phase=near?p1:p2,orbit=t*(near?.58:.33)+phase
+  const near=i===0,phase=near?p1:p2,orbit=t*(near?.58:.46)+phase
   // Real sphere projection of an actual front-side texture; moderate libration
   // reveals nearby surface texels but does not pretend to have far-side map.
   const angle=(near?.24:.32)+m.phase*(near?1.61:1.69),incl=near?.19:.16

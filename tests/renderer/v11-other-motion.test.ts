@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { SceneFrame } from '../../src/renderer/sceneTypes'
 import { moonMotion, moonPair, galaxyVisibleFlow, terrainVisibleFlow, moonAudioAccents } from '../../src/scenes/two-moons/geometry'
 import { bloomFrame, bloomParticles } from '../../src/scenes/bloom-within/state'
-import { layerDeform } from '../../src/scenes/bloom-within/layerGeometry'
+import { layerDeform, petalSeamWind } from '../../src/scenes/bloom-within/layerGeometry'
 import { petalLayers } from '../../src/scenes/bloom-within/petalLayers'
 
 const zero={time:0,energy:0,low:0,mid:0,high:0,onset:0,beatPulse:0,spectrum:Array(32).fill(0)}
@@ -10,7 +10,7 @@ const loud={...zero,energy:1,low:.82,mid:.55,high:.35,onset:.71,beatPulse:.9}
 const frame=(over:Partial<SceneFrame>={}):SceneFrame=>({timeSec:1.2,aspect:16/9,pixelHeight:285,
  seed:184,quality:'balanced',motion:'normal',params:{},audio:zero,...over})
 const distance=(a:{x:number;y:number},b:{x:number;y:number})=>Math.hypot(a.x-b.x,a.y-b.y)
-const sampleTimes=Array.from({length:6},(_,i)=>1.2+i*1.1)
+const sampleTimes=Array.from({length:8},(_,i)=>1.2+i*1.1)
 
 describe('V1.1 Two Moons — visible motion with safe scale and boundaries',()=>{
  it('a default silent near moon travels several compact-preview pixels every sample interval',()=>{
@@ -19,14 +19,15 @@ describe('V1.1 Two Moons — visible motion with safe scale and boundaries',()=>
   // not a GPU pixel measurement or a claim of visual approval.
   for(const seed of [0,184,2198,26265]){
    const poses=sampleTimes.map(timeSec=>moonPair(16/9,moonMotion(frame({seed,timeSec}))))
-   let path=0
+   let path=0,farPath=0
    for(let i=1;i<poses.length;i++){
     const a=poses[i-1]!,b=poses[i]!
     expect(distance(a.near,b.near)*285).toBeGreaterThan(3)
-    expect(distance(a.near,b.near)).toBeGreaterThan(distance(a.far,b.far)*2)
-    path+=distance(a.near,b.near)*285
+    expect(distance(a.far,b.far)*285).toBeGreaterThan(2.5)
+    path+=distance(a.near,b.near)*285;farPath+=distance(a.far,b.far)*285
    }
-   expect(path).toBeGreaterThan(17)
+   expect(path).toBeGreaterThan(22);expect(farPath).toBeGreaterThan(19)
+   expect(path).not.toBeCloseTo(farPath,1)
   }
  })
  it('full discs never clip or overlap even at extreme controls and arbitrary phases',()=>{
@@ -79,6 +80,26 @@ describe('V1.1 Bloom Within — separately rooted petal wind and visible motes',
   // image synthesis, seam visibility and subjective acceptance remain GPU QA.
   expect(travels.filter(p=>p>4).length).toBeGreaterThanOrEqual(5)
   expect(Math.max(...travels)).toBeGreaterThan(7)
+ })
+ it('outer shared source seams never separate across overlapping petal surfaces',()=>{
+  // Coordinates near the original lower-left and upper-right contact rims
+  // implicated by C1 actual frames: rear-whorl and each overlay overlap.
+  const seams=[[0,6,282,642],[0,6,375,758],[0,1,1539,76],[0,1,1568,220]] as const
+  let maxTravel=0
+  for(const [a,b,x,y] of seams){
+   const pts=sampleTimes.map(timeSec=>{
+    const st=bloomFrame(frame({timeSec})),wind=petalSeamWind(x/941,1-y/941,st)
+    expect(wind.independent).toBeCloseTo(0,6)
+    const p=layerDeform(petalLayers[a]!,x,y,st,a),q=layerDeform(petalLayers[b]!,x,y,st,b)
+    expect(distance(p,q)).toBeLessThan(1e-10)
+    return p
+   })
+   for(const p of pts)for(const q of pts)maxTravel=Math.max(maxTravel,distance(p,q)*285)
+  }
+  // Joining the shared edge must not turn it into a frozen photograph.
+  expect(maxTravel).toBeGreaterThan(4)
+  const st=bloomFrame(frame()),p=layerDeform(petalLayers[10]!,780,345,st,10),q=layerDeform(petalLayers[11]!,780,345,st,11)
+  expect(distance(p,q)).toBeGreaterThan(.0001) // interior retains local motion
  })
  it('fixed root and source border are protected at strong movement; all-zero petal controls hold',()=>{
   for(const timeSec of sampleTimes)for(const [i,l] of petalLayers.entries()){

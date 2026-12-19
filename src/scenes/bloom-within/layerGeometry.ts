@@ -6,6 +6,25 @@ export type PetalLayer=typeof petalLayers[number]
 export type BloomState=ReturnType<typeof bloomFrame>
 const clamp=(n:number,a:number,b:number)=>Math.min(b,Math.max(a,n))
 export const PETAL_LAYER_COUNT=petalLayers.length
+const smoothstep=(a:number,b:number,x:number)=>{const q=clamp((x-a)/(b-a),0,1);return q*q*(3-2*q)}
+/** Outer silhouette / rear-whorl seams use one continuous localized field.
+ * The exact same source point on two overlapping textures must not separate
+ * and reveal the pale inpainted under-petal guard. Interior layers remain
+ * independently rooted. Field vanishes at every traced root and outside
+ * authored margins, and left/right tips move with distinct local phases. */
+export function petalSeamWind(px:number,py:number,state:BloomState){
+ const gx=px-955/941,gy=py-(1-535/941),d=Math.hypot(gx,gy)
+ const rootGuard=smoothstep(.265,.43,d),strength=state.flutter/(state.flutter+.25)*state.motion
+ const phase=state.t*.64+state.seed
+ const bend=(state.openness-.72)*.08*rootGuard
+ const angle=strength*.082*rootGuard*Math.sin(phase+gx*4.6+gy*2.3)
+ const c=Math.cos(angle),s=Math.sin(angle)
+ const x=(gx*c-gy*s-gx)+gx*bend+strength*.014*rootGuard*Math.sin(phase*.91+gx*5.8-gy*4.0)
+ const y=(gx*s+gy*c-gy)+gy*bend+strength*.017*rootGuard*Math.sin(phase*.80-gy*5.7+gx*3.3+1.2)
+ const belt=Math.hypot((px-.996)/.77,(py-.52)/.62)
+ const independent=1-smoothstep(.48,.82,belt)
+ return {x,y,independent}
+}
 export function bloomCamera(aspect:number){
  const blend=clamp((16/9-aspect)/1.18,0,1)
  return {cx:(PETAL_SOURCE_WIDTH/2+126*blend)/PETAL_SOURCE_HEIGHT,cy:.5,scale:1,aspect}
@@ -49,6 +68,14 @@ export function layerDeform(layer:PetalLayer,x:number,y:number,state:BloomState,
   const cross=Math.sin(state.t*.59+phase*.77+qy*8.3+qx*4.2)
   qx+=wave*strength*.0185*edge
   qy+=cross*strength*.014*edge
+ }
+ if(!stamen){
+  const shared=petalSeamWind(px,py,state)
+  // Blend source-local displacement rather than vertex position, smoothly
+  // transitioning from the seam-preserving outer region to independent
+  // deformation inside. Identical UV positions cannot diverge in the belt.
+  qx=originalX+(qx-originalX)*shared.independent+shared.x*(1-shared.independent)
+  qy=originalY+(qy-originalY)*shared.independent+shared.y*(1-shared.independent)
  }
  return {x:rootX+originalX+(qx-originalX)*pin,y:rootY+originalY+(qy-originalY)*pin}
 }

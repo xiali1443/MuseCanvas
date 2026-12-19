@@ -9,7 +9,7 @@ float noise(vec2 p){vec2 i=floor(p);vec2 f=fract(p);vec2 u=f*f*(3.-2.*f);return 
 // cap rare bright star texels so the sharp star field stays in place.
 vec3 galaxyTap(vec2 uv){return min(texture2D(uSky,clamp(uv,vec2(0.),vec2(1.))).rgb,vec3(.17,.16,.21));}
 vec3 diffuseGalaxy(vec2 uv){
- vec2 r=vec2(.0058,.0102);vec3 c=galaxyTap(uv)*.24;
+ vec2 r=vec2(.0018,.0032);vec3 c=galaxyTap(uv)*.24;
  c+=.12*(galaxyTap(uv+vec2(r.x,0.))+galaxyTap(uv-vec2(r.x,0.))+galaxyTap(uv+vec2(0.,r.y))+galaxyTap(uv-vec2(0.,r.y)));
  c+=.07*(galaxyTap(uv+r)+galaxyTap(uv-r)+galaxyTap(uv+vec2(r.x,-r.y))+galaxyTap(uv+vec2(-r.x,r.y)));
  return c;
@@ -38,15 +38,22 @@ void main(){
  // full-resolution star plate is not warped, nor is the ground/camera.
  // Preserve the optional upper author control as an additional gain.
  if(uVisibleFlow>.00001&&band>.025){
-  float phase=uTime*.34;
+  float phase=uTime*.49;
   vec2 tangent=normalize(vec2(1.,-.74)),normal=vec2(-tangent.y,tangent.x);
-  vec2 flow=tangent*(.044*sin(phase+uv.x*6.2+1.3)+.014*sin(phase*.76+uv.y*6.2))
-           +normal*(.021*cos(phase*.73+uv.x*8.4+1.1));
+  vec2 flow=tangent*(.075*sin(phase+uv.x*1.4+1.3)+.018*sin(phase*.70+uv.y*4.2))
+           +normal*(.035*cos(phase*.73+uv.x*4.4+1.1));
   vec3 resting=diffuseGalaxy(uv);
   vec3 advected=diffuseGalaxy(uv+flow*uVisibleFlow);
-  vec3 shift=advected-resting;
-  float diffuseMask=band*core*(1.-smoothstep(.10,.32,gray));
-  c+=clamp(shift*mix(vec3(1.),tint,.42)*(.92+.30*uFlowBoost),vec3(-.018),vec3(.018))*diffuseMask*uVisibleFlow;
+  // Transfer the source's diffuse matter itself rather than merely adding
+  // a nearly invisible difference. Preserve the positive high-frequency
+  // residual at its original UV, keep bright stars independent, and bound
+  // the recovered color so no black holes or chromatic clipping appear.
+  vec3 skyTint=mix(vec3(1.),tint,.42);
+  float diffuseMask=band*(.78+.22*core)*(1.-smoothstep(.10,.32,gray));
+  vec3 transported=max(c-.8*resting*skyTint,vec3(0.))+.8*advected*skyTint;
+  transported=clamp(transported,.40*c,2.70*c+vec3(.01));
+  float transfer=clamp(diffuseMask*(1.28+.32*uFlowBoost)*smoothstep(0.,.20,uVisibleFlow),0.,1.);
+  c=mix(c,transported,transfer);
   // A spatially phased (not whole-screen) soft density wave follows the
   // diffuse source tint. It is intrinsic motion, not an invented beat.
   float billow=.65*sin(phase+uv.x*18.+uv.y*6.)+.35*sin(phase*.53-uv.x*10.+uv.y*24.+1.6);
