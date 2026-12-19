@@ -35,6 +35,13 @@ the source repository.
 - Starry Reverie: original painterly concept, independent derived motion and
   light maps in `src/assets/scenes/starry-reverie/maps.json`.
   `docs/renderer-starry-reverie.md` records actual separate region validation.
+  v1.1 selected D (“星夜·湖上沉浸”) is original generated static art from a
+  descriptive prompt, not the user's reference screenshot. Exact source SHA
+  and provenance: `design/template-concepts/v11/manifest-starry-v11.json`;
+  new independent hand-authored masks and stroke/halo data maps:
+  `src/assets/scenes/starry-reverie/maps-v11.json`. The original v6 concept
+  and its maps remain archived. v1.1 runtime/comfort QA is separate from
+  static art approval.
 - Vinyl Memories: original programmatic geometry, generated wood and brass
   texture/material, record label/sleeve art generated in
   `src/scenes/vinyl-memories/generate_art.py`. Optional user cover stays local.

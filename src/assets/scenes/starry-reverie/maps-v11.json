@@ -1,0 +1,150 @@
+{
+  "source": "design/template-concepts/v11/05-starry-reverie-lake-D.png",
+  "sourceSize": [
+    1672,
+    941
+  ],
+  "mapSize": [
+    836,
+    471
+  ],
+  "sourceSHA256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+  "concept": "D / 星夜·湖上沉浸",
+  "stars": [
+    [
+      69,
+      24,
+      43
+    ],
+    [
+      277,
+      75,
+      48
+    ],
+    [
+      566,
+      25,
+      43
+    ],
+    [
+      676,
+      105,
+      54
+    ],
+    [
+      872,
+      89,
+      32
+    ],
+    [
+      1109,
+      28,
+      52
+    ],
+    [
+      1206,
+      123,
+      39
+    ],
+    [
+      1451,
+      145,
+      230
+    ],
+    [
+      57,
+      205,
+      43
+    ],
+    [
+      301,
+      321,
+      49
+    ],
+    [
+      486,
+      253,
+      48
+    ],
+    [
+      472,
+      424,
+      30
+    ],
+    [
+      411,
+      482,
+      40
+    ],
+    [
+      610,
+      323,
+      30
+    ],
+    [
+      713,
+      391,
+      45
+    ],
+    [
+      874,
+      322,
+      68
+    ],
+    [
+      1085,
+      225,
+      57
+    ],
+    [
+      1237,
+      447,
+      52
+    ],
+    [
+      1012,
+      486,
+      32
+    ],
+    [
+      1480,
+      389,
+      38
+    ],
+    [
+      1627,
+      330,
+      43
+    ]
+  ],
+  "crescentPin": [
+    1451,
+    145,
+    158,
+    64
+  ],
+  "productionImageCount": 1,
+  "maps": {
+    "motion-map-v11.png": {
+      "bytes": 383699,
+      "sha256": "7801ba787cc76e267ebf03d160cd399bd722d2ec23b2cc2e1b5a8be6db58d04c"
+    },
+    "light-composition-map-v11.png": {
+      "bytes": 69473,
+      "sha256": "81ad5583b43d06395891c0c8924b478759b9bfd7975e764d83c4f185cb56ad7a"
+    }
+  },
+  "skyMotionArea": 0.4882058940054247,
+  "waterMotionArea": 0.21356119017868935,
+  "skyFullWeightArea": 0.41184896230152684,
+  "waterFullWeightArea": 0.16386797915460335,
+  "protectedRegionMapB": 127,
+  "protectedSamples": {
+    "cypress": 37611,
+    "spire": 351,
+    "leftBoat": 1904,
+    "farBoat": 785,
+    "nearBoat": 13330
+  },
+  "method": "Manually traced D skyline/cypress/spire/three-boat/water masks, local true painted structure tensor guided by two S-shaped ribbons, actual halo positions and crescent-body pin. No video frames, external texture or synthetic new sky artwork."
+}

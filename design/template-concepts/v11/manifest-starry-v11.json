@@ -1,0 +1,15 @@
+{
+  "template": "starry-reverie",
+  "file": "05-starry-reverie-lake-D.png",
+  "sha256": "0472022c8c2e91e7564dc92afd38e3404e4f671cdb94fbce2b603fc0e0b997e1",
+  "bytes": 3394660,
+  "width": 1672,
+  "height": 941,
+  "source": "Built-in static image generation from descriptive prompt only; no screenshot or source image uploaded",
+  "prompt": "Original 16:9 cinematic painterly night scene for a music visualization, no lettering. Low camera at the glassy surface of a vast dark blue lake, the viewer looking towards a tiny quiet old village directly below an overwhelmingly huge painted blue starry sky. A bright silky ochre crescent moon inside a round yellow painted halo at the upper right, many separate rounded warm yellow stars circled by short concentric thick strokes, and rhythmic irregular pale-blue S-shaped wind swirls extending across the cobalt and Prussian-blue sky, a beautiful hand-painted night canopy. Dark flame-shaped cypress silhouette rises at the left shore. The steepled church, low clustered roofs with golden windows, tree silhouettes and gently rolling blue hills are distinct far distance layers. Near the water are two or three quietly silhouetted sailing vessels at different depths, one a little larger in the near lower corner, perspective reflecting the sky's azure and golden points of light in the bottom 30–35% of the canvas. Create an original fantastical spatial environment: subtly dimensional textured foreground and mid-ground shapes with the rich thick impasto painted sky overhead, steeply receding ripple details in the water, strong depth and immense perceived scale. But the sky must be painterly organic winding blue currents and multiple little yellow round star halos rather than a giant outer-space galaxy. Emphasize the crescent and cypress together. A nostalgic late-19th-century Post-Impressionist oil-painting mood, bold hand-shaped brush marks and simple dark forms, painterly spatial concept art. Cobalt, midnight blue, warm ochre, luminous soft antique yellow, no saturated sci-fi teal ribbons, no astronomical objects except little stars and crescent, no perfect spiral or huge vortex. Very clear separation of the sky, fixed hillside town, cypress, sailboats and reflective water for later animation. No interface, text, logos, borders, or watermarks. Widescreen original composition.",
+  "conceptChoice": "D / 星夜·湖上沉浸；用户选择，A/B/C 未选，未作为生产素材",
+  "releaseStatus": "User-approved static v1.1 art, selected for runtime scene migration; actual motion QA pending",
+  "referenceAsset": null,
+  "historicalAsset": "../v6/05-starry-reverie-coast-B.webp",
+  "runtimeDataMaps": "../../../src/assets/scenes/starry-reverie/maps-v11.json"
+}

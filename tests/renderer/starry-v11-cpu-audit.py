@@ -10,14 +10,16 @@ from scipy.ndimage import map_coordinates
 from PIL import Image,ImageDraw
 ROOT=Path(__file__).resolve().parents[2]
 DATA=ROOT/'src/assets/scenes/starry-reverie'
-meta=json.loads((DATA/'maps.json').read_text())
-PAINT=np.asarray(Image.open(ROOT/meta['source']).convert('RGB'),np.float32)/255
-MOTION=np.asarray(Image.open(DATA/'motion-map.png').convert('RGB'),np.float32)/255
-LIGHT=np.asarray(Image.open(DATA/'light-composition-map.png').convert('RGB'),np.float32)/255
 TAU=2*np.pi
 SRGB=lambda a: np.where(a<=.04045,a/12.92,((a+.055)/1.055)**2.4)
 LINEAR=lambda a: np.where(a<=.0031308,a*12.92,1.055*np.power(np.maximum(a,0),1/2.4)-.055)
-PAINT=SRGB(PAINT)
+def load_maps(name):
+    global meta,PAINT,MOTION,LIGHT
+    meta=json.loads((DATA/name).read_text())
+    PAINT=SRGB(np.asarray(Image.open(ROOT/meta['source']).convert('RGB'),np.float32)/255)
+    paths=list(meta['maps'])
+    MOTION=np.asarray(Image.open(DATA/next(x for x in paths if x.startswith('motion-map'))).convert('RGB'),np.float32)/255
+    LIGHT=np.asarray(Image.open(DATA/next(x for x in paths if x.startswith('light-composition-map'))).convert('RGB'),np.float32)/255
 def sample(a,x,y):
     W,H=a.shape[1],a.shape[0]
     coords=[np.clip(y*H-.5,0,H-1),np.clip(x*W-.5,0,W-1)]
@@ -31,9 +33,22 @@ def hash01(seed,index,channel):
     x=((x^(x>>16))*0x21f0aaad)&m
     x=((x^(x>>15))*0x735a2d97)&m
     return ((x^(x>>15))&m)/2**32
-def render(version,t,*,w=507,h=285,seed=7632,skyFlow=.58,speed=.65,star=.48,waterFlow=.48,audio=(0,0,0,0),response=.38,lighting=True):
-    W,H=meta['sourceSize'];a=w/h;vw=min(W,H*a);vh=min(H,W/a)
-    x,y=np.meshgrid(((np.arange(w)+.5)/w*vw+(W-vw)*.63)/W,((np.arange(h)+.5)/h*vh+(H-vh)*.43)/H)
+def coordinates(w,h):
+    W,H=meta['sourceSize'];a=w/h
+    def domain(x,y,sw,sh):return np.meshgrid(((np.arange(w)+.5)/w*sw+x)/W,((np.arange(h)+.5)/h*sh+y)/H)
+    if a<=1.06:
+        gs=925;gw=gs*a
+        if meta.get('concept','').startswith('D /'):
+            ss=740;sw=ss*a
+            x=879-gw*.46 if a<9/16 else 660-(a-9/16)*(260/.4375)
+            x=np.clip(x,340,min(W-gw,1328-gw))
+        else:
+            ss=800;sw=ss*a;x=np.clip(550+(a-9/16)*55,540,W-gw)
+        return domain(W-sw,0,sw,ss),domain(x,H-gs,gw,gs)
+    vw=min(W,H*a);vh=min(H,W/a)
+    return domain((W-vw)*.63,(H-vh)*.43,vw,vh),None
+def render_domain(version,t,x,y,*,seed=7632,skyFlow=.58,speed=.65,star=.48,waterFlow=.48,audio=(0,0,0,0),response=.38,lighting=True):
+    W,H=meta['sourceSize']
     base=sample(PAINT,x,y)
     field=sample(MOTION,x,y);light=sample(LIGHT,x,y)
     region=field[:,:,2]*255-127;sky=np.clip(region/128,0,1);water=np.clip(-region/127,0,1)
@@ -86,7 +101,18 @@ def render(version,t,*,w=507,h=285,seed=7632,skyFlow=.58,speed=.65,star=.48,wate
         moved=sample(PAINT,x+wx*drift/W,y+wy*drift/H);base=mix(base,moved,water*.98)
         gold=smooth(.018,.36,base[:,:,0]-base[:,:,2]);blue=smooth(.015,.28,base[:,:,2]-base[:,:,0]);glitter=np.sin(ripple*1.32-x*18+t0*.46)
         if lighting:base*=1+(strength*water*(gold*(.125*glitter+.075*hi+.035*accent)+blue*(.035*np.sin(ripple+1.7)+.026*lo)))[...,None]
-    return np.clip(np.rint(LINEAR(np.clip(base,0,1))*255),0,255).astype('uint8'),sky,water
+    return np.clip(base,0,1),sky,water
+def render(version,t,*,w=507,h=285,**kwargs):
+    (x,y),ground=coordinates(w,h)
+    if ground is None:
+        base,sky,water=render_domain(version,t,x,y,**kwargs)
+    else:
+        a,as_,aw=render_domain(version,t,x,y,**kwargs)
+        gx,gy=ground;b,bs,bw=render_domain(version,t,gx,gy,**kwargs)
+        matte=sample(LIGHT,gx,gy)[:,:,2]
+        matte=np.where(matte<.002,0,np.where(matte>.998,1,matte))
+        base=mix(a,b,matte);sky=as_*(1-matte)+bs*matte;water=aw*(1-matte)+bw*matte
+    return np.clip(np.rint(LINEAR(base)*255),0,255).astype('uint8'),sky,water
 def metrics(a,b,sky,water):
     d=np.abs(a.astype('int16')-b.astype('int16')).astype('float32')
     p=d.mean(-1)
@@ -98,7 +124,7 @@ def meanY(a):
 def audit(out):
     out.mkdir(parents=True,exist_ok=True)
     ts=[1.2,2.3,3.4,4.5,5.6,6.7]
-    info={'scope':'CPU approximate shader equations and source map/painting; not actual GPU rendering, visual/comfort gate or release claim','inputFrames':ts}
+    info={'scope':'CPU approximate shader equations and same selected source map/painting; v1.0 equation on D is a counterfactual math comparator, not an actual v1.0 product render; not a GPU, visual/comfort gate or release claim','source':meta['source'],'sourceSHA256':meta['sourceSHA256'],'inputFrames':ts}
     panels={}
     for version in ['1.0','1.1']:
         frames=[render(version,t) for t in ts]
@@ -130,7 +156,23 @@ def audit(out):
             d.text((j*507+8,i*315+9),f'CPU estimate v{version} / {t}s (not GPU)',fill='white')
             contact.paste(Image.fromarray(panels[version][j]),(j*507,i*315+27))
     contact.save(out/'cpu-comparison.jpg',quality=92)
+    # Real source-region projection for all 4 aspect ratios, approximate
+    # math only. This is a cheap visual check against duplicate hill/boat
+    # seams when the narrow source rectangles are changed for D.
+    previews=[]
+    for name,w,h in [('16x9',672,378),('1x1',432,432),('4x5',346,432),('9x16',243,432)]:
+        a,s,v=render('1.1',1.2,w=w,h=h)
+        b,_,_=render('1.1',4.5,w=w,h=h)
+        pm=metrics(a,b,s,v)
+        info.setdefault('1.1AspectPreview',{})[name]=pm
+        Image.fromarray(a).save(out/f'cpu-D-{name}.jpg',quality=92)
+        assert pm['protectedRegion']['maxRGB8']==0,(name,'protected destination pixel changed')
+        previews.append((name,Image.fromarray(a)))
+    cp=Image.new('RGB',(sum(im.width for _,im in previews)+15*len(previews),470),'#18181d');dr=ImageDraw.Draw(cp);xx=8
+    for name,im in previews:
+        dr.text((xx,7),f'CPU {name} (not GPU)',fill='white');cp.paste(im,(xx,30));xx+=im.width+15
+    cp.save(out/'cpu-D-all-ratios.jpg',quality=92)
     (out/'cpu-audit.json').write_text(json.dumps(info,indent=2))
     print(json.dumps({k:{n:v for n,v in info[k].items() if n in ('maxSkyMAE','maxWaterMAE','maxWholeMAE','allProtectedExactlyUnchanged','estimatedAdjacent30fpsMeanLinearYMax')} for k in ('1.0','1.1')},indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);a=p.parse_args();audit(a.out)
+    p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--source-meta',choices=['maps.json','maps-v11.json'],default='maps-v11.json');a=p.parse_args();load_maps(a.source_meta);audit(a.out)

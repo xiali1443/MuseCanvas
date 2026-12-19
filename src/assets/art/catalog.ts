@@ -60,9 +60,9 @@ export const CONCEPT_THUMBNAILS: Readonly<Record<TemplateId, ConceptThumbnail>> 
   },
   'starry-reverie': {
     id: 'starry-reverie', title: '流动的星夜', subtitle: 'Starry Reverie',
-    url: new URL('../../../design/template-concepts/v6/05-starry-reverie-coast-B.webp', import.meta.url).href,
-    revision: 6, label: '静态概念', approved: true,
-    alt: '深蓝厚涂笔触、金色星环、暖色海岸村落与海面倒影的已定稿原创油画风概念'
+    url: new URL('../../../design/template-concepts/v11/05-starry-reverie-lake-D.png', import.meta.url).href,
+    revision: 11, label: '静态概念', approved: true,
+    alt: '浩瀚深蓝厚涂天幕与金色新月，左柏树、远湖村教堂、三艘帆船和大面积蓝金湖面倒影的已定稿原创油画风概念'
   },
   'digital-echo': {
     id: 'digital-echo', title: '数字回声 · 历史探索', subtitle: 'Digital Echo · Archive',

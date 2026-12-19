@@ -23,12 +23,12 @@ describe('flowing starry night independent scene',()=>{
   })
   it('six final static choices do not advertise legacy/abandoned themes as final',()=>{
     expect(CONCEPT_THUMBNAIL_LIST.map(x=>x.id)).toEqual(['luminous-reef','afterglow-highway','bloom-within','two-moons','starry-reverie','vinyl-memories'])
-    expect(CONCEPT_THUMBNAILS['starry-reverie']).toMatchObject({title:'流动的星夜',approved:true,label:'静态概念',revision:6})
+    expect(CONCEPT_THUMBNAILS['starry-reverie']).toMatchObject({title:'流动的星夜',approved:true,label:'静态概念',revision:11})
     expect(CONCEPT_THUMBNAILS['luminous-reef']).toMatchObject({approved:true,label:'静态概念'})
     expect(CONCEPT_THUMBNAILS['deep-sea'].history).toBe('legacy-preview')
     expect(CONCEPT_THUMBNAILS['digital-echo'].history).toBe('abandoned-concept')
   })
-  it('panorama preserves the whole source at 16:9; square and portrait use independent source domains',()=>{
+  it('panorama preserves the whole D source; square and portrait retain the moon and village/steeple using the new authored domains',()=>{
     const wide=compositionForAspect(16/9)
     expect(wide.kind).toBe('panorama')
     expect(wide.sky.width).toBe(SOURCE_SIZE.width)
@@ -37,15 +37,18 @@ describe('flowing starry night independent scene',()=>{
       const v=compositionForAspect(aspect)
       expect(v.kind).toBe('layered-coast')
       expect(v.sky.x-v.ground.x).toBeGreaterThan(200)
-      expect(v.ground.x).toBeGreaterThanOrEqual(540)
+      expect(v.ground.x).toBeGreaterThanOrEqual(340)
+      expect(v.ground.x+v.ground.width).toBeLessThanOrEqual(1328+1e-6)
       // Original paint samples never stretched anisotropically.
       expect(v.sky.width/v.sky.height).toBeCloseTo(aspect,10)
       expect(v.ground.width/v.ground.height).toBeCloseTo(aspect,10)
-      // Original main star (at 1531,101) and harbour core both retained.
-      expect(1531).toBeGreaterThan(v.sky.x)
-      expect(1531).toBeLessThan(v.sky.x+v.sky.width)
-      expect(780).toBeGreaterThan(v.ground.x)
-      expect(780).toBeLessThan(v.ground.x+v.ground.width)
+      // The whole crescent body spans about 1330..1575; its larger outer
+      // painted halo can extend beyond the portrait. Actual church remains
+      // inside the ground crop, including its newly separated tall spire.
+      expect(1330).toBeGreaterThan(v.sky.x)
+      expect(1575).toBeLessThan(v.sky.x+v.sky.width)
+      expect(879).toBeGreaterThan(v.ground.x)
+      expect(879).toBeLessThan(v.ground.x+v.ground.width)
     }
     for(const aspect of dims)for(const r of Object.values(compositionForAspect(aspect)).slice(1)){
       if(typeof r==='string')continue

@@ -1,6 +1,6 @@
 # 流动的星夜 · Starry Reverie
 
-用户已确认 v6 原创厚涂海岸星夜。该主题使用新 stable ID `starry-reverie`，旧 `digital-echo` 为已放弃的历史探索，不能混入正式模板。当前独立场景模块已实现；初版及最后小幅天空流动增强/水面衰减调优版的真实独立 WebGL2 浏览器复验均通过。是否列为正式可运行模板由中央集成与独立 QA 决定。
+**历史 v1.0 / v6 画作及浏览器证据：** 用户曾确认 v6 原创厚涂海岸星夜。该主题使用新 stable ID `starry-reverie`，旧 `digital-echo` 为已放弃的历史探索，不能混入正式模板。当前独立场景模块已实现；初版及最后小幅天空流动增强/水面衰减调优版的真实独立 WebGL2 浏览器复验均通过。是否列为正式可运行模板由中央集成与独立 QA 决定。
 
 ## 实际美术与动态
 
@@ -20,3 +20,11 @@
 - 实测包含画布 readback 的 960×540 五次热帧耗时中位数84.3ms，1920×1080 三次359.4ms；SwiftShader 软件渲染，不作真实硬件帧率保证。
 
 复现指南和实际图像证据路径详见 `experiments/starry-reverie/README.md`。软件 SwiftShader 开发环境不是 Windows/物理 GPU，不声明真实设备 FPS 或未实测导出表现；模块独立验证也不能替代正式应用端独立 QA。所有静态美术历史保留。
+
+
+## v1.1 / D 选定新构图（真实候选 QA 待验）
+用户选定 D「星夜·湖上沉浸」，在 v1.1 分支完整迁移其原始静态 PNG，并更新唯一星夜目录卡片和场景源。旧 v6 画作/映射历史保留。
+- 当前新视觉/脚本源：`design/template-concepts/v11/05-starry-reverie-lake-D.png`（1672×941）；`src/assets/scenes/starry-reverie/maps-v11.json` 保存 SHA256、21组星晕和新月固定内部半径。新 sky/water mask、柏树、尖塔与三条船的保守保护区来自对 D 的真实像素标注。
+- 真实可感运动的新方向场为单采样连续位移，局部流形沿两条 S 形笔触、独立慢星晕呼吸、透视近/远蓝金水波，无整体相机运动。参数键/范围/默认值保持相同。
+- 窄幅采用新月天幕和中央村落/湖面独立均匀尺度，D ridge+spire matte 相接，旧 skyline 绝不复用。
+- 复现 authoring `experiments/starry-reverie/build_maps_v11.py`；CPU 同 D 算法差分和四比例近似、真实图像语义遮罩及待验 GPU 门槛见 `docs/qa/v1.1-starry-motion-plan.md`。历史 v1.0 实测数据不冒认 D/v1.1 通过。

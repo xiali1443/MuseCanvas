@@ -3,8 +3,8 @@ import type {SceneFrame} from '../../renderer/sceneTypes'
 import {clamp,hash01,numberParam} from '../../renderer/math'
 import {sanitizeAudioFeatures} from '../../contracts/audio'
 
-/** The immutable original coastal painting selected by the user. Coordinates
- * below are in its actual pixel space, not abstract percentages of a new crop. */
+/** The immutable v1.1 concept D, 星夜·湖上沉浸, chosen by the user. Coordinates
+ * below are in its actual pixel space; v1.0's coastal painting is archived. */
 export const SOURCE_SIZE = {width:1672,height:941} as const
 export type SourceRect=Readonly<{x:number;y:number;width:number;height:number}>
 export type Composition=Readonly<{
@@ -15,24 +15,30 @@ export type Composition=Readonly<{
 const W=SOURCE_SIZE.width,H=SOURCE_SIZE.height
 const finite=(v:number,fallback:number)=>Number.isFinite(v)?v:fallback
 
-/** Wide format preserves the approved whole composition. A narrow canvas uses
- * two distinct, uniform-scale source domains: the right-hand starry
- * sky and the central harbour/shore houses. A real authored skyline matte
- * joins the independent source domains in the shader. This is neither a
- * mechanical image crop nor a stretched landscape. Portrait crops have been
- * chosen to avoid the unseparated foreground trees in the ground domain. */
+/** Wide format preserves D's approved whole composition. A narrow canvas uses
+ * two distinct, uniform-scale source domains: the right-hand crescent sky and
+ * the central village/steeple and reflective lake. D has a lower hill skyline
+ * than the v6 source, so the sky zoom is independently limited to keep the
+ * sky-side samples above the actual terrain. The new skyline + spire matte
+ * joins domains without introducing a cloned mountain or cropped boat seam.
+ * Portrait ground crops avoid the two edge foreground subjects (left cypress,
+ * near-right vessel), which are intentionally retained in the wide view. */
 export function compositionForAspect(input:number):Composition {
   const a=clamp(finite(input,W/H),.06,20)
   if(a<=1.06){
-    const skyScale=800, groundScale=925
+    const skyScale=740, groundScale=925
     const skyW=a*skyScale, groundW=a*groundScale
-    const x=clamp(550+(a-9/16)*55,540,W-groundW)
+    // At 9:16 the central church and far boat fit; at 4:5 include more water;
+    // a square retains the left and far boats, ending before the near vessel.
+    // An extra-narrow viewport stays centred on the church instead of drifting
+    // to an unoccupied strip of water.
+    const x=clamp(a<9/16?879-groundW*.46:660-(a-9/16)*(260/.4375),340,Math.min(W-groundW,1328-groundW))
     return {kind:'layered-coast',
       sky:{x:W-skyW,y:0,width:skyW,height:skyScale},
       ground:{x,y:H-groundScale,width:groundW,height:groundScale}}
   }
   const viewW=Math.min(W,H*a),viewH=Math.min(H,W/a)
-  // Preserve the dominant right-hand gold star for a slightly narrower wide
+  // Preserve the dominant right-hand golden crescent for a slightly narrower wide
   // image. Exact 16:9 differs from the discrete source by <0.1%.
   const view={x:(W-viewW)*.63,y:(H-viewH)*.43,width:viewW,height:viewH}
   return {kind:'panorama',sky:view,ground:view}

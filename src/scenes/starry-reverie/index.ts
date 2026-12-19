@@ -8,9 +8,9 @@ import {quadVertex,starryFragment} from './shaders'
 /** Stable independent creative scene ID; the formerly proposed digital-echo
  * remains a separate historical design. No registry activation here. */
 const urls={
-  paint:new URL('../../../design/template-concepts/v6/05-starry-reverie-coast-B.webp',import.meta.url).href,
-  motion:new URL('../../assets/scenes/starry-reverie/motion-map.png',import.meta.url).href,
-  light:new URL('../../assets/scenes/starry-reverie/light-composition-map.png',import.meta.url).href,
+  paint:new URL('../../../design/template-concepts/v11/05-starry-reverie-lake-D.png',import.meta.url).href,
+  motion:new URL('../../assets/scenes/starry-reverie/motion-map-v11.png',import.meta.url).href,
+  light:new URL('../../assets/scenes/starry-reverie/light-composition-map-v11.png',import.meta.url).href,
 } as const
 type Images=SceneImages<typeof urls>
 
