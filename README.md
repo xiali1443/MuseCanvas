@@ -13,6 +13,14 @@ An original local-first AI-assisted dynamic music visual creation studio, with s
 
 No AI video generation. Local music and images remain local by default. Real audio analysis, real procedural render, structured editable commands. No account, server or required paid API. The Aurora Atelier interface and six artwork directions have received user approval. Rendered templates are enabled only after real implementation and testing.
 
+## v1.0 local-first studio
+
+The v1.0 source and runtime contain all six approved dynamic templates, fifteen composable effects, a professional editor and a quick studio that operate on one editable project. A user can start from their own music, keep analysis on-device, optionally approve a configured text-model request and separately approve an image request, then edit the resulting static image and programmatic animation. Core creation remains offline. No model key, account, or paid endpoint is required by default.
+
+The final C2 executable corrects an independently observed weak, high-authored meteor response while preserving the normal/default, silence and reduced-motion rendering paths. The candidate's current actual evidence is indexed in [QA_REPORT.md](QA_REPORT.md) and [the release notes](docs/RELEASE-v1.0.md). Physical display FPS/VRAM, actual end-to-end hardware audio/video latency, real paid providers and native desktop zoom limitations are documented, not assumed. The final release tag and independent score are separate verified release records; an untagged checkout must not be represented as a confirmed publication.
+
+To start an already built local runtime, unzip and use `start-preview.cmd` on Windows with Node.js 22.12+, or `node scripts/preview.mjs` on any supported desktop. Open `http://127.0.0.1:4174`. For source development use `npm ci`, `npm test`, `npm run build`. See [deployment and local data/privacy](docs/DEPLOYMENT.md).
+
 ## v0.1 technical verification
 ```bash
 npm ci

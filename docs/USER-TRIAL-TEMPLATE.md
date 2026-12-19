@@ -21,6 +21,13 @@ Anonymize participants (e.g., U01, U02). Let them withdraw.
 4. Save, reload, reopen the project and export a still and a dynamic artifact.
 5. Reopen the exported file; if choosing an audio-enabled offline card,
    decide on local audio embedding explicitly.
+6. Start the quick studio from a song, review its local audio summary and
+   choose either a local visual recipe or separately approved model/image
+   steps using a controlled test provider. Describe exactly what would leave
+   the browser before consenting; if declining, continue locally.
+7. Switch that same project to the professional editor, refine one layer
+   and return to the quick studio; verify that the edit, song and project
+   remain the same.
 
 Do not coach them through an action until the predefined help threshold.
 Record where and why help became necessary, not just whether they finished.

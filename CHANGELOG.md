@@ -1,4 +1,9 @@
 # Changelog
+## v1.0.0 — Final technical candidate
+- Complete six-template/15-effect and song-specific quick/professional studio; preserve all previous local-first editing/export and data privacy.
+- Correct an independent final-regression failure in high-authored music-responsive meteor trail visibility, preserving default and reduced-motion results; actual C2 full effect/time groups and fixed-frame witnesses pass.
+- Independent C2 464/464 units, actual C2 1800.064s uninterrupted playback, 120/120 healthy samples, original and new end-to-end workflow all 14 stages verified across two actual same-F runs, and old assistant 60/60 actual regression. The final release authorization and remote tag receipt are separate evidence.
+
 ## v0.9.0 — Song-specific creation and two workspaces
 - Real song-profile-based visual recipes, separately configured text and actual static image protocol with dual independent approval, actual editable local image/effects/mappings, explicit local-only option.
 - Quick Studio and professional mode share the same project, timeline, undo/redo, storage/export; no duplicate renderers or fake controls.
