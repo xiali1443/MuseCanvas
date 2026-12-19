@@ -1,0 +1,1124 @@
+{
+  "rawRunRoot": "muse-v11-c3-targeted-functional-run1",
+  "description": "Original actual files from one completed synthetic-only C3 targeted functional run. Identical repeated frames/PNGs deduplicated; every original byte hash recorded in rawRunFiles.",
+  "rawRunFiles": {
+    "bloom-within/backlight-0-hi.png": {
+      "sha256": "1411c941567f471a1a22a2ad2ff3fe510f8d05d27e25cdd4614e0826aec292a4",
+      "bytes": 265381
+    },
+    "bloom-within/backlight-0-lo.png": {
+      "sha256": "6585e72c3d7ec4c75504fa711028d2aabfc096cc82ae100c235b26035d420168",
+      "bytes": 260580
+    },
+    "bloom-within/bloom-within-actual.gif": {
+      "sha256": "9970fbc25982a39bc89161939367a730ade55877bb0c5095bbf507535e4bca99",
+      "bytes": 578933
+    },
+    "bloom-within/breathingSpeed-0-hi.png": {
+      "sha256": "a6b056eae94b876b9eb6af3a994d778aab85dbf93e804e65384d92d2fcc5e2fc",
+      "bytes": 265686
+    },
+    "bloom-within/breathingSpeed-0-lo.png": {
+      "sha256": "65a2991dc175ca143ec006ffbe252b47d0a3d809caf3f71d62a71698da6f18cb",
+      "bytes": 262873
+    },
+    "bloom-within/edgeFlutter-0-hi.png": {
+      "sha256": "21081a654cb2ed2c7596651689fb5f914e96b87552190c98ad12118d46ab0b94",
+      "bytes": 263414
+    },
+    "bloom-within/edgeFlutter-0-lo.png": {
+      "sha256": "d0f8089dc3be21ecdd098b38c106f992a029d0f73e161bb3eb6cab225f9ad89f",
+      "bytes": 263861
+    },
+    "bloom-within/export-16x9.png": {
+      "sha256": "9177a3be2829629dfd5942242337b0e8b68d55170f5fcc0de9ae424dbca1565b",
+      "bytes": 2516717
+    },
+    "bloom-within/export-1x1.png": {
+      "sha256": "1bebd2df8a21bdafdba45682765c51e2350b13b0b763f12ac4631667ecf6150e",
+      "bytes": 2806267
+    },
+    "bloom-within/export-4x5.png": {
+      "sha256": "82e1d1e4f11dc7b63a1d544c52b5c413ddbc0b84893a519d0030b7a618580da8",
+      "bytes": 1993949
+    },
+    "bloom-within/export-9x16.png": {
+      "sha256": "f547edd254b8735ada9c317f5bcc64c27915be5e54f37722eebde10303d9a9e8",
+      "bytes": 2378409
+    },
+    "bloom-within/normal-revisit.png": {
+      "sha256": "c99838c4f4cd10e7e4873bfc6c2fb96fbc3908a19249df3cb956ab55143562f7",
+      "bytes": 264050
+    },
+    "bloom-within/normal0.png": {
+      "sha256": "c99838c4f4cd10e7e4873bfc6c2fb96fbc3908a19249df3cb956ab55143562f7",
+      "bytes": 264050
+    },
+    "bloom-within/normal1.png": {
+      "sha256": "f132805fe53fd63c0b57303a9ec16973da881b78606312ad39c1a0487428c51a",
+      "bytes": 263833
+    },
+    "bloom-within/normal2.png": {
+      "sha256": "4beac06ca6287322aa6039c735a9c2b4c2b069fce550e92624699fbf7abf30a4",
+      "bytes": 263894
+    },
+    "bloom-within/normal3.png": {
+      "sha256": "f284f72720f78474e3b6ae568d7901ed2c05714a3640e50f152b3402b3d9746b",
+      "bytes": 264151
+    },
+    "bloom-within/normal4.png": {
+      "sha256": "99b183ef0d62c57c1463648a9c06b7a031589f61243ac029a3f4978b1393f8a8",
+      "bytes": 265006
+    },
+    "bloom-within/normal5.png": {
+      "sha256": "9285aad3b6aecc5d8e9aec53e683a61c7c712b60011b62e7df3f81c4163bb09e",
+      "bytes": 265723
+    },
+    "bloom-within/openness-0-hi.png": {
+      "sha256": "68ebaa4b3edce45a17c6f33a7fd4e7992acee5e2980d3ebff3cdb1113d5e4da6",
+      "bytes": 266736
+    },
+    "bloom-within/openness-0-lo.png": {
+      "sha256": "8ea54564e714a8f3f2e2dbfbb692cb9911b518620757c2c737519370bea0563f",
+      "bytes": 254345
+    },
+    "bloom-within/petalColor-0-hi.png": {
+      "sha256": "cd5ab5a179c1e90832bdef6ad861db7c84017a1a6c5a81eb368eb8b41105e6d7",
+      "bytes": 266018
+    },
+    "bloom-within/petalColor-0-lo.png": {
+      "sha256": "96f01ae41ce2376bc77362d7903e1c980f0af71d473485f9eee8e33cb165e759",
+      "bytes": 264800
+    },
+    "bloom-within/pollenDensity-0-hi.png": {
+      "sha256": "808490d58aa60f17a22c50c2211c3f9f126fb1717eb0dd1cff507becd77013b1",
+      "bytes": 263841
+    },
+    "bloom-within/pollenDensity-0-lo.png": {
+      "sha256": "95636d0d216ab4b3d646124d991f5dad2ef0e246d6951d652c8f9bd8c194ed31",
+      "bytes": 263151
+    },
+    "bloom-within/pollenDrift-0-hi.png": {
+      "sha256": "2e2a8e101edccac9d2f08b0ae82d4fcef31d067ad9c4f014ee72e7129adb99c1",
+      "bytes": 263722
+    },
+    "bloom-within/pollenDrift-0-lo.png": {
+      "sha256": "c0e58cef67e51dae21801c56f9476c4de9895c29a2df94e22aab8919f082ee2a",
+      "bytes": 263268
+    },
+    "bloom-within/ratio-16x9.png": {
+      "sha256": "b0975e6e711690e42c7b8bdc87b3b34bfec87c837aab3475f115b7616a6c6fb5",
+      "bytes": 263648
+    },
+    "bloom-within/ratio-1x1.png": {
+      "sha256": "cddac74713f7deb3b100152f9cd561354c9f06e51672f81319c2bbcea9e89cfd",
+      "bytes": 171129
+    },
+    "bloom-within/ratio-4x5.png": {
+      "sha256": "542200988a67ddc9ea29ac16756203dc3719e6c00e2b6c347f8f07e3c0edbd1a",
+      "bytes": 137152
+    },
+    "bloom-within/ratio-9x16.png": {
+      "sha256": "10c5504d88ff228ffa81242d588f6571267486c396e0699fb309f6ef2acaea1c",
+      "bytes": 96701
+    },
+    "bloom-within/reduced-revisit.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced0.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced1.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced2.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced3.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced4.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/reduced5.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "bloom-within/restored-actual-default.png": {
+      "sha256": "c99838c4f4cd10e7e4873bfc6c2fb96fbc3908a19249df3cb956ab55143562f7",
+      "bytes": 264050
+    },
+    "bloom-within/ui-16x9.png": {
+      "sha256": "d12e2b7aadad6055efea5b6eeccb5dc114cdc346005d9f3af85edeebcc51fe2a",
+      "bytes": 329022
+    },
+    "bloom-within/ui-1x1.png": {
+      "sha256": "4f3b4241f638de84fd82d917b6fa5c00d249c888ffadfff06b78e837dfe848f2",
+      "bytes": 265212
+    },
+    "bloom-within/ui-4x5.png": {
+      "sha256": "2afe5fa17583e809c24c62a05a3eb00d02d8b44752a2741a5f71379b89772611",
+      "bytes": 239839
+    },
+    "bloom-within/ui-9x16.png": {
+      "sha256": "a9f2a21ec56ee6ac15664897a199ba8ccd3b84ebd6d8567a0ae2992fb14bf9ef",
+      "bytes": 206453
+    },
+    "bloom-within/wide-editor.png": {
+      "sha256": "942cbb56cb9c6c5c8c5c70881543b255a711ba2003202e78aef54ea8dca528d0",
+      "bytes": 329180
+    },
+    "changed-scene-workflow/D-before-reopen-export.png": {
+      "sha256": "1e1f7dd1c2a320e7c3f61191aa543ed8e6b96aa671d9a56fc5dd49c3f393bc14",
+      "bytes": 5245858
+    },
+    "changed-scene-workflow/D-bundle-reopen-export.png": {
+      "sha256": "1e1f7dd1c2a320e7c3f61191aa543ed8e6b96aa671d9a56fc5dd49c3f393bc14",
+      "bytes": 5245858
+    },
+    "changed-scene-workflow/D-bundle-reopen.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/D-lite-authored.png": {
+      "sha256": "5253b705f49813cdc31d9330d0834ae730b506c2fa6137147aadbd9b76432eb3",
+      "bytes": 476437
+    },
+    "changed-scene-workflow/D-lite-original.png": {
+      "sha256": "c438835d36d279a9e2866287c0f0197a6ce9ac5aaf707b2f484aab39a3b3248a",
+      "bytes": 475049
+    },
+    "changed-scene-workflow/D-lite-redo.png": {
+      "sha256": "5253b705f49813cdc31d9330d0834ae730b506c2fa6137147aadbd9b76432eb3",
+      "bytes": 476437
+    },
+    "changed-scene-workflow/D-portable-actual.musecanvas": {
+      "sha256": "cf1ddb7e24c016af5af525da4b92b3aa2a7dcd39f5adc2774137a8b52dda8786",
+      "bytes": 577399
+    },
+    "changed-scene-workflow/D-pro-authored.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/D-pro-original.png": {
+      "sha256": "b82483308cec80dbe1e1e6eceb29d3dd4f2e791913cf623f27c337de220f59ed",
+      "bytes": 388700
+    },
+    "changed-scene-workflow/D-pro-redo.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/D-pro-undo.png": {
+      "sha256": "b82483308cec80dbe1e1e6eceb29d3dd4f2e791913cf623f27c337de220f59ed",
+      "bytes": 388700
+    },
+    "changed-scene-workflow/D-reopen.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/D-reopened-export.png": {
+      "sha256": "1e1f7dd1c2a320e7c3f61191aa543ed8e6b96aa671d9a56fc5dd49c3f393bc14",
+      "bytes": 5245858
+    },
+    "changed-scene-workflow/D-restored.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/changed-flower.png": {
+      "sha256": "c1777f809e27faaaa23d6f6294d8bd27ccdf7f471d2e09d4e6342a9ea910969b",
+      "bytes": 263934
+    },
+    "changed-scene-workflow/changed-moon.png": {
+      "sha256": "e293ab2e0274eec2af3d254229da078c7e52ee18ea067d0fce57daabb983d366",
+      "bytes": 312015
+    },
+    "changed-scene-workflow/flower-undone.png": {
+      "sha256": "c1777f809e27faaaa23d6f6294d8bd27ccdf7f471d2e09d4e6342a9ea910969b",
+      "bytes": 263934
+    },
+    "changed-scene-workflow/synthetic-pcm/loud.wav": {
+      "sha256": "ebccf82ad435126fd83ed753de80055c704e7d986292533a292c91b160c30885",
+      "bytes": 576044
+    },
+    "changed-scene-workflow/synthetic-pcm/quiet.wav": {
+      "sha256": "9c7563ab1a69df5e06940bd2b5836ba95321e8db985276c90b748fe511015b5b",
+      "bytes": 576044
+    },
+    "gallery/afterglow-highway-gallery-created.png": {
+      "sha256": "22e3912ac1e02f282304cfa0d60be920ec1cc9e15dc1078955e386e08a99004f",
+      "bytes": 265698
+    },
+    "gallery/bloom-within-gallery-created.png": {
+      "sha256": "bf390a0706e1d7c5936d8c99bf8f207d58c62619f950dbd2fbb9cee3aa7247e9",
+      "bytes": 263817
+    },
+    "gallery/home-live-A.png": {
+      "sha256": "12b85e856d92b5f7161f74fb31687db54122fff058d6fc18414f072ca521e8b8",
+      "bytes": 752767
+    },
+    "gallery/home-live-B.png": {
+      "sha256": "2be1d2f95ee155511e49caa1348187b11e01e85dffbece09c31c31b9c161618c",
+      "bytes": 749318
+    },
+    "gallery/luminous-reef-gallery-created.png": {
+      "sha256": "26f44f408ffd188bd7c08d7f1198e2fb8097ee6dc007b78483f0ed6775e4848a",
+      "bytes": 297375
+    },
+    "gallery/root-gallery.png": {
+      "sha256": "a24c09408162f9f7c22ecc761fb7600d3092d7436daff6926a9c78f2a598abb9",
+      "bytes": 894208
+    },
+    "gallery/starry-reverie-gallery-created.png": {
+      "sha256": "7ebf419115a4fd804f3c7e40533adc8ec7291a45054d51822039d5dd4fcf7a30",
+      "bytes": 388638
+    },
+    "gallery/two-moons-gallery-created.png": {
+      "sha256": "8fa524a784cc4dfd67c0adc57d13188df380633133281a942bee2fbffa428049",
+      "bytes": 311759
+    },
+    "gallery/vinyl-memories-gallery-created.png": {
+      "sha256": "9d63d46280ffbb265b80c31fae0238420401ae813d26374eb55c0d29ea709c06",
+      "bytes": 212647
+    },
+    "result.json": {
+      "sha256": "d25383d3314f15408b716d1290db603ff5636d9e74116208dc162d159bbcb3eb",
+      "bytes": 99309
+    },
+    "starry-reverie/export-16x9.png": {
+      "sha256": "4d3cd73e92a00313c1279b9eef0cf258d35cfba9bb906b4fcbe5d7cf4c63465f",
+      "bytes": 5237837
+    },
+    "starry-reverie/export-1x1.png": {
+      "sha256": "ac6fa44a172153851988f89014ccd60ad4da538f4cc954d9befa9cb2f42f2d6e",
+      "bytes": 4890466
+    },
+    "starry-reverie/export-4x5.png": {
+      "sha256": "f63c33e6fffeab013d6fd201386456ea5de3a41e802f22cfcf646c439bbf912e",
+      "bytes": 3505719
+    },
+    "starry-reverie/export-9x16.png": {
+      "sha256": "6965a1688b39fa0d4173f95bbe9924605f356b1991cc3f293f53da15155d2bf6",
+      "bytes": 4522338
+    },
+    "starry-reverie/flowSpeed-0-hi.png": {
+      "sha256": "beca6b0ff82020995da1cdd5a671c6d4bbd11a5106117e52cd9b02812607238b",
+      "bytes": 388636
+    },
+    "starry-reverie/flowSpeed-0-lo.png": {
+      "sha256": "230de3c8fd56e72ad07ad7cdecd56b7025e5fd2884237f248c81e67b2893d7c6",
+      "bytes": 390798
+    },
+    "starry-reverie/normal-revisit.png": {
+      "sha256": "3d7154f29d064c8464fc33004bb20f1981dd3f737c49f48bc42c4f893e4e4642",
+      "bytes": 388397
+    },
+    "starry-reverie/normal0.png": {
+      "sha256": "3d7154f29d064c8464fc33004bb20f1981dd3f737c49f48bc42c4f893e4e4642",
+      "bytes": 388397
+    },
+    "starry-reverie/normal1.png": {
+      "sha256": "1886e52b21705bb5902115ed4255f71e7755adbb3eca4609f68ad48db8a18728",
+      "bytes": 388454
+    },
+    "starry-reverie/normal2.png": {
+      "sha256": "55c0115655f523e01a1ff563fb5194e7bef4066fd5575a919297a61320baf854",
+      "bytes": 388728
+    },
+    "starry-reverie/normal3.png": {
+      "sha256": "79f7052289ecbd644e1b4bd6f533b9d50b0dffc34803694de761f3c00e702691",
+      "bytes": 388924
+    },
+    "starry-reverie/normal4.png": {
+      "sha256": "65f4fe257206863e3ecf1a311e1577c185a08f6c026cbee913083389f8a57bee",
+      "bytes": 389033
+    },
+    "starry-reverie/normal5.png": {
+      "sha256": "dca5e4687eff93d2afb99efcdcfaa37ff8376d4c250ba332a86e9355c4bfcace",
+      "bytes": 389119
+    },
+    "starry-reverie/ratio-16x9.png": {
+      "sha256": "66e4f6b6dac117ea3607803f8ef292c406c382cb63fac5a332326787baa4065f",
+      "bytes": 388766
+    },
+    "starry-reverie/ratio-1x1.png": {
+      "sha256": "e053b492779ba5d35bb05d3d5744665eee0a61fbd75174c980529b64cf38a6aa",
+      "bytes": 221652
+    },
+    "starry-reverie/ratio-4x5.png": {
+      "sha256": "c655c69322136e9d1b41e9555104399d004af153fbf2f03382f8d2ca09b086db",
+      "bytes": 177977
+    },
+    "starry-reverie/ratio-9x16.png": {
+      "sha256": "6392cafe76faa397cfd0df43a43bc0eddd378fbedba4c15c771f76d18574a73d",
+      "bytes": 124824
+    },
+    "starry-reverie/reduced-revisit.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced0.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced1.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced2.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced3.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced4.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/reduced5.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/restored-actual-default.png": {
+      "sha256": "3d7154f29d064c8464fc33004bb20f1981dd3f737c49f48bc42c4f893e4e4642",
+      "bytes": 388397
+    },
+    "starry-reverie/skyFlow-0-hi.png": {
+      "sha256": "92efde1f4466ad2167da75a42ddccb463a9636971b010a425e8ccc68632fb9d1",
+      "bytes": 388322
+    },
+    "starry-reverie/skyFlow-0-lo.png": {
+      "sha256": "230de3c8fd56e72ad07ad7cdecd56b7025e5fd2884237f248c81e67b2893d7c6",
+      "bytes": 390798
+    },
+    "starry-reverie/starBreath-0-hi.png": {
+      "sha256": "546c50ba84ce7555a75ef91f15f7ef82af3866994d716162f3ae5e25bd334226",
+      "bytes": 388665
+    },
+    "starry-reverie/starBreath-0-lo.png": {
+      "sha256": "bce4c17c434fe1559521972418d7269059bde2aa7b8dcfbbdd0cc1aeee824128",
+      "bytes": 388720
+    },
+    "starry-reverie/starry-reverie-actual.gif": {
+      "sha256": "a4fe77a74baa1636db67ae026130029514df18224175c7cb1b826d79a0439921",
+      "bytes": 1084577
+    },
+    "starry-reverie/ui-16x9.png": {
+      "sha256": "fde978abfd79c2ece8ddc5e702aa431cac3e1868e6e63c1d00dce6692072fa36",
+      "bytes": 456583
+    },
+    "starry-reverie/ui-1x1.png": {
+      "sha256": "d92212d0c6680af7bf5df89851d1f9bdd0c89fe4dad25fe99534e4b0386f4a70",
+      "bytes": 321859
+    },
+    "starry-reverie/ui-4x5.png": {
+      "sha256": "5af6ec3c39c6841eed2ab7d78c44d18ea18d46e1894e42408cfb621c7b949ad0",
+      "bytes": 287479
+    },
+    "starry-reverie/ui-9x16.png": {
+      "sha256": "cffc80ae37dab1b0337de6e372476752643a693f48014eea0bf6bffc736e3247",
+      "bytes": 241892
+    },
+    "starry-reverie/waterFlow-0-hi.png": {
+      "sha256": "92f1f605d2dea1720ba0fae4c214ecf6fbb0bb3fdc3069038ecb7ca9beef09ef",
+      "bytes": 387625
+    },
+    "starry-reverie/waterFlow-0-lo.png": {
+      "sha256": "918e068994648a80274c667a146ce4f3b7a9b8aac4228e36ae1a3c8482be7e9a",
+      "bytes": 389528
+    },
+    "starry-reverie/wide-editor.png": {
+      "sha256": "9d5652b304e84f7a983784a4b9fc72c56c5b357f205b258a319574098e6e5378",
+      "bytes": 456662
+    },
+    "two-moons/export-16x9.png": {
+      "sha256": "59ef81d89148935151f22f90166e4b89bea00851630bb92273880cdc61331477",
+      "bytes": 3861931
+    },
+    "two-moons/export-1x1.png": {
+      "sha256": "a78374c63683908293223658af4152d6b3f9aff1840eddeeca469c1efac5c78c",
+      "bytes": 3670669
+    },
+    "two-moons/export-4x5.png": {
+      "sha256": "d490801aa544bfd62bc2b83f7a2dc0fa961c4de63a76f6d6853c0fe987a569e4",
+      "bytes": 2631951
+    },
+    "two-moons/export-9x16.png": {
+      "sha256": "554f88fa1ff63b78ca623e86782cb5c6bb590e741592c7604d0d7a9927d7a5a0",
+      "bytes": 3396924
+    },
+    "two-moons/galaxyDrift-0-hi.png": {
+      "sha256": "62c41e54511d80d775909bbe3d6455c396235716bee6a266d51558e37606b571",
+      "bytes": 312616
+    },
+    "two-moons/galaxyDrift-0-lo.png": {
+      "sha256": "8f77c12c8581362c1b78b13e67a22da79252f9ae80273f61e3165e21624d7fab",
+      "bytes": 313516
+    },
+    "two-moons/galaxyGlow-0-hi.png": {
+      "sha256": "e8fb1c80dceb157237e8de061e1b20b6cb18156227c24593cb3fa5207d0f388d",
+      "bytes": 312228
+    },
+    "two-moons/galaxyGlow-0-lo.png": {
+      "sha256": "3adaf7909b6543322fef038ea0b37d57bdf714c9f0caf88261ce12ea678d3401",
+      "bytes": 311922
+    },
+    "two-moons/lunarPhase-0-hi.png": {
+      "sha256": "5fe7e8f17483d7e4ca182cd8ae4a48808897c73d1d8d18f864386668a5cefc0c",
+      "bytes": 309116
+    },
+    "two-moons/lunarPhase-0-lo.png": {
+      "sha256": "802cc4a74d40f8ed0e0bf4cbd9b7d40e0b6dbf8e1ce8bb9f3ea55afe66f2c383",
+      "bytes": 314828
+    },
+    "two-moons/moonLibration-0-hi.png": {
+      "sha256": "b7e3b0b084f6a83d6d031ccbd01513a752bcc2a9baa39e7f53eab064dbf3c848",
+      "bytes": 311763
+    },
+    "two-moons/moonLibration-0-lo.png": {
+      "sha256": "468b00ac376cf986e3f7b77fdd8b190372dbdd08723d123055e9579f42987711",
+      "bytes": 311980
+    },
+    "two-moons/moonLight-0-hi.png": {
+      "sha256": "bca8da061776309b085571a80a96be60b2326901f85182336f13579a66bde369",
+      "bytes": 312444
+    },
+    "two-moons/moonLight-0-lo.png": {
+      "sha256": "834ea9a127db06a466e4111a8f4609305c5757c44f44ecdfef9f8ca5ad72ec95",
+      "bytes": 310916
+    },
+    "two-moons/moonOrbitSpeed-0-hi.png": {
+      "sha256": "d0f7c410f2e4e0faaa30a06747120925376ebe772ce773d68de283aaed03e1ba",
+      "bytes": 311651
+    },
+    "two-moons/moonOrbitSpeed-0-lo.png": {
+      "sha256": "794736f9bc36366a6384eb712a5eb16ac568293226c0a33e3a2b116d38c8e2a8",
+      "bytes": 311803
+    },
+    "two-moons/moonScale-0-hi.png": {
+      "sha256": "783945d454ced0a0f317a4c7a6c2cd2a2bc27db5f56930a65e53baa3be1cc23d",
+      "bytes": 312413
+    },
+    "two-moons/moonScale-0-lo.png": {
+      "sha256": "4a08835cbd662e172b21e077d816f8a2036af8abd196070873ef10b08005b176",
+      "bytes": 311466
+    },
+    "two-moons/normal-revisit.png": {
+      "sha256": "d088c5fee137034348b81683d9537f72f0327c33d0b5aee2cdaebdec7ee6248b",
+      "bytes": 311941
+    },
+    "two-moons/normal0.png": {
+      "sha256": "d088c5fee137034348b81683d9537f72f0327c33d0b5aee2cdaebdec7ee6248b",
+      "bytes": 311941
+    },
+    "two-moons/normal1.png": {
+      "sha256": "a12a4895ae892479268a073ee91c7a59f1b6e729672b0091ba8ce3a77871f918",
+      "bytes": 311933
+    },
+    "two-moons/normal2.png": {
+      "sha256": "0196becb7fb507fb010505cb66953eafba9cb454f0b8c8591906461083674f56",
+      "bytes": 312360
+    },
+    "two-moons/normal3.png": {
+      "sha256": "31dfa2812e34f068c4c4f73ab1181a352ce869cf016d2f3ecd8f7a0dfae16a2e",
+      "bytes": 312552
+    },
+    "two-moons/normal4.png": {
+      "sha256": "fc5f2b9b61892e10a6bd6a9f661dcb89acf624e6dc498049983433573ae97360",
+      "bytes": 312340
+    },
+    "two-moons/normal5.png": {
+      "sha256": "76c9bfccc2cabfd3b578dc158ee7d8f45119aaf6276df67640698230fa9dd22b",
+      "bytes": 312036
+    },
+    "two-moons/ratio-16x9.png": {
+      "sha256": "e813ab564cd26b832473074dae4321a34bf51d0c82bff22a51cd5013561b5c82",
+      "bytes": 312033
+    },
+    "two-moons/ratio-1x1.png": {
+      "sha256": "4efe1ac25a6e736d6b5fa6940123f5c8e3871d556cd27909e3916e4da811448f",
+      "bytes": 176984
+    },
+    "two-moons/ratio-4x5.png": {
+      "sha256": "373b07227693fa2cddba7b5027af2249907a06e40f1bc123d6fc0752e3a60c35",
+      "bytes": 141416
+    },
+    "two-moons/ratio-9x16.png": {
+      "sha256": "9c646db7f3d6cc2e4c87c8959ea057f1c15b9a94ba37f291f3f896b65d34bd20",
+      "bytes": 99060
+    },
+    "two-moons/reduced-revisit.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced0.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced1.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced2.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced3.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced4.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/reduced5.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/restored-actual-default.png": {
+      "sha256": "d088c5fee137034348b81683d9537f72f0327c33d0b5aee2cdaebdec7ee6248b",
+      "bytes": 311941
+    },
+    "two-moons/skyColor-0-hi.png": {
+      "sha256": "55e2a196a92213e89df7392cc4e15a3a642731ef9d6dafab8b240f24e9a8ab37",
+      "bytes": 315266
+    },
+    "two-moons/skyColor-0-lo.png": {
+      "sha256": "5dc65813c0a31cec748745173aef0667adf1a47220a40fea0221b57fb947e424",
+      "bytes": 307825
+    },
+    "two-moons/starDensity-0-hi.png": {
+      "sha256": "8b52408480d6b6cbe35f3bc8e776b085b422f78d0a91bee8a71cce023e257626",
+      "bytes": 312757
+    },
+    "two-moons/starDensity-0-lo.png": {
+      "sha256": "a1a823c2d4af728e01db7fdbbb1a449a30b2a24788e0c9e769cda814b958a4e0",
+      "bytes": 311595
+    },
+    "two-moons/starTwinkle-0-hi.png": {
+      "sha256": "4a8f3fb0005f6d3b63552c2d81d7107844eee2869e37d3c01565b346c9d0c738",
+      "bytes": 311992
+    },
+    "two-moons/starTwinkle-0-lo.png": {
+      "sha256": "8a35d005a591113fcb2fae8686fb2f46b687f2cea4b22d66a7e3cbd7d2528963",
+      "bytes": 311950
+    },
+    "two-moons/terrainGlow-0-hi.png": {
+      "sha256": "cff24c5a737bcbd7cd6443c3ed9670dfea2ffdf937323e120246ffae86c40412",
+      "bytes": 312208
+    },
+    "two-moons/terrainGlow-0-lo.png": {
+      "sha256": "dc6b1f76a541556d5daa3eca3c52b2821c03b5c4cda8bb03c3d738f29cbd7e23",
+      "bytes": 311625
+    },
+    "two-moons/two-moons-actual.gif": {
+      "sha256": "95a39d10a2d51648ba91d72db323158abcb34fcafc238a97517b00259e81c396",
+      "bytes": 630399
+    },
+    "two-moons/ui-16x9.png": {
+      "sha256": "1e965a3a97f20c878dad379a18a86277e17674c90f1d0ccc2304d95e1dce1417",
+      "bytes": 369470
+    },
+    "two-moons/ui-1x1.png": {
+      "sha256": "7778680598ef49ba438236571f2eb52fb265e8a3380536c9f2bcb7e925387176",
+      "bytes": 272809
+    },
+    "two-moons/ui-4x5.png": {
+      "sha256": "4d35a24c78a6076ec8856146d2b1b3ac65e48bb185485c74c6507d580a935d88",
+      "bytes": 246005
+    },
+    "two-moons/ui-9x16.png": {
+      "sha256": "54741e180b829b09d9080c1fff56d1f3170731a3553881c9880c71b7b7fea5b0",
+      "bytes": 208478
+    },
+    "two-moons/wide-editor.png": {
+      "sha256": "070eba2611bd4429e0521aae14ddb08ed9eb89d6393016c3cac0c03c1082f1ba",
+      "bytes": 369651
+    }
+  },
+  "retainedOriginalFiles": {
+    "bloom-within/backlight-0-hi.png": {
+      "sha256": "1411c941567f471a1a22a2ad2ff3fe510f8d05d27e25cdd4614e0826aec292a4",
+      "bytes": 265381
+    },
+    "bloom-within/backlight-0-lo.png": {
+      "sha256": "6585e72c3d7ec4c75504fa711028d2aabfc096cc82ae100c235b26035d420168",
+      "bytes": 260580
+    },
+    "bloom-within/bloom-within-actual.gif": {
+      "sha256": "9970fbc25982a39bc89161939367a730ade55877bb0c5095bbf507535e4bca99",
+      "bytes": 578933
+    },
+    "bloom-within/breathingSpeed-0-hi.png": {
+      "sha256": "a6b056eae94b876b9eb6af3a994d778aab85dbf93e804e65384d92d2fcc5e2fc",
+      "bytes": 265686
+    },
+    "bloom-within/breathingSpeed-0-lo.png": {
+      "sha256": "65a2991dc175ca143ec006ffbe252b47d0a3d809caf3f71d62a71698da6f18cb",
+      "bytes": 262873
+    },
+    "bloom-within/edgeFlutter-0-hi.png": {
+      "sha256": "21081a654cb2ed2c7596651689fb5f914e96b87552190c98ad12118d46ab0b94",
+      "bytes": 263414
+    },
+    "bloom-within/edgeFlutter-0-lo.png": {
+      "sha256": "d0f8089dc3be21ecdd098b38c106f992a029d0f73e161bb3eb6cab225f9ad89f",
+      "bytes": 263861
+    },
+    "bloom-within/export-16x9.png": {
+      "sha256": "9177a3be2829629dfd5942242337b0e8b68d55170f5fcc0de9ae424dbca1565b",
+      "bytes": 2516717
+    },
+    "bloom-within/export-1x1.png": {
+      "sha256": "1bebd2df8a21bdafdba45682765c51e2350b13b0b763f12ac4631667ecf6150e",
+      "bytes": 2806267
+    },
+    "bloom-within/export-4x5.png": {
+      "sha256": "82e1d1e4f11dc7b63a1d544c52b5c413ddbc0b84893a519d0030b7a618580da8",
+      "bytes": 1993949
+    },
+    "bloom-within/export-9x16.png": {
+      "sha256": "f547edd254b8735ada9c317f5bcc64c27915be5e54f37722eebde10303d9a9e8",
+      "bytes": 2378409
+    },
+    "bloom-within/normal-revisit.png": {
+      "sha256": "c99838c4f4cd10e7e4873bfc6c2fb96fbc3908a19249df3cb956ab55143562f7",
+      "bytes": 264050
+    },
+    "bloom-within/normal1.png": {
+      "sha256": "f132805fe53fd63c0b57303a9ec16973da881b78606312ad39c1a0487428c51a",
+      "bytes": 263833
+    },
+    "bloom-within/normal2.png": {
+      "sha256": "4beac06ca6287322aa6039c735a9c2b4c2b069fce550e92624699fbf7abf30a4",
+      "bytes": 263894
+    },
+    "bloom-within/normal3.png": {
+      "sha256": "f284f72720f78474e3b6ae568d7901ed2c05714a3640e50f152b3402b3d9746b",
+      "bytes": 264151
+    },
+    "bloom-within/normal4.png": {
+      "sha256": "99b183ef0d62c57c1463648a9c06b7a031589f61243ac029a3f4978b1393f8a8",
+      "bytes": 265006
+    },
+    "bloom-within/normal5.png": {
+      "sha256": "9285aad3b6aecc5d8e9aec53e683a61c7c712b60011b62e7df3f81c4163bb09e",
+      "bytes": 265723
+    },
+    "bloom-within/openness-0-hi.png": {
+      "sha256": "68ebaa4b3edce45a17c6f33a7fd4e7992acee5e2980d3ebff3cdb1113d5e4da6",
+      "bytes": 266736
+    },
+    "bloom-within/openness-0-lo.png": {
+      "sha256": "8ea54564e714a8f3f2e2dbfbb692cb9911b518620757c2c737519370bea0563f",
+      "bytes": 254345
+    },
+    "bloom-within/petalColor-0-hi.png": {
+      "sha256": "cd5ab5a179c1e90832bdef6ad861db7c84017a1a6c5a81eb368eb8b41105e6d7",
+      "bytes": 266018
+    },
+    "bloom-within/petalColor-0-lo.png": {
+      "sha256": "96f01ae41ce2376bc77362d7903e1c980f0af71d473485f9eee8e33cb165e759",
+      "bytes": 264800
+    },
+    "bloom-within/pollenDensity-0-hi.png": {
+      "sha256": "808490d58aa60f17a22c50c2211c3f9f126fb1717eb0dd1cff507becd77013b1",
+      "bytes": 263841
+    },
+    "bloom-within/pollenDensity-0-lo.png": {
+      "sha256": "95636d0d216ab4b3d646124d991f5dad2ef0e246d6951d652c8f9bd8c194ed31",
+      "bytes": 263151
+    },
+    "bloom-within/pollenDrift-0-hi.png": {
+      "sha256": "2e2a8e101edccac9d2f08b0ae82d4fcef31d067ad9c4f014ee72e7129adb99c1",
+      "bytes": 263722
+    },
+    "bloom-within/pollenDrift-0-lo.png": {
+      "sha256": "c0e58cef67e51dae21801c56f9476c4de9895c29a2df94e22aab8919f082ee2a",
+      "bytes": 263268
+    },
+    "bloom-within/ratio-16x9.png": {
+      "sha256": "b0975e6e711690e42c7b8bdc87b3b34bfec87c837aab3475f115b7616a6c6fb5",
+      "bytes": 263648
+    },
+    "bloom-within/ratio-1x1.png": {
+      "sha256": "cddac74713f7deb3b100152f9cd561354c9f06e51672f81319c2bbcea9e89cfd",
+      "bytes": 171129
+    },
+    "bloom-within/ratio-4x5.png": {
+      "sha256": "542200988a67ddc9ea29ac16756203dc3719e6c00e2b6c347f8f07e3c0edbd1a",
+      "bytes": 137152
+    },
+    "bloom-within/ratio-9x16.png": {
+      "sha256": "10c5504d88ff228ffa81242d588f6571267486c396e0699fb309f6ef2acaea1c",
+      "bytes": 96701
+    },
+    "bloom-within/reduced-revisit.png": {
+      "sha256": "8ed31726150422f310dd49713406e4e8a8877b1762bea15e752bc79776ef9949",
+      "bytes": 263940
+    },
+    "changed-scene-workflow/D-before-reopen-export.png": {
+      "sha256": "1e1f7dd1c2a320e7c3f61191aa543ed8e6b96aa671d9a56fc5dd49c3f393bc14",
+      "bytes": 5245858
+    },
+    "changed-scene-workflow/D-bundle-reopen.png": {
+      "sha256": "9edda422dbf7b12a1c9e3e98966ce092678dc72d24f20019996c783cfd003907",
+      "bytes": 389804
+    },
+    "changed-scene-workflow/D-lite-authored.png": {
+      "sha256": "5253b705f49813cdc31d9330d0834ae730b506c2fa6137147aadbd9b76432eb3",
+      "bytes": 476437
+    },
+    "changed-scene-workflow/D-lite-original.png": {
+      "sha256": "c438835d36d279a9e2866287c0f0197a6ce9ac5aaf707b2f484aab39a3b3248a",
+      "bytes": 475049
+    },
+    "changed-scene-workflow/D-portable-actual.musecanvas": {
+      "sha256": "cf1ddb7e24c016af5af525da4b92b3aa2a7dcd39f5adc2774137a8b52dda8786",
+      "bytes": 577399
+    },
+    "changed-scene-workflow/D-pro-original.png": {
+      "sha256": "b82483308cec80dbe1e1e6eceb29d3dd4f2e791913cf623f27c337de220f59ed",
+      "bytes": 388700
+    },
+    "changed-scene-workflow/changed-flower.png": {
+      "sha256": "c1777f809e27faaaa23d6f6294d8bd27ccdf7f471d2e09d4e6342a9ea910969b",
+      "bytes": 263934
+    },
+    "changed-scene-workflow/changed-moon.png": {
+      "sha256": "e293ab2e0274eec2af3d254229da078c7e52ee18ea067d0fce57daabb983d366",
+      "bytes": 312015
+    },
+    "changed-scene-workflow/synthetic-pcm/loud.wav": {
+      "sha256": "ebccf82ad435126fd83ed753de80055c704e7d986292533a292c91b160c30885",
+      "bytes": 576044
+    },
+    "gallery/afterglow-highway-gallery-created.png": {
+      "sha256": "22e3912ac1e02f282304cfa0d60be920ec1cc9e15dc1078955e386e08a99004f",
+      "bytes": 265698
+    },
+    "gallery/bloom-within-gallery-created.png": {
+      "sha256": "bf390a0706e1d7c5936d8c99bf8f207d58c62619f950dbd2fbb9cee3aa7247e9",
+      "bytes": 263817
+    },
+    "gallery/home-live-A.png": {
+      "sha256": "12b85e856d92b5f7161f74fb31687db54122fff058d6fc18414f072ca521e8b8",
+      "bytes": 752767
+    },
+    "gallery/home-live-B.png": {
+      "sha256": "2be1d2f95ee155511e49caa1348187b11e01e85dffbece09c31c31b9c161618c",
+      "bytes": 749318
+    },
+    "gallery/luminous-reef-gallery-created.png": {
+      "sha256": "26f44f408ffd188bd7c08d7f1198e2fb8097ee6dc007b78483f0ed6775e4848a",
+      "bytes": 297375
+    },
+    "gallery/root-gallery.png": {
+      "sha256": "a24c09408162f9f7c22ecc761fb7600d3092d7436daff6926a9c78f2a598abb9",
+      "bytes": 894208
+    },
+    "gallery/starry-reverie-gallery-created.png": {
+      "sha256": "7ebf419115a4fd804f3c7e40533adc8ec7291a45054d51822039d5dd4fcf7a30",
+      "bytes": 388638
+    },
+    "gallery/two-moons-gallery-created.png": {
+      "sha256": "8fa524a784cc4dfd67c0adc57d13188df380633133281a942bee2fbffa428049",
+      "bytes": 311759
+    },
+    "gallery/vinyl-memories-gallery-created.png": {
+      "sha256": "9d63d46280ffbb265b80c31fae0238420401ae813d26374eb55c0d29ea709c06",
+      "bytes": 212647
+    },
+    "result.json": {
+      "sha256": "d25383d3314f15408b716d1290db603ff5636d9e74116208dc162d159bbcb3eb",
+      "bytes": 99309
+    },
+    "starry-reverie/export-16x9.png": {
+      "sha256": "4d3cd73e92a00313c1279b9eef0cf258d35cfba9bb906b4fcbe5d7cf4c63465f",
+      "bytes": 5237837
+    },
+    "starry-reverie/export-1x1.png": {
+      "sha256": "ac6fa44a172153851988f89014ccd60ad4da538f4cc954d9befa9cb2f42f2d6e",
+      "bytes": 4890466
+    },
+    "starry-reverie/export-4x5.png": {
+      "sha256": "f63c33e6fffeab013d6fd201386456ea5de3a41e802f22cfcf646c439bbf912e",
+      "bytes": 3505719
+    },
+    "starry-reverie/export-9x16.png": {
+      "sha256": "6965a1688b39fa0d4173f95bbe9924605f356b1991cc3f293f53da15155d2bf6",
+      "bytes": 4522338
+    },
+    "starry-reverie/flowSpeed-0-hi.png": {
+      "sha256": "beca6b0ff82020995da1cdd5a671c6d4bbd11a5106117e52cd9b02812607238b",
+      "bytes": 388636
+    },
+    "starry-reverie/flowSpeed-0-lo.png": {
+      "sha256": "230de3c8fd56e72ad07ad7cdecd56b7025e5fd2884237f248c81e67b2893d7c6",
+      "bytes": 390798
+    },
+    "starry-reverie/normal-revisit.png": {
+      "sha256": "3d7154f29d064c8464fc33004bb20f1981dd3f737c49f48bc42c4f893e4e4642",
+      "bytes": 388397
+    },
+    "starry-reverie/normal1.png": {
+      "sha256": "1886e52b21705bb5902115ed4255f71e7755adbb3eca4609f68ad48db8a18728",
+      "bytes": 388454
+    },
+    "starry-reverie/normal2.png": {
+      "sha256": "55c0115655f523e01a1ff563fb5194e7bef4066fd5575a919297a61320baf854",
+      "bytes": 388728
+    },
+    "starry-reverie/normal3.png": {
+      "sha256": "79f7052289ecbd644e1b4bd6f533b9d50b0dffc34803694de761f3c00e702691",
+      "bytes": 388924
+    },
+    "starry-reverie/normal4.png": {
+      "sha256": "65f4fe257206863e3ecf1a311e1577c185a08f6c026cbee913083389f8a57bee",
+      "bytes": 389033
+    },
+    "starry-reverie/normal5.png": {
+      "sha256": "dca5e4687eff93d2afb99efcdcfaa37ff8376d4c250ba332a86e9355c4bfcace",
+      "bytes": 389119
+    },
+    "starry-reverie/ratio-16x9.png": {
+      "sha256": "66e4f6b6dac117ea3607803f8ef292c406c382cb63fac5a332326787baa4065f",
+      "bytes": 388766
+    },
+    "starry-reverie/ratio-1x1.png": {
+      "sha256": "e053b492779ba5d35bb05d3d5744665eee0a61fbd75174c980529b64cf38a6aa",
+      "bytes": 221652
+    },
+    "starry-reverie/ratio-4x5.png": {
+      "sha256": "c655c69322136e9d1b41e9555104399d004af153fbf2f03382f8d2ca09b086db",
+      "bytes": 177977
+    },
+    "starry-reverie/ratio-9x16.png": {
+      "sha256": "6392cafe76faa397cfd0df43a43bc0eddd378fbedba4c15c771f76d18574a73d",
+      "bytes": 124824
+    },
+    "starry-reverie/reduced-revisit.png": {
+      "sha256": "81b72eec140ba3390f1f6a9b22b675128b7c07572b89c63cc9c337580fc49813",
+      "bytes": 391543
+    },
+    "starry-reverie/skyFlow-0-hi.png": {
+      "sha256": "92efde1f4466ad2167da75a42ddccb463a9636971b010a425e8ccc68632fb9d1",
+      "bytes": 388322
+    },
+    "starry-reverie/starBreath-0-hi.png": {
+      "sha256": "546c50ba84ce7555a75ef91f15f7ef82af3866994d716162f3ae5e25bd334226",
+      "bytes": 388665
+    },
+    "starry-reverie/starBreath-0-lo.png": {
+      "sha256": "bce4c17c434fe1559521972418d7269059bde2aa7b8dcfbbdd0cc1aeee824128",
+      "bytes": 388720
+    },
+    "starry-reverie/starry-reverie-actual.gif": {
+      "sha256": "a4fe77a74baa1636db67ae026130029514df18224175c7cb1b826d79a0439921",
+      "bytes": 1084577
+    },
+    "starry-reverie/waterFlow-0-hi.png": {
+      "sha256": "92f1f605d2dea1720ba0fae4c214ecf6fbb0bb3fdc3069038ecb7ca9beef09ef",
+      "bytes": 387625
+    },
+    "starry-reverie/waterFlow-0-lo.png": {
+      "sha256": "918e068994648a80274c667a146ce4f3b7a9b8aac4228e36ae1a3c8482be7e9a",
+      "bytes": 389528
+    },
+    "two-moons/export-16x9.png": {
+      "sha256": "59ef81d89148935151f22f90166e4b89bea00851630bb92273880cdc61331477",
+      "bytes": 3861931
+    },
+    "two-moons/export-1x1.png": {
+      "sha256": "a78374c63683908293223658af4152d6b3f9aff1840eddeeca469c1efac5c78c",
+      "bytes": 3670669
+    },
+    "two-moons/export-4x5.png": {
+      "sha256": "d490801aa544bfd62bc2b83f7a2dc0fa961c4de63a76f6d6853c0fe987a569e4",
+      "bytes": 2631951
+    },
+    "two-moons/export-9x16.png": {
+      "sha256": "554f88fa1ff63b78ca623e86782cb5c6bb590e741592c7604d0d7a9927d7a5a0",
+      "bytes": 3396924
+    },
+    "two-moons/galaxyDrift-0-hi.png": {
+      "sha256": "62c41e54511d80d775909bbe3d6455c396235716bee6a266d51558e37606b571",
+      "bytes": 312616
+    },
+    "two-moons/galaxyDrift-0-lo.png": {
+      "sha256": "8f77c12c8581362c1b78b13e67a22da79252f9ae80273f61e3165e21624d7fab",
+      "bytes": 313516
+    },
+    "two-moons/galaxyGlow-0-hi.png": {
+      "sha256": "e8fb1c80dceb157237e8de061e1b20b6cb18156227c24593cb3fa5207d0f388d",
+      "bytes": 312228
+    },
+    "two-moons/galaxyGlow-0-lo.png": {
+      "sha256": "3adaf7909b6543322fef038ea0b37d57bdf714c9f0caf88261ce12ea678d3401",
+      "bytes": 311922
+    },
+    "two-moons/lunarPhase-0-hi.png": {
+      "sha256": "5fe7e8f17483d7e4ca182cd8ae4a48808897c73d1d8d18f864386668a5cefc0c",
+      "bytes": 309116
+    },
+    "two-moons/lunarPhase-0-lo.png": {
+      "sha256": "802cc4a74d40f8ed0e0bf4cbd9b7d40e0b6dbf8e1ce8bb9f3ea55afe66f2c383",
+      "bytes": 314828
+    },
+    "two-moons/moonLibration-0-hi.png": {
+      "sha256": "b7e3b0b084f6a83d6d031ccbd01513a752bcc2a9baa39e7f53eab064dbf3c848",
+      "bytes": 311763
+    },
+    "two-moons/moonLibration-0-lo.png": {
+      "sha256": "468b00ac376cf986e3f7b77fdd8b190372dbdd08723d123055e9579f42987711",
+      "bytes": 311980
+    },
+    "two-moons/moonLight-0-hi.png": {
+      "sha256": "bca8da061776309b085571a80a96be60b2326901f85182336f13579a66bde369",
+      "bytes": 312444
+    },
+    "two-moons/moonLight-0-lo.png": {
+      "sha256": "834ea9a127db06a466e4111a8f4609305c5757c44f44ecdfef9f8ca5ad72ec95",
+      "bytes": 310916
+    },
+    "two-moons/moonOrbitSpeed-0-hi.png": {
+      "sha256": "d0f7c410f2e4e0faaa30a06747120925376ebe772ce773d68de283aaed03e1ba",
+      "bytes": 311651
+    },
+    "two-moons/moonOrbitSpeed-0-lo.png": {
+      "sha256": "794736f9bc36366a6384eb712a5eb16ac568293226c0a33e3a2b116d38c8e2a8",
+      "bytes": 311803
+    },
+    "two-moons/moonScale-0-hi.png": {
+      "sha256": "783945d454ced0a0f317a4c7a6c2cd2a2bc27db5f56930a65e53baa3be1cc23d",
+      "bytes": 312413
+    },
+    "two-moons/moonScale-0-lo.png": {
+      "sha256": "4a08835cbd662e172b21e077d816f8a2036af8abd196070873ef10b08005b176",
+      "bytes": 311466
+    },
+    "two-moons/normal-revisit.png": {
+      "sha256": "d088c5fee137034348b81683d9537f72f0327c33d0b5aee2cdaebdec7ee6248b",
+      "bytes": 311941
+    },
+    "two-moons/normal1.png": {
+      "sha256": "a12a4895ae892479268a073ee91c7a59f1b6e729672b0091ba8ce3a77871f918",
+      "bytes": 311933
+    },
+    "two-moons/normal2.png": {
+      "sha256": "0196becb7fb507fb010505cb66953eafba9cb454f0b8c8591906461083674f56",
+      "bytes": 312360
+    },
+    "two-moons/normal3.png": {
+      "sha256": "31dfa2812e34f068c4c4f73ab1181a352ce869cf016d2f3ecd8f7a0dfae16a2e",
+      "bytes": 312552
+    },
+    "two-moons/normal4.png": {
+      "sha256": "fc5f2b9b61892e10a6bd6a9f661dcb89acf624e6dc498049983433573ae97360",
+      "bytes": 312340
+    },
+    "two-moons/normal5.png": {
+      "sha256": "76c9bfccc2cabfd3b578dc158ee7d8f45119aaf6276df67640698230fa9dd22b",
+      "bytes": 312036
+    },
+    "two-moons/ratio-16x9.png": {
+      "sha256": "e813ab564cd26b832473074dae4321a34bf51d0c82bff22a51cd5013561b5c82",
+      "bytes": 312033
+    },
+    "two-moons/ratio-1x1.png": {
+      "sha256": "4efe1ac25a6e736d6b5fa6940123f5c8e3871d556cd27909e3916e4da811448f",
+      "bytes": 176984
+    },
+    "two-moons/ratio-4x5.png": {
+      "sha256": "373b07227693fa2cddba7b5027af2249907a06e40f1bc123d6fc0752e3a60c35",
+      "bytes": 141416
+    },
+    "two-moons/ratio-9x16.png": {
+      "sha256": "9c646db7f3d6cc2e4c87c8959ea057f1c15b9a94ba37f291f3f896b65d34bd20",
+      "bytes": 99060
+    },
+    "two-moons/reduced-revisit.png": {
+      "sha256": "1ed98d323fc86c19e97a3a545b34da5dd9951c3dd8b33a879c6601b368156eb2",
+      "bytes": 313576
+    },
+    "two-moons/skyColor-0-hi.png": {
+      "sha256": "55e2a196a92213e89df7392cc4e15a3a642731ef9d6dafab8b240f24e9a8ab37",
+      "bytes": 315266
+    },
+    "two-moons/skyColor-0-lo.png": {
+      "sha256": "5dc65813c0a31cec748745173aef0667adf1a47220a40fea0221b57fb947e424",
+      "bytes": 307825
+    },
+    "two-moons/starDensity-0-hi.png": {
+      "sha256": "8b52408480d6b6cbe35f3bc8e776b085b422f78d0a91bee8a71cce023e257626",
+      "bytes": 312757
+    },
+    "two-moons/starDensity-0-lo.png": {
+      "sha256": "a1a823c2d4af728e01db7fdbbb1a449a30b2a24788e0c9e769cda814b958a4e0",
+      "bytes": 311595
+    },
+    "two-moons/starTwinkle-0-hi.png": {
+      "sha256": "4a8f3fb0005f6d3b63552c2d81d7107844eee2869e37d3c01565b346c9d0c738",
+      "bytes": 311992
+    },
+    "two-moons/starTwinkle-0-lo.png": {
+      "sha256": "8a35d005a591113fcb2fae8686fb2f46b687f2cea4b22d66a7e3cbd7d2528963",
+      "bytes": 311950
+    },
+    "two-moons/terrainGlow-0-hi.png": {
+      "sha256": "cff24c5a737bcbd7cd6443c3ed9670dfea2ffdf937323e120246ffae86c40412",
+      "bytes": 312208
+    },
+    "two-moons/terrainGlow-0-lo.png": {
+      "sha256": "dc6b1f76a541556d5daa3eca3c52b2821c03b5c4cda8bb03c3d738f29cbd7e23",
+      "bytes": 311625
+    },
+    "two-moons/two-moons-actual.gif": {
+      "sha256": "95a39d10a2d51648ba91d72db323158abcb34fcafc238a97517b00259e81c396",
+      "bytes": 630399
+    }
+  },
+  "deduplicatedIdenticalSHA": {
+    "bloom-within/normal0.png": "bloom-within/normal-revisit.png",
+    "bloom-within/reduced0.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/reduced1.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/reduced2.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/reduced3.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/reduced4.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/reduced5.png": "bloom-within/reduced-revisit.png",
+    "bloom-within/restored-actual-default.png": "bloom-within/normal-revisit.png",
+    "changed-scene-workflow/D-bundle-reopen-export.png": "changed-scene-workflow/D-before-reopen-export.png",
+    "changed-scene-workflow/D-lite-redo.png": "changed-scene-workflow/D-lite-authored.png",
+    "changed-scene-workflow/D-pro-authored.png": "changed-scene-workflow/D-bundle-reopen.png",
+    "changed-scene-workflow/D-pro-redo.png": "changed-scene-workflow/D-bundle-reopen.png",
+    "changed-scene-workflow/D-pro-undo.png": "changed-scene-workflow/D-pro-original.png",
+    "changed-scene-workflow/D-reopen.png": "changed-scene-workflow/D-bundle-reopen.png",
+    "changed-scene-workflow/D-reopened-export.png": "changed-scene-workflow/D-before-reopen-export.png",
+    "changed-scene-workflow/D-restored.png": "changed-scene-workflow/D-bundle-reopen.png",
+    "changed-scene-workflow/flower-undone.png": "changed-scene-workflow/changed-flower.png",
+    "starry-reverie/normal0.png": "starry-reverie/normal-revisit.png",
+    "starry-reverie/reduced0.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/reduced1.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/reduced2.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/reduced3.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/reduced4.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/reduced5.png": "starry-reverie/reduced-revisit.png",
+    "starry-reverie/restored-actual-default.png": "starry-reverie/normal-revisit.png",
+    "starry-reverie/skyFlow-0-lo.png": "starry-reverie/flowSpeed-0-lo.png",
+    "two-moons/normal0.png": "two-moons/normal-revisit.png",
+    "two-moons/reduced0.png": "two-moons/reduced-revisit.png",
+    "two-moons/reduced1.png": "two-moons/reduced-revisit.png",
+    "two-moons/reduced2.png": "two-moons/reduced-revisit.png",
+    "two-moons/reduced3.png": "two-moons/reduced-revisit.png",
+    "two-moons/reduced4.png": "two-moons/reduced-revisit.png",
+    "two-moons/reduced5.png": "two-moons/reduced-revisit.png",
+    "two-moons/restored-actual-default.png": "two-moons/normal-revisit.png"
+  }
+}
